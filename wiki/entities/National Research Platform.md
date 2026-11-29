@@ -2,8 +2,8 @@
 title: "National Research Platform"
 type: entity
 created: 2026-11-01
-updated: 2026-11-11
-source_count: 6
+updated: 2026-11-28
+source_count: 7
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F]
@@ -35,3 +35,5 @@ Publisher of 5 sources in this library.
 Other sources that describe it:
 
 - [SDSU TIDE technology (web)](../sources/SDSU%20TIDE%20technology%20%28web%29.md)
+
+Other sources:

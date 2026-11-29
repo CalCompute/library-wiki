@@ -2,13 +2,13 @@
 title: SB 813 bill text
 type: source
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-29
 tags: [C, legislative, bill-text, ai-safety, audit, govops, academic-institutions]
 elements: [C]
 origin: legislative
 tier: primary
 citable: yes
-url: https://web.archive.org/web/2026id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB813
+url: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB813
 rehost: yes
 ---
 
@@ -16,7 +16,7 @@ rehost: yes
 
 ## Citation
 
-California Legislature, 2025–2026 Regular Session. Senate Bill No. 813 (McNerney), "Independent verification organizations." Chapter 179, Statutes of 2026; approved by the Governor and filed with the Secretary of State Sept. 9, 2026. Chaptered bill text on California Legislative Information, Internet Archive (Wayback Machine) capture of Sept. 28, 2026: https://web.archive.org/web/2026id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB813. Copy: [`raw/legislative/2026-11-14 SB 813 bill text.md`](../../raw/legislative/2026-11-14%20SB%20813%20bill%20text.md) (original: `.html` beside it). Read 2026-11-14.
+California Legislature, 2025–2026 Regular Session. Senate Bill No. 813 (McNerney), "Independent verification organizations." Chapter 179, Statutes of 2026; approved by the Governor and filed with the Secretary of State Sept. 9, 2026. Chaptered bill text on California Legislative Information: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB813. Copy: [`raw/legislative/2026-11-29 SB 813 bill text.md`](../../raw/legislative/2026-11-29%20SB%20813%20bill%20text.md) (original: `.html` beside it). Fetched 2026-11-29. The earlier copy was an Internet Archive capture of Sept. 28, 2026, and its text is the same.
 
 ## Bottom line
 
@@ -26,7 +26,7 @@ California Legislature, 2025–2026 Regular Session. Senate Bill No. 813 (McNern
 
 ## Background
 
-Senator Jerry McNerney wrote the bill. The Governor signed it on Sept. 9, 2026, with AB 1405 ([Governor signs SB 813 and AB 1405 (web)](Governor%20signs%20SB%20813%20and%20AB%201405%20%28web%29.md); [AB 1405 bill text](AB%201405%20bill%20text.md)). The text holds the Legislative Counsel's Digest and the new Chapter 14. The library's copy comes from the Legislature's website through the Wayback Machine.
+Senator Jerry McNerney wrote the bill. The Governor signed it on Sept. 9, 2026, with AB 1405 ([Governor signs SB 813 and AB 1405 (web)](Governor%20signs%20SB%20813%20and%20AB%201405%20%28web%29.md); [AB 1405 bill text](AB%201405%20bill%20text.md)). The text holds the Legislative Counsel's Digest and the new Chapter 14.
 
 ## Key claims
 

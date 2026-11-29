@@ -2,8 +2,8 @@
 title: "Funding models"
 type: concept
 created: 2026-10-15
-updated: 2026-11-20
-source_count: 115
+updated: 2026-11-28
+source_count: 118
 tags: [B, C, D, F]
 elements: [B, C, D, F]
 ---
@@ -100,3 +100,6 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **Condo contributions free, others at a recharge rate (Berkeley Lab).** On Lawrencium, "condo users are allowed to run within their condo contributions for free". Other users pay "$0.01 per Service Unit" and a "$25/month account fee". One GPU-hour is "56 SU ($0.56)" on the H100 and H200 partition ([Berkeley Lab Lawrencium recharge rates (web)](../sources/Berkeley%20Lab%20Lawrencium%20recharge%20rates%20%28web%29.md)). Five of the 12 nodes of the newest GPU partition are condo nodes ([Berkeley Lab Einsteinium GPU cluster (web)](../sources/Berkeley%20Lab%20Einsteinium%20GPU%20cluster%20%28web%29.md)).
 - **State subsidy, academic fees at a fifth of cost, outside clients at set rates (Ohio).** OSC's rates for Ohio academics "represent about 20% of OSC's actual costs". "The remaining 80% is subsidized by a variety of other sources including state funding and fees from commercial clients." Each faculty member gets a "$1,000 credit" a year ([Ohio Supercomputer Center service costs (web)](../sources/Ohio%20Supercomputer%20Center%20service%20costs%20%28web%29.md)).
 - **Federal award with sales to industry (Purdue Anvil).** Anvil "is funded by a $10 million award from the National Science Foundation" ([Purdue RCAC Anvil (web)](../sources/Purdue%20RCAC%20Anvil%20%28web%29.md)). RCAC sells Anvil packages to companies from "$500" to "$25,000", and extra GPU time at "$1.76 per GPU hour". "All external rates include Facilities & Administration (F&A) overhead costs" ([Purdue RCAC industry partners Anvil external rates (web)](../sources/Purdue%20RCAC%20industry%20partners%20Anvil%20external%20rates%20%28web%29.md)).
+- **Free for campus research, with a condominium for buyers (Stanford Sherlock).** Sherlock "is free to use for anyone doing departmental or sponsored research at Stanford". In its condominium model, "participating faculty and their teams get priority access to the resources they purchase" ([Stanford Sherlock documentation (web)](../sources/Stanford%20Sherlock%20documentation%20%28web%29.md)).
+- **Cost recovery from agency users (cloud.gov).** "Revenues from agency usage fund operations, ensuring long‑term stability without relying on annual appropriations" ([cloud.gov docs what is cloud.gov (web)](../sources/cloud.gov%20docs%20what%20is%20cloud.gov%20%28web%29.md)).
+- **From ad hoc funding to chargeback (UC Merced).** UC Merced gives "baseline services at no charge to users". Before its chargeback model, it had what its director calls "“hat in hand funding”". The provost's office gave one year of funding "to offset costs for faculty" ([CaRCC UC Merced research computing journey 2025-03-31 (web)](../sources/CaRCC%20UC%20Merced%20research%20computing%20journey%202025-03-31%20%28web%29.md)).

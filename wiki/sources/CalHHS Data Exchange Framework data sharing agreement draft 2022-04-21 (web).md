@@ -2,7 +2,7 @@
 title: CalHHS Data Exchange Framework data sharing agreement draft 2022-04-21 (web)
 type: source
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-11-28
 source_count: 1
 tags: [C, D, calhhs, data-exchange-framework, data-sharing-agreement, hipaa, health-data, california]
 elements: [C, D]
@@ -46,4 +46,4 @@ A draft legal agreement of about 5,800 words from a state agency. It defines ter
 
 ## Limits
 
-This is a draft of 2022. The library does not hold the final agreement or the Policies and Procedures, which hold the permitted purposes. The agreement covers health and social services information, not research computing. Its "Governance Entity" is a unit inside CalHHS that the draft does not name.
+This is a draft of 2022. The final agreement is [CalHHS DxF Single Data Sharing Agreement final v1 2022 (web)](CalHHS%20DxF%20Single%20Data%20Sharing%20Agreement%20final%20v1%202022%20%28web%29.md). The library does not hold the Policies and Procedures, which hold the permitted purposes. The agreement covers health and social services information, not research computing. Its "Governance Entity" is a unit inside CalHHS that the draft does not name.

@@ -2,8 +2,8 @@
 title: "California Legislature"
 type: entity
 created: 2026-11-14
-updated: 2026-11-20
-source_count: 32
+updated: 2026-11-28
+source_count: 36
 tags: [institution, publisher]
 kind: institution
 elements: [B, C, D, E, F, G]
@@ -21,7 +21,7 @@ mirror: yes
 - AB 1405 (2026) makes the Government Operations Agency set up an AI Auditor Registry by Jan. 1, 2029 (C) ([AB 1405 bill text](../sources/AB%201405%20bill%20text.md)).
 - SB 813 (2026) makes the same agency set criteria for independent verification organizations that assess AI risks by Jan. 1, 2028 (C) ([SB 813 bill text](../sources/SB%20813%20bill%20text.md)).
 - SB 1119 (2026) requires risk assessments and independent child safety audits for companion chatbots (C, D) ([SB 1119 companion chatbot child safety bill text](../sources/SB%201119%20companion%20chatbot%20child%20safety%20bill%20text.md)).
-- AB 979, enrolled in 2025, requires a California AI Cybersecurity Collaboration Playbook by Jan. 1, 2027 (C, D) ([AB 979 AI cybersecurity bill text](../sources/AB%20979%20AI%20cybersecurity%20bill%20text.md)).
+- AB 979, signed on Oct. 3, 2025 (Chapter 285), requires a California AI Cybersecurity Collaboration Playbook by Jan. 1, 2027 (C, D) ([AB 979 AI cybersecurity bill text](../sources/AB%20979%20AI%20cybersecurity%20bill%20text.md)).
 - SB 53 (2025) makes developers of frontier AI models publish safety frameworks and report critical safety incidents to the Office of Emergency Services. It also sets up the CalCompute consortium (C, D) ([SB 53 bill text (web)](../sources/SB-53%20Gov%20Code%2011546.8.md)).
 - SB 1000 and AB 2713 (2026) amend the California AI Transparency Act. Each producer of a generative AI system that the public can reach in California is a covered provider (D) ([SB 1000 bill text (web)](../sources/SB%201000%20chaptered%20text%20Chapter%20861%20of%202026.md); [AB 2713 bill text (web)](../sources/AB%202713%20chaptered%20text%20Chapter%20856%20of%202026.md)).
 - SB 947 (2026) limits an employer's use of automated decision systems in discipline and termination. Public employers are in its scope (G) ([SB 947 bill text (web)](../sources/SB%20947%20chaptered%20text%20Chapter%20859%20of%202026.md)).
@@ -35,10 +35,13 @@ mirror: yes
 - Five 2024 laws: the first California AI Transparency Act (SB 942), training data documentation for generative AI (AB 2013), one definition of artificial intelligence (AB 2885), AI disclaimers in patient communications (AB 3030) and AI in health plan reviews (SB 1120) (C, D) ([SB 942 bill text (web)](../sources/SB%20942%20chaptered%20text%20Chapter%20291%20of%202024.md); [AB 2013 bill text (web)](../sources/AB%202013%20chaptered%20text%20Chapter%20817%20of%202024.md); [AB 2885 bill text (web)](../sources/AB%202885%20chaptered%20text%20Chapter%20843%20of%202024.md); [AB 3030 bill text (web)](../sources/AB%203030%20chaptered%20text%20Chapter%20848%20of%202024.md); [SB 1120 bill text (web)](../sources/SB%201120%20chaptered%20text%20Chapter%20879%20of%202024.md)).
 - SB 896 (2024) sets rules for state use of generative AI. State GenAI messages to the public must say so (C, D, G) ([SB 896 Generative AI Accountability Act bill text](../sources/SB%20896%20Generative%20AI%20Accountability%20Act%20bill%20text.md)).
 - The Constitution forbids gifts of public money and state stock ownership (B, C) ([California Constitution art XVI sec 6](../sources/California%20Constitution%20art%20XVI%20sec%206.md)). One statute defines small businesses for state contracts (B, F) ([Gov Code 14837](../sources/Gov%20Code%2014837.md)). Another makes public agencies file with the Registry of Public Agencies (C) ([Gov Code 53051](../sources/Gov%20Code%2053051.md)).
+- Gov. Code § 9795 sets how a report goes to the Legislature. It asks for an electronic copy to three offices and a summary of one page or less (C, F) ([Gov Code 9795 (web)](../sources/Gov%20Code%209795%20reports%20to%20the%20Legislature.md)).
+- Two sections of the Corporations Code govern public benefit corporations: their purposes, and who may inspect their bylaws (C, D) ([Corp Code 5111 (web)](../sources/Corporations%20Code%205111.md); [Corp Code 5160](../sources/Corporations%20Code%205160.md)).
+- The Education Code defines a resident student for public colleges (D, E) ([Educ Code 68017 (web)](../sources/Education%20Code%2068017%20residency.md)).
 
 ## Sources
 
-Publisher of 32 sources in this library.
+Publisher of 36 sources in this library.
 
 - [AB 1331 bill text (web)](../sources/AB%201331%20chaptered%20text%20Chapter%20851%20of%202026.md)
 - [AB 1405 bill text](../sources/AB%201405%20bill%20text.md)
@@ -72,3 +75,7 @@ Publisher of 32 sources in this library.
 - [SB 942 bill text (web)](../sources/SB%20942%20chaptered%20text%20Chapter%20291%20of%202024.md)
 - [SB 947 bill text (web)](../sources/SB%20947%20chaptered%20text%20Chapter%20859%20of%202026.md)
 - [SB 951 bill text (web)](../sources/SB%20951%20chaptered%20text%20Chapter%20860%20of%202026.md)
+- [Gov Code 9795 (web)](../sources/Gov%20Code%209795%20reports%20to%20the%20Legislature.md)
+- [Corp Code 5111 (web)](../sources/Corporations%20Code%205111.md)
+- [Corp Code 5160](../sources/Corporations%20Code%205160.md)
+- [Educ Code 68017 (web)](../sources/Education%20Code%2068017%20residency.md)

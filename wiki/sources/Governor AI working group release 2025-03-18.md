@@ -2,7 +2,7 @@
 title: Governor AI working group release 2025-03-18
 type: source
 created: 2026-10-15
-updated: 2026-11-06
+updated: 2026-11-28
 tags: [A, E, F, legislative, press-release]
 elements: [A, E, F]
 origin: legislative
@@ -39,7 +39,7 @@ The Governor asked AI experts to study frontier models and their risks. The draf
 - California "is home to **32 of the 50 top AI companies** worldwide."
 - The report's authors include Dr. Fei-Fei Li, "Founding Co-Director of Stanford's Human-Centered AI Institute"; Mariano-Florentino "Tino" Cuéllar, "President of the Carnegie Endowment for International Peace"; and Dr. Jennifer Tour Chayes, "Dean of the College of Computing, Data Science, and Society at UC Berkeley."
 - The report covers "evidence-based policymaking, balancing the need for transparency with considerations such as security risks, and determining the appropriate level of regulation".
-- The authors invited public comment through <https://www.cafrontieraigov.org/>.
+- The authors invited public comment through the working group's site: <https://web.archive.org/web/20250401100910/https://www.cafrontieraigov.org/> (Internet Archive copy of April 1, 2025).
 - **NVIDIA partnership.** "In August 2024, the state partnered with NVIDIA to launch a **first-of-its-kind AI collaboration**, signed by Governor Gavin Newsom and NVIDIA founder & CEO Jensen Huang." Its aims include: "Train students, educators, and workers".
   > Among other goals, it strives to bring new AI resources into community colleges from NVIDIA — including curriculum and certifications, hardware and software, AI labs and workshops, and more — to open new pathways for students, educators, and workers to learn new skills and advance their careers.
 

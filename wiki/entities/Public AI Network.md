@@ -2,8 +2,8 @@
 title: "Public AI Network"
 type: entity
 created: 2026-11-01
-updated: 2026-11-19
-source_count: 5
+updated: 2026-11-28
+source_count: 6
 tags: [target, institution, publisher, C, D, F]
 kind: institution
 mirror: yes

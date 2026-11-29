@@ -2,13 +2,13 @@
 title: SB 1119 companion chatbot child safety bill text
 type: source
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-29
 tags: [C, D, legislative, bill-text, chatbots, child-safety, audit, attorney-general]
 elements: [C, D]
 origin: legislative
 tier: primary
 citable: yes
-url: https://web.archive.org/web/2026id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119
+url: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119
 rehost: yes
 ---
 
@@ -16,7 +16,7 @@ rehost: yes
 
 ## Citation
 
-California Legislature, 2025–2026 Regular Session. Senate Bill No. 1119 (Padilla), "Companion chatbots: children’s safety." Chapter 190, Statutes of 2026; approved by the Governor and filed with the Secretary of State Sept. 10, 2026. Chaptered bill text on California Legislative Information, Internet Archive (Wayback Machine) capture of Oct. 5, 2026: https://web.archive.org/web/2026id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119. Copy: [`raw/legislative/2026-11-14 SB 1119 companion chatbot child safety bill text.md`](../../raw/legislative/2026-11-14%20SB%201119%20companion%20chatbot%20child%20safety%20bill%20text.md) (original: `.html` beside it). Read 2026-11-14.
+California Legislature, 2025–2026 Regular Session. Senate Bill No. 1119 (Padilla), "Companion chatbots: children’s safety." Chapter 190, Statutes of 2026; approved by the Governor and filed with the Secretary of State Sept. 10, 2026. Chaptered bill text on California Legislative Information: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119. Copy: [`raw/legislative/2026-11-29 SB 1119 companion chatbot child safety bill text.md`](../../raw/legislative/2026-11-29%20SB%201119%20companion%20chatbot%20child%20safety%20bill%20text.md) (original: `.html` beside it). Fetched 2026-11-29. The earlier copy was an Internet Archive capture of Oct. 5, 2026, and its text is the same.
 
 ## Bottom line
 
@@ -26,7 +26,7 @@ California Legislature, 2025–2026 Regular Session. Senate Bill No. 1119 (Padil
 
 ## Background
 
-Senator Padilla wrote the bill, and the Governor signed it on Sept. 10, 2026. It removes the earlier minor-user rules from section 22602 and puts the new chapter in their place. The audit section, 21814, has two versions. Which one applies depends on whether AB 1405 took effect by Jan. 1, 2027 ([AB 1405 bill text](AB%201405%20bill%20text.md)). The library's copy comes from the Legislature's website through the Wayback Machine.
+Senator Padilla wrote the bill, and the Governor signed it on Sept. 10, 2026. It removes the earlier minor-user rules from section 22602 and puts the new chapter in their place. The audit section, 21814, has two versions. Which one applies depends on whether AB 1405 took effect by Jan. 1, 2027 ([AB 1405 bill text](AB%201405%20bill%20text.md)).
 
 ## Key claims
 

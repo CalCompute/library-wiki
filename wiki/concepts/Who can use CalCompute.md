@@ -2,8 +2,8 @@
 title: "Who can use CalCompute"
 type: concept
 created: 2026-10-15
-updated: 2026-11-22
-source_count: 72
+updated: 2026-11-28
+source_count: 77
 tags: [B, C, D, E]
 elements: [B, C, D, E]
 ---
@@ -72,3 +72,8 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **Anyone, with academics of one state at a subsidized rate (Ohio).** "OSC services are available to anyone, anywhere." Commercial and nonprofit clients include "businesses, nonprofits, government agencies, hospitals and health care, and academic institutions outside of Ohio". Projects are not reviewed by "an allocations committee" ([Ohio Supercomputer Center service costs (web)](../sources/Ohio%20Supercomputer%20Center%20service%20costs%20%28web%29.md)).
 - **Condo owners first, other users at a recharge rate (Berkeley Lab).** Condo users run free in their contributions, and "normal users" pay the recharge rate ([Berkeley Lab Lawrencium recharge rates (web)](../sources/Berkeley%20Lab%20Lawrencium%20recharge%20rates%20%28web%29.md)). A free low priority queue lets jobs "be preempted and requeued when condo owners need their nodes" ([Berkeley Lab Einsteinium GPU cluster (web)](../sources/Berkeley%20Lab%20Einsteinium%20GPU%20cluster%20%28web%29.md)).
 - **Companies buy packages on a federal system (Purdue Anvil).** RCAC's industry partners include "users of our computing resources". Each package has a "FREE 30-day trial" and a "1-year Service Agreement" ([Purdue RCAC industry partners Anvil external rates (web)](../sources/Purdue%20RCAC%20industry%20partners%20Anvil%20external%20rates%20%28web%29.md)).
+- **Universities, industry and government, without DOE sponsorship (Argonne).** Director's Discretionary awards are "Available to researchers from universities, industry, and government agencies", and "DOE sponsorship is not required" ([ALCF Director's Discretionary allocation program (web)](../sources/ALCF%20Director%27s%20Discretionary%20allocation%20program%20%28web%29.md)).
+- **Any funding source and any citizenship (INCITE).** INCITE "considers requests regardless of funding source (e.g. DOE, NSF, state, private, etc.)". "Citizenship and specific funding sources are not qualifiers" ([INCITE Overview and Policies 2026 (web)](../sources/INCITE%20Overview%20and%20Policies%202026%20%28web%29.md)).
+- **Small free awards for new projects and classes (NERSC).** "There is no monetary cost for using NERSC." NERSC "awards small allocations, up to 250 CPU Node Hours, from its Director’s Reserve" for exploratory and educational work ([NERSC get your first allocation (Director's Reserve) (web)](../sources/NERSC%20get%20your%20first%20allocation%20%28Director%27s%20Reserve%29%20%28web%29.md)).
+- **California residence for students (Education Code).** "A “resident” is a student who has residence, pursuant to Article 5 (commencing with Section 68060) of this chapter in the state for more than one year immediately preceding the residence determination date" ([Education Code 68017 residency](../sources/Education%20Code%2068017%20residency.md)).
+- **A state service program open to AB 540 students (College Corps).** A fellow must "Be a U.S. citizen, U.S. national, legal permanent resident or AB 540 eligible" ([California Volunteers College Corps page (web)](../sources/California%20Volunteers%20College%20Corps%20page%20%28web%29.md)).

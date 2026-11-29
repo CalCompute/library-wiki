@@ -2,13 +2,13 @@
 title: California Constitution art XVI sec 6
 type: source
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-29
 tags: [B, C, legislative, constitution, public-finance, gift-of-public-funds]
 elements: [B, C]
 origin: legislative
 tier: primary
 citable: yes
-url: https://web.archive.org/web/20260615001621id_/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=XVI
+url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=XVI
 rehost: yes
 ---
 
@@ -16,7 +16,7 @@ rehost: yes
 
 ## Citation
 
-California Constitution, article XVI (Public Finance), section 6, as amended Nov. 2, 1982, by Proposition 8. California Legislative Information, code section page. Internet Archive (Wayback Machine) capture of June 15, 2026: https://web.archive.org/web/20260615001621id_/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=XVI. Copy: [`raw/legislative/2026-11-14 California Constitution art XVI sec 6.md`](../../raw/legislative/2026-11-14%20California%20Constitution%20art%20XVI%20sec%206.md) (original: `.html` beside it). Read 2026-11-14.
+California Constitution, article XVI (Public Finance), section 6, as amended Nov. 2, 1982, by Proposition 8. California Legislative Information, code section page. https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&sectionNum=SEC.%206.&article=XVI. Copy: [`raw/legislative/2026-11-29 California Constitution art XVI sec 6.md`](../../raw/legislative/2026-11-29%20California%20Constitution%20art%20XVI%20sec%206.md) (original: `.html` beside it). Fetched 2026-11-29. The earlier copy was an Internet Archive capture of June 15, 2026, and its text is the same.
 
 ## Bottom line
 
@@ -26,7 +26,7 @@ California Constitution, article XVI (Public Finance), section 6, as amended Nov
 
 ## Background
 
-Section 6 is part of the public finance article of the California Constitution. Proposition 8 amended it on Nov. 2, 1982. The library's copy comes from the Legislature's code website through the Wayback Machine, because that website refuses scripts.
+Section 6 is part of the public finance article of the California Constitution. Proposition 8 amended it on Nov. 2, 1982.
 
 ## Key claims
 

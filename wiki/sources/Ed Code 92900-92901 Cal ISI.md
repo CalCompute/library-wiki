@@ -2,14 +2,14 @@
 title: Ed Code 92900-92901 Cal ISI
 type: source
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-11-29
 source_count: 1
 tags: [A, B, C, F, legislative, statute, uc-institute, state-institute-model, state-match, university-of-california]
 elements: [A, B, C, F]
 origin: legislative
 tier: primary
 citable: yes
-url: https://web.archive.org/web/20250922172710id_/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=9.&title=3.&part=57.&chapter=13.&article=
+url: https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=9.&title=3.&part=57.&chapter=13.&article=
 rehost: yes
 ---
 
@@ -17,7 +17,7 @@ rehost: yes
 
 ## Citation
 
-California Education Code sections 92900 and 92901, Title 3, Division 9, Part 57, Chapter 13, California Institutes for Science and Innovation. Chapter 13 added by Stats. 2000, ch. 79, sec. 1; both sections amended by Stats. 2001, ch. 891, secs. 28 and 29, effective Oct. 14, 2001. California Legislative Information, code section group page. Internet Archive (Wayback Machine) capture of Sept. 22, 2025: https://web.archive.org/web/20250922172710id_/https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=9.&title=3.&part=57.&chapter=13.&article=. Copy: [`raw/legislative/2026-11-18 Ed Code 92900-92901 Cal ISI.md`](../../raw/legislative/2026-11-18%20Ed%20Code%2092900-92901%20Cal%20ISI.md) (original: `raw/legislative/2026-11-18 Ed Code 92900-92901 Cal ISI.html`). Read 2026-11-18.
+California Education Code sections 92900 and 92901, Title 3, Division 9, Part 57, Chapter 13, California Institutes for Science and Innovation. Chapter 13 added by Stats. 2000, ch. 79, sec. 1; both sections amended by Stats. 2001, ch. 891, secs. 28 and 29, effective Oct. 14, 2001. California Legislative Information, code section group page. https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=EDC&division=9.&title=3.&part=57.&chapter=13.&article=. Copy: [`raw/legislative/2026-11-29 Ed Code 92900-92901 Cal ISI.md`](../../raw/legislative/2026-11-29%20Ed%20Code%2092900-92901%20Cal%20ISI.md) (original: `raw/legislative/2026-11-29 Ed Code 92900-92901 Cal ISI.html`). Fetched 2026-11-29. The earlier copy was an Internet Archive capture of Sept. 22, 2025, and its text is the same.
 
 ## Bottom line
 
@@ -27,7 +27,7 @@ California Education Code sections 92900 and 92901, Title 3, Division 9, Part 57
 
 ## Background
 
-Chapter 13 is in the part of the Education Code on UC, and it has two sections. Section 92900 sets up the institutes and their fields. Section 92901 states the funding intent and the match rule. The library's copy comes from the Legislature's code website through the Wayback Machine. The Legislative Analyst's Office (LAO) names the four institutes and their campuses ([LAO 2021-22 Cal Institutes for Science and Innovation (web)](LAO%202021-22%20Cal%20Institutes%20for%20Science%20and%20Innovation%20%28web%29.md), Figure 1). One of them describes the group in its own words ([CITRIS mission and history (web)](CITRIS%20mission%20and%20history%20%28web%29.md)).
+Chapter 13 is in the part of the Education Code on UC, and it has two sections. Section 92900 sets up the institutes and their fields. Section 92901 states the funding intent and the match rule. The Legislative Analyst's Office (LAO) names the four institutes and their campuses ([LAO 2021-22 Cal Institutes for Science and Innovation (web)](LAO%202021-22%20Cal%20Institutes%20for%20Science%20and%20Innovation%20%28web%29.md), Figure 1). One of them describes the group in its own words ([CITRIS mission and history (web)](CITRIS%20mission%20and%20history%20%28web%29.md)).
 
 ## Key claims
 
@@ -59,4 +59,3 @@ Section 92901(b) adds $100,000,000 over the 2001-02 to 2004-05 fiscal years to t
 - The LAO reports $170 million in one-time General Fund over two years for construction. It reports $4.8 million a year from 2002-03 ([LAO 2021-22 Cal Institutes for Science and Innovation (web)](LAO%202021-22%20Cal%20Institutes%20for%20Science%20and%20Innovation%20%28web%29.md), p. 1). These amounts are lower than the $400,000,000 intent total.
 - The chapter does not name the four institutes or their campuses.
 - It does not set a governance structure for an institute beyond the Regents and the selection panel.
-- The capture is from Sept. 22, 2025, and later amendments are not shown.

@@ -6,7 +6,7 @@
   "folder": false,
   "id": "1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-11-23T07:11:43.795Z",
+  "modified": "2026-11-29T09:12:49.206Z",
   "name": "0 - LIBRARY GUIDE",
   "path": "CalCompute Library",
   "url": "https://docs.google.com/document/d/1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk/edit?usp=drivesdk"
@@ -326,6 +326,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-28 CDT Statewide IT Annual Report 2024.md",
+  "folder": false,
+  "id": "1cUX9yovyCRQc755UDLbUQtUxl5_HOrLa",
+  "mime": "application/pdf",
+  "modified": "2026-11-29T08:58:19.198Z",
+  "name": "CDT Statewide IT Annual Report 2024 (California Department of Technology, 2026-05)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1cUX9yovyCRQc755UDLbUQtUxl5_HOrLa/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-23 CDT TFAIA definitions review 2027.md",
+  "folder": false,
+  "id": "1KYT-epZ18EaGPkgJHd0bAa1xMIMjPj5Q",
+  "mime": "application/pdf",
+  "modified": "2026-11-29T08:58:13.242Z",
+  "name": "CDT TFAIA definitions review 2027 (California Department of Technology, 2026-11-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1KYT-epZ18EaGPkgJHd0bAa1xMIMjPj5Q/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-12 CIRM allowable costs and cofunding FAQ 2025-04.md",
   "folder": false,
   "id": "1b_P0qWJI3tqlHqBYSaLdwLZRKHEcAQwp",
@@ -410,6 +434,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-28 CalHHS DxF Single Data Sharing Agreement final v1 2022.md",
+  "folder": false,
+  "id": "1LecFIoUFehBy5ss2PJfsoj2rOqfMiQ4P",
+  "mime": "application/pdf",
+  "modified": "2026-11-29T08:58:21.229Z",
+  "name": "CalHHS DxF Single Data Sharing Agreement final v1 2022 (California Health and Human Services Agency, 2022-11-08)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1LecFIoUFehBy5ss2PJfsoj2rOqfMiQ4P/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-09 CalHR 5102 Statewide Report 2026-06-30.md",
   "folder": false,
   "id": "1L9vIsTexUeg9G4oCbnoiLkFoGY3fifLD",
@@ -442,6 +478,18 @@
   "name": "California GenAI guidelines for public sector procurement uses and training 2024-03 (California Government Operations Agency)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1kt4HbpWnEJyjTaoScr6wdQn57UKiPdUt/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-28 California State Library LDS Annual Update 2023-2024.md",
+  "folder": false,
+  "id": "1LNjB_ua5girtE2zvLuwn9-CBvuSS9DXQ",
+  "mime": "application/pdf",
+  "modified": "2026-11-29T08:58:24.585Z",
+  "name": "California State Library LDS Annual Update 2023-2024 (California State Library, 2025-02)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1LNjB_ua5girtE2zvLuwn9-CBvuSS9DXQ/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -526,6 +574,18 @@
   "name": "ED PTAC written agreement checklist PDF (U.S. Department of Education, Privacy Technical Assistance Center)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1hw-lRHWv_SDdfncfdY2tG_c5C54XcWvm/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-28 EDD county labor force and unemployment countyur-400c.md",
+  "folder": false,
+  "id": "1Ye0I92BQdWlXlAQWePqXNb0KPiifruC7",
+  "mime": "application/pdf",
+  "modified": "2026-11-29T08:58:26.317Z",
+  "name": "EDD county labor force and unemployment countyur-400c (California Employment Development Department)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Ye0I92BQdWlXlAQWePqXNb0KPiifruC7/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -626,6 +686,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-26 Finke and Casper 2026 Corporate Loyalty.md",
+  "folder": false,
+  "id": "1tzhAxKof9ntjWzBpxV6jDTZrBrhawgLJ",
+  "mime": "application/pdf",
+  "modified": "2026-11-29T08:58:15.136Z",
+  "name": "Finke and Casper 2026 Corporate Loyalty (arXiv, 2026-07-03)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1tzhAxKof9ntjWzBpxV6jDTZrBrhawgLJ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-18 GovOps AI Safety in 2026 and Beyond.md",
   "folder": false,
   "id": "1jKWuARzJXxGl9XlLA2SJ1UBuFymsWOTV",
@@ -710,6 +782,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-28 Maine Workforce Pell fact sheet 2025-12.md",
+  "folder": false,
+  "id": "1LADq4how9C_YUvLiXVY3IR0zylriNFb0",
+  "mime": "application/pdf",
+  "modified": "2026-11-29T08:58:28.008Z",
+  "name": "Maine Workforce Pell fact sheet 2025-12 (Maine State Workforce Board, 2025-12)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1LADq4how9C_YUvLiXVY3IR0zylriNFb0/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-09 Maryland Chapter 633 of 2026 SB 597.md",
   "folder": false,
   "id": "1G73Vn1IuKoFR8kvkgMUvDRh2dzYGB-dX",
@@ -734,14 +818,14 @@
  {
   "bot": "writes",
   "by": "",
-  "copy": "raw/web/2026-11-22 NAIRR Task Force RFI 2022 responses.md",
+  "copy": "raw/web/2026-11-29 NAIRR Task Force RFI 2022 responses.md",
   "folder": false,
-  "id": "1YS5V3_uNeAbw_eblhBnzR9tGMrZO_HEF",
+  "id": "1uvoEzMMCP-DSBsTXMj5CyOqM7F7XfGOC",
   "mime": "application/pdf",
-  "modified": "2026-11-23T06:59:24.016Z",
+  "modified": "2026-11-29T08:58:36.003Z",
   "name": "NAIRR Task Force RFI 2022 responses (White House Office of Science and Technology Policy and National Science Foundation)",
   "path": "CalCompute Library",
-  "url": "https://drive.google.com/file/d/1YS5V3_uNeAbw_eblhBnzR9tGMrZO_HEF/view?usp=drivesdk"
+  "url": "https://drive.google.com/file/d/1uvoEzMMCP-DSBsTXMj5CyOqM7F7XfGOC/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -922,6 +1006,30 @@
   "name": "S.2714 CREATE AI Act reported in the Senate (U.S. Government Publishing Office)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1SHeCU8aGBC9fDioqqa386d3dB6luicL_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-28 SIMM 5305-A Information Security Program Management Standard.md",
+  "folder": false,
+  "id": "1jt8jaEpSbUuvqSTzKqBNkAkDUqBGNjet",
+  "mime": "application/pdf",
+  "modified": "2026-11-29T08:58:29.699Z",
+  "name": "SIMM 5305-A Information Security Program Management Standard (California Department of Technology)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1jt8jaEpSbUuvqSTzKqBNkAkDUqBGNjet/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-28 SIMM 5305-F Generative AI Risk Assessment.md",
+  "folder": false,
+  "id": "1yjuvlvRxivX9y5b2pr-uPJB-QQlh1l76",
+  "mime": "application/pdf",
+  "modified": "2026-11-29T08:58:31.516Z",
+  "name": "SIMM 5305-F Generative AI Risk Assessment (California Department of Technology)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1yjuvlvRxivX9y5b2pr-uPJB-QQlh1l76/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1170,7 +1278,7 @@
   "folder": false,
   "id": "1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-11-23T07:04:23.386Z",
+  "modified": "2026-11-29T09:03:18.293Z",
   "name": "0 - LEGISLATIVE CONTENTS",
   "path": "CalCompute Library/Legislative Sources",
   "url": "https://docs.google.com/document/d/1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ/edit?usp=drivesdk"

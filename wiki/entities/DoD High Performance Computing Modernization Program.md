@@ -2,8 +2,8 @@
 title: "DoD High Performance Computing Modernization Program"
 type: entity
 created: 2026-11-11
-updated: 2026-11-11
-source_count: 2
+updated: 2026-11-28
+source_count: 3
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -21,9 +21,12 @@ mirror: yes
 - Element C: The program works through "five DoW Supercomputing Resource Centers (DSRCs)" and "four Affiliated Resource Centers (ARCs)" ([DoD HPCMP computation centers (web)](../sources/DoD%20HPCMP%20computation%20centers%20%28web%29.md)).
 - Element F: The latest supercomputers in all five centers came "from Liqid and Penguin Computing" ([DoD HPCMP computation centers (web)](../sources/DoD%20HPCMP%20computation%20centers%20%28web%29.md)).
 
+- Element A: The five centers are in Ohio, Maryland, Mississippi (two) and Hawaii. One of the four Affiliated Resource Centers is "Naval Information Warfare Systems Command San Diego, CA" ([DoD HPCMP computation centers and history (web)](../sources/DoD%20HPCMP%20centers%20about%20%28web%29.md), HPC Centers page).
+
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 3 sources in this library.
 
 - [DoD HPCMP computation centers (web)](../sources/DoD%20HPCMP%20computation%20centers%20%28web%29.md)
 - [DoD HPCMP program history (web)](../sources/DoD%20HPCMP%20program%20history%20%28web%29.md)
+- [DoD HPC Centers about (web)](../sources/DoD%20HPCMP%20centers%20about%20%28web%29.md)

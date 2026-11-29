@@ -2,13 +2,13 @@
 title: NAIRR Task Force RFI 2022 responses (web)
 type: source
 created: 2026-11-22
-updated: 2026-11-22
+updated: 2026-11-29
 tags: [A, B, C, D, F, nairr, nsf, ostp, public-comment, governance, access]
 elements: [A, B, C, D, F]
 origin: web
 tier: primary
 citable: yes
-url: https://web.archive.org/web/20250402211545id_/https://ai.gov/wp-content/uploads/2023/12/NAIRR-RFI-2022-Responses.pdf
+url: https://nsf-gov-resources.nsf.gov/files/NAIRR-RFI-Response-2022-combined.pdf
 rehost: yes
 ---
 
@@ -16,7 +16,7 @@ rehost: yes
 
 ## Citation
 
-White House Office of Science and Technology Policy (OSTP) and U.S. National Science Foundation (NSF). "Request for Information (RFI) on Implementing the Initial Findings and Recommendations of the National Artificial Intelligence Research Resource Task Force: Responses." Federal Register Notice 87 FR 31914. 2022. 158 pages. Wayback Machine copy of https://ai.gov/wp-content/uploads/2023/12/NAIRR-RFI-2022-Responses.pdf: https://web.archive.org/web/20250402211545id_/https://ai.gov/wp-content/uploads/2023/12/NAIRR-RFI-2022-Responses.pdf. Read 2026-11-22. Copy: `raw/web/2026-11-22 NAIRR Task Force RFI 2022 responses.pdf`.
+White House Office of Science and Technology Policy (OSTP) and U.S. National Science Foundation (NSF). "Request for Information (RFI) on Implementing the Initial Findings and Recommendations of the National Artificial Intelligence Research Resource Task Force: Responses." Federal Register Notice 87 FR 31914. 2022. 158 pages. https://nsf-gov-resources.nsf.gov/files/NAIRR-RFI-Response-2022-combined.pdf. Fetched 2026-11-29. Copy: `raw/web/2026-11-29 NAIRR Task Force RFI 2022 responses.pdf`. The earlier copy was an Internet Archive capture of April 2, 2025, of the same file on ai.gov, and its text is the same.
 
 ## Bottom line
 
@@ -59,4 +59,4 @@ A search of the whole text for California, state and regional terms found the ot
 - This page reads parts of 4 of the 23 responses. The others are not summarized here.
 - The introduction gives 23 responses (p. 1). The table of contents lists 24 entries (p. 2), and the document has 24 response cover pages.
 - The page numbers in the table of contents are two less than the pages of the PDF.
-- The copy is the Wayback Machine record of the ai.gov address. The document gives no publication date. The PDF properties give July 18, 2022, changed Aug. 11, 2022.
+- The document gives no publication date. The PDF properties give July 18, 2022, changed Jan. 23, 2024.

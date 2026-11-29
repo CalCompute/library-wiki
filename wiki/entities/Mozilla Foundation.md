@@ -2,8 +2,8 @@
 title: Mozilla Foundation
 type: entity
 created: 2026-11-19
-updated: 2026-11-19
-source_count: 3
+updated: 2026-11-28
+source_count: 4
 tags: [target, institution, publisher, B, F]
 kind: institution
 mirror: yes
@@ -31,3 +31,5 @@ None recorded.
 ## Sources
 
 - [Mozilla Foundation who we are (web)](../sources/Mozilla%20Foundation%20who%20we%20are%20%28web%29.md)
+
+Other sources:
