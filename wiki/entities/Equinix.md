@@ -2,8 +2,8 @@
 title: Equinix
 type: entity
 created: 2026-10-15
-updated: 2026-11-20
-source_count: 3
+updated: 2026-11-23
+source_count: 4
 tags: [institution, publisher, target, A, B, F]
 kind: institution
 mirror: yes
@@ -25,6 +25,8 @@ _Logo: Equinix, [home page](https://www.equinix.com/). Fetched 2026-10-29._
 
 - Element A, commercial infrastructure: its annual report gives no count of data centers, floor area or power for a California metro. Schedule III gives the cost of its buildings and improvements. It is $1,422 million in Silicon Valley and $461 million in Los Angeles ([Equinix Form 10-K 2025 (web)](../sources/Equinix%20Form%2010-K%202025%20%28web%29.md)).
 
+- Elements A, B and F: IGNITE is a Texas A&M Engineering Experiment Station platform "Funded by the State of Texas". Dell deploys it "in a Texas-based Equinix International Business Exchange (IBX) data center in Dallas". Equinix's Kevin Thames: "Equinix will provide the resilient connectivity, ecosystem and secure data center foundation needed to support IGNITE’s growth". The text is Dell's release ([TEES selects Dell for IGNITE 2026-07-24 (web)](../sources/TEES%20selects%20Dell%20for%20IGNITE%20secure%20AI%20platform%20%28web%29.md)).
+
 ## Affiliations
 
 - None recorded.
@@ -32,3 +34,4 @@ _Logo: Equinix, [home page](https://www.equinix.com/). Fetched 2026-10-29._
 ## Sources
 
 - [Equinix Form 10-K 2025 (web)](../sources/Equinix%20Form%2010-K%202025%20%28web%29.md)
+- [TEES selects Dell for IGNITE 2026-07-24 (web)](../sources/TEES%20selects%20Dell%20for%20IGNITE%20secure%20AI%20platform%20%28web%29.md)

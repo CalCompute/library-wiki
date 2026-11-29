@@ -2,8 +2,8 @@
 title: "New York Legislature"
 type: entity
 created: 2026-11-11
-updated: 2026-11-11
-source_count: 1
+updated: 2026-11-28
+source_count: 3
 tags: [institution, publisher]
 kind: institution
 elements: [A, C]
@@ -22,6 +22,6 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library. The library reads it as Public.Law shows it.
+Publisher of 3 sources in this library. The New York State Senate's Open Legislation service gives the official text; an earlier copy came from Public.Law.
 
 - [NY Economic Development Law 361 Empire AI (web)](../sources/NY%20Economic%20Development%20Law%20361%20Empire%20AI%20%28web%29.md)

@@ -2,13 +2,13 @@
 title: Gov Code 14837
 type: source
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-29
 tags: [B, F, legislative, statute, procurement, small-business]
 elements: [B, F]
 origin: legislative
 tier: primary
 citable: yes
-url: https://web.archive.org/web/20250213004123id_/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=14837
+url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=14837
 rehost: yes
 ---
 
@@ -16,7 +16,7 @@ rehost: yes
 
 ## Citation
 
-California Government Code section 14837, Small Business Procurement and Contract Act, definitions, as amended by Stats. 2017, ch. 673, sec. 3 (SB 605), effective Jan. 1, 2018. California Legislative Information, code section page. Internet Archive (Wayback Machine) capture of Feb. 13, 2025: https://web.archive.org/web/20250213004123id_/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=14837. Copy: [`raw/legislative/2026-11-14 Gov Code 14837.md`](../../raw/legislative/2026-11-14%20Gov%20Code%2014837.md) (original: `.html` beside it). Read 2026-11-14.
+California Government Code section 14837, Small Business Procurement and Contract Act, definitions, as amended by Stats. 2017, ch. 673, sec. 3 (SB 605), effective Jan. 1, 2018. California Legislative Information, code section page. https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=14837. Copy: [`raw/legislative/2026-11-29 Gov Code 14837.md`](../../raw/legislative/2026-11-29%20Gov%20Code%2014837.md) (original: `.html` beside it). Fetched 2026-11-29. The earlier copy was an Internet Archive capture of Feb. 13, 2025, and its text is the same.
 
 ## Bottom line
 
@@ -26,7 +26,7 @@ California Government Code section 14837, Small Business Procurement and Contrac
 
 ## Background
 
-The section is in the Government Code chapter on the Department of General Services (DGS). The Small Business Procurement and Contract Act is Chapter 6.5, sections 14835 to 14847. The library's copy comes from the Legislature's code website through the Wayback Machine.
+The section is in the Government Code chapter on the Department of General Services (DGS). The Small Business Procurement and Contract Act is Chapter 6.5, sections 14835 to 14847.
 
 ## Key claims
 
@@ -42,4 +42,4 @@ The statute text, word for word, with its history note. The page gives no data o
 
 ## Limits
 
-The section gives definitions only. The rules on preferences and participation goals are in other sections of the chapter, which this library does not hold. The thresholds can change: the Director of General Services reviews them every two years (subd. (d)(3)). The capture is from Feb. 13, 2025, and later amendments are not shown.
+The section gives definitions only. The rules on preferences and participation goals are in other sections of the chapter, which this library does not hold. The thresholds can change: the Director of General Services reviews them every two years (subd. (d)(3)).

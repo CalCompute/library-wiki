@@ -2,8 +2,8 @@
 title: "California Department of Technology"
 type: entity
 created: 2026-10-15
-updated: 2026-11-19
-source_count: 26
+updated: 2026-11-28
+source_count: 32
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F, G]
@@ -37,6 +37,8 @@ _Logo: California Department of Technology, [home page](https://cdt.ca.gov/). Fe
 - CDT runs two Tier III equivalent data centers. The Rancho Cordova site is state-owned and the Vacaville site is leased ([CDT data center services (web)](../sources/CDT%20data%20center%20services%20%28web%29.md)).
 
 - Its Office of Information Security (OIS) published Cal-Secure 2.0, the Executive Branch's five-year cybersecurity roadmap. It has ten priorities and fifteen initiatives under People, Process and Technology, and shared security services for entities of all sizes ([Cal-Secure 2.0 (web)](../sources/Cal-Secure%202.0%20%28web%29.md)).
+- Business and Professions Code section 22757.14 tells CDT to review three definitions in the Transparency in Frontier Artificial Intelligence Act (TFAIA) each year. Its first review recommends changes to two of them. It also recommends a public registry of large frontier developers ([CDT TFAIA definitions review 2027 (web)](../sources/CDT%20TFAIA%20definitions%20review%202027%20%28web%29.md)).
+- Its form SIMM 5305-F is the risk assessment for each GenAI procurement, renewal or internal system of a state entity. It also covers free GenAI tools that touch state data. The entity sends the form to CDT ([SIMM 5305-F Generative AI Risk Assessment (web)](../sources/SIMM%205305-F%20Generative%20AI%20Risk%20Assessment%20%28web%29.md)).
 
 ## Affiliations
 
@@ -44,16 +46,27 @@ _Logo: California Department of Technology, [home page](https://cdt.ca.gov/). Fe
 
 ## Sources
 
-Publisher of 26 sources in this library.
+Publisher of 32 sources in this library.
 
+- [Cal-Secure 2.0 (web)](../sources/Cal-Secure%202.0%20%28web%29.md)
 - [CDT About the Department](../sources/CDT%20About%20the%20Department.md)
 - [CDT AI community of practice](../sources/CDT%20AI%20community%20of%20practice.md)
+- [CDT Anthropic partnership expansion 2026-07 (web)](../sources/CDT%20Anthropic%20partnership%20expansion%202026-07%20%28web%29.md)
+- [CDT California Managed Cloud CAMC (web)](../sources/CDT%20California%20Managed%20Cloud%20CAMC%20%28web%29.md)
 - [CDT career opportunities](../sources/CDT%20career%20opportunities.md)
+- [CDT cloud services (web)](../sources/CDT%20cloud%20services%20%28web%29.md)
+- [CDT data center services (web)](../sources/CDT%20data%20center%20services%20%28web%29.md)
+- [CDT Deputy Directors page (web)](../sources/CDT%20Deputy%20Directors%20page%20%28web%29.md)
 - [CDT executive team](../sources/CDT%20executive%20team.md)
 - [CDT GenAI Special Provisions January 2025 (web)](../sources/CDT%20GenAI%20Special%20Provisions%20January%202025%20%28web%29.md)
 - [CDT homepage](../sources/CDT%20homepage.md)
 - [CDT IT Classification Mapping](../sources/CDT%20IT%20Classification%20Mapping.md)
+- [CDT privacy policy (web)](../sources/CDT%20privacy%20policy%20%28web%29.md)
+- [CDT SIMM 5300 series page (web)](../sources/CDT%20SIMM%205300%20series%20page%20%28web%29.md)
+- [CDT State IT class career path salary ranges 2023-07-01 (web)](../sources/CDT%20State%20IT%20class%20career%20path%20salary%20ranges%202023-07-01%20%28web%29.md)
+- [CDT Statewide IT Annual Report 2024 (web)](../sources/CDT%20Statewide%20IT%20Annual%20Report%202024%20%28web%29.md)
 - [CDT Technology Letter 25-01 (web)](../sources/CDT%20Technology%20Letter%2025-01%20%28web%29.md)
+- [CDT TFAIA definitions review 2027 (web)](../sources/CDT%20TFAIA%20definitions%20review%202027%20%28web%29.md)
 - [CDT workforce development](../sources/CDT%20workforce%20development.md)
 - [Governor appointments 2026-04-29 (web)](../sources/Governor%20appointments%202026-04-29%20%28web%29.md)
 - [Governor appointments 2026-08-19](../sources/Governor%20appointments%202026-08-19.md)
@@ -63,12 +76,7 @@ Publisher of 26 sources in this library.
 - [Poppy overview](../sources/Poppy%20overview.md)
 - [Poppy service page](../sources/Poppy%20service%20page.md)
 - [Poppy Terms of Use (web)](../sources/Poppy%20Terms%20of%20Use%20%28web%29.md)
+- [SIMM 5305-A Information Security Program Management Standard (web)](../sources/SIMM%205305-A%20Information%20Security%20Program%20Management%20Standard%20%28web%29.md)
+- [SIMM 5305-F Generative AI Risk Assessment (web)](../sources/SIMM%205305-F%20Generative%20AI%20Risk%20Assessment%20%28web%29.md)
 - [StateScoop California CTO Ayushi Roy](../sources/StateScoop%20California%20CTO%20Ayushi%20Roy.md)
 - [Zakem Berkeley I School profile (web)](../sources/Zakem%20Berkeley%20I%20School%20profile%20%28web%29.md)
-- [CDT Anthropic partnership expansion 2026-07 (web)](../sources/CDT%20Anthropic%20partnership%20expansion%202026-07%20%28web%29.md)
-- [CDT California Managed Cloud CAMC (web)](../sources/CDT%20California%20Managed%20Cloud%20CAMC%20%28web%29.md)
-- [CDT cloud services (web)](../sources/CDT%20cloud%20services%20%28web%29.md)
-- [CDT data center services (web)](../sources/CDT%20data%20center%20services%20%28web%29.md)
-- [Cal-Secure 2.0 (web)](../sources/Cal-Secure%202.0%20%28web%29.md)
-- [CDT privacy policy (web)](../sources/CDT%20privacy%20policy%20%28web%29.md)
-- [CDT State IT class career path salary ranges 2023-07-01 (web)](../sources/CDT%20State%20IT%20class%20career%20path%20salary%20ranges%202023-07-01%20%28web%29.md)

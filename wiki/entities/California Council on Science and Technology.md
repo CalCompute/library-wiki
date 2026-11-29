@@ -2,8 +2,8 @@
 title: "California Council on Science and Technology"
 type: entity
 created: 2026-11-01
-updated: 2026-11-19
-source_count: 5
+updated: 2026-11-28
+source_count: 6
 tags: [institution, publisher]
 kind: institution
 ---
@@ -32,10 +32,11 @@ The California Council on Science and Technology (CCST) is a nonpartisan nonprof
 
 ## Sources
 
-Publisher of 5 sources in this library.
+Publisher of 6 sources in this library.
 
-- [Chen CCST AI Science Advisor announcement (web)](../sources/Chen%20CCST%20AI%20Science%20Advisor%20announcement%20%28web%29.md)
 - [CCST about (web)](../sources/CCST%20about%20%28web%29.md)
 - [CCST artificial intelligence program (web)](../sources/CCST%20artificial%20intelligence%20program%20%28web%29.md)
 - [CCST homepage (web)](../sources/CCST%20homepage%20%28web%29.md)
 - [CCST Science Fellows program (web)](../sources/CCST%20Science%20Fellows%20program%20%28web%29.md)
+- [CCST Senior AI Fellow Cal OES (web)](../sources/CCST%20Senior%20AI%20Fellow%20Cal%20OES%20%28web%29.md)
+- [Chen CCST AI Science Advisor announcement (web)](../sources/Chen%20CCST%20AI%20Science%20Advisor%20announcement%20%28web%29.md)

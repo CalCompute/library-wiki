@@ -2,13 +2,13 @@
 title: SB 896 Generative AI Accountability Act bill text
 type: source
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-29
 tags: [C, D, G, legislative, bill-text, genai, state-agencies, disclosure]
 elements: [C, D, G]
 origin: legislative
 tier: primary
 citable: yes
-url: https://web.archive.org/web/2026id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB896
+url: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB896
 rehost: yes
 ---
 
@@ -16,7 +16,7 @@ rehost: yes
 
 ## Citation
 
-California Legislature, 2023–2024 Regular Session. Senate Bill No. 896 (Dodd), "Generative Artificial Intelligence Accountability Act." Chapter 928, Statutes of 2024; approved by the Governor and filed with the Secretary of State Sept. 29, 2024. Chaptered bill text on California Legislative Information, Internet Archive (Wayback Machine) capture of Aug. 8, 2026: https://web.archive.org/web/2026id_/https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB896. Copy: [`raw/legislative/2026-11-14 SB 896 Generative AI Accountability Act bill text.md`](../../raw/legislative/2026-11-14%20SB%20896%20Generative%20AI%20Accountability%20Act%20bill%20text.md) (original: `.html` beside it). Read 2026-11-14.
+California Legislature, 2023–2024 Regular Session. Senate Bill No. 896 (Dodd), "Generative Artificial Intelligence Accountability Act." Chapter 928, Statutes of 2024; approved by the Governor and filed with the Secretary of State Sept. 29, 2024. Chaptered bill text on California Legislative Information: https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202320240SB896. Copy: [`raw/legislative/2026-11-29 SB 896 Generative AI Accountability Act bill text.md`](../../raw/legislative/2026-11-29%20SB%20896%20Generative%20AI%20Accountability%20Act%20bill%20text.md) (original: `.html` beside it). Fetched 2026-11-29. The earlier copy was an Internet Archive capture of Aug. 8, 2026, and its text is the same.
 
 ## Bottom line
 
@@ -26,7 +26,7 @@ California Legislature, 2023–2024 Regular Session. Senate Bill No. 896 (Dodd),
 
 ## Background
 
-Senator Dodd wrote the bill. The Governor signed it on Sept. 29, 2024. Its findings cover equity, privacy, transparency and the GenAI workforce. The library's copy comes from the Legislature's website through the Wayback Machine.
+Senator Dodd wrote the bill. The Governor signed it on Sept. 29, 2024. Its findings cover equity, privacy, transparency and the GenAI workforce.
 
 ## Key claims
 

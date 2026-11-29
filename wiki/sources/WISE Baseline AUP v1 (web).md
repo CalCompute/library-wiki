@@ -2,14 +2,14 @@
 title: WISE Baseline AUP v1 (web)
 type: source
 created: 2026-11-12
-updated: 2026-11-12
+updated: 2026-11-29
 source_count: 1
 tags: [D, F, terms-of-use, user-policy, security, federated-identity, template]
 elements: [D, F]
 origin: web
 tier: institutional
 citable: yes
-url: http://web.archive.org/web/20210515203836id_/https://wise-community.org/wp-content/uploads/2021/02/WISE-SCI-Baseline-AUP-V1.pdf
+url: https://wise-community.org/wp-content/uploads/2021/02/WISE-SCI-Baseline-AUP-V1.pdf
 rehost: no
 ---
 
@@ -17,7 +17,7 @@ rehost: no
 
 ## Citation
 
-Members of the WISE Community SCI Working Group. "The WISE Baseline Acceptable Use Policy and Conditions of Use." Version 1, Feb. 25, 2019 (template v1.0.1). PDF, Internet Archive copy of https://wise-community.org/wp-content/uploads/2021/02/WISE-SCI-Baseline-AUP-V1.pdf, captured May 15, 2021. http://web.archive.org/web/20210515203836id_/https://wise-community.org/wp-content/uploads/2021/02/WISE-SCI-Baseline-AUP-V1.pdf. Read 2026-11-12.
+Members of the WISE Community SCI Working Group. "The WISE Baseline Acceptable Use Policy and Conditions of Use." Version 1, Feb. 25, 2019 (template v1.0.1). PDF. https://wise-community.org/wp-content/uploads/2021/02/WISE-SCI-Baseline-AUP-V1.pdf. Fetched 2026-11-29. Cached copy: `.cache/web/2026-11-29 WISE Baseline AUP v1.md`. The earlier copy was an Internet Archive capture of May 15, 2021, and its text is the same.
 
 ## Bottom line
 
@@ -47,5 +47,5 @@ This is a policy template. It gives fixed text and places for a provider to fill
 
 - The template does not name the providers that use it.
 - It has no clauses on data types, such as health or export-controlled data. A provider adds such terms as extra clauses.
-- The library read an Internet Archive copy from 2021. The page does not say if WISE has a later version.
+- The page does not say if WISE has a later version.
 - The PDF states the licence "CC BY-NC-SA 4.0". The library does not rehost it.

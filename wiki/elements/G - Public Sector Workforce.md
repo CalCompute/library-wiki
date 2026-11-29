@@ -2,8 +2,8 @@
 title: G - Public Sector Workforce
 type: element
 created: 2026-11-01
-updated: 2026-11-22
-source_count: 153
+updated: 2026-11-28
+source_count: 161
 tags: [G]
 element: G
 elements: [G]
@@ -23,7 +23,7 @@ Source: [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md).
 
 This list groups the library's sources for this element by tier. It does not say what the Report will recommend.
 
-### Primary (122)
+### Primary (127)
 
 - [AB 1331 chaptered text Chapter 851 of 2026](../sources/AB%201331%20chaptered%20text%20Chapter%20851%20of%202026.md): AB 1331 (Ch. 851, 2026): adds Labor Code Part 5.8 from § 1560; no workplace surveillance tools in workplace bathrooms; public employers included; penalty up to $500 a violation.
 - [AB 1883 chaptered text Chapter 853 of 2026](../sources/AB%201883%20chaptered%20text%20Chapter%20853%20of%202026.md): AB 1883 (Ch. 853, 2026): adds Labor Code Part 5.8 from § 1580; no AI workplace surveillance tool for emotion recognition or neural data; UC and CSU are employers; penalty up to $500 a violation.
@@ -58,10 +58,12 @@ This list groups the library's sources for this element by tier. It does not say
 - [CDT AI community of practice](../sources/CDT%20AI%20community%20of%20practice.md): State AI forum since 2024 with UC and CSU speakers; Vera Zakem and Deirdre Mulligan in May 2025.
 - [CDT Anthropic partnership expansion 2026-07 (web)](../sources/CDT%20Anthropic%20partnership%20expansion%202026-07%20%28web%29.md): State departments buy Claude at a 50% discount through central procurement; cities and counties get the same price; first AI platform on SITeS.
 - [CDT career opportunities](../sources/CDT%20career%20opportunities.md): CDT hires by state exam and classification through CalCareer; links the IT classification map.
+- [CDT Deputy Directors page (web)](../sources/CDT%20Deputy%20Directors%20page%20%28web%29.md): Short biographies of 11 CDT deputy directors and chief officers; Ayushi Roy State CTO from August 2026; Vera Zakem State Chief Technology Innovation Officer; Mike Marshall State CISO.
 - [CDT executive team](../sources/CDT%20executive%20team.md): CDT's 12 executives, with Chris Given as CIO and Vera Zakem as Chief Technology and Innovation Officer.
 - [CDT homepage](../sources/CDT%20homepage.md): Thin homepage: Poppy, middle mile, Digital ID; training and AI community links. Lists the pages taken.
 - [CDT IT Classification Mapping](../sources/CDT%20IT%20Classification%20Mapping.md): State IT jobs in six domains map to IT Technician to Manager II; Machine Learning Engineer and Cloud Architect are state titles.
 - [CDT State IT class career path salary ranges 2023-07-01 (web)](../sources/CDT%20State%20IT%20class%20career%20path%20salary%20ranges%202023-07-01%20%28web%29.md): State IT class pay ranges on July 1, 2023: IT Technician Range A $3,896 to $5,220 a month, up to IT Manager II $10,734 to $13,048.
+- [CDT Statewide IT Annual Report 2024 (web)](../sources/CDT%20Statewide%20IT%20Annual%20Report%202024%20%28web%29.md): CDT's 2024 statewide IT report: Envision 2026; cloud GenAI sandboxes for vendor proofs of concept on public data; 600+ state staff trained in GenAI; CARB HPC cluster expanded in the state data center; MMBI funding.
 - [CDT Technology Letter 25-01 (web)](../sources/CDT%20Technology%20Letter%2025-01%20%28web%29.md): State GenAI IT policies SAM 4986.1 to 4986.13, effective Feb. 20, 2025: inventory, hosting, CDT sandboxes, procurement, privacy, workforce training.
 - [CDT workforce development](../sources/CDT%20workforce%20development.md): Training center for public sector IT staff: academies, a GenAI Boot Camp, no research computing course.
 - [Cradle-to-Career data provider bios 2025-07 (web)](../sources/Cradle-to-Career%20data%20provider%20bios%202025-07%20%28web%29.md): C2C advisory board paper: biographies of the data staff of 11 state agencies and segments that supply data to C2C.
@@ -115,6 +117,8 @@ This list groups the library's sources for this element by tier. It does not say
 - [SAM 4983.1 cloud computing (web)](../sources/SAM%204983.1%20cloud%20computing%20%28web%29.md): State cloud policy (rev. Aug. 2025): cloud through CDT or DGS, data in the U.S., exit strategy, IT staff and total cost of ownership.
 - [SAM 4986.9 GenAI procurement (web)](../sources/SAM%204986.9%20GenAI%20procurement%20%28web%29.md): State Administrative Manual GenAI procurement policy (rev. Nov. 2025): SIMM 5305-F risk assessment before award, CDT consultation for moderate or high risk, fixed GenAI disclosure clause.
 - [SAM 5305.5 Information Asset Management (web)](../sources/SAM%205305.5%20Information%20Asset%20Management%20%28web%29.md): SAM 5305.5: each state entity keeps an inventory of its information assets with a classification and a FIPS 199 level; an unclear asset defaults to "Moderate".
+- [San Jose GovAI Coalition summit page (web)](../sources/San%20Jose%20GovAI%20Coalition%20summit%20page%20%28web%29.md): City page on the yearly GovAI Coalition Summit at the San Jose Convention Center with Government Technology: 2026 dates Dec. 9 to 11; past summits Dec. 2024 and Nov. 2025; 2024 themes.
+- [Santa Clara County IT annual report FY 2025-26 operational excellence (web)](../sources/Santa%20Clara%20County%20IT%20annual%20report%20FY%202025-26%20operational%20excellence%20%28web%29.md): County IT FY 2025-26: GenAI chatbot for all employees on non-confidential tasks, 3,000 users after one month; GenAI note-taking pilot with 50 Valley Healthcare providers from Nov. 2025.
 - [SB 1047 CalCompute section 2024-08-29](../sources/SB%201047%20CalCompute%20section%202024-08-29.md): SB 1047's CalCompute section: the same elements as SB-53, report due Jan. 1, 2026; vetoed
 - [SB 1159 chaptered text Chapter 863 of 2026](../sources/SB%201159%20chaptered%20text%20Chapter%20863%20of%202026.md): SB 1159 (Ch. 863, 2026): agencies under the Public Records Act, the open meeting acts, the Administrative Procedure Act, CEQA and the Coastal Act need not treat AI systems as persons; they can use a disclosure verification tool.
 - [SB 524 chaptered text Chapter 587 of 2025](../sources/SB%20524%20chaptered%20text%20Chapter%20587%20of%202025.md): SB 524 (Ch. 587, 2025): adds Pen. Code § 13663; a police report written with AI carries a disclosure and the officer's signature; the agency keeps the first draft and an audit trail.
@@ -126,6 +130,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [SB-53 Senate GO analysis 2025-03-25 (web)](../sources/SB-53%20Senate%20GO%20analysis%202025-03-25%20%28web%29.md): The first committee analysis of SB 53. It has the enacted mission, UC placement and seven elements, with the March appointment scheme. It says "This bill does not establish CalCompute" and records no opposition.
 - [SEIU Local 1000 State MOU 2023-2026 (web)](../sources/SEIU%20Local%201000%20State%20MOU%202023-2026%20%28web%29.md): State contract with SEIU Local 1000 for nine units, July 1, 2023 to June 30, 2026: notice and impact bargaining on automation and technological change; every effort to use unit employees before private contractors; IT Joint Apprenticeship Committee.
 - [Senate Budget Committee hearing agenda 2026-06-29](../sources/Senate%20Budget%20Committee%20hearing%20agenda%202026-06-29.md): Senate Budget hearing on the 2026-27 budget package of 20 bills; $351.7 billion spending; no line for CalCompute.
+- [SIMM 5305-F Generative AI Risk Assessment (web)](../sources/SIMM%205305-F%20Generative%20AI%20Risk%20Assessment%20%28web%29.md): CDT form required for every GenAI procurement, renewal, internal system and free tool that touches state data; the highest of FIPS 199 impact, data type and use case sets the risk level; safeguards include opting out of model training.
 - [UC AFSCME EX contract (web)](../sources/UC%20AFSCME%20EX%20contract%20%28web%29.md): UC contract with AFSCME Local 3299 for Patient Care Technical staff, Feb. 7, 2020 to July 31, 2024: general prohibition on contracting out covered services, six exceptions, wage parity and notice over $100,000.
 - [UC AFSCME SX contract (web)](../sources/UC%20AFSCME%20SX%20contract%20%28web%29.md): UC contract with AFSCME Local 3299 for Service staff, Jan. 31, 2020 to Oct. 31, 2024: general prohibition on contracting out covered services, six exceptions; development leave for computer skills.
 - [UC CNA NX nurse contract 2025-2030 (web)](../sources/UC%20CNA%20NX%20nurse%20contract%202025-2030%20%28web%29.md): UC contract with the California Nurses Association for registered nurses, Nov. 22, 2025 to Jan. 2, 2030: Article 42 says clinical technology, AI included, is not to replace the nurse's role; nurse input on new technology; 90 days notice of subcontracts of $1,000,000 or more.
@@ -148,12 +153,13 @@ This list groups the library's sources for this element by tier. It does not say
 - [UPTE UC successor tentative agreement 2025-11-08 (web)](../sources/UPTE%20UC%20successor%20tentative%20agreement%202025-11-08%20%28web%29.md): Signed UC and UPTE memorandum of the successor agreement, Nov. 7, 2025 to Sept. 30, 2028, HX, RX and TX units: raises of 5, 5, 4 and 4%; $25 minimum; UC keeps the sole right to decide layoffs and remote work.
 - [Washington OFM GenAI impact on state workforce (web)](../sources/Washington%20OFM%20GenAI%20impact%20on%20state%20workforce%20%28web%29.md): Washington State report on GenAI effects on state employees, mitigation strategies, skill programs and the views of labor and management.
 
-### Institutional (28)
+### Institutional (30)
 
 - [ACCESS Our impact](../sources/ACCESS%20Our%20impact.md): ACCESS reports 67,925 "Users with an allocation" and 2,055 "Research institutions served" since its launch in September 2022.
 - [Becerra AI priorities (web)](../sources/Becerra%20AI%20priorities%20%28web%29.md): Campaign platform: "I will fund CalCompute fully and make it operational"; AI literacy, state AI audits, workforce transition, a data center standard.
 - [CCST artificial intelligence program (web)](../sources/CCST%20artificial%20intelligence%20program%20%28web%29.md): CCST AI Policy Initiative: Legislative Staff Academy on AI (Oct. 2025) and AI Science Advisors at Cal OES and CDT; funded by philanthropy.
 - [CCST Science Fellows program (web)](../sources/CCST%20Science%20Fellows%20program%20%28web%29.md): CCST places a yearly cohort of PhD scientists in the Legislature and executive branch; PhD and U.S. work right needed.
+- [CCST Senior AI Fellow Cal OES (web)](../sources/CCST%20Senior%20AI%20Fellow%20Cal%20OES%20%28web%29.md): CCST job posting: up to two Senior AI Fellows at Cal OES Cal-CSIC, Jan. to Dec. 2027, $120,000 to $150,000; they advise on California law on AI safety, transparency and critical safety incidents.
 - [CFA PERB hearing on management's AI initiative (web)](../sources/CFA%20PERB%20hearing%20on%20management%27s%20AI%20initiative%20%28web%29.md): CSU faculty union: PERB hearing on CSU's failure to meet and confer over its 2025 AI Initiative; AI contract article; SB 928.
 - [CMU Policy Innovation Lab](../sources/CMU%20Policy%20Innovation%20Lab.md): Heinz College course page: students build public interest technology for government clients; no compute facts
 - [CRB Prytaneum brief](../sources/CRB%20Prytaneum%20brief.md)
@@ -173,15 +179,17 @@ This list groups the library's sources for this element by tier. It does not say
 - [Tech Talent Project Tech to Gov (web)](../sources/Tech%20Talent%20Project%20Tech%20to%20Gov%20%28web%29.md): Tech to Gov: a virtual hiring event that connects agencies with pre-screened technologists; one agency made 62 selections after the October 2023 event.
 - [Turing 2025 Mapping the Potential GenAI public sector work (web)](../sources/Turing%202025%20Mapping%20the%20Potential%20GenAI%20public%20sector%20work%20%28web%29.md): Alan Turing Institute report mapping generative AI exposure of public sector work activities from ONS time use diaries.
 - [UC ANR Cooperative Extension](../sources/UC%20ANR%20Cooperative%20Extension.md)
+- [UCSD job posting 139215 Senior HPC Systems and Storage Engineer (web)](../sources/UCSD%20job%20posting%20139215%20Senior%20HPC%20Systems%20and%20Storage%20Engineer%20%28web%29.md): SDSC posting for a senior HPC systems and storage engineer, $108,100 to $160,000 a year, TX union; it describes SDSC as more than 250 staff with $30-50M revenue a year.
 - [UMass PIT 2026 AI for the Commonwealth interns and projects (web)](../sources/UMass%20PIT%202026%20AI%20for%20the%20Commonwealth%20interns%20and%20projects%20%28web%29.md): 14 UMass students took a spring course and paid summer internships building AI prototypes for Massachusetts agencies, with the state IT office and AWS mentoring.
 - [UN Open Source United initiatives (web)](../sources/UN%20Open%20Source%20United%20initiatives%20%28web%29.md): UN open source initiatives: OSEC, OSEE (EUR 3 million, Sept. 2023 to Feb. 2027), GenAI for Good, a Trinidad and Tobago OSPO.
 - [UN Open Source Week 2026 agenda](../sources/UN%20Open%20Source%20Week%202026%20agenda.md): AI day sessions on public AI infrastructure and open source GenAI governance; UC Santa Cruz on a university OSPO panel.
 - [WEF Global Cybersecurity Outlook 2026 (web)](../sources/WEF%20Global%20Cybersecurity%20Outlook%202026%20%28web%29.md): Survey of 804 respondents: 57 percent of the public sector name the cyber skills shortage as a main challenge.
 - [WEF Making Agentic AI Work for Government 2026 (web)](../sources/WEF%20Making%20Agentic%20AI%20Work%20for%20Government%202026%20%28web%29.md): Readiness scores for 70 government functions; agentic AI as augmentation of public servants; investment in AI literacy and skills.
 
-### Trade (3)
+### Trade (4)
 
 - [GovAI Coalition Summit event page (web)](../sources/GovAI%20Coalition%20Summit%20event%20page%20%28web%29.md): GovAI Coalition: members from over 900 agencies in seven countries. Summit Dec. 9-10, 2026, San Jose; sessions on AI budgets, cooperative procurement, upskilling, data centers.
+- [OpenAI Introducing OpenAI for Government 2025-06-16 (web)](../sources/OpenAI%20Introducing%20OpenAI%20for%20Government%202025-06-16%20%28web%29.md): OpenAI puts its federal, state and local government work into one program; DoD pilot with a $200 million ceiling; Pennsylvania pilot figure; a page update says ChatGPT Gov is discontinued.
 - [Skills Caravan training vs development (web)](../sources/Skills%20Caravan%20training%20vs%20development%20%28web%29.md): Vendor blog: training is short-term and job-focused, development is long-term and growth-focused; not for a public report.
 - [StateScoop California CTO Ayushi Roy](../sources/StateScoop%20California%20CTO%20Ayushi%20Roy.md): Roy replaces Jonathan Porat; CIO Chris Given's priorities include digital identity and AI.
 

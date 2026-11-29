@@ -2,8 +2,8 @@
 title: "CalCompute as coordinator vs operator"
 type: concept
 created: 2026-10-15
-updated: 2026-11-22
-source_count: 20
+updated: 2026-11-28
+source_count: 21
 tags: [A, B, C, F]
 elements: [A, B, C, F]
 ---
@@ -31,3 +31,4 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **Regional hubs or a national hub.** A 2018 paper on JupyterHub says that a single national hub "is difficult to realize due to high coordination costs with thousands of universities". It says that "several regional hubs can reduce the burden of deployment and maintenance costs" ([SciPy Majora-4af1f417-002 JupyterHub paper (web)](../sources/SciPy%20Majora-4af1f417-002%20JupyterHub%20paper%20%28web%29.md), p. 17).
 - **Central service on request.** In Canada's Syzygy model, "Any Canadian University can simply ask Syzygy for a JupyterHub and a new cluster will be set up" ([SciPy Majora-4af1f417-002 JupyterHub paper (web)](../sources/SciPy%20Majora-4af1f417-002%20JupyterHub%20paper%20%28web%29.md), p. 16).
 - **State chancellor appoints, a university operates (Ohio).** Ohio's chancellor of higher education appoints consortia "to advise or participate in the development and operation of statewide collaborative efforts, including the Ohio supercomputer center". A designated college or university is each consortium's "fiscal agent, financial officer, and employer" ([Ohio Revised Code 3333.04 (web)](../sources/Ohio%20Revised%20Code%203333.04%20%28web%29.md), division (T)).
+- **State sandboxes where vendors run the AI applications (CDT).** In the cloud GenAI sandboxes of the California Department of Technology (CDT), "Vendors manage the AI applications, and CDT ensures strict control over data and business processes" ([CDT Statewide IT Annual Report 2024 (web)](../sources/CDT%20Statewide%20IT%20Annual%20Report%202024%20%28web%29.md)).

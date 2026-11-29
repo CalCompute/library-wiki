@@ -2,8 +2,8 @@
 title: "UC San Diego"
 type: entity
 created: 2026-11-09
-updated: 2026-11-10
-source_count: 2
+updated: 2026-11-28
+source_count: 3
 tags: [institution, publisher]
 kind: institution
 ---
@@ -18,9 +18,10 @@ kind: institution
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [TritonAI developer API FAQ (web)](../sources/TritonAI%20developer%20API%20FAQ%20%28web%29.md)
+- [UCSD job posting 139215 Senior HPC Systems and Storage Engineer (web)](../sources/UCSD%20job%20posting%20139215%20Senior%20HPC%20Systems%20and%20Storage%20Engineer%20%28web%29.md)
 
 Other sources that describe it:
 

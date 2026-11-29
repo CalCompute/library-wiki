@@ -2,8 +2,8 @@
 title: "Stanford University"
 type: entity
 created: 2026-11-01
-updated: 2026-11-19
-source_count: 7
+updated: 2026-11-28
+source_count: 8
 tags: [institution, publisher]
 kind: institution
 ---
@@ -22,9 +22,10 @@ kind: institution
 
 ## Sources
 
-Publisher of 4 sources in this library.
+Publisher of 5 sources in this library.
 
 - [Cryst Stanford Profiles](../sources/Cryst%20Stanford%20Profiles.md)
+- [Stanford Marlowe tech specs (web)](../sources/Stanford%20Marlowe%20tech%20specs%20%28web%29.md)
 - [Stanford NSSA SB 129 Budget Act of 2021 (web)](../sources/Stanford%20NSSA%20SB%20129%20Budget%20Act%20of%202021%20%28web%29.md)
 - [Stanford Research Computing facilities (web)](../sources/Stanford%20Research%20Computing%20facilities%20%28web%29.md): Stanford Research Computing.
 - [Stanford STVP Reid Hoffman profile (web)](../sources/Stanford%20STVP%20Reid%20Hoffman%20profile%20%28web%29.md): Stanford Technology Ventures Program (profile page).

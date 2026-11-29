@@ -16,6 +16,7 @@ When a person asks for a health check, find and report:
 - a directory row with no link to a source page, or with no Checked date (an error);
 - a directory row with a Serves, Offers, Domains, Cost or California region value outside its fixed list in AGENTS.md (an error; a Cost value can have a note in parentheses);
 - a directory row with a Link that no cited source page carries in its `url`, its text or its raw or cached copy (an error);
+- a directory row with an Operator that no cited source page states (an error);
 - a directory row with a Checked date more than 90 days old (a warning);
 - any sentence that says what the Report should, could or will do.
 

@@ -2,7 +2,7 @@
 title: AB 979 AI cybersecurity bill text
 type: source
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-29
 tags: [C, D, legislative, bill-text, cybersecurity, cal-csic, cal-oes]
 elements: [C, D]
 origin: legislative
@@ -42,4 +42,6 @@ The enrolled bill text, word for word, with the Legislative Counsel's Digest and
 
 ## Limits
 
-The copy is the enrolled version of Sept. 16, 2025. It does not say whether the Governor signed or vetoed the bill, and no source page in this library says so. The bill does not say what the playbook costs. It does not mention research compute or CalCompute.
+The copy is the enrolled version of Sept. 16, 2025. It does not say whether the Governor signed or vetoed the bill.
+
+The chaptered text, [AB 979 chaptered text Chapter 285 of 2025](AB%20979%20chaptered%20text%20Chapter%20285%20of%202025.md), gives Chapter 285 and approval by the Governor on Oct. 3, 2025. The bill does not say what the playbook costs. It does not mention research compute or CalCompute.

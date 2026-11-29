@@ -2,8 +2,8 @@
 title: "California State University, Channel Islands"
 type: entity
 created: 2026-11-10
-updated: 2026-11-20
-source_count: 2
+updated: 2026-11-28
+source_count: 8
 tags: [institution]
 kind: institution
 mirror: yes
@@ -26,3 +26,9 @@ mirror: yes
 
 > 🔍 Gap: no source in this library yet describes this institution's research computing or its work on the elements.
 - [CSUCI students promote HPC 2024 (web)](../sources/CSUCI%20students%20promote%20HPC%202024%20%28web%29.md)
+
+Other sources:
+
+- [Bowman CSUCI directory entry (web)](../sources/Bowman%20CSUCI%20directory%20entry%20%28web%29.md)
+- [CSUCI TLI contact page (web)](../sources/CSUCI%20TLI%20contact%20page%20%28web%29.md)
+- [Andrzejewski CSUCI president bio (web)](../sources/Andrzejewski%20CSUCI%20president%20bio%20%28web%29.md)

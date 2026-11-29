@@ -2,13 +2,13 @@
 title: Gov Code 53051
 type: source
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-29
 tags: [C, legislative, statute, public-agencies, registry]
 elements: [C]
 origin: legislative
 tier: primary
 citable: yes
-url: https://web.archive.org/web/20250221191929id_/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=53051
+url: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=53051
 rehost: yes
 ---
 
@@ -16,7 +16,7 @@ rehost: yes
 
 ## Citation
 
-California Government Code section 53051, Roster of Public Agencies, as amended by Stats. 2019, ch. 329, sec. 14 (SB 780), effective Jan. 1, 2020. California Legislative Information, code section page. Internet Archive (Wayback Machine) capture of Feb. 21, 2025: https://web.archive.org/web/20250221191929id_/https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=53051. Copy: [`raw/legislative/2026-11-14 Gov Code 53051.md`](../../raw/legislative/2026-11-14%20Gov%20Code%2053051.md) (original: `.html` beside it). Read 2026-11-14.
+California Government Code section 53051, Roster of Public Agencies, as amended by Stats. 2019, ch. 329, sec. 14 (SB 780), effective Jan. 1, 2020. California Legislative Information, code section page. https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=53051. Copy: [`raw/legislative/2026-11-29 Gov Code 53051.md`](../../raw/legislative/2026-11-29%20Gov%20Code%2053051.md) (original: `.html` beside it). Fetched 2026-11-29. The earlier copy was an Internet Archive capture of Feb. 21, 2025, and its text is the same.
 
 ## Bottom line
 
@@ -26,7 +26,7 @@ California Government Code section 53051, Roster of Public Agencies, as amended 
 
 ## Background
 
-The section is Article 3 (Roster of Public Agencies) of the Government Code chapter on powers and duties common to cities, counties and other agencies. The library's copy comes from the Legislature's code website through the Wayback Machine.
+The section is Article 3 (Roster of Public Agencies) of the Government Code chapter on powers and duties common to cities, counties and other agencies.
 
 ## Key claims
 
@@ -41,4 +41,4 @@ The statute text, word for word, with its history note.
 
 ## Limits
 
-The section does not define "public agency"; section 53050 does, and this library does not hold it. The section does not say what follows when an agency does not file. The capture is from Feb. 21, 2025, and later amendments are not shown.
+The section does not define "public agency"; section 53050 does, and this library does not hold it. The section does not say what follows when an agency does not file.

@@ -2,8 +2,8 @@
 title: "San Diego State University"
 type: entity
 created: 2026-11-09
-updated: 2026-11-11
-source_count: 4
+updated: 2026-11-28
+source_count: 5
 tags: [institution, publisher]
 kind: institution
 ---
@@ -22,9 +22,10 @@ kind: institution
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 3 sources in this library.
 
 - [SDSU AI-Ready California launch 2026-07 (web)](../sources/SDSU%20AI-Ready%20California%20launch%202026-07%20%28web%29.md)
+- [SDSU CSU cyberinfrastructure upgrade TIDE 2024-01 (web)](../sources/SDSU%20CSU%20cyberinfrastructure%20upgrade%20TIDE%202024-01%20%28web%29.md)
 - [SDSU TIDE technology (web)](../sources/SDSU%20TIDE%20technology%20%28web%29.md)
 
 Other sources that describe it:
