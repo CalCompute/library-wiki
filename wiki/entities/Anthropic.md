@@ -2,8 +2,8 @@
 title: "Anthropic"
 type: entity
 created: 2026-10-15
-updated: 2026-11-19
-source_count: 9
+updated: 2026-11-29
+source_count: 14
 tags: [institution, publisher]
 kind: institution
 elements: [B, C, D, F]
@@ -21,7 +21,7 @@ _Logo: Anthropic, public domain, via [Wikimedia Commons](https://commons.wikimed
 
 ## Sources
 
-Publisher of 5 sources in this library.
+Publisher of 10 sources in this library.
 
 - [Anthropic detecting and countering misuse Aug 2025 (web)](../sources/Anthropic%20detecting%20and%20countering%20misuse%20Aug%202025%20%28web%29.md)
 - [Anthropic researcher access programs (web)](../sources/Anthropic%20researcher%20access%20programs%20%28web%29.md)
@@ -32,3 +32,8 @@ Publisher of 5 sources in this library.
 - [Anthropic Commercial Terms of Service (web)](../sources/Anthropic%20Commercial%20Terms%20of%20Service%20%28web%29.md)
 - [Anthropic Privacy Policy (web)](../sources/Anthropic%20Privacy%20Policy%20%28web%29.md)
 - [Anthropic Long-Term Benefit Trust (web)](../sources/Anthropic%20Long-Term%20Benefit%20Trust%20%28web%29.md)
+- [Anthropic Claude Certified Architect Foundations page (web)](../sources/Anthropic%20Claude%20Certified%20Architect%20Foundations%20page%20%28web%29.md)
+- [Anthropic Claude Corps fellows FAQ (web)](../sources/Anthropic%20Claude%20Corps%20fellows%20FAQ%20%28web%29.md)
+- [Anthropic Claude Corps program page (web)](../sources/Anthropic%20Claude%20Corps%20program%20page%20%28web%29.md)
+- [Anthropic Claude certifications page (web)](../sources/Anthropic%20Claude%20certifications%20page%20%28web%29.md)
+- [Claude pricing (web)](../sources/Claude%20pricing%20%28web%29.md)

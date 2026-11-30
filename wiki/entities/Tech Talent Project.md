@@ -2,7 +2,7 @@
 title: "Tech Talent Project"
 type: entity
 created: 2026-11-19
-updated: 2026-11-19
+updated: 2026-11-29
 source_count: 5
 tags: [institution, publisher, E, G]
 kind: institution
@@ -33,6 +33,7 @@ _Logo: Tech Talent Project, from its own website ([Tech Talent Project homepage]
 ## Background
 
 - Its 2026 State Memos for a Tech Transition cover nine topics, among them "AI readiness and delivery" and "talent" ([Tech Talent Project state transitions](../sources/Tech%20Talent%20Project%20state%20transitions%20%28web%29.md)).
+- Its AI memo: "A critical step in the first 30 days is to designate and empower a senior AI and emerging tech leader" ([Tech Talent Project 2026 State Memo Artificial Intelligence (web)](../sources/Tech%20Talent%20Project%202026%20State%20Memo%20Artificial%20Intelligence%20%28web%29.md)). Its talent memo: "Best-in-class tech hiring runs 30 to 60 calendar days from first interest to offer." ([Tech Talent Project 2026 State Memo Tech Talent (web)](../sources/Tech%20Talent%20Project%202026%20State%20Memo%20Tech%20Talent%20%28web%29.md)).
 
 ## Sources
 

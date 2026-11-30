@@ -2,8 +2,8 @@
 title: "NAIRR and the National Research Platform"
 type: concept
 created: 2026-10-15
-updated: 2026-11-28
-source_count: 33
+updated: 2026-11-29
+source_count: 36
 tags: [A, B, C, D, F]
 elements: [A, B, C, D, F]
 ---
@@ -44,5 +44,7 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **New name.** The pilot's About page expands NAIRR as "National Architecture for Innovation, Research, and Resource-sharing". Its operations teams include an Allocations Working Group and a Coordination Working Group ([NAIRR Pilot overview (web)](../sources/NAIRR%20Pilot%20overview%20%28web%29.md)).
 - **ACCESS governance.** The principal investigators of the ACCESS awards form its Executive Council. Its External Advisory Board has 11 members, nine from "an open nomination process" ([ACCESS governance (web)](../sources/ACCESS%20governance%20%28web%29.md)).
 - **CSU hardware joins Nautilus (SDSU TIDE).** The director of the San Diego Supercomputer Center (SDSC) says that "The National Research Platform was built to support awards like TIDE". The story calls the Nautilus model "bring-your-own-hardware" ([SDSU CSU cyberinfrastructure upgrade TIDE 2024-01 (web)](../sources/SDSU%20CSU%20cyberinfrastructure%20upgrade%20TIDE%202024-01%20%28web%29.md)).
+- **National Academies study for NSF.** The record says the report "calls on NSF to embrace "whole-of-nation" multiagency and vendor partnerships" ([National Academies NSF Cyberinfrastructure in an Age of Change and Challenge record (web)](../sources/National%20Academies%20NSF%20Cyberinfrastructure%20in%20an%20Age%20of%20Change%20and%20Challenge%20record%20%28web%29.md)). The chair's takeaways include "Sustain four regional high performance computing (HPC)/AI centers" and "Support the "missing middle"" ([CNI new report NSF Cyberinfrastructure in an Age of Change 2026-11-17 (web)](../sources/CNI%20new%20report%20NSF%20Cyberinfrastructure%20in%20an%20Age%20of%20Change%202026-11-17%20%28web%29.md)).
+- **CalREN for public libraries.** A state-funded State Library program "Brings high-speed broadband to California public libraries by connecting them to the California Research and Education Network (CalREN)" ([California State Library grant and funding opportunities (web)](../sources/California%20State%20Library%20grant%20and%20funding%20opportunities%20%28web%29.md)).
 
 > ⚠️ Contradiction: [NAIRR Pilot overview (web)](../sources/NAIRR%20Pilot%20overview%20%28web%29.md) expands NAIRR as "National Architecture for Innovation, Research, and Resource-sharing". [NSF NAIRR Operations Center update (web)](../sources/NSF%20NAIRR%20Operations%20Center%20update%20%28web%29.md) and [NAIRR Task Force final report 2023 (web)](../sources/NAIRR%20Task%20Force%20final%20report%202023%20%28web%29.md) expand it as "National Artificial Intelligence Research Resource".

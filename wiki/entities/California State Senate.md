@@ -2,8 +2,8 @@
 title: "California State Senate"
 type: entity
 created: 2026-10-29
-updated: 2026-11-19
-source_count: 3
+updated: 2026-11-29
+source_count: 5
 tags: [institution]
 kind: institution
 ---
@@ -23,3 +23,5 @@ _Logo: California State Senate, [home page](https://www.senate.ca.gov/). Fetched
 - [Wiener SB-53 expansion release 2025-07-09](../sources/Wiener%20SB-53%20expansion%20release%202025-07-09.md)
 - [Cabaldon Senate biography (web)](../sources/Cabaldon%20Senate%20biography%20%28web%29.md)
 - [Laird Senate biography (web)](../sources/Laird%20Senate%20biography%20%28web%29.md)
+- [Senate Budget and Fiscal Review Committee members (web)](../sources/Senate%20Budget%20and%20Fiscal%20Review%20Committee%20members%20%28web%29.md)
+- [Senate Privacy Digital Technologies and Consumer Protection Committee members (web)](../sources/Senate%20Privacy%20Digital%20Technologies%20and%20Consumer%20Protection%20Committee%20members%20%28web%29.md)

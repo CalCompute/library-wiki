@@ -2,8 +2,8 @@
 title: G - Public Sector Workforce
 type: element
 created: 2026-11-01
-updated: 2026-11-28
-source_count: 161
+updated: 2026-11-30
+source_count: 165
 tags: [G]
 element: G
 elements: [G]
@@ -23,12 +23,13 @@ Source: [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md).
 
 This list groups the library's sources for this element by tier. It does not say what the Report will recommend.
 
-### Primary (127)
+### Primary (129)
 
 - [AB 1331 chaptered text Chapter 851 of 2026](../sources/AB%201331%20chaptered%20text%20Chapter%20851%20of%202026.md): AB 1331 (Ch. 851, 2026): adds Labor Code Part 5.8 from § 1560; no workplace surveillance tools in workplace bathrooms; public employers included; penalty up to $500 a violation.
 - [AB 1883 chaptered text Chapter 853 of 2026](../sources/AB%201883%20chaptered%20text%20Chapter%20853%20of%202026.md): AB 1883 (Ch. 853, 2026): adds Labor Code Part 5.8 from § 1580; no AI workplace surveillance tool for emotion recognition or neural data; UC and CSU are employers; penalty up to $500 a violation.
 - [Assembly Budget floor report 2025-26 budget 2025-10 (web)](../sources/Assembly%20Budget%20floor%20report%202025-26%20budget%202025-10%20%28web%29.md): Assembly Budget Committee summary of the enacted 2025-26 budget: about $228 billion General Fund; money for 2024 AI laws at state departments; first guardrails for state generative AI projects.
 - [Assembly Budget floor report 2026-27 budget 2026-06-27 (web)](../sources/Assembly%20Budget%20floor%20report%202026-27%20budget%202026-06-27%20%28web%29.md): Assembly Budget Committee summary of the 2026-27 budget agreement: $351.7 billion; SB 53 funds at Cal OES ($618,000), DOJ ($2.2 million) and CDT (one position, $360,000); does not name CalCompute.
+- [Assembly Privacy and Consumer Protection Committee home (web)](../sources/Assembly%20Privacy%20and%20Consumer%20Protection%20Committee%20home%20%28web%29.md): Committee jurisdiction: privacy, data security, IT, consumer protection; oversees CDT. Chair Bauer-Kahan, vice chair Macedo.
 - [BCP 2025-26 May Revision Public Health generative AI (web)](../sources/BCP%202025-26%20May%20Revision%20Public%20Health%20generative%20AI%20%28web%29.md): CDPH budget request: $8 million one time in 2025-26 for a GenAI tool that drafts inspection deficiency reports; spending waits on CDT and Finance approval of an MVP.
 - [BCP 2026-27 Department of Technology SB 53 large developers (web)](../sources/BCP%202026-27%20Department%20of%20Technology%20SB%2053%20large%20developers%20%28web%29.md): CDT budget request: 1 IT Manager II and $360,000 one time for consultants for SB 53 definition reviews, risk assessments and reports; names a contingent support role in CalCompute.
 - [BCP 2026-27 May Revision Caltrans generative AI roadways (web)](../sources/BCP%202026-27%20May%20Revision%20Caltrans%20generative%20AI%20roadways%20%28web%29.md): Caltrans budget request: $16,428,000 one time in 2026-27 for two GenAI tools on CDT-maintained Azure and Google Cloud, 7 positions and a Data and AI Office.
@@ -53,6 +54,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [California GenAI guidelines for public sector procurement uses and training 2024-03 (web)](../sources/California%20GenAI%20guidelines%20for%20public%20sector%20procurement%20uses%20and%20training%202024-03%20%28web%29.md): Interim state guidance under EO N-12-23 on how state entities buy, use and train staff for GenAI: inventory, CIO risk evaluation, CDT consultation, three training phases.
 - [California Jobs First homepage](../sources/California%20Jobs%20First%20homepage.md): State regional economic program, 13 regions, council of nine agencies co-chaired by GO-Biz and LWDA
 - [California Jobs First regions](../sources/California%20Jobs%20First%20regions.md): The 13 economic regions, their plans and the Regional Data Tool
+- [California NVIDIA MOU 2024-08 OCR (web)](../sources/California%20NVIDIA%20MOU%202024-08%20OCR%20%28web%29.md): Non-binding MOU, no exchange of funds; NVIDIA "may" give hardware, software and cloud access "subject to any applicable fees"; three-year term; GovOps is the contact point.
 - [CalPERS circular letter 200-022-26 state contribution rates 2026-27 (web)](../sources/CalPERS%20circular%20letter%20200-022-26%20state%20contribution%20rates%202026-27%20%28web%29.md): State pension rates for FY 2026-27: employer 31.60% of pay for State Miscellaneous (31.70% with the Budget Act addition); employee rates 8.00% to 10.00%.
 - [CDT About the Department](../sources/CDT%20About%20the%20Department.md): CDT oversees state IT planning, projects, procurement and standards; runs the State Data Center; Director is State CIO.
 - [CDT AI community of practice](../sources/CDT%20AI%20community%20of%20practice.md): State AI forum since 2024 with UC and CSU speakers; Vera Zakem and Deirdre Mulligan in May 2025.
@@ -186,9 +188,11 @@ This list groups the library's sources for this element by tier. It does not say
 - [WEF Global Cybersecurity Outlook 2026 (web)](../sources/WEF%20Global%20Cybersecurity%20Outlook%202026%20%28web%29.md): Survey of 804 respondents: 57 percent of the public sector name the cyber skills shortage as a main challenge.
 - [WEF Making Agentic AI Work for Government 2026 (web)](../sources/WEF%20Making%20Agentic%20AI%20Work%20for%20Government%202026%20%28web%29.md): Readiness scores for 70 government functions; agentic AI as augmentation of public servants; investment in AI literacy and skills.
 
-### Trade (4)
+### Trade (6)
 
 - [GovAI Coalition Summit event page (web)](../sources/GovAI%20Coalition%20Summit%20event%20page%20%28web%29.md): GovAI Coalition: members from over 900 agencies in seven countries. Summit Dec. 9-10, 2026, San Jose; sessions on AI budgets, cooperative procurement, upskilling, data centers.
+- [GovAI homepage (web)](../sources/GovAI%20homepage%20%28web%29.md): Vendor of an AI work platform for local government: all staff get access, guardrails, training and agents; vendor figures of 25K+ users and 38+ deployments; no prices.
+- [GovAI pricing page (web)](../sources/GovAI%20pricing%20page%20%28web%29.md): Vendor price model for local government: one annual price for all staff, no seats; Foundation (3 agents) and Connected (5 agents) packages; no dollar prices.
 - [OpenAI Introducing OpenAI for Government 2025-06-16 (web)](../sources/OpenAI%20Introducing%20OpenAI%20for%20Government%202025-06-16%20%28web%29.md): OpenAI puts its federal, state and local government work into one program; DoD pilot with a $200 million ceiling; Pennsylvania pilot figure; a page update says ChatGPT Gov is discontinued.
 - [Skills Caravan training vs development (web)](../sources/Skills%20Caravan%20training%20vs%20development%20%28web%29.md): Vendor blog: training is short-term and job-focused, development is long-term and growth-focused; not for a public report.
 - [StateScoop California CTO Ayushi Roy](../sources/StateScoop%20California%20CTO%20Ayushi%20Roy.md): Roy replaces Jonathan Porat; CIO Chris Given's priorities include digital identity and AI.

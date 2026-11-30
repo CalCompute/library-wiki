@@ -2,8 +2,8 @@
 title: "California State Assembly"
 type: entity
 created: 2026-11-01
-updated: 2026-11-19
-source_count: 3
+updated: 2026-11-29
+source_count: 6
 tags: [institution, publisher]
 kind: institution
 ---
@@ -25,8 +25,11 @@ _Logo: California State Assembly, [home page](https://www.assembly.ca.gov/). The
 
 ## Sources
 
-Publisher of 3 sources in this library.
+Publisher of 6 sources in this library.
 
 - [2026-10-14 SB-53 Assembly Floor analysis](../sources/2026-10-14%20SB-53%20Assembly%20Floor%20analysis.md)
 - [AB 2392 Assembly committee analysis](../sources/AB%202392%20Assembly%20committee%20analysis.md)
 - [Assembly Journal record of agency reports March 2026 (web)](../sources/Assembly%20Journal%20record%20of%20agency%20reports%20March%202026%20%28web%29.md)
+- [Assembly Budget Committee staff page (web)](../sources/Assembly%20Budget%20Committee%20staff%20page%20%28web%29.md)
+- [Assembly Budget Subcommittee 5 agenda 2026-04-28 (web)](../sources/Assembly%20Budget%20Subcommittee%205%20agenda%202026-04-28%20%28web%29.md)
+- [Assembly Privacy and Consumer Protection Committee home (web)](../sources/Assembly%20Privacy%20and%20Consumer%20Protection%20Committee%20home%20%28web%29.md)

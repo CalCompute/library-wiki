@@ -2,7 +2,7 @@
 title: CalHHS DxF Single Data Sharing Agreement final v1 2022 (web)
 type: source
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 source_count: 1
 tags: [C, D, calhhs, data-exchange-framework, data-sharing-agreement, hipaa, health-data, california]
 elements: [C, D]
@@ -46,7 +46,7 @@ This is a final legal agreement of about 4,300 words from a state agency. It def
 
 ## Limits
 
-- The permitted, required and prohibited purposes are in the Policies and Procedures (§ 4(a)). The library does not hold them.
+- The permitted, required and prohibited purposes are in the Policies and Procedures (§ 4(a)). The library holds the current version of that policy: [CalHHS DxF PP Permitted Required and Prohibited Purposes (web)](CalHHS%20DxF%20PP%20Permitted%20Required%20and%20Prohibited%20Purposes%20%28web%29.md).
 - The agreement covers health and social services information, not research computing.
 - The file name has the dates 7.1.22 and 11.8.22. The text gives July 5, 2022 as the original publication date and November 3, 2022 as the last update.
 - The final text differs from the draft of April 21, 2022. The draft bans use "for their own indirect or direct financial benefit" (§ 4(b)) and names the "HIPAA Security Rule" for safeguards (§ 8(b)(i)). The final § 4 and § 8(b) do not have these words. The final § 8(b) refers to the Policies and Procedures.
