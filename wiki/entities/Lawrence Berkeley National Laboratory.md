@@ -2,8 +2,8 @@
 title: "Lawrence Berkeley National Laboratory"
 type: entity
 created: 2026-11-01
-updated: 2026-11-20
-source_count: 6
+updated: 2026-11-29
+source_count: 7
 tags: [institution, publisher]
 kind: institution
 ---
@@ -23,8 +23,9 @@ kind: institution
 
 ## Sources
 
-Publisher of 3 sources in this library.
+Publisher of 4 sources in this library.
 
 - [Berkeley Lab Einsteinium GPU cluster (web)](../sources/Berkeley%20Lab%20Einsteinium%20GPU%20cluster%20%28web%29.md)
 - [Berkeley Lab Lawrencium recharge rates (web)](../sources/Berkeley%20Lab%20Lawrencium%20recharge%20rates%20%28web%29.md)
 - [LBNL 2024 US Data Center Energy Usage Report](../sources/LBNL%202024%20US%20Data%20Center%20Energy%20Usage%20Report.md)
+- [Berkeley Lab SSCN Berkeley Science AI Platform release 2026-11-16 (web)](../sources/Berkeley%20Lab%20SSCN%20Berkeley%20Science%20AI%20Platform%20release%202026-11-16%20%28web%29.md)

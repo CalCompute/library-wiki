@@ -2,7 +2,7 @@
 title: Governor California NVIDIA collaboration 2024-08-09 (web)
 type: source
 created: 2026-11-09
-updated: 2026-11-09
+updated: 2026-11-29
 source_count: 1
 tags: [A, E, F, G, governor, press-release, nvidia, mou, community-colleges, ai-education]
 elements: [A, E, F, G]
@@ -39,7 +39,7 @@ The Office of the Governor issued this release in Santa Clara. It lists the thre
 
 ## Evidence and method
 
-A government press release that summarizes an MOU. Its objectives use the words "aims to", "plan to", "strives to" and "will explore". It gives no dollar amount, hardware quantity, term or schedule. The library has not read the MOU itself. The release links it through a mailing-list tracking address.
+A government press release that summarizes an MOU. Its objectives use the words "aims to", "plan to", "strives to" and "will explore". It gives no dollar amount, hardware quantity, term or schedule. The library holds the MOU as a separate source: [California NVIDIA MOU 2024-08 OCR (web)](California%20NVIDIA%20MOU%202024-08%20OCR%20%28web%29.md). The release links it through a mailing-list tracking address.
 
 ## Limits
 

@@ -23,6 +23,7 @@ _Logo: Code for Science & Society, [codeforsociety.org](https://www.codeforsocie
 ## Why they matter
 
 - It promotes "technology initiatives that are equitable, open-source, and sustainable", and partners with "nonprofits, funders, universities, and other stakeholders to explore community governance, develop participatory funding programs" ([Code for Science and Society about (web)](../sources/Code%20for%20Science%20and%20Society%20about%20%28web%29.md)).
+- The Public AI Network lists it among the groups that give it "operational support" ([Public AI Network homepage](../sources/Public%20AI%20Network%20homepage%20%28web%29.md)).
 
 ## Affiliations
 
@@ -31,3 +32,4 @@ None recorded.
 ## Sources
 
 - [Code for Science and Society about (web)](../sources/Code%20for%20Science%20and%20Society%20about%20%28web%29.md)
+- [Public AI Network homepage](../sources/Public%20AI%20Network%20homepage%20%28web%29.md)

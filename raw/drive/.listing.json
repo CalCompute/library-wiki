@@ -6,10 +6,22 @@
   "folder": false,
   "id": "1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-11-29T09:12:49.206Z",
+  "modified": "2026-11-30T09:02:17.445Z",
   "name": "0 - LIBRARY GUIDE",
   "path": "CalCompute Library",
   "url": "https://docs.google.com/document/d/1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk/edit?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-29 Assembly Budget Subcommittee 5 agenda 2026-04-28.md",
+  "folder": false,
+  "id": "1rrmpyscRrqLvwi-rwqb68M9jo1saW3fT",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:35.034Z",
+  "name": "Assembly Budget Subcommittee 5 agenda 2026-04-28 (Assembly Budget Committee, California State Assembly, 2026-04-28)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1rrmpyscRrqLvwi-rwqb68M9jo1saW3fT/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -158,6 +170,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-29 BCP 2026-27 GO-Biz Innovation and Emerging Technologies.md",
+  "folder": false,
+  "id": "1FTgcdf72ub0sb3XTypWZPO5qJ0XOSXi6",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:36.992Z",
+  "name": "BCP 2026-27 GO-Biz Innovation and Emerging Technologies (California Department of Finance, 2026-01-09)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1FTgcdf72ub0sb3XTypWZPO5qJ0XOSXi6/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-22 BCP 2026-27 May Revision Caltrans generative AI roadways.md",
   "folder": false,
   "id": "1RztOMB4WtcKTlrVecVKtr5GWnfXO2H6W",
@@ -290,6 +314,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-29 CDT FY 2025-26 Rate Package customer memo.md",
+  "folder": false,
+  "id": "19wCqWOpOQFwih70HKxaSuJNAjNUiq_uV",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:38.700Z",
+  "name": "CDT FY 2025-26 Rate Package customer memo (California Department of Technology, 2025-05)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/19wCqWOpOQFwih70HKxaSuJNAjNUiq_uV/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-09 CDT GenAI Special Provisions January 2025.md",
   "folder": false,
   "id": "1WTjt-wZLmI0QS0K0Hg74X_vwoiHpe-uN",
@@ -310,6 +346,18 @@
   "name": "CDT IT Classification Mapping (California Department of Technology, 2025-05-15)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1QjryrdP0ireiC-aFLD_Sh4pjfTY6lprB/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-29 CDT Revenue and Expense Summary FY 2026-27 rate package.md",
+  "folder": false,
+  "id": "19nid06fy6A-PpaWeyeLcD8a4yTC1FPLK",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:40.577Z",
+  "name": "CDT Revenue and Expense Summary FY 2026-27 rate package (California Department of Technology, 2026-07)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/19nid06fy6A-PpaWeyeLcD8a4yTC1FPLK/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -434,6 +482,54 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-29 CalHHS DxF PP Breach Notification.md",
+  "folder": false,
+  "id": "1svI39dX2nE8U0Ewszhbl3TYgbCTo3Lu6",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:42.341Z",
+  "name": "CalHHS DxF PP Breach Notification (California Health and Human Services Agency)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1svI39dX2nE8U0Ewszhbl3TYgbCTo3Lu6/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-29 CalHHS DxF PP Development of and Modifications to Policies and Procedures.md",
+  "folder": false,
+  "id": "19ENWtzXAIvx7KJixUfZpQhGe4y-OilxC",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:44.149Z",
+  "name": "CalHHS DxF PP Development of and Modifications to Policies and Procedures (California Health and Human Services Agency)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/19ENWtzXAIvx7KJixUfZpQhGe4y-OilxC/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-29 CalHHS DxF PP Permitted Required and Prohibited Purposes.md",
+  "folder": false,
+  "id": "17txZairDC78H1Pu0uUBdiSPu8jrOd2C_",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:46.019Z",
+  "name": "CalHHS DxF PP Permitted Required and Prohibited Purposes (California Health and Human Services Agency)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/17txZairDC78H1Pu0uUBdiSPu8jrOd2C_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-29 CalHHS DxF PP Privacy Standards and Security Safeguards.md",
+  "folder": false,
+  "id": "1VcJhKJCQATIYt-RHgX0COPc9VCwdTDhy",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:47.744Z",
+  "name": "CalHHS DxF PP Privacy Standards and Security Safeguards (California Health and Human Services Agency)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1VcJhKJCQATIYt-RHgX0COPc9VCwdTDhy/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-28 CalHHS DxF Single Data Sharing Agreement final v1 2022.md",
   "folder": false,
   "id": "1LecFIoUFehBy5ss2PJfsoj2rOqfMiQ4P",
@@ -478,6 +574,18 @@
   "name": "California GenAI guidelines for public sector procurement uses and training 2024-03 (California Government Operations Agency)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1kt4HbpWnEJyjTaoScr6wdQn57UKiPdUt/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-29 California NVIDIA MOU 2024-08 OCR.md",
+  "folder": false,
+  "id": "1HnAiJSBKbn0do1jF5bogwp3Fb55kcQkW",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:50.497Z",
+  "name": "California NVIDIA MOU 2024-08 OCR (Office of Governor Gavin Newsom, 2024-08-09)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1HnAiJSBKbn0do1jF5bogwp3Fb55kcQkW/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -782,6 +890,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-29 MGHPCC audited financial statements FY2024.md",
+  "folder": false,
+  "id": "1fYweEuxmpTahXY67EiGo9db5m87di1mU",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:52.148Z",
+  "name": "MGHPCC audited financial statements FY2024 (Federal Audit Clearinghouse (GSA); report of The Massachusetts Green High Performance Computing Center, Inc.)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1fYweEuxmpTahXY67EiGo9db5m87di1mU/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-28 Maine Workforce Pell fact sheet 2025-12.md",
   "folder": false,
   "id": "1LADq4how9C_YUvLiXVY3IR0zylriNFb0",
@@ -1010,6 +1130,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-29 SIMM 140 Cloud Security Guide 2026-08.md",
+  "folder": false,
+  "id": "1wNBPI0YnQ7L8GhT1N7UUjBpy8pjFbszl",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:48:53.869Z",
+  "name": "SIMM 140 Cloud Security Guide 2026-08 (California Department of Technology, 2026-08)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1wNBPI0YnQ7L8GhT1N7UUjBpy8pjFbszl/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-28 SIMM 5305-A Information Security Program Management Standard.md",
   "folder": false,
   "id": "1jt8jaEpSbUuvqSTzKqBNkAkDUqBGNjet",
@@ -1034,6 +1166,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-29 SIMM 5310-C Privacy Threshold and Impact Assessments.md",
+  "folder": false,
+  "id": "18eM2V1j9XSPcUiZluJb8EGXnVMQ5H8Fd",
+  "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "modified": "2026-11-30T08:48:55.479Z",
+  "name": "SIMM 5310-C Privacy Threshold and Impact Assessments (California Department of Technology)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/document/d/18eM2V1j9XSPcUiZluJb8EGXnVMQ5H8Fd/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/shared/2026-10-28 Sommerhoff 2018 What Do We Teach When We Teach the Learning Sciences.md",
   "folder": false,
   "id": "1eJQugct1fOcrBdSTqcAjkDb0xb-WWJ2d",
@@ -1042,6 +1186,18 @@
   "name": "Sommerhoff 2018 What Do We Teach When We Teach the Learning Sciences (Journal of the Learning Sciences, 2018)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1eJQugct1fOcrBdSTqcAjkDb0xb-WWJ2d/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-11-29 Texas General Appropriations Act 2026-27.md",
+  "folder": false,
+  "id": "1uVVzcV0TfpNRLKyiZoGe_CoHA9sYwXJu",
+  "mime": "application/pdf",
+  "modified": "2026-11-30T08:49:00.371Z",
+  "name": "Texas General Appropriations Act 2026-27 (Texas Legislative Budget Board, 2025-09-24)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1uVVzcV0TfpNRLKyiZoGe_CoHA9sYwXJu/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1278,7 +1434,7 @@
   "folder": false,
   "id": "1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-11-29T09:03:18.293Z",
+  "modified": "2026-11-30T08:55:08.091Z",
   "name": "0 - LEGISLATIVE CONTENTS",
   "path": "CalCompute Library/Legislative Sources",
   "url": "https://docs.google.com/document/d/1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ/edit?usp=drivesdk"

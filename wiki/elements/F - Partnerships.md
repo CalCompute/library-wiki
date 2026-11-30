@@ -2,8 +2,8 @@
 title: F - Partnerships
 type: element
 created: 2026-11-01
-updated: 2026-11-28
-source_count: 290
+updated: 2026-11-29
+source_count: 309
 tags: [F]
 element: F
 elements: [F]
@@ -23,16 +23,18 @@ Source: [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md).
 
 This list groups the library's sources for this element by tier. It does not say what the Report will recommend.
 
-### Primary (111)
+### Primary (115)
 
 - [Anthropic Commercial Terms of Service (web)](../sources/Anthropic%20Commercial%20Terms%20of%20Service%20%28web%29.md): Business terms for the Anthropic API and services: customer owns Outputs; no model training on Customer Content; Usage Policy applies.
 - [Anthropic Usage Policy 2026-11-12](../sources/Anthropic%20Usage%20Policy%202026-11-12.md): The Anthropic Usage Policy has three tiers: Universal Usage Standards, High-risk Use Case Requirements and Additional Use Case Guidelines.
 - [AWS Acceptable Use Policy 2021-07-01](../sources/AWS%20Acceptable%20Use%20Policy%202021-07-01.md): The AWS Acceptable Use Policy is short and general.
 - [AWS Customer Agreement (web)](../sources/AWS%20Customer%20Agreement%20%28web%29.md): Standard AWS contract: customer picks regions; 12 months' notice before AWS ends a material function; liability cap of 12 months' fees.
 - [AWS Responsible AI Policy 2025-01-13](../sources/AWS%20Responsible%20AI%20Policy%202025-01-13.md): This is the AI-specific hard-limits document of Amazon Web Services (AWS).
+- [BCP 2026-27 GO-Biz Innovation and Emerging Technologies (web)](../sources/BCP%202026-27%20GO-Biz%20Innovation%20and%20Emerging%20Technologies%20%28web%29.md): GO-Biz asks $400,000 ongoing and one position to convene statewide consortia on AI, quantum, fusion and robotics, and to coordinate federal bids.
 - [Cal-Secure 2.0 (web)](../sources/Cal-Secure%202.0%20%28web%29.md): CDT's five-year Executive Branch cybersecurity roadmap: People, Process, Technology; AI-driven security operations, shared services, workforce pathways.
 - [California Executive Branch org chart 2025-11-04](../sources/California%20Executive%20Branch%20org%20chart%202025-11-04.md): The state executive branch and its heads, as of Nov. 4, 2025.
 - [California Jobs First homepage](../sources/California%20Jobs%20First%20homepage.md): State regional economic program, 13 regions, council of nine agencies co-chaired by GO-Biz and LWDA
+- [California NVIDIA MOU 2024-08 OCR (web)](../sources/California%20NVIDIA%20MOU%202024-08%20OCR%20%28web%29.md): Non-binding MOU, no exchange of funds; NVIDIA "may" give hardware, software and cloud access "subject to any applicable fees"; three-year term; GovOps is the contact point.
 - [California State Library LDS Annual Update 2023-2024 (web)](../sources/California%20State%20Library%20LDS%20Annual%20Update%202023-2024%20%28web%29.md): State Library LDS 2023-24: over $850 million administered, 668 grants; almost 1,000 of 1,127 library locations on CENIC's CalREN; Digital Navigators, CAreer Pathways and broadband grants.
 - [California Volunteers College Corps page (web)](../sources/California%20Volunteers%20College%20Corps%20page%20%28web%29.md): State College Corps: full-time undergraduates at participating campuses, AB 540 eligible included, earn up to $10,000 for 450 hours of service with campuses or nonprofits.
 - [Canadian Sovereign AI Compute Strategy (web)](../sources/Canadian%20Sovereign%20AI%20Compute%20Strategy%20%28web%29.md): Canada's $2 billion AI compute strategy: up to $700 million for commercial data centres, $1 billion for public supercomputing, $300 million for an Access Fund.
@@ -92,6 +94,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [HHS sample business associate agreement provisions (web)](../sources/HHS%20sample%20business%20associate%20agreement%20provisions%20%28web%29.md): HHS sample HIPAA business associate agreement provisions (2013): the ten required terms, permitted uses, breach reports, subcontractors, return or destruction of data; not required, may not suffice under State law
 - [Hochul Empire AI Beta fully online (web)](../sources/Hochul%20Empire%20AI%20Beta%20fully%20online%20%28web%29.md): NY Governor: Empire AI Beta online at the University at Buffalo, 300+ projects queued, Gamma facility due end of 2027
 - [Hochul Empire AI Beta launch 2025-06-26 (web)](../sources/Hochul%20Empire%20AI%20Beta%20launch%202025-06-26%20%28web%29.md): NY Governor: ESD Board approves $40M for Empire AI Beta; gives the state, SUNY, institutional and philanthropic funding mix
+- [Hochul Empire AI State of the State proposal 2024-01-08 (web)](../sources/Hochul%20Empire%20AI%20State%20of%20the%20State%20proposal%202024-01-08%20%28web%29.md): First Empire AI proposal: seven founding institutions, over $400 million (up to $275 million state, more than $125 million private); Buffalo under consideration.
 - [IndiaAI notice INDAI-122-2026 General Manager Compute (web)](../sources/IndiaAI%20notice%20INDAI-122-2026%20General%20Manager%20Compute%20%28web%29.md): IndiaAI job notice for a contract General Manager, Compute: runs the compute pillar, finalises the PPP model, drafts the RFP, manages bids and SLAs.
 - [LAO 2021-22 Cal Institutes for Science and Innovation (web)](../sources/LAO%202021-22%20Cal%20Institutes%20for%20Science%20and%20Innovation%20%28web%29.md): LAO review of a $20 million one-time proposal for the four UC institutes; reports $16.6 million core funding and recommends rejection without stronger justification.
 - [Maryland Chapter 633 of 2026 SB 597 (web)](../sources/Maryland%20Chapter%20633%20of%202026%20SB%20597%20%28web%29.md): Maryland law: AI Partnership in the University System of Maryland, regional technology hubs, an AI Public Service Fellowship and an AI Incubation Lab for agencies.
@@ -116,6 +119,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [NSF news AI Infrastructure Hubs (web)](../sources/NSF%20news%20AI%20Infrastructure%20Hubs%20%28web%29.md): NSF announces the $100 million AI Infrastructure Hubs program: state and regional consortia pool contributions to build compute; up to 10 hubs.
 - [NSF PAPPG 24-1 Chapter II (web)](../sources/NSF%20PAPPG%2024-1%20Chapter%20II%20%28web%29.md): NSF proposal rules (PAPPG 24-1): budget lines, computer services, de minimis 10% indirect rate, no voluntary committed cost sharing, collaborative proposals, ACCESS and other national compute.
 - [NSF PAPPG Chapter I eligibility (web)](../sources/NSF%20PAPPG%20Chapter%20I%20eligibility%20%28web%29.md): Who may submit to NSF: accredited U.S. colleges including community colleges, nonprofits and Tribal Nations; for-profits and state governments under conditions.
+- [NY FY 2025 Budget launches Empire AI 2024-04-22 (web)](../sources/NY%20FY%202025%20Budget%20launches%20Empire%20AI%202024-04-22%20%28web%29.md): Enacted FY 2025 budget: $275 million over 10 years ($250 million capital grant plus $25 million SUNY) for an AI computing center at the University at Buffalo.
 - [OpenAI Services Agreement (web)](../sources/OpenAI%20Services%20Agreement%20%28web%29.md): OpenAI business terms from Jan. 1, 2026: customer owns Output; no use of Customer Content to improve services without consent; deletion within thirty days of termination.
 - [OpenAI Usage Policies 2025-10-29](../sources/OpenAI%20Usage%20Policies%202025-10-29.md): OpenAI has one set of usage policies for all of its products.
 - [PIB Cabinet approves IndiaAI Mission 2024-03-07 (web)](../sources/PIB%20Cabinet%20approves%20IndiaAI%20Mission%202024-03-07%20%28web%29.md): Cabinet approval of the IndiaAI Mission, Rs. 10,371.92 crore, seven components, including 10,000 or more GPUs built through public-private partnership.
@@ -137,13 +141,14 @@ This list groups the library's sources for this element by tier. It does not say
 - [White House science initiatives fact sheet 2026-10 (web)](../sources/White%20House%20science%20initiatives%20fact%20sheet%202026-10%20%28web%29.md): Over $6 billion in science initiatives, including $2.4B in industry compute and tools for the Genesis Mission and regional compute hubs.
 - [Wiener SB 1047 introduction release 2024-02-07 (web)](../sources/Wiener%20SB%201047%20introduction%20release%202024-02-07%20%28web%29.md): SB 1047's release names CalCompute users as "startups, researchers, and community groups" and asks cloud firms for transparent pricing.
 
-### Peer-reviewed (3)
+### Peer-reviewed (4)
 
+- [National Academies NSF Cyberinfrastructure in an Age of Change and Challenge record (web)](../sources/National%20Academies%20NSF%20Cyberinfrastructure%20in%20an%20Age%20of%20Change%20and%20Challenge%20record%20%28web%29.md): National Academies consensus study record for NSF (2026, 144 pp., doi 10.17226/29394): summary, statement of task and committee chaired by Daniel A. Reed.
 - [PEARC 2025 Empire AI model for provisioning AI and HPC](../sources/PEARC%202025%20Empire%20AI%20model%20for%20provisioning%20AI%20and%20HPC.md): Empire AI: $250M state capital, $150M from members, nonprofit governance, member-ranked proposals
 - [Provan and Kenis 2008 JPART venue record (web)](../sources/Provan%20and%20Kenis%202008%20JPART%20venue%20record%20%28web%29.md): JPART venue record of Provan and Kenis (2008), "Modes of Network Governance": abstract only; three forms of network governance, propositions on effectiveness, tensions and evolution.
 - [SciPy Majora-4af1f417-002 JupyterHub paper (web)](../sources/SciPy%20Majora-4af1f417-002%20JupyterHub%20paper%20%28web%29.md): Suen et al. 2018: equity, scale and sustainability of JupyterHub teaching infrastructure; cloud credits, staffing, regional hubs.
 
-### Institutional (162)
+### Institutional (173)
 
 - [AARC-I044 Implementers Guide to the WISE Baseline AUP (web)](../sources/AARC-I044%20Implementers%20Guide%20to%20the%20WISE%20Baseline%20AUP%20%28web%29.md): How to show one acceptable use policy to a user once, across many research services; community-first and user-first examples (2019).
 - [ABCI about (web)](../sources/ABCI%20about%20%28web%29.md): Japan's ABCI: open AI compute built by AIST, run by AISol; ABCI 3.0 since January 2025; from FY2024 mainly for domestic industry, academia and government.
@@ -159,6 +164,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Apereo vendor policies (web)](../sources/Apereo%20vendor%20policies%20%28web%29.md): Apereo vendor policies: contractor test, invoice rules, payment terms and approvals for a small open-source foundation.
 - [Aspen Digital program page (web)](../sources/Aspen%20Digital%20program%20page%20%28web%29.md): Aspen Institute program page: Aspen Digital's mission, two initiatives (the $60M WIN Challenge, the Alliance for Social Trust), events and recent AI publications
 - [Berkeley Data Science Discovery partner page (web)](../sources/Berkeley%20Data%20Science%20Discovery%20partner%20page%20%28web%29.md): Teams of 3 to 5 students work 12 weeks on a mentor's data project; mentors come from industry, nonprofits and government; cloud compute and support.
+- [Berkeley Lab SSCN Berkeley Science AI Platform release 2026-11-16 (web)](../sources/Berkeley%20Lab%20SSCN%20Berkeley%20Science%20AI%20Platform%20release%202026-11-16%20%28web%29.md): UC Berkeley and Berkeley Lab join the Schmidt Science Computing Network; Schmidt Sciences grant funds BSAIP on NERSC Doudna for Schmidt awardees and UC Berkeley researchers.
 - [Berkeley SkyDeck homepage (web)](../sources/Berkeley%20SkyDeck%20homepage%20%28web%29.md): UC Berkeley's startup accelerator: about 20 startups every six months get $200,000 from the Berkeley SkyDeck Fund, which shares half its profits with UC Berkeley.
 - [Berkeley VCR Cal-ICOR compute hub launch (web)](../sources/Berkeley%20VCR%20Cal-ICOR%20compute%20hub%20launch%20%28web%29.md): Launch of Cal-ICOR: a $1.5 million state Learning Lab grant for a Berkeley-run JupyterHub hub for California public colleges.
 - [Cal Poly AI Factory release (web)](../sources/Cal%20Poly%20AI%20Factory%20release%20%28web%29.md): Announcement of Cal Poly's $3 million on-campus GPU system for students, faculty and regional partners.
@@ -187,6 +193,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [CITRIS UC Santa Cruz programs](../sources/CITRIS%20UC%20Santa%20Cruz%20programs.md): Campus-only seed grants (I2P) and student Tech for Social Good grants.
 - [CloudBank FAQ (web)](../sources/CloudBank%20FAQ%20%28web%29.md): CloudBank is open to any U.S. researcher or educator through ACCESS and the NAIRR Pilot; AWS, Google Cloud, IBM Cloud and Azure; UC San Diego charges no indirect costs on cloud.
 - [CMU NSF award for Bridges-3 2026-07 (web)](../sources/CMU%20NSF%20award%20for%20Bridges-3%202026-07%20%28web%29.md): CMU story: $10M NSF award funds PSC's Bridges-3, allocated mainly through ACCESS and the NAIRR Pilot, with training and internships
+- [CNI new report NSF Cyberinfrastructure in an Age of Change 2026-11-17 (web)](../sources/CNI%20new%20report%20NSF%20Cyberinfrastructure%20in%20an%20Age%20of%20Change%202026-11-17%20%28web%29.md): CNI item on the National Academies NSF cyberinfrastructure report: chair's takeaways include four regional HPC/AI centers, cloud bursting, the "missing middle" and open source AI models.
 - [Code for Science and Society about (web)](../sources/Code%20for%20Science%20and%20Society%20about%20%28web%29.md): Code for Science & Society, a U.S. public charity since 2016, partners with open data, open source and research projects on public interest technology.
 - [Common Paper Cloud Service Agreement v3.0 (web)](../sources/Common%20Paper%20Cloud%20Service%20Agreement%20v3.0%20%28web%29.md): Standard cloud service contract form: a Cover Page sets fees, liability cap and governing law; bars High Risk Activities and Prohibited Data.
 - [CROSS About](../sources/CROSS%20About.md): Founded 2015 with a $2M gift and three founding industry members; leadership, advisory board and stakeholder benefits. No fees or member rights.
@@ -216,24 +223,30 @@ This list groups the library's sources for this element by tier. It does not say
 - [Internet Archive about (web)](../sources/Internet%20Archive%20about%20%28web%29.md): Internet Archive is a non-profit research library founded in 1996 and a Federal Depository Library; it keeps more than 1 trillion web pages.
 - [Irvine Foundation about us (web)](../sources/Irvine%20Foundation%20about%20us%20%28web%29.md): Foundation for California's low-income workers; $160.2 million in grants in 2025; $3.6 billion endowment.
 - [ITU OSEE project page (web)](../sources/ITU%20OSEE%20project%20page%20%28web%29.md): ITU and UNDP's Open Source Ecosystem Enabler helps governments adopt open source for digital public services: training, technical facilities, a knowledge hub.
+- [Johns Hopkins Schmidt Sciences computing gift 2026-11-16 (web)](../sources/Johns%20Hopkins%20Schmidt%20Sciences%20computing%20gift%202026-11-16%20%28web%29.md): Schmidt Sciences gives GPU computing resources to Johns Hopkins as part of SSCN, open to Schmidt grantees worldwide and to the Data Science and AI Institute.
 - [Jupyter governance overview page (web)](../sources/Jupyter%20governance%20overview%20page%20%28web%29.md): Project Jupyter governance: Executive Council, Software Steering Council and the Jupyter Foundation, a directed fund of the Linux Foundation.
 - [Jupyter trademark guidelines (web)](../sources/Jupyter%20trademark%20guidelines%20%28web%29.md): Jupyter trademark policy: LF Charities owns the marks; free nominative use, approval for commercial names.
+- [Linux Foundation Authorized Training Partner program (web)](../sources/Linux%20Foundation%20Authorized%20Training%20Partner%20program%20%28web%29.md): Linux Foundation licenses training companies as Authorized Training Partners, with Authorized Instructors; resellers sublicense its courses by region.
 - [Linux Foundation bylaws (web)](../sources/Linux%20Foundation%20bylaws%20%28web%29.md): Linux Foundation bylaws: 501(c)(6) nonprofit; Platinum, Gold and Silver members vote and choose directors; nonprofit and government entities are non-voting Associates.
 - [McGovern Foundation Our Grants (web)](../sources/McGovern%20Foundation%20Our%20Grants%20%28web%29.md): Patrick J. McGovern Foundation grants database: nearly $500 million awarded since inception, with grant purpose, amount, focus area and location.
 - [Metagov people (web)](../sources/Metagov%20people%20%28web%29.md): Metagov roster: research directors, team, a five-member board, advisors and a directory of 283 people
+- [MGHPCC about page (web)](../sources/MGHPCC%20about%20page%20%28web%29.md): Holyoke regional research data center of six universities, the Commonwealth and Holyoke; "More than 20,000" researchers and educators; LEED Platinum.
 - [MGHPCC AI Compute Resource page (web)](../sources/MGHPCC%20AI%20Compute%20Resource%20page%20%28web%29.md): MGHPCC page on AICR, a shared GPU platform it operates with member universities and the Commonwealth for researchers, startups and public agencies.
 - [MGHPCC AICR RFP release 2025-03-25 (web)](../sources/MGHPCC%20AICR%20RFP%20release%202025-03-25%20%28web%29.md): MGHPCC opens the RFP for the first of three funding tranches of the AICR system for the Massachusetts AI Hub; responses due April 17, 2025.
 - [MGHPCC governance (web)](../sources/MGHPCC%20governance%20%28web%29.md): MGHPCC: nonprofit of six member universities operates the Holyoke facility; lists its board and working groups
+- [MGHPCC Yale joins release (web)](../sources/MGHPCC%20Yale%20joins%20release%20%28web%29.md): Yale joins MGHPCC as an equal partner of five universities; first hardware planned for late spring and early summer 2024.
 - [Moore Foundation about (web)](../sources/Moore%20Foundation%20about%20%28web%29.md): Palo Alto foundation of Gordon (Intel founder) and Betty Moore; programs in conservation, science and the Bay Area; no figures.
 - [Mozilla Foundation who we are (web)](../sources/Mozilla%20Foundation%20who%20we%20are%20%28web%29.md): Mozilla Foundation, a non-profit started with $2 million from Netscape, gives its history, AI work, leaders and board, Alondra Nelson among them.
 - [NAIRR Pilot deep partnerships (web)](../sources/NAIRR%20Pilot%20deep%20partnerships%20%28web%29.md): NAIRR Pilot track for joint projects with one industry partner, up to 12 months, open results.
 - [NAIRR Pilot resource catalog feed (web)](../sources/NAIRR%20Pilot%20resource%20catalog%20feed%20%28web%29.md): 49 NAIRR Pilot resources (25 compute, 13 cloud, 10 programs); five company resources cannot accept new awards.
 - [NCSA About (web)](../sources/NCSA%20About%20%28web%29.md): NCSA at the University of Illinois began in 1986 under the NSF Supercomputer Centers Program; Illinois, the university, NSF and federal agencies support it.
 - [NCSA DeltaAI launch release 2024-11-18 (web)](../sources/NCSA%20DeltaAI%20launch%20release%202024-11-18%20%28web%29.md): NCSA launched DeltaAI with nearly $30 million in NSF awards plus State of Illinois funds; Illinois Computes added 20 nodes for campus researchers.
+- [NCSA joins Schmidt Science Computing Network 2026-11-16 (web)](../sources/NCSA%20joins%20Schmidt%20Science%20Computing%20Network%202026-11-16%20%28web%29.md): $334 million Schmidt Sciences grant: NCSA buys and operates Garnet, with NVIDIA Blackwell GPUs, launch mid-2027, and allocations reserved for Illinois campus researchers.
 - [NERSC Doudna announcement 2025-05-29 (web)](../sources/NERSC%20Doudna%20announcement%202025-05-29%20%28web%29.md): Doudna (NERSC-10) at Berkeley Lab: Dell and NVIDIA system due in 2026.
 - [NJIT NSF 26-508 round dates (web)](../sources/NJIT%20NSF%2026-508%20round%20dates%20%28web%29.md): University listing of NSF 26-508: up to 56 hubs at $1M a year in three rounds; its round 2 letter of intent date differs from NSF's.
 - [NJSCI Executive Director posting (web)](../sources/NJSCI%20Executive%20Director%20posting%20%28web%29.md): NJSCI job posting for a founding Executive Director: interim NJIA agreement, planned spin-out as an independent nonprofit, cost recovery model, 12 to 25 staff.
 - [NJSCI homepage (web)](../sources/NJSCI%20homepage%20%28web%29.md): NJSCI homepage: a $125+ million public-private shared supercomputer, live early 2027, run by an independent nonprofit and hosted by SHI International.
+- [NMCAC about page (web)](../sources/NMCAC%20about%20page%20%28web%29.md): New Mexico state computing nonprofit, approved 2007, opened 2008; 172 teraflop Encanto at Intel Rio Rancho; plans for 44 college Gateways.
 - [NRP about (web)](../sources/NRP%20about%20%28web%29.md): What the National Research Platform is, who runs it, its contribution model and its seven NSF awards.
 - [NRP Acceptable Use Policy (web)](../sources/NRP%20Acceptable%20Use%20Policy%20%28web%29.md): The NRP Acceptable Use Policy (AUP) is a one-page user agreement.
 - [NRP Getting started (web)](../sources/NRP%20Getting%20started%20%28web%29.md): NRP has no proposal review.
@@ -249,6 +262,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Packard Foundation history (web)](../sources/Packard%20Foundation%20history%20%28web%29.md): Foundation since 1964; Packard Fellowships for Science and Engineering (1988); 15-25% minimum indirect cost rate on project grants (2024).
 - [Princeton founding partners unveil NJ AI Hub 2025-03-28 (web)](../sources/Princeton%20founding%20partners%20unveil%20NJ%20AI%20Hub%202025-03-28%20%28web%29.md): NJ AI Hub opened Mar. 28, 2025, in West Windsor; founding partners Princeton, NJEDA, Microsoft and CoreWeave pledged more than $72 million for AI research, commercialization and workforce training.
 - [PSC About (web)](../sources/PSC%20About%20%28web%29.md): PSC is a joint center of Carnegie Mellon and Pitt since 1986, backed by federal agencies, Pennsylvania and industry; it runs Bridges-2 and 3ROX.
+- [Public AI Libraries Project pilot (web)](../sources/Public%20AI%20Libraries%20Project%20pilot%20%28web%29.md): Library of Congress, Metagov and Public Knowledge pilot: a shared cloud AI kiosk in 8 public libraries in 5 states, $1,000 per kiosk a year.
 - [Public AI Network 2024 white paper](../sources/Public%20AI%20Network%202024%20white%20paper.md): Public access, accountability and permanent public goods; names CalCompute as a local public compute effort
 - [Public AI Network homepage (web)](../sources/Public%20AI%20Network%20homepage%20%28web%29.md): Public AI Network home page: public AI as public infrastructure, with three features; the network's aims, events since 2023 and supporting organizations.
 - [Public AI Network white paper page (web)](../sources/Public%20AI%20Network%20white%20paper%20page%20%28web%29.md): Web summary of the 2024 Public AI white paper: three features (Public Access, Public Accountability, Permanent Public Goods) and a roadmap of public investments, utilities and goods.
@@ -259,6 +273,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [RAISE at UCR homepage (web)](../sources/RAISE%20at%20UCR%20homepage%20%28web%29.md): UCR's campus AI institute: AI Foundations, Applications and Education; first AI Summit on Oct. 15, 2026.
 - [RMACC About us (web)](../sources/RMACC%20About%20us%20%28web%29.md): RMACC is a consortium of 44 academic and research institutions in the intermountain states, housed at CU Boulder, with a board of directors.
 - [Santa Clara University Sobrato 100 million gift 2017 (web)](../sources/Santa%20Clara%20University%20Sobrato%20100%20million%20gift%202017%20%28web%29.md): Santa Clara University release: the Sobratos' $100 million gift for a 300,000-square-foot STEM building; lists earlier Sobrato gifts in Silicon Valley.
+- [Schmidt Science Computing Network page (web)](../sources/Schmidt%20Science%20Computing%20Network%20page%20%28web%29.md): Schmidt Sciences funds SSCN; participating institutions own and operate the systems; designed to complement government and university infrastructure; access through institution and program allocations.
 - [SDSC About (web)](../sources/SDSC%20About%20%28web%29.md): SDSC at UC San Diego works at national, state and UC scopes, is part of HSDSC, and partners with CENIC on CENIC AIR.
 - [SDSC data-driven agriculture 2026-01-13 (web)](../sources/SDSC%20data-driven%20agriculture%202026-01-13%20%28web%29.md): CENIC leads a precision agriculture testbed at Iron Horse Vineyards in Sonoma County; SDSC processes its data and builds a digital twin, with student interns.
 - [SDSC F3i Supercomputing Center release 2026-07-16 (web)](../sources/SDSC%20F3i%20Supercomputing%20Center%20release%202026-07-16%20%28web%29.md): F3 Innovate, Fresno State and SDSC launch the F3i Supercomputing Center at Fresno State: shared computing, applied AI services, workforce and talent development.
@@ -276,6 +291,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [TACC LCCF Horizon allocations (web)](../sources/TACC%20LCCF%20Horizon%20allocations%20%28web%29.md): NSF Horizon at TACC: early-operations LRAC allocations of 125,000 to 500,000 SUs for six months, open to U.S. open research, peer reviewed, NSF-approved.
 - [Tech Talent Project about (web)](../sources/Tech%20Talent%20Project%20about%20%28web%29.md): Tech Talent Project, founded in 2017, places tech leaders in government; it names a network of 10,000+ professionals and three partners.
 - [Tech Talent Project Tech to Gov (web)](../sources/Tech%20Talent%20Project%20Tech%20to%20Gov%20%28web%29.md): Tech to Gov: a virtual hiring event that connects agencies with pre-screened technologists; one agency made 62 selections after the October 2023 event.
+- [TEES IGNITE program page (web)](../sources/TEES%20IGNITE%20program%20page%20%28web%29.md): TEES program page: IGNITE, a state-funded shared AI and HPC platform with AMD MI355X GPUs in Dallas, for students, faculty, agencies and industry.
 - [UC ANR Cooperative Extension](../sources/UC%20ANR%20Cooperative%20Extension.md)
 - [UC Appendix Data Security 2021 (web)](../sources/UC%20Appendix%20Data%20Security%202021%20%28web%29.md): UC's Appendix DS for suppliers (Aug. 20, 2021): security plan on a recognized framework with third-party review, UC data only for the contract, 72-hour breach notice, data returned within 30 days.
 - [UC MRPI current awards (web)](../sources/UC%20MRPI%20current%20awards%20%28web%29.md): 2025 UC MRPI: 14 awards, more than $15 million over four years, from 153 eligible applications; three on AI or computing.
@@ -308,12 +324,15 @@ This list groups the library's sources for this element by tier. It does not say
 - [WISE Baseline AUP v1 (web)](../sources/WISE%20Baseline%20AUP%20v1%20%28web%29.md): Two-page acceptable use policy template for research infrastructures: a preamble and ten fixed clauses (2019).
 - [World Bank Morocco digital transformation release 2026-06-12 (web)](../sources/World%20Bank%20Morocco%20digital%20transformation%20release%202026-06-12%20%28web%29.md): World Bank approves $650 million for Morocco: a $250 million digital program (cloud for government, AI centres of excellence, startups, skills) and $400 million for risk finance.
 
-### Trade (14)
+### Trade (17)
 
+- [Anthropic Claude Corps fellows FAQ (web)](../sources/Anthropic%20Claude%20Corps%20fellows%20FAQ%20%28web%29.md): Claude Corps: 1,000 early-career fellows in US nonprofits over three cohorts; CodePath employs them at $85,000 a year; no degree required.
+- [Anthropic Claude Corps program page (web)](../sources/Anthropic%20Claude%20Corps%20program%20page%20%28web%29.md): One-year fellowship funded by Anthropic, with CodePath and Social Finance; fellows build AI tools in 19 listed nonprofits, two in Oakland.
 - [Cascade homepage (web)](../sources/Cascade%20homepage%20%28web%29.md): Cascade: a new group that matches AI safety organizations with online creators for paid, disclosed campaigns; grant-funded, no fee to 501(c)(3) partners
 - [Choose NJ NVIDIA supercomputer agreement (web)](../sources/Choose%20NJ%20NVIDIA%20supercomputer%20agreement%20%28web%29.md): Reprint of a business magazine story: New Jersey, its universities, NVIDIA and the NJ AI HUB sign an MOU; about $25 million from NJEDA.
 - [FedTech NAIRR pilot NVIDIA contribution breakdown 2024 (web)](../sources/FedTech%20NAIRR%20pilot%20NVIDIA%20contribution%20breakdown%202024%20%28web%29.md): Trade article splitting NVIDIA's $30M NAIRR pilot contribution into DGX Cloud, software and training.
 - [GovAI Coalition Summit event page (web)](../sources/GovAI%20Coalition%20Summit%20event%20page%20%28web%29.md): GovAI Coalition: members from over 900 agencies in seven countries. Summit Dec. 9-10, 2026, San Jose; sessions on AI budgets, cooperative procurement, upskilling, data centers.
+- [GovTech California NVIDIA team on AI 2024-08-13 (web)](../sources/GovTech%20California%20NVIDIA%20team%20on%20AI%202024-08-13%20%28web%29.md): Trade story on the California-NVIDIA MOU; repeats the release's focus areas; quotes NVIDIA's plan to "train 100,000" people.
 - [Granted AI on NSF 26-508](../sources/Granted%20AI%20on%20NSF%2026-508.md): This is a vendor blog post that sells a grant-writing product.
 - [HeuriSight about (web)](../sources/HeuriSight%20about%20%28web%29.md): Xopolis Inc. sells HeuriSight, an AI platform that records student reasoning; partners are a Babson course and a CSUCI internship program with the SBDC; vendor page.
 - [HUMANDREAM Foundation who we are (web)](../sources/HUMANDREAM%20Foundation%20who%20we%20are%20%28web%29.md): HUMANDREAM Foundation: a 501(c)(3) collective impact organization; its diagnosis of fragmented action, its mission and vision

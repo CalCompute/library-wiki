@@ -2,8 +2,8 @@
 title: "Carnegie Mellon University"
 type: entity
 created: 2026-11-11
-updated: 2026-11-19
-source_count: 1
+updated: 2026-11-29
+source_count: 2
 tags: [institution, publisher, pennsylvania]
 kind: institution
 elements: [A, B, D, E, F]
@@ -31,6 +31,7 @@ _Logo: Carnegie Mellon University, public domain, via [Wikimedia Commons](https:
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [CMU NSF award for Bridges-3 2026-07 (web)](../sources/CMU%20NSF%20award%20for%20Bridges-3%202026-07%20%28web%29.md)
+- [CMU 3 billion Griffin gift 2026-09-30 (web)](../sources/CMU%203%20billion%20Griffin%20gift%202026-09-30%20%28web%29.md)

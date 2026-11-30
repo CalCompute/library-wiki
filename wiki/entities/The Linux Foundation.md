@@ -2,7 +2,7 @@
 title: "The Linux Foundation"
 type: entity
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-11-29
 source_count: 3
 tags: [institution, publisher]
 kind: institution
@@ -20,6 +20,7 @@ mirror: yes
 
 - Its bylaws have three voting member classes, Platinum, Gold and Silver, and non-voting Associates. Nonprofit and government entities can be Associates only ([Linux Foundation bylaws (web)](../sources/Linux%20Foundation%20bylaws%20%28web%29.md), Sections 3.1 and 3.2(d)).
 - Each Platinum Member appoints one director, up to twenty ([Linux Foundation bylaws (web)](../sources/Linux%20Foundation%20bylaws%20%28web%29.md), Section 5.3(a)).
+- Elements E and F: it runs vendor-neutral certifications. The LFCS exam costs "$445" and is "independent of distribution-specific tasks" ([Linux Foundation LFCS certification page (web)](../sources/Linux%20Foundation%20LFCS%20certification%20page%20%28web%29.md)). Certifications expire "24 months" after the exam ([Linux Foundation certification expiration and renewal (web)](../sources/Linux%20Foundation%20certification%20expiration%20and%20renewal%20%28web%29.md)).
 
 ## Affiliations
 

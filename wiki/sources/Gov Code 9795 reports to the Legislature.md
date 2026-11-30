@@ -2,7 +2,7 @@
 title: Gov Code 9795 reports to the Legislature
 type: source
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-29
 source_count: 1
 tags: [C, legislative, statute, legislature, agency-reports, reporting]
 elements: [C]
@@ -44,5 +44,5 @@ This is the text of a statute from the Legislature's official code website. It h
 ## Limits
 
 - The section does not name the Report or CalCompute.
-- It refers to sections 10242.5 and 10248. This library does not hold those sections.
+- It refers to sections 10242.5 and 10248. This library holds section 10242.5 ([Gov Code 10242.5 list of reports to the Legislature](Gov%20Code%2010242.5%20list%20of%20reports%20to%20the%20Legislature.md)). It does not hold section 10248.
 - The section gives no deadline. The deadline of each report comes from the law that requires it.

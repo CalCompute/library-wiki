@@ -2,8 +2,8 @@
 title: "California Department of Technology"
 type: entity
 created: 2026-10-15
-updated: 2026-11-28
-source_count: 32
+updated: 2026-11-29
+source_count: 37
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F, G]
@@ -46,7 +46,7 @@ _Logo: California Department of Technology, [home page](https://cdt.ca.gov/). Fe
 
 ## Sources
 
-Publisher of 32 sources in this library.
+Publisher of 37 sources in this library.
 
 - [Cal-Secure 2.0 (web)](../sources/Cal-Secure%202.0%20%28web%29.md)
 - [CDT About the Department](../sources/CDT%20About%20the%20Department.md)
@@ -80,3 +80,8 @@ Publisher of 32 sources in this library.
 - [SIMM 5305-F Generative AI Risk Assessment (web)](../sources/SIMM%205305-F%20Generative%20AI%20Risk%20Assessment%20%28web%29.md)
 - [StateScoop California CTO Ayushi Roy](../sources/StateScoop%20California%20CTO%20Ayushi%20Roy.md)
 - [Zakem Berkeley I School profile (web)](../sources/Zakem%20Berkeley%20I%20School%20profile%20%28web%29.md)
+- [CDT FY 2025-26 Rate Package customer memo (web)](../sources/CDT%20FY%202025-26%20Rate%20Package%20customer%20memo%20%28web%29.md)
+- [CDT Revenue and Expense Summary FY 2026-27 rate package (web)](../sources/CDT%20Revenue%20and%20Expense%20Summary%20FY%202026-27%20rate%20package%20%28web%29.md)
+- [CDT service rates page (web)](../sources/CDT%20service%20rates%20page%20%28web%29.md)
+- [SIMM 140 Cloud Security Guide 2026-08 (web)](../sources/SIMM%20140%20Cloud%20Security%20Guide%202026-08%20%28web%29.md)
+- [SIMM 5310-C Privacy Threshold and Impact Assessments (web)](../sources/SIMM%205310-C%20Privacy%20Threshold%20and%20Impact%20Assessments%20%28web%29.md)
