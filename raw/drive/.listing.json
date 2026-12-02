@@ -6,7 +6,7 @@
   "folder": false,
   "id": "1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-11-30T09:02:17.445Z",
+  "modified": "2026-12-02T18:11:09.375Z",
   "name": "0 - LIBRARY GUIDE",
   "path": "CalCompute Library",
   "url": "https://docs.google.com/document/d/1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk/edit?usp=drivesdk"
@@ -926,6 +926,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-01 NAIRR Pilot Inaugural Annual Meeting Final Report.md",
+  "folder": false,
+  "id": "14YysY6zZox39wsLzukSb15lJp3Gju6_3",
+  "mime": "application/pdf",
+  "modified": "2026-12-02T17:51:41.284Z",
+  "name": "NAIRR Pilot Inaugural Annual Meeting Final Report (Zenodo (NAIRR Pilot), 2025-04-22)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/14YysY6zZox39wsLzukSb15lJp3Gju6_3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-22 NAIRR Task Force RFI 2021 responses.md",
   "folder": false,
   "id": "1SdCi4lWa47-cKiyFLxFdWVzVkE8uwtr6",
@@ -1126,6 +1138,18 @@
   "name": "S.2714 CREATE AI Act reported in the Senate (U.S. Government Publishing Office)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1SHeCU8aGBC9fDioqqa386d3dB6luicL_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-01 SBA Advocacy AI in business small firms 2025-09.md",
+  "folder": false,
+  "id": "1lwfPj1pKbER6okTgPvQBFXxE8NnePDyD",
+  "mime": "application/pdf",
+  "modified": "2026-12-02T17:51:43.311Z",
+  "name": "SBA Advocacy AI in business small firms 2025-09 (U.S. Small Business Administration, Office of Advocacy, 2025-09-24)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1lwfPj1pKbER6okTgPvQBFXxE8NnePDyD/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1434,7 +1458,7 @@
   "folder": false,
   "id": "1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-11-30T08:55:08.091Z",
+  "modified": "2026-12-02T17:57:06.694Z",
   "name": "0 - LEGISLATIVE CONTENTS",
   "path": "CalCompute Library/Legislative Sources",
   "url": "https://docs.google.com/document/d/1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ/edit?usp=drivesdk"
