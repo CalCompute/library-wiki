@@ -2,8 +2,8 @@
 title: "California Legislature"
 type: entity
 created: 2026-11-14
-updated: 2026-11-28
-source_count: 36
+updated: 2026-12-02
+source_count: 41
 tags: [institution, publisher]
 kind: institution
 elements: [B, C, D, E, F, G]
@@ -79,3 +79,11 @@ Publisher of 36 sources in this library.
 - [Corp Code 5111 (web)](../sources/Corporations%20Code%205111.md)
 - [Corp Code 5160](../sources/Corporations%20Code%205160.md)
 - [Educ Code 68017 (web)](../sources/Education%20Code%2068017%20residency.md)
+
+- [Public Resources Code section 25120 (web)](../sources/Public%20Resources%20Code%20section%2025120.md)
+
+- [Public Resources Code section 25500 (web)](../sources/Public%20Resources%20Code%20section%2025500.md)
+
+- [Public Resources Code section 25541 (web)](../sources/Public%20Resources%20Code%20section%2025541.md)
+
+- [SB 895 California Science and Health Research Bond Act (web)](../sources/SB%20895%20California%20Science%20and%20Health%20Research%20Bond%20Act%20chaptered.md)

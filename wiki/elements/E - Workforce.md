@@ -2,8 +2,8 @@
 title: E - Workforce
 type: element
 created: 2026-11-01
-updated: 2026-11-29
-source_count: 264
+updated: 2026-12-02
+source_count: 280
 tags: [E]
 element: E
 elements: [E]
@@ -23,7 +23,7 @@ Source: [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md).
 
 This list groups the library's sources for this element by tier. It does not say what the Report will recommend.
 
-### Primary (107)
+### Primary (109)
 
 - [AB 1331 chaptered text Chapter 851 of 2026](../sources/AB%201331%20chaptered%20text%20Chapter%20851%20of%202026.md): AB 1331 (Ch. 851, 2026): adds Labor Code Part 5.8 from § 1560; no workplace surveillance tools in workplace bathrooms; public employers included; penalty up to $500 a violation.
 - [AB 1883 chaptered text Chapter 853 of 2026](../sources/AB%201883%20chaptered%20text%20Chapter%20853%20of%202026.md): AB 1883 (Ch. 853, 2026): adds Labor Code Part 5.8 from § 1580; no AI workplace surveillance tool for emotion recognition or neural data; UC and CSU are employers; penalty up to $500 a violation.
@@ -91,6 +91,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Governor economy tops 4.5 trillion 2026-10-05 (web)](../sources/Governor%20economy%20tops%204.5%20trillion%202026-10-05%20%28web%29.md): California output tops $4.5 trillion in 2025 (BEA) and "remains" the fourth-largest economy. No CalCompute.
 - [Governor partners with tech companies on AI education 2025-08-07 (web)](../sources/Governor%20partners%20with%20tech%20companies%20on%20AI%20education%202025-08-07%20%28web%29.md): No-cost state agreements with Google, Adobe, IBM and Microsoft for AI training in high schools, community colleges and CSU; "over two million students".
 - [Governor TIME Person of the Year made in California 2025-12-12 (web)](../sources/Governor%20TIME%20Person%20of%20the%20Year%20made%20in%20California%202025-12-12%20%28web%29.md): "33 of the 50 top AI companies", 15.7% of U.S. AI job postings, and over half of global AI venture capital in the Bay Area. No CalCompute.
+- [Governor's Budget May Revision 2026-27 summary (web)](../sources/Governor%27s%20Budget%20May%20Revision%202026-27%20summary%20%28web%29.md): The Governor's revised 2026-27 budget plan: small agency AI items (Caltrans GenAI, CDCR notetaking), UC and CSU base increases, and an AI-driven growth forecast with stock-market risk.
 - [GovOps apprenticeships (web)](../sources/GovOps%20apprenticeships%20%28web%29.md): State employee apprenticeship pilots in IT, financial services and mainframe: up to 25 college credits and two years of on-the-job training.
 - [Hochul Empire AI expansion 2025-05-09 (web)](../sources/Hochul%20Empire%20AI%20expansion%202025-05-09%20%28web%29.md): $90 million in FY 2026 capital funding for Empire AI: more computing power, SUNY access, three new members; AI Prep and state workforce training.
 - [IPEDS C2024_A completions dictionary (web)](../sources/IPEDS%20C2024_A%20completions%20dictionary%20%28web%29.md): NCES data dictionary of the 2023-24 IPEDS completions file: awards by CIP program code, award level, race and ethnicity, and gender; codes include Artificial Intelligence and Data Science.
@@ -122,6 +123,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [SB-53 Senate GO analysis 2025-03-25](../sources/SB-53%20Senate%20GO%20analysis%202025-03-25.md): Excerpt of the CalCompute passages of the Senate Governmental Organization analysis. The full copy is the (web) page.
 - [SB-53 Senate GO analysis 2025-03-25 (web)](../sources/SB-53%20Senate%20GO%20analysis%202025-03-25%20%28web%29.md): The first committee analysis of SB 53. It has the enacted mission, UC placement and seven elements, with the March appointment scheme. It says "This bill does not establish CalCompute" and records no opposition.
 - [SB-53 Senate Judiciary analysis 2025-04-08](../sources/SB-53%20Senate%20Judiciary%20analysis%202025-04-08.md)
+- [SBA Advocacy AI in business small firms 2025-09 (web)](../sources/SBA%20Advocacy%20AI%20in%20business%20small%20firms%202025-09%20%28web%29.md): SBA Office of Advocacy: small-business AI use 6.3% to 8.8% (BTOS, to Aug. 2025); gaps in data analytics and staff training; 82% of the smallest say not applicable.
 - [SEIU Local 1000 State MOU 2023-2026 (web)](../sources/SEIU%20Local%201000%20State%20MOU%202023-2026%20%28web%29.md): State contract with SEIU Local 1000 for nine units, July 1, 2023 to June 30, 2026: notice and impact bargaining on automation and technological change; every effort to use unit employees before private contractors; IT Joint Apprenticeship Committee.
 - [UC CNA NX nurse contract 2025-2030 (web)](../sources/UC%20CNA%20NX%20nurse%20contract%202025-2030%20%28web%29.md): UC contract with the California Nurses Association for registered nurses, Nov. 22, 2025 to Jan. 2, 2030: Article 42 says clinical technology, AI included, is not to replace the nurse's role; nurse input on new technology; 90 days notice of subcontracts of $1,000,000 or more.
 - [UC Regents B4 Update on AI 2026-09-16](../sources/UC%20Regents%20B4%20Update%20on%20AI%202026-09-16.md): UC is scoping its own "Sovereign AI Cloud", UC-owned and UC-governed. It does not name CalCompute.
@@ -142,7 +144,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [SciPy Majora-4af1f417-002 JupyterHub paper (web)](../sources/SciPy%20Majora-4af1f417-002%20JupyterHub%20paper%20%28web%29.md): Suen et al. 2018: equity, scale and sustainability of JupyterHub teaching infrastructure; cloud credits, staffing, regional hubs.
 - [Sommerhoff 2018 What Do We Teach When We Teach the Learning Sciences](../sources/Sommerhoff%202018%20What%20Do%20We%20Teach%20When%20We%20Teach%20the%20Learning%20Sciences.md): 75 learning sciences graduate programs: technology for learning is the most common concept
 
-### Institutional (130)
+### Institutional (137)
 
 - [ACCESS MATCH services (web)](../sources/ACCESS%20MATCH%20services%20%28web%29.md): Free ACCESS mentoring: researchers attend office hours, then get an expert for "typically 1-5 sessions".
 - [ACCESS Resource Advisor announcement (web)](../sources/ACCESS%20Resource%20Advisor%20announcement%20%28web%29.md): ACCESS Resource Catalog, Resource Advisor questionnaire (with wait times) and Software Documentation Service help new users pick a resource; "hundreds of recommendations".
@@ -187,6 +189,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [CPL Tracking AI-Related Job Loss Using UI Claims Data (web)](../sources/CPL%20Tracking%20AI-Related%20Job%20Loss%20Using%20UI%20Claims%20Data%20%28web%29.md): CPL report: no statewide surge in AI-exposed UI claims through May 2026; rises for college-educated, Bay Area and tech-sector workers; descriptive only.
 - [CSCS Annual Report 2025 CSCS in 2025 (web)](../sources/CSCS%20Annual%20Report%202025%20CSCS%20in%202025%20%28web%29.md): CSCS events of 2025 month by month: Piz Daint retired and users moved to Alps; Apertus open language model; national and CHRONOS calls; Alps courses and student events.
 - [CSET State of AI-Related Apprenticeships (web)](../sources/CSET%20State%20of%20AI-Related%20Apprenticeships%20%28web%29.md): Over 19,000 new AI-related apprentices 2013 to 2023, 68 percent completion; California third with 1,823.
+- [CSU Economic Impact Report alumni impact 2025 (web)](../sources/CSU%20Economic%20Impact%20Report%20alumni%20impact%202025%20%28web%29.md): CSU trustees handout: 84% of alumni stay in California; $97.8 billion in added wages supports 550,300 jobs (IMPLAN).
 - [CSU GenAI Advisory Committee 2026 report (web)](../sources/CSU%20GenAI%20Advisory%20Committee%202026%20report%20%28web%29.md): Seven recommendations: renew ChatGPT EDU now, move to a multi-LLM or gateway model, one systemwide AI governance and procurement framework.
 - [CSU statement on student assistants vote to join union (web)](../sources/CSU%20statement%20on%20student%20assistants%20vote%20to%20join%20union%20%28web%29.md): CSU statement: nearly 20,000 student assistants voted to join CSUEU; CSU will begin bargaining; current standards stay until an agreement.
 - [CSUCI students promote HPC 2024 (web)](../sources/CSUCI%20students%20promote%20HPC%202024%20%28web%29.md): CSU Channel Islands HPC club after a 2023 cluster competition win; six students at SC24; TACC-donated cluster of more than 3,000 CPU cores that students run.
@@ -209,10 +212,12 @@ This list groups the library's sources for this element by tier. It does not say
 - [Linux Foundation certification candidate handbook (web)](../sources/Linux%20Foundation%20certification%20candidate%20handbook%20%28web%29.md): First page of the Linux Foundation exam handbook (PSI Bridge proctoring): program introduction and list of handbook sections.
 - [Linux Foundation certification expiration and renewal (web)](../sources/Linux%20Foundation%20certification%20expiration%20and%20renewal%20%28web%29.md): Linux Foundation certifications lapse 24 months after the exam; passing the same exam again renews for 2 years.
 - [Linux Foundation LFCS certification page (web)](../sources/Linux%20Foundation%20LFCS%20certification%20page%20%28web%29.md): LFCS: online, proctored, performance-based Linux sysadmin exam of 2 hours; $445 with two attempts and two simulator attempts; no prerequisites.
+- [NAIRR Pilot Inaugural Annual Meeting Final Report (web)](../sources/NAIRR%20Pilot%20Inaugural%20Annual%20Meeting%20Final%20Report%20%28web%29.md): Report of the first NAIRR Pilot annual meeting (Feb. 2025): 278 projects with awards, 38 resources, nearly 100 million GPU hours requested, less than 10% of allocations used on average; user requests for phased allocations, movable credits, a resource finder and a user group.
 - [NERSC get your first allocation (Director's Reserve) (web)](../sources/NERSC%20get%20your%20first%20allocation%20%28Director%27s%20Reserve%29%20%28web%29.md): NERSC time has no monetary cost; DOE Office of Science programs allocate 80%, ALCC 10%, Director's Reserve 10%; Education and Exploratory awards up to 250 node hours, decided within 4 weeks.
 - [NJIT NSF 26-508 round dates (web)](../sources/NJIT%20NSF%2026-508%20round%20dates%20%28web%29.md): University listing of NSF 26-508: up to 56 hubs at $1M a year in three rounds; its round 2 letter of intent date differs from NSF's.
 - [NJSCI Executive Director posting (web)](../sources/NJSCI%20Executive%20Director%20posting%20%28web%29.md): NJSCI job posting for a founding Executive Director: interim NJIA agreement, planned spin-out as an independent nonprofit, cost recovery model, 12 to 25 staff.
 - [NJSCI homepage (web)](../sources/NJSCI%20homepage%20%28web%29.md): NJSCI homepage: a $125+ million public-private shared supercomputer, live early 2027, run by an independent nonprofit and hosted by SHI International.
+- [NPS NVIDIA DGX GB300 launch (web)](../sources/NPS%20NVIDIA%20DGX%20GB300%20launch%20%28web%29.md): NPS release (2026-07-22): NVIDIA donates a DGX GB300 (72 GPUs) to NPS through its Foundation, for defense research and graduate education in Monterey.
 - [NSF AI-Ready America Workshop Report (web)](../sources/NSF%20AI-Ready%20America%20Workshop%20Report%20%28web%29.md): SeedAI workshop report for NSF: build regional "compute commons" in trusted public institutions with federal seed money; names Empire AI and the Massachusetts AI Hub as models.
 - [NTEN Bridgespan State of Nonprofit AI 2026 (web)](../sources/NTEN%20Bridgespan%20State%20of%20Nonprofit%20AI%202026%20%28web%29.md): NTEN and Bridgespan survey of 917 nonprofit professionals: 57% of executives have no AI budget, and only 24% report sufficient tools or infrastructure for AI.
 - [Orange County Regional Consortium profile (web)](../sources/Orange%20County%20Regional%20Consortium%20profile%20%28web%29.md): OCRC home page: nine community colleges and one continuing education center that plan career and technical education and workforce development in Orange County.
@@ -221,6 +226,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Oregon State Huang Complex FAQ (web)](../sources/Oregon%20State%20Huang%20Complex%20FAQ%20%28web%29.md): OSU FAQ: Huang Complex purpose, resource use, responsible AI, cloud use, access for other Oregon universities, upgrade plan
 - [Oregon State Huang Complex FAQs (web)](../sources/Oregon%20State%20Huang%20Complex%20FAQs%20%28web%29.md): Eight-question OSU page: $200 million Huang Complex with a supercomputer; two $50 million gifts and $72 million in state capital bonds; opening expected in 2026.
 - [OSC getting started and fees (web)](../sources/OSC%20getting%20started%20and%20fees%20%28web%29.md): Free for Ohio classroom use; credits largely or completely offset fees for Ohio academic researchers; set rates for others.
+- [PPIC California higher education system (web)](../sources/PPIC%20California%20higher%20education%20system%20%28web%29.md): PPIC fact sheet, Feb. 2026: UC, CSU, CCC and private colleges; just over $23 billion in state funds in 2024-25; transfer rates.
 - [Princeton founding partners unveil NJ AI Hub 2025-03-28 (web)](../sources/Princeton%20founding%20partners%20unveil%20NJ%20AI%20Hub%202025-03-28%20%28web%29.md): NJ AI Hub opened Mar. 28, 2025, in West Windsor; founding partners Princeton, NJEDA, Microsoft and CoreWeave pledged more than $72 million for AI research, commercialization and workforce training.
 - [PSC allocations (web)](../sources/PSC%20allocations%20%28web%29.md): PSC gives free time to U.S. academic and non-profit researchers through ACCESS and NAIRR; students cannot be PI; proprietary work uses its Corporate Affiliates Program.
 - [PSC state funding release 2021-01-21 (web)](../sources/PSC%20state%20funding%20release%202021-01-21%20%28web%29.md): PSC: $500K state budget line for workforce and outreach and a $1M state capital grant for Bridges-2 power and cooling
@@ -248,10 +254,13 @@ This list groups the library's sources for this element by tier. It does not say
 - [Tech Talent Project incoming governors guide 2026-11-16 (web)](../sources/Tech%20Talent%20Project%20incoming%20governors%20guide%202026-11-16%20%28web%29.md): Release of the Interactive Transition Guide for 21 new governors in 2027; no-cost embedded tech leaders; the AI memo calls for a senior AI leader in the first 30 days.
 - [Tech Talent Project state transitions (web)](../sources/Tech%20Talent%20Project%20state%20transitions%20%28web%29.md): State transitions program: playbooks, rapid response, recruiting and coaching for new state administrations; nine 2026 memos, AI readiness among them.
 - [Tech Talent Project Tech to Gov (web)](../sources/Tech%20Talent%20Project%20Tech%20to%20Gov%20%28web%29.md): Tech to Gov: a virtual hiring event that connects agencies with pre-screened technologists; one agency made 62 selections after the October 2023 event.
+- [UC Accountability Report 2026 research chapter (web)](../sources/UC%20Accountability%20Report%202026%20research%20chapter%20%28web%29.md): UC research: over $9.5 billion in 2024, $5 billion federal; 68,000+ research jobs; three DOE national laboratories.
 - [UC ANR Cooperative Extension](../sources/UC%20ANR%20Cooperative%20Extension.md)
 - [UC Data Science Transfer Pathway (web)](../sources/UC%20Data%20Science%20Transfer%20Pathway%20%28web%29.md): UC Data Science Transfer Pathway: courses for transfer to nine UC data science majors.
 - [UC OSPO Network education resources](../sources/UC%20OSPO%20Network%20education%20resources.md): 43 curated open source lessons from six UC campuses; aggregated curriculum model for E
 - [UC press release systemwide AI expertise (web)](../sources/UC%20press%20release%20systemwide%20AI%20expertise%20%28web%29.md): UC AI Steering Committee's first report to the Regents: five working groups, Google and Amazon credits, no reliance on a single vendor.
+- [UC San Diego TritonAI roadmap (web)](../sources/UC%20San%20Diego%20TritonAI%20roadmap%20%28web%29.md): TritonAI status by quarter to early 2027; 73,000+ users; partner instances at UC Berkeley, UC ANR, FDU and UC Merced.
+- [UCOP emerging demographics of UC alumni (web)](../sources/UCOP%20emerging%20demographics%20of%20UC%20alumni%20%28web%29.md): UCOP 2016 deck: 1.2 million of 1.6 million alumni in California; earnings five years out by degree and industry.
 - [UCR receives 8 million federal grants 2026-10-19 (web)](../sources/UCR%20receives%208%20million%20federal%20grants%202026-10-19%20%28web%29.md): $5M Department of Education grant for AI education with six community colleges under RAISE@UCR; $3M for industry-aligned engineering courses.
 - [UCSC CruzCon 2026 event page (web)](../sources/UCSC%20CruzCon%202026%20event%20page%20%28web%29.md): Program of CruzCon 2026, a UC Santa Cruz event on open source and campus research infrastructure.
 - [UCSC CruzCon 2026 Katz keynote (web)](../sources/UCSC%20CruzCon%202026%20Katz%20keynote%20%28web%29.md): Session listing for a CruzCon 2026 keynote on research software engineering, with the speaker's bio.
@@ -275,17 +284,20 @@ This list groups the library's sources for this element by tier. It does not say
 - [Zenodo API record Katz CruzCon 2026 keynote (web)](../sources/Zenodo%20API%20record%20Katz%20CruzCon%202026%20keynote%20%28web%29.md): Zenodo metadata for Daniel S. Katz's CruzCon 2026 keynote slides on research software engineering; one PDF, CC BY 4.0.
 - [Zenodo API record Whitaker CruzCon 2026 keynote (web)](../sources/Zenodo%20API%20record%20Whitaker%20CruzCon%202026%20keynote%20%28web%29.md): Zenodo metadata for Kirstie Whitaker's CruzCon 2026 keynote slides, "Everything old is new again"; one PDF, CC BY 4.0, with project links.
 
-### Trade (21)
+### Trade (28)
 
 - [Anthropic Claude certifications page (web)](../sources/Anthropic%20Claude%20certifications%20page%20%28web%29.md): Five Claude certification exams for Anthropic partners in three roles (Associate, Developer, Architect); $99 to $175; English and Japanese.
 - [Anthropic Claude Certified Architect Foundations page (web)](../sources/Anthropic%20Claude%20Certified%20Architect%20Foundations%20page%20%28web%29.md): Anthropic partner exam for Claude solution design: 60 questions, 120 minutes, $125, valid 12 months; five weighted domains; free prep courses.
 - [Anthropic Claude Corps fellows FAQ (web)](../sources/Anthropic%20Claude%20Corps%20fellows%20FAQ%20%28web%29.md): Claude Corps: 1,000 early-career fellows in US nonprofits over three cohorts; CodePath employs them at $85,000 a year; no degree required.
 - [Anthropic Claude Corps program page (web)](../sources/Anthropic%20Claude%20Corps%20program%20page%20%28web%29.md): One-year fellowship funded by Anthropic, with CodePath and Social Finance; fellows build AI tools in 19 listed nonprofits, two in Oakland.
 - [Anthropic Claude for Nonprofits (web)](../sources/Anthropic%20Claude%20for%20Nonprofits%20%28web%29.md): Anthropic gives nonprofits up to 75% off Claude plans, connectors and a free AI fluency course
+- [BLCKVC homepage (web)](../sources/BLCKVC%20homepage%20%28web%29.md): BLCK VC, a 501(c)(3) for Black VC investors: 3% of VC investors (2018 data) and 2% of partners are Black.
+- [BLCKVC team (web)](../sources/BLCKVC%20team%20%28web%29.md): BLCK VC chapter leads (incl. LA and SF), board and board emeritus, each with firm and role; no staff listed.
 - [Campus Explorer university extension programs (web)](../sources/Campus%20Explorer%20university%20extension%20programs%20%28web%29.md): A college-search site defines extension programs as non-credit classes open to all; not for a public report.
 - [Chronicle of Philanthropy nonprofit AI gap (web)](../sources/Chronicle%20of%20Philanthropy%20nonprofit%20AI%20gap%20%28web%29.md): NTEN and Bridgespan survey of more than 900 nonprofit workers: executives see more promise in AI than staff; few have AI policies, budgets or grants.
 - [Chronicle of Philanthropy nonprofits embracing AI funding (web)](../sources/Chronicle%20of%20Philanthropy%20nonprofits%20embracing%20AI%20funding%20%28web%29.md): Fast Forward survey of nearly 200 nonprofits: funding for systems, tools and talent is the top need of AI-powered nonprofits.
 - [EdSource CSU renews OpenAI contract 2026-05 (web)](../sources/EdSource%20CSU%20renews%20OpenAI%20contract%202026-05%20%28web%29.md): CSU renews ChatGPT Edu for three years at $13 million a year, per a CSU spokesperson; previous 18-month term cost $17 million; faculty dispute; CSU faces $144 million in cuts.
+- [ETS Futurenav Compass CSU release (web)](../sources/ETS%20Futurenav%20Compass%20CSU%20release%20%28web%29.md): ETS release, Sept. 2025: CSU first public system on Futurenav Compass, an AI career platform; Los Angeles-area campuses first.
 - [Fortune forward deployed engineers 2026-09-03 (web)](../sources/Fortune%20forward%20deployed%20engineers%202026-09-03%20%28web%29.md): Forward-deployed engineer postings up more than 1000% (Jan. to Aug. 2026, Lightcast); median advertised salary over $188,000.
 - [Google Summer of Code how it works (web)](../sources/Google%20Summer%20of%20Code%20how%20it%20works%20%28web%29.md): Mentored open source program: proposal, 3 weeks of community bonding, 12+ weeks of coding, mutual evaluations.
 - [Google Summer of Code rules (web)](../sources/Google%20Summer%20of%20Code%20rules%20%28web%29.md): GSoC 2026 rules: contributors must be 18 or older and a student or open source beginner; organizations must release software under an OSI-approved license; stipends follow cost of living.
@@ -294,9 +306,13 @@ This list groups the library's sources for this element by tier. It does not say
 - [Granted AI on NSF 26-508](../sources/Granted%20AI%20on%20NSF%2026-508.md): This is a vendor blog post that sells a grant-writing product.
 - [HeuriSight about (web)](../sources/HeuriSight%20about%20%28web%29.md): Xopolis Inc. sells HeuriSight, an AI platform that records student reasoning; partners are a Babson course and a CSUCI internship program with the SBDC; vendor page.
 - [Littler California 2026 AI employment laws (web)](../sources/Littler%20California%202026%20AI%20employment%20laws%20%28web%29.md): Law firm analysis of California's 2026 AI employment laws: AB 1883, AB 1331, SB 947 (No Robo Bosses Act), SB 951, SB 574, Assembly Bill 316.
+- [NVIDIA AI supercomputer at Naval Postgraduate School (web)](../sources/NVIDIA%20AI%20supercomputer%20at%20Naval%20Postgraduate%20School%20%28web%29.md): Vendor blog (2026-07-22) on the NPS DGX GB300: on-premises AI computing for more than 1,500 students and 600 faculty, and NVIDIA teaching kits for NPS faculty.
 - [OpenAI Effingham County community commitments 2026-07-22 (web)](../sources/OpenAI%20Effingham%20County%20community%20commitments%202026-07-22%20%28web%29.md): OpenAI Project Camellia, Effingham County, Georgia: 3.2 GW from Georgia Power 2028-2032; no rate increase for residents; $80 million community benefits; up to $71 million Codex credits for students.
 - [OpenAI National Community Compact 2026-11-05 (web)](../sources/OpenAI%20National%20Community%20Compact%202026-11-05%20%28web%29.md): OpenAI compact for campuses it owns and operates: full energy costs, stranded-asset assurances, 1,000 MW flexible demand in Georgia, no NDAs with officials, public reports, local hiring.
 - [Pearson VUE Claude Certification Program page (web)](../sources/Pearson%20VUE%20Claude%20Certification%20Program%20page%20%28web%29.md): Pearson VUE delivers Claude exams online or at test centers, for Claude Partner Network organizations; up to 4 attempts in 12 months.
 - [Skills Caravan training vs development (web)](../sources/Skills%20Caravan%20training%20vs%20development%20%28web%29.md): Vendor blog: training is short-term and job-focused, development is long-term and growth-focused; not for a public report.
+- [SomosVC history (web)](../sources/SomosVC%20history%20%28web%29.md): SomosVC timeline: nine VC professionals in 2019, founded as LatinxVC 2020, incorporated 2021 with SVB and Fenwick, renamed 2023; Eleva program 2025.
+- [SomosVC homepage (web)](../sources/SomosVC%20homepage%20%28web%29.md): SomosVC, for Latinos/as and allies in VC: 1.6% of investment professionals at funds over $100M AUM; fellowship and mentorship.
+- [SomosVC team (web)](../sources/SomosVC%20team%20%28web%29.md): SomosVC staff (Executive Director, Director of Ops), 14 board members, founding board and board alumni, each with firm.
 
 Know a source this list is missing? Use **Suggest reading** on the site, or write to team@californiacompute.org with the subject "Suggested reading".

@@ -2,8 +2,8 @@
 title: "NVIDIA"
 type: entity
 created: 2026-10-15
-updated: 2026-11-19
-source_count: 9
+updated: 2026-12-02
+source_count: 10
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, E, F]
@@ -22,7 +22,7 @@ _Logo: NVIDIA, [home page](https://www.nvidia.com/). Fetched 2026-10-29._
 
 ## Sources
 
-Publisher of 7 sources in this library.
+Publisher of 8 sources in this library.
 
 - [Executive Order N-6-26](../sources/Executive%20Order%20N-6-26.md)
 - [FedTech NAIRR pilot NVIDIA contribution breakdown 2024 (web)](../sources/FedTech%20NAIRR%20pilot%20NVIDIA%20contribution%20breakdown%202024%20%28web%29.md)
@@ -32,4 +32,5 @@ Publisher of 7 sources in this library.
 - [NVIDIA DGX B200 specifications (web)](../sources/NVIDIA%20DGX%20B200%20specifications%20%28web%29.md)
 - [NVIDIA H100 specifications (web)](../sources/NVIDIA%20H100%20specifications%20%28web%29.md)
 - [NVIDIA H200 specifications (web)](../sources/NVIDIA%20H200%20specifications%20%28web%29.md)
+- [NVIDIA AI supercomputer at Naval Postgraduate School (web)](../sources/NVIDIA%20AI%20supercomputer%20at%20Naval%20Postgraduate%20School%20%28web%29.md)
 - [Governor California NVIDIA collaboration 2024-08-09 (web)](../sources/Governor%20California%20NVIDIA%20collaboration%202024-08-09%20%28web%29.md)

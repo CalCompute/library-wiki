@@ -236,8 +236,11 @@ def docs_batch(tok, fid, requests):
     return req(tok, "POST", DOCS_API + fid + ":batchUpdate", json.dumps({"requests": requests}).encode(), "application/json")
 
 
+DOCS_DROPS = re.compile("[\x00-\x08\x0c-\x1f-]")  # insertText strips these (form feeds, PDF bullets)
+
+
 def u16(t):
-    return len(t.encode("utf-16-le")) // 2  # Docs indexes count UTF-16 code units
+    return len(DOCS_DROPS.sub("", t).encode("utf-16-le")) // 2  # Docs indexes count UTF-16 code units of the text it keeps
 
 
 def head(title, lead, contents=True):

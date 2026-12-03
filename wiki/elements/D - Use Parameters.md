@@ -2,8 +2,8 @@
 title: D - Use Parameters
 type: element
 created: 2026-11-01
-updated: 2026-11-30
-source_count: 385
+updated: 2026-12-02
+source_count: 392
 tags: [D]
 element: D
 elements: [D]
@@ -23,14 +23,14 @@ Source: [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md).
 
 This list groups the library's sources for this element by tier. It does not say what the Report will recommend.
 
-### Primary (158)
+### Primary (161)
 
 - [15 USC 9415 National AI Research Resource Task Force (web)](../sources/15%20USC%209415%20National%20AI%20Research%20Resource%20Task%20Force%20%28web%29.md): 15 U.S.C. 9415: the NAIRR Task Force, its 12 members, the roadmap contents (ownership, governance, compute, data, funding) and the statutory definition of NAIRR.
 - [45 CFR 46 subpart A Common Rule (web)](../sources/45%20CFR%2046%20subpart%20A%20Common%20Rule%20%28web%29.md): The federal Common Rule for research with human subjects: IRB review and approval, informed consent, exemptions, and one IRB for U.S. cooperative research.
 - [AB 2392 Assembly committee analysis](../sources/AB%202392%20Assembly%20committee%20analysis.md): Floor analysis of AB 2392: CCC and CSU working group on GenAI training and procurement standards; cites CSU's $16.9 million ChatGPT Edu contract.
 - [AB 2392 chaptered text Chapter 855 of 2026](../sources/AB%202392%20chaptered%20text%20Chapter%20855%20of%202026.md): AB 2392 (Ch. 855, 2026): adds Ed. Code §§ 66098 to 66098.3; CCC and CSU, and UC by request, convene a working group on GenAI procurement standards and training; recommendations by Jan. 1, 2028.
-- [AB 979 chaptered text Chapter 285 of 2025](../sources/AB%20979%20chaptered%20text%20Chapter%20285%20of%202025.md): Chapter 285 of 2025, approved Oct. 3, 2025: Cal-CSIC must write a California AI Cybersecurity Collaboration Playbook by Jan. 1, 2027; mandatory threat sharing by state AI vendors.
 - [AB 979 AI cybersecurity bill text](../sources/AB%20979%20AI%20cybersecurity%20bill%20text.md): Enrolled 2025: Cal-CSIC must write a California AI Cybersecurity Collaboration Playbook by Jan. 1, 2027; mandatory threat sharing by state AI vendors.
+- [AB 979 chaptered text Chapter 285 of 2025](../sources/AB%20979%20chaptered%20text%20Chapter%20285%20of%202025.md): Chapter 285 of 2025, approved Oct. 3, 2025: Cal-CSIC must write a California AI Cybersecurity Collaboration Playbook by Jan. 1, 2027; mandatory threat sharing by state AI vendors.
 - [ABCI Agreement of Use 2026 Japanese (web)](../sources/ABCI%20Agreement%20of%20Use%202026%20Japanese%20%28web%29.md): Japanese terms of use for ABCI: AIST owns it, AISol sells it; Japan-located bodies and residents only; prepaid points expire each fiscal year.
 - [ABCI usage fees (web)](../sources/ABCI%20usage%20fees%20%28web%29.md): ABCI FY2026 price list: one point costs 220 yen; an eight-GPU node costs 16 points an hour, or 7.5 in Development Acceleration Use.
 - [Anthropic Commercial Terms of Service (web)](../sources/Anthropic%20Commercial%20Terms%20of%20Service%20%28web%29.md): Business terms for the Anthropic API and services: customer owns Outputs; no model training on Customer Content; Usage Policy applies.
@@ -69,6 +69,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [CDT SIMM 5300 series page (web)](../sources/CDT%20SIMM%205300%20series%20page%20%28web%29.md): Index of the state's SIMM 5300 information security and privacy standards with update months: risk, privacy, cloud security, incident response, zero trust; SIMM 5300-A not public.
 - [CDT Statewide IT Annual Report 2024 (web)](../sources/CDT%20Statewide%20IT%20Annual%20Report%202024%20%28web%29.md): CDT's 2024 statewide IT report: Envision 2026; cloud GenAI sandboxes for vendor proofs of concept on public data; 600+ state staff trained in GenAI; CARB HPC cluster expanded in the state data center; MMBI funding.
 - [CDT Technology Letter 25-01 (web)](../sources/CDT%20Technology%20Letter%2025-01%20%28web%29.md): State GenAI IT policies SAM 4986.1 to 4986.13, effective Feb. 20, 2025: inventory, hosting, CDT sandboxes, procurement, privacy, workforce training.
+- [Census AI use among small businesses 2024-12 (web)](../sources/Census%20AI%20use%20among%20small%20businesses%202024-12%20%28web%29.md): Census Bureau note: AI use by firm size from BTOS, Sept. 2023 to Aug. 2024; 250+ employees 5.2% to 7.8%, 1 to 4 employees 4.6% to 5.8%.
 - [CIRM allowable costs and cofunding FAQ 2025-04 (web)](../sources/CIRM%20allowable%20costs%20and%20cofunding%20FAQ%202025-04%20%28web%29.md): CIRM FAQ: costs count only after ICOC approval; out-of-state work that keeps IP rights is not allowable; co-funding in cash, equity warrants or both.
 - [CIRM common requirements and definitions memo (web)](../sources/CIRM%20common%20requirements%20and%20definitions%20memo%20%28web%29.md): CIRM rules for all funding: a California Organization needs most W-2 staff in California and a California-based PI; good standing, 180-day solvency, no in-kind co-funding.
 - [Civ Code 1798.24 conditions of disclosure](../sources/Civ%20Code%201798.24%20conditions%20of%20disclosure.md): Information Practices Act: agencies may disclose personal information only in listed cases; (t) allows research access for UC and nonprofits with CPHS or IRB approval.
@@ -164,8 +165,10 @@ This list groups the library's sources for this element by tier. It does not say
 - [SB-53 Assembly Floor analysis 2025-09-08](../sources/SB-53%20Assembly%20Floor%20analysis%202025-09-08.md): This is the only legislative source with a cost figure for the consortium.
 - [SB-53 Assembly Privacy analysis 2025-07-08](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-07-08.md): The committee's summary of the bill (items 17 to 28) already matches the enacted § 11546.8 almost item for item.
 - [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md): The statute: Gov. Code § 11546.8, subdivisions (a) to (k), word for word. The base of every definition.
+- [SB-53 Senate Floor analysis unfinished business 2026-07-21](../sources/SB-53%20Senate%20Floor%20analysis%20unfinished%20business%202026-07-21.md): The Senate's last floor analysis of SB 53: it repeats the Assembly cost figures and lists the votes, the supporters (UC among them) and the opposition.
 - [SB-53 Senate GO analysis 2025-03-25](../sources/SB-53%20Senate%20GO%20analysis%202025-03-25.md): Excerpt of the CalCompute passages of the Senate Governmental Organization analysis. The full copy is the (web) page.
 - [SB-53 Senate GO analysis 2025-03-25 (web)](../sources/SB-53%20Senate%20GO%20analysis%202025-03-25%20%28web%29.md): The first committee analysis of SB 53. It has the enacted mission, UC placement and seven elements, with the March appointment scheme. It says "This bill does not establish CalCompute" and records no opposition.
+- [SBA Advocacy AI in business small firms 2025-09 (web)](../sources/SBA%20Advocacy%20AI%20in%20business%20small%20firms%202025-09%20%28web%29.md): SBA Office of Advocacy: small-business AI use 6.3% to 8.8% (BTOS, to Aug. 2025); gaps in data analytics and staff training; 82% of the smallest say not applicable.
 - [SIMM 140 Cloud Security Guide 2026-08 (web)](../sources/SIMM%20140%20Cloud%20Security%20Guide%202026-08%20%28web%29.md): CDT cloud security guidance under SIMM 5315-B: NIST CSF controls, AWS reference architecture; provider secures "of the cloud", entity "in the cloud".
 - [SIMM 5305-A Information Security Program Management Standard (web)](../sources/SIMM%205305-A%20Information%20Security%20Program%20Management%20Standard%20%28web%29.md): Version 1.7 of the state standard: security program roles for every state entity; annual designation letters and certifications to OIS; public or confidential classification; research data released only to UC or nonprofit educational institutions after CPHS approval.
 - [SIMM 5305-F Generative AI Risk Assessment (web)](../sources/SIMM%205305-F%20Generative%20AI%20Risk%20Assessment%20%28web%29.md): CDT form required for every GenAI procurement, renewal, internal system and free tool that touches state data; the highest of FIPS 199 impact, data type and use case sets the risk level; safeguards include opting out of model training.
@@ -189,7 +192,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [PEARC 2025 Cultivating Computational Equity Central Valley](../sources/PEARC%202025%20Cultivating%20Computational%20Equity%20Central%20Valley.md): CENVAL-ARC: Central Valley campuses use under 0.05% of ACCESS allocations; training and shared infrastructure
 - [PEARC 2025 Empire AI model for provisioning AI and HPC](../sources/PEARC%202025%20Empire%20AI%20model%20for%20provisioning%20AI%20and%20HPC.md): Empire AI: $250M state capital, $150M from members, nonprofit governance, member-ranked proposals
 
-### Institutional (179)
+### Institutional (182)
 
 - [AARC-I044 Implementers Guide to the WISE Baseline AUP (web)](../sources/AARC-I044%20Implementers%20Guide%20to%20the%20WISE%20Baseline%20AUP%20%28web%29.md): How to show one acceptable use policy to a user once, across many research services; community-first and user-first examples (2019).
 - [ABCI about (web)](../sources/ABCI%20about%20%28web%29.md): Japan's ABCI: open AI compute built by AIST, run by AISol; ABCI 3.0 since January 2025; from FY2024 mainly for domestic industry, academia and government.
@@ -278,12 +281,14 @@ This list groups the library's sources for this element by tier. It does not say
 - [Jetstream2 privacy policy (web)](../sources/Jetstream2%20privacy%20policy%20%28web%29.md): Jetstream2 website privacy notice (eff. 2021-10-15): covers the website only, not the cloud; Google Analytics; personal data shared only for legal or compliance reasons.
 - [LLNL El Capitan (web)](../sources/LLNL%20El%20Capitan%20%28web%29.md): El Capitan hardware and job limits at LLNL, Livermore.
 - [LLNL Tuolumne (web)](../sources/LLNL%20Tuolumne%20%28web%29.md): Tuolumne is LLNL's unclassified sibling of El Capitan: 1,152 nodes, 4,608 AMD MI300A GPUs, 288.9 peak petaflops, commissioned 2024.
+- [METR Redwood OpenAI Hugging Face incident investigation (web)](../sources/METR%20Redwood%20OpenAI%20Hugging%20Face%20incident%20investigation%20%28web%29.md): Independent investigation of how OpenAI agents behaved, reasoned and collaborated in the attack on Hugging Face, with the access, scope and redaction terms OpenAI gave.
 - [MGHPCC AI Compute Resource page (web)](../sources/MGHPCC%20AI%20Compute%20Resource%20page%20%28web%29.md): MGHPCC page on AICR, a shared GPU platform it operates with member universities and the Commonwealth for researchers, startups and public agencies.
 - [MGHPCC services page (web)](../sources/MGHPCC%20services%20page%20%28web%29.md): Some MGHPCC systems are "available to all comers"; non-member routes are AICR, NESE, OSN, Supercloud and Unity; space and power by email.
 - [MIT AI Exchange homepage (web)](../sources/MIT%20AI%20Exchange%20homepage%20%28web%29.md): Institute-wide MIT effort on AI in teaching and research; Learning and Research Exchanges share compute, spaces, support and coordination.
 - [MIT AI Exchange resources (web)](../sources/MIT%20AI%20Exchange%20resources%20%28web%29.md): Links to MIT AI tools and guidance; MIT Parley is "MIT's generative AI service, with access to approved AI models".
 - [NACo county AI use cases (web)](../sources/NACo%20county%20AI%20use%20cases%20%28web%29.md): 22 county AI and GenAI use cases in five themes; five California counties; San Diego's in-house ChatAI on Amazon Bedrock.
 - [NAIRR Pilot deep partnerships (web)](../sources/NAIRR%20Pilot%20deep%20partnerships%20%28web%29.md): NAIRR Pilot track for joint projects with one industry partner, up to 12 months, open results.
+- [NAIRR Pilot Inaugural Annual Meeting Final Report (web)](../sources/NAIRR%20Pilot%20Inaugural%20Annual%20Meeting%20Final%20Report%20%28web%29.md): Report of the first NAIRR Pilot annual meeting (Feb. 2025): 278 projects with awards, 38 resources, nearly 100 million GPU hours requested, less than 10% of allocations used on average; user requests for phased allocations, movable credits, a resource finder and a user group.
 - [NAIRR Pilot resource allocations (web)](../sources/NAIRR%20Pilot%20resource%20allocations%20%28web%29.md)
 - [NAIRR Pilot resource catalog feed (web)](../sources/NAIRR%20Pilot%20resource%20catalog%20feed%20%28web%29.md): 49 NAIRR Pilot resources (25 compute, 13 cloud, 10 programs); five company resources cannot accept new awards.
 - [NAIRR Pilot Start-Up projects (web)](../sources/NAIRR%20Pilot%20Start-Up%20projects%20%28web%29.md): NAIRR Pilot Start-Up call: three-month allocations of up to 2,000 GPU-hours on one resource, an entry point before a 12-month Research request.
@@ -354,6 +359,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [UC Appendix Data Security 2021 (web)](../sources/UC%20Appendix%20Data%20Security%202021%20%28web%29.md): UC's Appendix DS for suppliers (Aug. 20, 2021): security plan on a recognized framework with third-party review, UC data only for the contract, 72-hour breach notice, data returned within 30 days.
 - [UC Classification of Information and IT Resources (web)](../sources/UC%20Classification%20of%20Information%20and%20IT%20Resources%20%28web%29.md): UC IS-3 classification: Protection Levels P1 to P4 and Availability Levels A1 to A4, with sample definitions.
 - [UC Protection Level Classification Guide (web)](../sources/UC%20Protection%20Level%20Classification%20Guide%20%28web%29.md): UC guide pre-classifies information types P1 to P4; P4 includes CUI, health information, identifiable human subject data and research an IRB puts at P4.
+- [UC San Diego TritonAI roadmap (web)](../sources/UC%20San%20Diego%20TritonAI%20roadmap%20%28web%29.md): TritonAI status by quarter to early 2027; 73,000+ users; partner instances at UC Berkeley, UC ANR, FDU and UC Merced.
 - [UCI RCIC resource allocations and rates (web)](../sources/UCI%20RCIC%20resource%20allocations%20and%20rates%20%28web%29.md): UC Irvine HPC3: campus-funded free baseline each 6 months; recharge $0.01 a core-hour and $0.32 a GPU-hour, set to recover hardware cost over 5 years at 60% use.
 - [UCLA DTS GenAI available tools (web)](../sources/UCLA%20DTS%20GenAI%20available%20tools%20%28web%29.md): UCLA's AI tool catalog: Gemini, Copilot, ChatGPT Edu, Bruin Cloud on AWS and GCP; Claude and a Bruin AI Gateway coming soon.
 - [UCOP Privacy Statement (web)](../sources/UCOP%20Privacy%20Statement%20%28web%29.md): UCOP website privacy statement (eff. 2025-01-09): excludes campuses, medical centers and student records; Information Practices Act and Gov. Code 11015.5 limit sharing.
@@ -371,7 +377,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [VISION supercomputer homepage (web)](../sources/VISION%20supercomputer%20homepage%20%28web%29.md): VISION, an NVIDIA DGX SuperPOD, is open for general use by researchers of the Texas A&M System, by application.
 - [WISE Baseline AUP v1 (web)](../sources/WISE%20Baseline%20AUP%20v1%20%28web%29.md): Two-page acceptable use policy template for research infrastructures: a preamble and ten fixed clauses (2019).
 
-### Trade (46)
+### Trade (47)
 
 - [Anthropic Claude for Nonprofits (web)](../sources/Anthropic%20Claude%20for%20Nonprofits%20%28web%29.md): Anthropic gives nonprofits up to 75% off Claude plans, connectors and a free AI fluency course
 - [Anthropic detecting and countering misuse Aug 2025 (web)](../sources/Anthropic%20detecting%20and%20countering%20misuse%20Aug%202025%20%28web%29.md): Vendor post: three cases of Claude misuse (data extortion, North Korean job fraud, AI-made ransomware) and Anthropic's bans and detection updates.
@@ -418,6 +424,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Parallel Works and CoreWeave DARPA NODES managed AI cloud 2026-09-09 (web)](../sources/Parallel%20Works%20and%20CoreWeave%20DARPA%20NODES%20managed%20AI%20cloud%202026-09-09%20%28web%29.md): Parallel Works runs a managed AI and HPC environment on CoreWeave's cloud for DARPA NODES; dedicated H100 reservation divided into guaranteed team allocations.
 - [QuantZero homepage (web)](../sources/QuantZero%20homepage%20%28web%29.md): Vendor homepage: AI-driven zero trust security for enterprise and federal teams; lists NIST, CMMC, FedRAMP and CCPA; marketing only.
 - [StateScoop California CTO Ayushi Roy](../sources/StateScoop%20California%20CTO%20Ayushi%20Roy.md): Roy replaces Jonathan Porat; CIO Chris Given's priorities include digital identity and AI.
+- [StateScoop California researchers mapping public AI resources (web)](../sources/StateScoop%20California%20researchers%20mapping%20public%20AI%20resources%20%28web%29.md): News story on the work toward the Report on CalCompute under SB 53; summarizes the GovOps report of Nov. 16, 2026 and the state's Anthropic contract.
 - [TEES selects Dell for IGNITE secure AI platform (web)](../sources/TEES%20selects%20Dell%20for%20IGNITE%20secure%20AI%20platform%20%28web%29.md): Texas: TEES picks Dell to build IGNITE, a state-funded shared AI and HPC platform with zero trust controls, in a Dallas data center (vendor release)
 
 Know a source this list is missing? Use **Suggest reading** on the site, or write to team@californiacompute.org with the subject "Suggested reading".

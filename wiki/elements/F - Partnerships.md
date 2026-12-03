@@ -2,8 +2,8 @@
 title: F - Partnerships
 type: element
 created: 2026-11-01
-updated: 2026-11-29
-source_count: 309
+updated: 2026-12-02
+source_count: 330
 tags: [F]
 element: F
 elements: [F]
@@ -23,7 +23,7 @@ Source: [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md).
 
 This list groups the library's sources for this element by tier. It does not say what the Report will recommend.
 
-### Primary (115)
+### Primary (117)
 
 - [Anthropic Commercial Terms of Service (web)](../sources/Anthropic%20Commercial%20Terms%20of%20Service%20%28web%29.md): Business terms for the Anthropic API and services: customer owns Outputs; no model training on Customer Content; Usage Policy applies.
 - [Anthropic Usage Policy 2026-11-12](../sources/Anthropic%20Usage%20Policy%202026-11-12.md): The Anthropic Usage Policy has three tiers: Universal Usage Standards, High-risk Use Case Requirements and Additional Use Case Guidelines.
@@ -64,6 +64,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [DOE Genesis Mission P3 team fact sheet (web)](../sources/DOE%20Genesis%20Mission%20P3%20team%20fact%20sheet%20%28web%29.md): DOE fact sheet on the Genesis Mission public-private partnerships team: lab representatives, a six-person rotating council, partner intake and open APIs.
 - [DOL ETA news release 2026-04-01 AI apprenticeship (web)](../sources/DOL%20ETA%20news%20release%202026-04-01%20AI%20apprenticeship%20%28web%29.md): DOL ETA offers one national intermediary contract (one base year and four option years) to put AI skills into Registered Apprenticeships, including data center pipelines; SAM.gov 1605C2-26-R-00003.
 - [Ed Code 92900-92901 Cal ISI](../sources/Ed%20Code%2092900-92901%20Cal%20ISI.md): Education Code chapter that lets the UC Regents set up four Institutes for Science and Innovation, with a two-to-one nonstate match.
+- [Edwards AFB AI data center lease FAQ (web)](../sources/Edwards%20AFB%20AI%20data%20center%20lease%20FAQ%20%28web%29.md): Air Force Q&A (2025-12-08): long-term leases of Edwards AFB land to private AI data center builders; DAF first right to power in a grid outage; bidders plan for local energy and water.
 - [ESP Governor signs SB-53 release 2025-09-29 (web)](../sources/ESP%20Governor%20signs%20SB-53%20release%202025-09-29%20%28web%29.md): The co-sponsor says compute is "dominated by just three companies: Amazon, Google, and Microsoft" and CalCompute is "a public option".
 - [ESP launches Economic Security California 2024-01-30 (web)](../sources/ESP%20launches%20Economic%20Security%20California%202024-01-30%20%28web%29.md): Economic Security California (ESCA) is the California state affiliate of the Economic Security Project (ESP).
 - [ETH Zurich RSETHZ 437.1 CSCS regulations (web)](../sources/ETH%20Zurich%20RSETHZ%20437.1%20CSCS%20regulations%20%28web%29.md): ETH Zurich terms for CSCS partners: User Lab has first priority; partners pay full cost through tariffs; ETH Zurich owns all systems.
@@ -130,6 +131,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [S.2714 CREATE AI Act](../sources/S.2714%20CREATE%20AI%20Act.md): Federal NAIRR bill as reported: NSF picks an operating entity or consortium; a free tier of access
 - [San Jose GovAI Coalition summit page (web)](../sources/San%20Jose%20GovAI%20Coalition%20summit%20page%20%28web%29.md): City page on the yearly GovAI Coalition Summit at the San Jose Convention Center with Government Technology: 2026 dates Dec. 9 to 11; past summits Dec. 2024 and Nov. 2025; 2024 themes.
 - [SB 1047 CalCompute section 2024-08-29](../sources/SB%201047%20CalCompute%20section%202024-08-29.md): SB 1047's CalCompute section: the same elements as SB-53, report due Jan. 1, 2026; vetoed
+- [SB 895 California Science and Health Research Bond Act chaptered](../sources/SB%20895%20California%20Science%20and%20Health%20Research%20Bond%20Act%20chaptered.md): Research bond statute: a state foundation with a governing council, peer review, a 3% administrative cap, a 10% Cal-ARPA share, open data and publication rules, and audits. It does not name AI or computing.
 - [SB-53 Assembly Privacy analysis 2025-07-08](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-07-08.md): The committee's summary of the bill (items 17 to 28) already matches the enacted § 11546.8 almost item for item.
 - [SB-53 Assembly Privacy analysis 2025-09-05](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-09-05.md): This is the last committee analysis of SB 53, on the version the Governor signed.
 - [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md): The statute: Gov. Code § 11546.8, subdivisions (a) to (k), word for word. The base of every definition.
@@ -148,7 +150,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Provan and Kenis 2008 JPART venue record (web)](../sources/Provan%20and%20Kenis%202008%20JPART%20venue%20record%20%28web%29.md): JPART venue record of Provan and Kenis (2008), "Modes of Network Governance": abstract only; three forms of network governance, propositions on effectiveness, tensions and evolution.
 - [SciPy Majora-4af1f417-002 JupyterHub paper (web)](../sources/SciPy%20Majora-4af1f417-002%20JupyterHub%20paper%20%28web%29.md): Suen et al. 2018: equity, scale and sustainability of JupyterHub teaching infrastructure; cloud credits, staffing, regional hubs.
 
-### Institutional (173)
+### Institutional (181)
 
 - [AARC-I044 Implementers Guide to the WISE Baseline AUP (web)](../sources/AARC-I044%20Implementers%20Guide%20to%20the%20WISE%20Baseline%20AUP%20%28web%29.md): How to show one acceptable use policy to a user once, across many research services; community-first and user-first examples (2019).
 - [ABCI about (web)](../sources/ABCI%20about%20%28web%29.md): Japan's ABCI: open AI compute built by AIST, run by AISol; ABCI 3.0 since January 2025; from FY2024 mainly for domestic industry, academia and government.
@@ -167,6 +169,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Berkeley Lab SSCN Berkeley Science AI Platform release 2026-11-16 (web)](../sources/Berkeley%20Lab%20SSCN%20Berkeley%20Science%20AI%20Platform%20release%202026-11-16%20%28web%29.md): UC Berkeley and Berkeley Lab join the Schmidt Science Computing Network; Schmidt Sciences grant funds BSAIP on NERSC Doudna for Schmidt awardees and UC Berkeley researchers.
 - [Berkeley SkyDeck homepage (web)](../sources/Berkeley%20SkyDeck%20homepage%20%28web%29.md): UC Berkeley's startup accelerator: about 20 startups every six months get $200,000 from the Berkeley SkyDeck Fund, which shares half its profits with UC Berkeley.
 - [Berkeley VCR Cal-ICOR compute hub launch (web)](../sources/Berkeley%20VCR%20Cal-ICOR%20compute%20hub%20launch%20%28web%29.md): Launch of Cal-ICOR: a $1.5 million state Learning Lab grant for a Berkeley-run JupyterHub hub for California public colleges.
+- [Cal Cities about (web)](../sources/Cal%20Cities%20about%20%28web%29.md): Cal Cities, the association of California cities since 1898: 473 member cities; advocacy for local control and training for city officials.
 - [Cal Poly AI Factory release (web)](../sources/Cal%20Poly%20AI%20Factory%20release%20%28web%29.md): Announcement of Cal Poly's $3 million on-campus GPU system for students, faculty and regional partners.
 - [Cal-ICOR About](../sources/Cal-ICOR%20About.md): Partners (UC Berkeley lead, Learning Lab, 2i2c) and five named staff.
 - [Cal-ICOR homepage](../sources/Cal-ICOR%20homepage.md): 1,907 students this term and 4,369 all time (UC 275, CSU 1,497, CCC 134); Learning Lab supports it; "Free". Lists the pages taken.
@@ -198,8 +201,10 @@ This list groups the library's sources for this element by tier. It does not say
 - [Common Paper Cloud Service Agreement v3.0 (web)](../sources/Common%20Paper%20Cloud%20Service%20Agreement%20v3.0%20%28web%29.md): Standard cloud service contract form: a Cover Page sets fees, liability cap and governing law; bars High Risk Activities and Prohibited Data.
 - [CROSS About](../sources/CROSS%20About.md): Founded 2015 with a $2M gift and three founding industry members; leadership, advisory board and stakeholder benefits. No fees or member rights.
 - [CROSS homepage](../sources/CROSS%20homepage.md): Thin homepage; CROSS funds student open source projects and works with the six-campus UC OSPO Network. Lists the pages taken.
+- [CSAC about (web)](../sources/CSAC%20about%20%28web%29.md): CSAC, the nonprofit association of California's 58 counties since 1895, governed by elected supervisors: advocacy, county leader development, partnerships.
 - [CSCS annual report 2022 (web)](../sources/CSCS%20annual%20report%202022%20%28web%29.md): CSCS in 2022: 139 projects, 2,430 users, 119 staff; income CHF 57.9 million, mostly from ETH Zurich and the ETH Board.
 - [CSCS Annual Report 2025 CSCS in 2025 (web)](../sources/CSCS%20Annual%20Report%202025%20CSCS%20in%202025%20%28web%29.md): CSCS events of 2025 month by month: Piz Daint retired and users moved to Alps; Apertus open language model; national and CHRONOS calls; Alps courses and student events.
+- [CSDA who we are (web)](../sources/CSDA%20who%20we%20are%20%28web%29.md): CSDA, a 501(c)(6) association of independent special districts since 1969: over 1,300 members; education, training, advocacy and funding services.
 - [CSIS If Compute Is the New Oil](../sources/CSIS%20If%20Compute%20Is%20the%20New%20Oil.md): Commentary on compute as a strategic resource in the Gulf; links a UC record on data center energy use
 - [CSU Bakersfield research computing (web)](../sources/CSU%20Bakersfield%20research%20computing%20%28web%29.md): CSU Bakersfield's Research Hub: NRP, Cal-ICOR and a beta campus HPC cluster for CS and Math only; CSUB adds a Nautilus node with priority access for its research.
 - [CSUSB high performance computing article (web)](../sources/CSUSB%20high%20performance%20computing%20article%20%28web%29.md): CSU San Bernardino's High Performance Computing Initiative, its NSF sub-award for cyberinfrastructure staff and its CENIC and PRP links.
@@ -219,6 +224,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Genesis Mission Consortium homepage (web)](../sources/Genesis%20Mission%20Consortium%20homepage%20%28web%29.md): Genesis Mission Consortium homepage: members contribute computing, SI tokens or in-kind support; a planned $20 million R&D Partnerships Program; five working groups.
 - [Genesis Mission Consortium University Membership (web)](../sources/Genesis%20Mission%20Consortium%20University%20Membership%20%28web%29.md): Genesis Mission Consortium plan for university members: federate a computing, data or lab resource, or commit to AI-for-science workforce development, or both.
 - [Giving Pledge pledger list (web)](../sources/Giving%20Pledge%20pledger%20list%20%28web%29.md): Giving Pledge list of about 260 pledgers, by name only, with no amounts or locations.
+- [Gladstone Institutes about (web)](../sources/Gladstone%20Institutes%20about%20%28web%29.md): Independent nonprofit biomedical research organization in San Francisco since 1979; partner of UCSF, with a Data Science and Biotechnology institute; no computing details.
 - [Hewlett Foundation about us (web)](../sources/Hewlett%20Foundation%20about%20us%20%28web%29.md): Bay Area philanthropy since 1966; $631 million in grants in 2024, nearly three-fourths flexible; assets about $13.9 billion.
 - [Internet Archive about (web)](../sources/Internet%20Archive%20about%20%28web%29.md): Internet Archive is a non-profit research library founded in 1996 and a Federal Depository Library; it keeps more than 1 trillion web pages.
 - [Irvine Foundation about us (web)](../sources/Irvine%20Foundation%20about%20us%20%28web%29.md): Foundation for California's low-income workers; $160.2 million in grants in 2025; $3.6 billion endowment.
@@ -238,6 +244,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Moore Foundation about (web)](../sources/Moore%20Foundation%20about%20%28web%29.md): Palo Alto foundation of Gordon (Intel founder) and Betty Moore; programs in conservation, science and the Bay Area; no figures.
 - [Mozilla Foundation who we are (web)](../sources/Mozilla%20Foundation%20who%20we%20are%20%28web%29.md): Mozilla Foundation, a non-profit started with $2 million from Netscape, gives its history, AI work, leaders and board, Alondra Nelson among them.
 - [NAIRR Pilot deep partnerships (web)](../sources/NAIRR%20Pilot%20deep%20partnerships%20%28web%29.md): NAIRR Pilot track for joint projects with one industry partner, up to 12 months, open results.
+- [NAIRR Pilot Inaugural Annual Meeting Final Report (web)](../sources/NAIRR%20Pilot%20Inaugural%20Annual%20Meeting%20Final%20Report%20%28web%29.md): Report of the first NAIRR Pilot annual meeting (Feb. 2025): 278 projects with awards, 38 resources, nearly 100 million GPU hours requested, less than 10% of allocations used on average; user requests for phased allocations, movable credits, a resource finder and a user group.
 - [NAIRR Pilot resource catalog feed (web)](../sources/NAIRR%20Pilot%20resource%20catalog%20feed%20%28web%29.md): 49 NAIRR Pilot resources (25 compute, 13 cloud, 10 programs); five company resources cannot accept new awards.
 - [NCSA About (web)](../sources/NCSA%20About%20%28web%29.md): NCSA at the University of Illinois began in 1986 under the NSF Supercomputer Centers Program; Illinois, the university, NSF and federal agencies support it.
 - [NCSA DeltaAI launch release 2024-11-18 (web)](../sources/NCSA%20DeltaAI%20launch%20release%202024-11-18%20%28web%29.md): NCSA launched DeltaAI with nearly $30 million in NSF awards plus State of Illinois funds; Illinois Computes added 20 nodes for campus researchers.
@@ -247,6 +254,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [NJSCI Executive Director posting (web)](../sources/NJSCI%20Executive%20Director%20posting%20%28web%29.md): NJSCI job posting for a founding Executive Director: interim NJIA agreement, planned spin-out as an independent nonprofit, cost recovery model, 12 to 25 staff.
 - [NJSCI homepage (web)](../sources/NJSCI%20homepage%20%28web%29.md): NJSCI homepage: a $125+ million public-private shared supercomputer, live early 2027, run by an independent nonprofit and hosted by SHI International.
 - [NMCAC about page (web)](../sources/NMCAC%20about%20page%20%28web%29.md): New Mexico state computing nonprofit, approved 2007, opened 2008; 172 teraflop Encanto at Intel Rio Rancho; plans for 44 college Gateways.
+- [NPS NVIDIA DGX GB300 launch (web)](../sources/NPS%20NVIDIA%20DGX%20GB300%20launch%20%28web%29.md): NPS release (2026-07-22): NVIDIA donates a DGX GB300 (72 GPUs) to NPS through its Foundation, for defense research and graduate education in Monterey.
 - [NRP about (web)](../sources/NRP%20about%20%28web%29.md): What the National Research Platform is, who runs it, its contribution model and its seven NSF awards.
 - [NRP Acceptable Use Policy (web)](../sources/NRP%20Acceptable%20Use%20Policy%20%28web%29.md): The NRP Acceptable Use Policy (AUP) is a one-page user agreement.
 - [NRP Getting started (web)](../sources/NRP%20Getting%20started%20%28web%29.md): NRP has no proposal review.
@@ -292,6 +300,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Tech Talent Project about (web)](../sources/Tech%20Talent%20Project%20about%20%28web%29.md): Tech Talent Project, founded in 2017, places tech leaders in government; it names a network of 10,000+ professionals and three partners.
 - [Tech Talent Project Tech to Gov (web)](../sources/Tech%20Talent%20Project%20Tech%20to%20Gov%20%28web%29.md): Tech to Gov: a virtual hiring event that connects agencies with pre-screened technologists; one agency made 62 selections after the October 2023 event.
 - [TEES IGNITE program page (web)](../sources/TEES%20IGNITE%20program%20page%20%28web%29.md): TEES program page: IGNITE, a state-funded shared AI and HPC platform with AMD MI355X GPUs in Dallas, for students, faculty, agencies and industry.
+- [UC AI Steering Committee release (web)](../sources/UC%20AI%20Steering%20Committee%20release%20%28web%29.md): UCOP release, May 26, 2026: President Milliken forms the UC AI Steering Committee; three co-chairs; reports to the Regents.
 - [UC ANR Cooperative Extension](../sources/UC%20ANR%20Cooperative%20Extension.md)
 - [UC Appendix Data Security 2021 (web)](../sources/UC%20Appendix%20Data%20Security%202021%20%28web%29.md): UC's Appendix DS for suppliers (Aug. 20, 2021): security plan on a recognized framework with third-party review, UC data only for the contract, 72-hour breach notice, data returned within 30 days.
 - [UC MRPI current awards (web)](../sources/UC%20MRPI%20current%20awards%20%28web%29.md): 2025 UC MRPI: 14 awards, more than $15 million over four years, from 153 eligible applications; three on AI or computing.
@@ -300,6 +309,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [UC OSPO Network education resources](../sources/UC%20OSPO%20Network%20education%20resources.md): 43 curated open source lessons from six UC campuses; aggregated curriculum model for E
 - [UC press release systemwide AI expertise (web)](../sources/UC%20press%20release%20systemwide%20AI%20expertise%20%28web%29.md): UC AI Steering Committee's first report to the Regents: five working groups, Google and Amazon credits, no reliance on a single vendor.
 - [UC Procurement OpenAI UC-wide agreement (web)](../sources/UC%20Procurement%20OpenAI%20UC-wide%20agreement%20%28web%29.md): UC systemwide ChatGPT Enterprise and EDU agreement from June 13, 2024: three-year term, BAA and DPA, WCAG 2.1 AA within 12 months.
+- [UC San Diego TritonAI roadmap (web)](../sources/UC%20San%20Diego%20TritonAI%20roadmap%20%28web%29.md): TritonAI status by quarter to early 2027; 73,000+ users; partner instances at UC Berkeley, UC ANR, FDU and UC Merced.
 - [UCI data infrastructure award 2026-08-27 (web)](../sources/UCI%20data%20infrastructure%20award%202026-08-27%20%28web%29.md): NSF BRIDGE: nearly $9 million from the NSF IDSS program to UC Irvine, UCLA and Michigan for Texera-based data platforms on cloud or lab clusters.
 - [UCLA ChatGPT Enterprise campus (web)](../sources/UCLA%20ChatGPT%20Enterprise%20campus%20%28web%29.md): UCLA is the first California university with ChatGPT Enterprise; the UC Office of the President supported the agreement for other UC campuses.
 - [UCR receives 8 million federal grants 2026-10-19 (web)](../sources/UCR%20receives%208%20million%20federal%20grants%202026-10-19%20%28web%29.md): $5M Department of Education grant for AI education with six community colleges under RAISE@UCR; $3M for industry-aligned engineering courses.
@@ -324,12 +334,19 @@ This list groups the library's sources for this element by tier. It does not say
 - [WISE Baseline AUP v1 (web)](../sources/WISE%20Baseline%20AUP%20v1%20%28web%29.md): Two-page acceptable use policy template for research infrastructures: a preamble and ten fixed clauses (2019).
 - [World Bank Morocco digital transformation release 2026-06-12 (web)](../sources/World%20Bank%20Morocco%20digital%20transformation%20release%202026-06-12%20%28web%29.md): World Bank approves $650 million for Morocco: a $250 million digital program (cloud for government, AI centres of excellence, startups, skills) and $400 million for risk finance.
 
-### Trade (17)
+### Trade (28)
 
+- [Ameresco Navy NAS Lemoore AI data center (web)](../sources/Ameresco%20Navy%20NAS%20Lemoore%20AI%20data%20center%20%28web%29.md): Vendor release (2025-09-09): a 100 MW AI data center with its own energy plant planned at Naval Air Station Lemoore, California, on Defense Department land.
+- [Americans for Responsible Innovation about (web)](../sources/Americans%20for%20Responsible%20Innovation%20about%20%28web%29.md): ARI, a 501(c)(4) for AI policy advocacy founded in late 2023: mission, ten principles, funders; takes no money from for-profit corporations or non-U.S. entities.
 - [Anthropic Claude Corps fellows FAQ (web)](../sources/Anthropic%20Claude%20Corps%20fellows%20FAQ%20%28web%29.md): Claude Corps: 1,000 early-career fellows in US nonprofits over three cohorts; CodePath employs them at $85,000 a year; no degree required.
 - [Anthropic Claude Corps program page (web)](../sources/Anthropic%20Claude%20Corps%20program%20page%20%28web%29.md): One-year fellowship funded by Anthropic, with CodePath and Social Finance; fellows build AI tools in 19 listed nonprofits, two in Oakland.
+- [BLCKVC homepage (web)](../sources/BLCKVC%20homepage%20%28web%29.md): BLCK VC, a 501(c)(3) for Black VC investors: 3% of VC investors (2018 data) and 2% of partners are Black.
+- [BLCKVC team (web)](../sources/BLCKVC%20team%20%28web%29.md): BLCK VC chapter leads (incl. LA and SF), board and board emeritus, each with firm and role; no staff listed.
+- [CalMatters California colleges AI network (web)](../sources/CalMatters%20California%20colleges%20AI%20network%20%28web%29.md): News story: UC, CSU and community colleges weigh campus AI on open-weight models; CCC asks $21 million; about 20 campuses share AI compute over CalREN.
+- [Cambridge Computer about (web)](../sources/Cambridge%20Computer%20about%20%28web%29.md): Storage and HPC integrator in Waltham, Massachusetts, since 1991: history and management; current focus on HPC and AI/ML workloads; no prices or customers.
 - [Cascade homepage (web)](../sources/Cascade%20homepage%20%28web%29.md): Cascade: a new group that matches AI safety organizations with online creators for paid, disclosed campaigns; grant-funded, no fee to 501(c)(3) partners
 - [Choose NJ NVIDIA supercomputer agreement (web)](../sources/Choose%20NJ%20NVIDIA%20supercomputer%20agreement%20%28web%29.md): Reprint of a business magazine story: New Jersey, its universities, NVIDIA and the NJ AI HUB sign an MOU; about $25 million from NJEDA.
+- [ETS Futurenav Compass CSU release (web)](../sources/ETS%20Futurenav%20Compass%20CSU%20release%20%28web%29.md): ETS release, Sept. 2025: CSU first public system on Futurenav Compass, an AI career platform; Los Angeles-area campuses first.
 - [FedTech NAIRR pilot NVIDIA contribution breakdown 2024 (web)](../sources/FedTech%20NAIRR%20pilot%20NVIDIA%20contribution%20breakdown%202024%20%28web%29.md): Trade article splitting NVIDIA's $30M NAIRR pilot contribution into DGX Cloud, software and training.
 - [GovAI Coalition Summit event page (web)](../sources/GovAI%20Coalition%20Summit%20event%20page%20%28web%29.md): GovAI Coalition: members from over 900 agencies in seven countries. Summit Dec. 9-10, 2026, San Jose; sessions on AI budgets, cooperative procurement, upskilling, data centers.
 - [GovTech California NVIDIA team on AI 2024-08-13 (web)](../sources/GovTech%20California%20NVIDIA%20team%20on%20AI%202024-08-13%20%28web%29.md): Trade story on the California-NVIDIA MOU; repeats the release's focus areas; quotes NVIDIA's plan to "train 100,000" people.
@@ -338,9 +355,13 @@ This list groups the library's sources for this element by tier. It does not say
 - [HUMANDREAM Foundation who we are (web)](../sources/HUMANDREAM%20Foundation%20who%20we%20are%20%28web%29.md): HUMANDREAM Foundation: a 501(c)(3) collective impact organization; its diagnosis of fragmented action, its mission and vision
 - [insideHPC JUPITER launch ceremony 2025-09 (web)](../sources/insideHPC%20JUPITER%20launch%20ceremony%202025-09%20%28web%29.md): JUPITER at Jülich opened Sept. 5, 2025, as Europe's first exascale system: 500 million euros, half EuroHPC JU and a quarter each from Germany's federal research ministry and North Rhine-Westphalia; the AI Factory opens it to start-ups and industry.
 - [Microsoft NAIRR pilot pledge 2024-01-24 (web)](../sources/Microsoft%20NAIRR%20pilot%20pledge%202024-01-24%20%28web%29.md): Microsoft's NAIRR pilot pledge: $20 million in Azure credits, model access and HIPAA-compliant resources
+- [NVIDIA AI supercomputer at Naval Postgraduate School (web)](../sources/NVIDIA%20AI%20supercomputer%20at%20Naval%20Postgraduate%20School%20%28web%29.md): Vendor blog (2026-07-22) on the NPS DGX GB300: on-premises AI computing for more than 1,500 students and 600 faculty, and NVIDIA teaching kits for NPS faculty.
 - [NVIDIA NAIRR pilot contribution 2024-01-24 (web)](../sources/NVIDIA%20NAIRR%20pilot%20contribution%202024-01-24%20%28web%29.md): NVIDIA blog: $30 million in-kind commitment to the NAIRR pilot over two years.
 - [OpenAI Introducing OpenAI for Government 2025-06-16 (web)](../sources/OpenAI%20Introducing%20OpenAI%20for%20Government%202025-06-16%20%28web%29.md): OpenAI puts its federal, state and local government work into one program; DoD pilot with a $200 million ceiling; Pennsylvania pilot figure; a page update says ChatGPT Gov is discontinued.
 - [Prime Data Centers and Lambda partnership release 2025-11 (web)](../sources/Prime%20Data%20Centers%20and%20Lambda%20partnership%20release%202025-11%20%28web%29.md): Press release: Lambda leases 21 MW of Prime's 33 MW LAX01 data center in Vernon, California, for NVIDIA Blackwell GPU cloud; Vernon's city utility supplies the power.
+- [SomosVC history (web)](../sources/SomosVC%20history%20%28web%29.md): SomosVC timeline: nine VC professionals in 2019, founded as LatinxVC 2020, incorporated 2021 with SVB and Fenwick, renamed 2023; Eleva program 2025.
+- [SomosVC homepage (web)](../sources/SomosVC%20homepage%20%28web%29.md): SomosVC, for Latinos/as and allies in VC: 1.6% of investment professionals at funds over $100M AUM; fellowship and mentorship.
+- [SomosVC team (web)](../sources/SomosVC%20team%20%28web%29.md): SomosVC staff (Executive Director, Director of Ops), 14 board members, founding board and board alumni, each with firm.
 - [StateScoop California CTO Ayushi Roy](../sources/StateScoop%20California%20CTO%20Ayushi%20Roy.md): Roy replaces Jonathan Porat; CIO Chris Given's priorities include digital identity and AI.
 - [ThisWay Global RELLIS AI compute center (web)](../sources/ThisWay%20Global%20RELLIS%20AI%20compute%20center%20%28web%29.md): Texas: ThisWay Global plans a 73 MW AI and HPC center at the Texas A&M-RELLIS campus for research, public sector and industry users (company release)
 

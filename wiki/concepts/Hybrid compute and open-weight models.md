@@ -2,8 +2,8 @@
 title: "Hybrid compute and open-weight models"
 type: concept
 created: 2026-10-15
-updated: 2026-11-29
-source_count: 12
+updated: 2026-12-01
+source_count: 14
 tags: [A, B, C, D, E]
 elements: [A, B, C, D, E]
 ---
@@ -26,3 +26,5 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **Campus cluster and cloud.** The 2019 NSF award for Triton Stratus at UC San Diego, $399,514, says it "permits exploration of the emerging hybrid model of on-premise cluster computing resources coupled with commercial cloud computing services" ([NSF computing awards to California campuses 2019-2026 API record (web), award 1925558](../sources/NSF%20computing%20awards%20to%20California%20campuses%202019-2026%20API%20record%20%28web%29.md)).
 - **More than one vendor.** The UC AI Steering Committee "is seeking coordinated, systemwide approaches with AI developers and cloud providers to ensure UC is not reliant on a single vendor" ([UC press release systemwide AI expertise (web)](../sources/UC%20press%20release%20systemwide%20AI%20expertise%20%28web%29.md)).
 - **Open-weight models for sensitive state uses.** A memo for incoming governors says "Include open-source LLMs and agentic frameworks in evaluations for sensitive use cases." It says that open-source AI "offers greater control over data, customization, auditability and long-term vendor flexibility, but it also requires tech staff, infrastructure, security review and ongoing maintenance" ([Tech Talent Project 2026 State Memo Artificial Intelligence (web)](../sources/Tech%20Talent%20Project%202026%20State%20Memo%20Artificial%20Intelligence%20%28web%29.md)).
+- **College systems weigh their own AI.** CalMatters reports that California's public college systems discuss campus AI built on open-weight models, "even as they continue to work with commercial providers". A UC San Diego director says open-weight platforms are adequate for the "vast majority of users", but "heavy AI users" may need commercial models. A UC spokesperson says "OpenAI models are more advanced than open-weight models" ([CalMatters California colleges AI network (web)](../sources/CalMatters%20California%20colleges%20AI%20network%20%28web%29.md)).
+- **One campus platform for partner institutions.** UC San Diego's TritonAI is expanding "as a governed multi-tenant service shared across UC and partner institutions". "Partner instances inherit the same hosting, model choice, trust, and observability controls as the UC San Diego deployment" ([UC San Diego TritonAI roadmap (web)](../sources/UC%20San%20Diego%20TritonAI%20roadmap%20%28web%29.md), Q2–Q3 2026).

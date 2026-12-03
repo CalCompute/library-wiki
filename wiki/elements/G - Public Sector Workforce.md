@@ -2,8 +2,8 @@
 title: G - Public Sector Workforce
 type: element
 created: 2026-11-01
-updated: 2026-11-30
-source_count: 165
+updated: 2026-12-02
+source_count: 169
 tags: [G]
 element: G
 elements: [G]
@@ -23,7 +23,7 @@ Source: [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md).
 
 This list groups the library's sources for this element by tier. It does not say what the Report will recommend.
 
-### Primary (129)
+### Primary (130)
 
 - [AB 1331 chaptered text Chapter 851 of 2026](../sources/AB%201331%20chaptered%20text%20Chapter%20851%20of%202026.md): AB 1331 (Ch. 851, 2026): adds Labor Code Part 5.8 from § 1560; no workplace surveillance tools in workplace bathrooms; public employers included; penalty up to $500 a violation.
 - [AB 1883 chaptered text Chapter 853 of 2026](../sources/AB%201883%20chaptered%20text%20Chapter%20853%20of%202026.md): AB 1883 (Ch. 853, 2026): adds Labor Code Part 5.8 from § 1580; no AI workplace surveillance tool for emotion recognition or neural data; UC and CSU are employers; penalty up to $500 a violation.
@@ -90,6 +90,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Governor appointments 2026-08-19](../sources/Governor%20appointments%202026-08-19.md): The Governor appoints Ayushi Roy State Chief Technology Officer at CDT.
 - [Governor California NVIDIA collaboration 2024-08-09 (web)](../sources/Governor%20California%20NVIDIA%20collaboration%202024-08-09%20%28web%29.md): Governor and NVIDIA MOU on AI training, mainly in community colleges; NVIDIA "aims to" give access to AI hardware, software and cloud resources.
 - [Governor partners with tech companies on AI education 2025-08-07 (web)](../sources/Governor%20partners%20with%20tech%20companies%20on%20AI%20education%202025-08-07%20%28web%29.md): No-cost state agreements with Google, Adobe, IBM and Microsoft for AI training in high schools, community colleges and CSU; "over two million students".
+- [Governor's Budget May Revision 2026-27 summary (web)](../sources/Governor%27s%20Budget%20May%20Revision%202026-27%20summary%20%28web%29.md): The Governor's revised 2026-27 budget plan: small agency AI items (Caltrans GenAI, CDCR notetaking), UC and CSU base increases, and an AI-driven growth forecast with stock-market risk.
 - [Governor's Innovation Fellows program (web)](../sources/Governor%27s%20Innovation%20Fellows%20program%20%28web%29.md): State employees spend 6 months, 80 percent time, on service projects with ODI and CalAcademy training; three cohorts since August 2025.
 - [GovOps AI Safety in 2026 and Beyond (web)](../sources/GovOps%20AI%20Safety%20in%202026%20and%20Beyond%20%28web%29.md): GovOps report to the Governor, Nov. 16, 2026: stand up CalCompute with a surcharge on IVO fees and reserve capacity for safety and security research.
 - [GovOps apprenticeships (web)](../sources/GovOps%20apprenticeships%20%28web%29.md): State employee apprenticeship pilots in IT, financial services and mainframe: up to 25 college credits and two years of on-the-job training.
@@ -155,10 +156,11 @@ This list groups the library's sources for this element by tier. It does not say
 - [UPTE UC successor tentative agreement 2025-11-08 (web)](../sources/UPTE%20UC%20successor%20tentative%20agreement%202025-11-08%20%28web%29.md): Signed UC and UPTE memorandum of the successor agreement, Nov. 7, 2025 to Sept. 30, 2028, HX, RX and TX units: raises of 5, 5, 4 and 4%; $25 minimum; UC keeps the sole right to decide layoffs and remote work.
 - [Washington OFM GenAI impact on state workforce (web)](../sources/Washington%20OFM%20GenAI%20impact%20on%20state%20workforce%20%28web%29.md): Washington State report on GenAI effects on state employees, mitigation strategies, skill programs and the views of labor and management.
 
-### Institutional (30)
+### Institutional (33)
 
 - [ACCESS Our impact](../sources/ACCESS%20Our%20impact.md): ACCESS reports 67,925 "Users with an allocation" and 2,055 "Research institutions served" since its launch in September 2022.
 - [Becerra AI priorities (web)](../sources/Becerra%20AI%20priorities%20%28web%29.md): Campaign platform: "I will fund CalCompute fully and make it operational"; AI literacy, state AI audits, workforce transition, a data center standard.
+- [Cal Cities about (web)](../sources/Cal%20Cities%20about%20%28web%29.md): Cal Cities, the association of California cities since 1898: 473 member cities; advocacy for local control and training for city officials.
 - [CCST artificial intelligence program (web)](../sources/CCST%20artificial%20intelligence%20program%20%28web%29.md): CCST AI Policy Initiative: Legislative Staff Academy on AI (Oct. 2025) and AI Science Advisors at Cal OES and CDT; funded by philanthropy.
 - [CCST Science Fellows program (web)](../sources/CCST%20Science%20Fellows%20program%20%28web%29.md): CCST places a yearly cohort of PhD scientists in the Legislature and executive branch; PhD and U.S. work right needed.
 - [CCST Senior AI Fellow Cal OES (web)](../sources/CCST%20Senior%20AI%20Fellow%20Cal%20OES%20%28web%29.md): CCST job posting: up to two Senior AI Fellows at Cal OES Cal-CSIC, Jan. to Dec. 2027, $120,000 to $150,000; they advise on California law on AI safety, transparency and critical safety incidents.
@@ -167,6 +169,8 @@ This list groups the library's sources for this element by tier. It does not say
 - [CRB Prytaneum brief](../sources/CRB%20Prytaneum%20brief.md)
 - [CROSS About](../sources/CROSS%20About.md): Founded 2015 with a $2M gift and three founding industry members; leadership, advisory board and stakeholder benefits. No fees or member rights.
 - [CROSS homepage](../sources/CROSS%20homepage.md): Thin homepage; CROSS funds student open source projects and works with the six-campus UC OSPO Network. Lists the pages taken.
+- [CSAC about (web)](../sources/CSAC%20about%20%28web%29.md): CSAC, the nonprofit association of California's 58 counties since 1895, governed by elected supervisors: advocacy, county leader development, partnerships.
+- [CSDA who we are (web)](../sources/CSDA%20who%20we%20are%20%28web%29.md): CSDA, a 501(c)(6) association of independent special districts since 1969: over 1,300 members; education, training, advocacy and funding services.
 - [CSU statement on student assistants vote to join union (web)](../sources/CSU%20statement%20on%20student%20assistants%20vote%20to%20join%20union%20%28web%29.md): CSU statement: nearly 20,000 student assistants voted to join CSUEU; CSU will begin bargaining; current standards stay until an agreement.
 - [Future Skills Centre Adoption Ready public sector AI exposure (web)](../sources/Future%20Skills%20Centre%20Adoption%20Ready%20public%20sector%20AI%20exposure%20%28web%29.md): Summary report on the AI exposure and complementarity of 1.1 million Canadian public sector jobs, from 2021 Census data.
 - [ITU OSEE project page (web)](../sources/ITU%20OSEE%20project%20page%20%28web%29.md): ITU and UNDP's Open Source Ecosystem Enabler helps governments adopt open source for digital public services: training, technical facilities, a knowledge hub.
