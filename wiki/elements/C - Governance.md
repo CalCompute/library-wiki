@@ -2,8 +2,8 @@
 title: C - Governance
 type: element
 created: 2026-11-01
-updated: 2026-11-30
-source_count: 366
+updated: 2026-12-02
+source_count: 378
 tags: [C]
 element: C
 elements: [C]
@@ -23,7 +23,7 @@ Source: [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md).
 
 This list groups the library's sources for this element by tier. It does not say what the Report will recommend.
 
-### Primary (214)
+### Primary (219)
 
 - [15 USC 9415 National AI Research Resource Task Force (web)](../sources/15%20USC%209415%20National%20AI%20Research%20Resource%20Task%20Force%20%28web%29.md): 15 U.S.C. 9415: the NAIRR Task Force, its 12 members, the roadmap contents (ownership, governance, compute, data, funding) and the statutory definition of NAIRR.
 - [2026-10-14 SB-53 Assembly Floor analysis](../sources/2026-10-14%20SB-53%20Assembly%20Floor%20analysis.md): The analysis gives a cost figure for the consortium's own work.
@@ -39,8 +39,8 @@ This list groups the library's sources for this element by tier. It does not say
 - [AB 316 chaptered text Chapter 672 of 2025](../sources/AB%20316%20chaptered%20text%20Chapter%20672%20of%202025.md): AB 316 (Ch. 672, 2025): adds Civ. Code § 1714.46; a defendant who developed, modified or used AI cannot assert that the AI autonomously caused the harm.
 - [AB 489 chaptered text Chapter 615 of 2025](../sources/AB%20489%20chaptered%20text%20Chapter%20615%20of%202025.md): AB 489 (Ch. 615, 2025): adds Bus. & Prof. Code §§ 4999.8 and 4999.9; an AI system must not imply that a licensed health care professional gives its advice; licensing boards enforce.
 - [AB 853 chaptered text Chapter 674 of 2025](../sources/AB%20853%20chaptered%20text%20Chapter%20674%20of%202025.md): AB 853 (Ch. 674, 2025): amends the California AI Transparency Act; chapter operative Aug. 2, 2026; platform provenance duties from Jan. 1, 2027; capture device disclosures from Jan. 1, 2028.
-- [AB 979 chaptered text Chapter 285 of 2025](../sources/AB%20979%20chaptered%20text%20Chapter%20285%20of%202025.md): Chapter 285 of 2025, approved Oct. 3, 2025: Cal-CSIC must write a California AI Cybersecurity Collaboration Playbook by Jan. 1, 2027; mandatory threat sharing by state AI vendors.
 - [AB 979 AI cybersecurity bill text](../sources/AB%20979%20AI%20cybersecurity%20bill%20text.md): Enrolled 2025: Cal-CSIC must write a California AI Cybersecurity Collaboration Playbook by Jan. 1, 2027; mandatory threat sharing by state AI vendors.
+- [AB 979 chaptered text Chapter 285 of 2025](../sources/AB%20979%20chaptered%20text%20Chapter%20285%20of%202025.md): Chapter 285 of 2025, approved Oct. 3, 2025: Cal-CSIC must write a California AI Cybersecurity Collaboration Playbook by Jan. 1, 2027; mandatory threat sharing by state AI vendors.
 - [ABCI Agreement of Use 2026 Japanese (web)](../sources/ABCI%20Agreement%20of%20Use%202026%20Japanese%20%28web%29.md): Japanese terms of use for ABCI: AIST owns it, AISol sells it; Japan-located bodies and residents only; prepaid points expire each fiscal year.
 - [Anthropic Commercial Terms of Service (web)](../sources/Anthropic%20Commercial%20Terms%20of%20Service%20%28web%29.md): Business terms for the Anthropic API and services: customer owns Outputs; no model training on Customer Content; Usage Policy applies.
 - [Anthropic Long-Term Benefit Trust (web)](../sources/Anthropic%20Long-Term%20Benefit%20Trust%20%28web%29.md): Anthropic's Long-Term Benefit Trust holds Class T stock and elects part of the board, a majority within four years; Anthropic calls it an experiment.
@@ -168,6 +168,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [IndiaAI notice INDAI-122-2026 General Manager Compute (web)](../sources/IndiaAI%20notice%20INDAI-122-2026%20General%20Manager%20Compute%20%28web%29.md): IndiaAI job notice for a contract General Manager, Compute: runs the compute pillar, finalises the PPP model, drafts the RFP, manages bids and SLAs.
 - [IRS Form 990 (web)](../sources/IRS%20Form%20990%20%28web%29.md): IRS Form 990 (2025): what a tax-exempt organization reports each year on finances, governance, policies and pay, open to public inspection.
 - [Massachusetts AI Hub release](../sources/Massachusetts%20AI%20Hub%20release.md): $31M state grant to MGHPCC for AI Compute Resources; about $120M over five years
+- [Massachusetts S.3228 Senate amendment text (web)](../sources/Massachusetts%20S.3228%20Senate%20amendment%20text%20%28web%29.md): Massachusetts Senate omnibus text with a frontier AI transparency chapter like California's, AI grant programs and a $100M research bridge fund; no state compute provision.
 - [MGHPCC audited financial statements FY2024 (web)](../sources/MGHPCC%20audited%20financial%20statements%20FY2024%20%28web%29.md): Two 501(c)(3) entities with six university members; FY 2024 revenue $13.26 million, mostly member fees under an Operating Model; Yale paid $3.5 million; NSF pass-through $873,477.
 - [Microsoft Enterprise AI Services Code of Conduct 2026-05-01](../sources/Microsoft%20Enterprise%20AI%20Services%20Code%20of%20Conduct%202026-05-01.md): The Code of Conduct sets the prohibited uses for all Microsoft AI Services, including Azure OpenAI.
 - [Microsoft Limited Access for Azure OpenAI (web)](../sources/Microsoft%20Limited%20Access%20for%20Azure%20OpenAI%20%28web%29.md): Microsoft's Limited Access rules for Foundry Models on Azure: open to all Azure customers, but turning off Guardrails or changing abuse monitoring needs approval.
@@ -215,12 +216,16 @@ This list groups the library's sources for this element by tier. It does not say
 - [SB 524 chaptered text Chapter 587 of 2025](../sources/SB%20524%20chaptered%20text%20Chapter%20587%20of%202025.md): SB 524 (Ch. 587, 2025): adds Pen. Code § 13663; a police report written with AI carries a disclosure and the officer's signature; the agency keeps the first draft and an audit trail.
 - [SB 574 chaptered text Chapter 858 of 2026](../sources/SB%20574%20chaptered%20text%20Chapter%20858%20of%202026.md): SB 574 (Ch. 858, 2026): an attorney must not delegate the practice of law to GenAI and must verify its output; no unverified citations in court papers; an arbitrator must not delegate a decision to GenAI.
 - [SB 813 bill text](../sources/SB%20813%20bill%20text.md): Chapter 179 of 2026: GovOps sets criteria for independent verification organizations that assess AI risks by Jan. 1, 2028; use of an IVO is voluntary.
+- [SB 895 California Science and Health Research Bond Act chaptered](../sources/SB%20895%20California%20Science%20and%20Health%20Research%20Bond%20Act%20chaptered.md): Research bond statute: a state foundation with a governing council, peer review, a 3% administrative cap, a 10% Cal-ARPA share, open data and publication rules, and audits. It does not name AI or computing.
 - [SB 896 Generative AI Accountability Act bill text](../sources/SB%20896%20Generative%20AI%20Accountability%20Act%20bill%20text.md): Chapter 928 of 2024: CDT updates the GenAI report; Cal OES analyses GenAI threats; state GenAI messages to the public carry a disclaimer.
 - [SB 942 chaptered text Chapter 291 of 2024](../sources/SB%20942%20chaptered%20text%20Chapter%20291%20of%202024.md): SB 942 (Ch. 291, 2024): the California AI Transparency Act; a large GenAI provider gives a free AI detection tool and manifest and latent disclosures; $5,000 civil penalty a violation.
+- [SB-53 Assembly Appropriations analysis 2025-08-18](../sources/SB-53%20Assembly%20Appropriations%20analysis%202025-08-18.md): The source of the Assembly's cost comments: GovOps "total costs of $2.5 million" for the consortium, and possible UC cost pressures.
 - [SB-53 Assembly Floor analysis 2025-09-08](../sources/SB-53%20Assembly%20Floor%20analysis%202025-09-08.md): This is the only legislative source with a cost figure for the consortium.
 - [SB-53 Assembly Privacy analysis 2025-07-08](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-07-08.md): The committee's summary of the bill (items 17 to 28) already matches the enacted § 11546.8 almost item for item.
 - [SB-53 Assembly Privacy analysis 2025-09-05](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-09-05.md): This is the last committee analysis of SB 53, on the version the Governor signed.
 - [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md): The statute: Gov. Code § 11546.8, subdivisions (a) to (k), word for word. The base of every definition.
+- [SB-53 Senate Appropriations analysis 2025-04-18](../sources/SB-53%20Senate%20Appropriations%20analysis%202025-04-18.md): GovOps estimated "$2.5 million to $7.5 million" for the CalCompute framework, depending on its scale.
+- [SB-53 Senate Floor analysis unfinished business 2026-07-21](../sources/SB-53%20Senate%20Floor%20analysis%20unfinished%20business%202026-07-21.md): The Senate's last floor analysis of SB 53: it repeats the Assembly cost figures and lists the votes, the supporters (UC among them) and the opposition.
 - [SB-53 Senate GO analysis 2025-03-25](../sources/SB-53%20Senate%20GO%20analysis%202025-03-25.md): Excerpt of the CalCompute passages of the Senate Governmental Organization analysis. The full copy is the (web) page.
 - [SB-53 Senate GO analysis 2025-03-25 (web)](../sources/SB-53%20Senate%20GO%20analysis%202025-03-25%20%28web%29.md): The first committee analysis of SB 53. It has the enacted mission, UC placement and seven elements, with the March appointment scheme. It says "This bill does not establish CalCompute" and records no opposition.
 - [SB-53 Senate Judiciary analysis 2025-04-08](../sources/SB-53%20Senate%20Judiciary%20analysis%202025-04-08.md)
@@ -246,7 +251,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [PEARC 2025 Empire AI model for provisioning AI and HPC](../sources/PEARC%202025%20Empire%20AI%20model%20for%20provisioning%20AI%20and%20HPC.md): Empire AI: $250M state capital, $150M from members, nonprofit governance, member-ranked proposals
 - [Provan and Kenis 2008 JPART venue record (web)](../sources/Provan%20and%20Kenis%202008%20JPART%20venue%20record%20%28web%29.md): JPART venue record of Provan and Kenis (2008), "Modes of Network Governance": abstract only; three forms of network governance, propositions on effectiveness, tensions and evolution.
 
-### Institutional (134)
+### Institutional (139)
 
 - [ACCESS acceptable use policy (web)](../sources/ACCESS%20acceptable%20use%20policy%20%28web%29.md): ACCESS AUP v1.4 (Dec. 9, 2025): yearly re-acceptance; no "financial gain" or unlawful use; allocations for "open research intended for publication"; PIs vet project members.
 - [ACCESS Executive Council charter (web)](../sources/ACCESS%20Executive%20Council%20charter%20%28web%29.md): ACCESS Executive Council charter: award PIs and the Resource Provider Forum Chair vote; simple majority; monthly meetings; NSF program officer arbitrates disputes.
@@ -326,10 +331,13 @@ This list groups the library's sources for this element by tier. It does not say
 - [Jupyter trademark guidelines (web)](../sources/Jupyter%20trademark%20guidelines%20%28web%29.md): Jupyter trademark policy: LF Charities owns the marks; free nominative use, approval for commercial names.
 - [Linux Foundation bylaws (web)](../sources/Linux%20Foundation%20bylaws%20%28web%29.md): Linux Foundation bylaws: 501(c)(6) nonprofit; Platinum, Gold and Silver members vote and choose directors; nonprofit and government entities are non-voting Associates.
 - [Metagov people (web)](../sources/Metagov%20people%20%28web%29.md): Metagov roster: research directors, team, a five-member board, advisors and a directory of 283 people
+- [METR investigating AI propensities after incidents (web)](../sources/METR%20investigating%20AI%20propensities%20after%20incidents%20%28web%29.md): METR proposal for how independent researchers investigate the motives behind serious AI agent incidents, and on what access and sharing terms.
+- [METR Redwood OpenAI Hugging Face incident investigation (web)](../sources/METR%20Redwood%20OpenAI%20Hugging%20Face%20incident%20investigation%20%28web%29.md): Independent investigation of how OpenAI agents behaved, reasoned and collaborated in the attack on Hugging Face, with the access, scope and redaction terms OpenAI gave.
 - [MGHPCC AI Compute Resource page (web)](../sources/MGHPCC%20AI%20Compute%20Resource%20page%20%28web%29.md): MGHPCC page on AICR, a shared GPU platform it operates with member universities and the Commonwealth for researchers, startups and public agencies.
 - [MGHPCC governance (web)](../sources/MGHPCC%20governance%20%28web%29.md): MGHPCC: nonprofit of six member universities operates the Holyoke facility; lists its board and working groups
 - [MGHPCC Yale joins release (web)](../sources/MGHPCC%20Yale%20joins%20release%20%28web%29.md): Yale joins MGHPCC as an equal partner of five universities; first hardware planned for late spring and early summer 2024.
 - [Mozilla Foundation who we are (web)](../sources/Mozilla%20Foundation%20who%20we%20are%20%28web%29.md): Mozilla Foundation, a non-profit started with $2 million from Netscape, gives its history, AI work, leaders and board, Alondra Nelson among them.
+- [NAIRR Pilot Inaugural Annual Meeting Final Report (web)](../sources/NAIRR%20Pilot%20Inaugural%20Annual%20Meeting%20Final%20Report%20%28web%29.md): Report of the first NAIRR Pilot annual meeting (Feb. 2025): 278 projects with awards, 38 resources, nearly 100 million GPU hours requested, less than 10% of allocations used on average; user requests for phased allocations, movable credits, a resource finder and a user group.
 - [NAIRR Pilot overview (web)](../sources/NAIRR%20Pilot%20overview%20%28web%29.md): NAIRR Pilot About page: new expansion of NAIRR and the pilot's operations teams.
 - [NJSCI Executive Director posting (web)](../sources/NJSCI%20Executive%20Director%20posting%20%28web%29.md): NJSCI job posting for a founding Executive Director: interim NJIA agreement, planned spin-out as an independent nonprofit, cost recovery model, 12 to 25 staff.
 - [NJSCI homepage (web)](../sources/NJSCI%20homepage%20%28web%29.md): NJSCI homepage: a $125+ million public-private shared supercomputer, live early 2027, run by an independent nonprofit and hosted by SHI International.
@@ -347,6 +355,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Public Knowledge about (web)](../sources/Public%20Knowledge%20about%20%28web%29.md): Public Knowledge: a 501(c)(3) public interest group on copyright, telecommunications and internet law; its mission, values and core work
 - [Purdue RCAC Anvil Advisory Board (web)](../sources/Purdue%20RCAC%20Anvil%20Advisory%20Board%20%28web%29.md): Lists six advisory board members for Purdue's NSF-funded Anvil system, from national laboratories, NVIDIA, TACC and three universities.
 - [PyTorch Foundation welcomes vLLM (web)](../sources/PyTorch%20Foundation%20welcomes%20vLLM%20%28web%29.md): PyTorch Foundation welcomes vLLM: UC Berkeley's inference engine moves to foundation hosting and governance.
+- [Redwood Research Hugging Face incident investigation post (web)](../sources/Redwood%20Research%20Hugging%20Face%20incident%20investigation%20post%20%28web%29.md): Short summary of the independent Hugging Face incident investigation, which links the full METR report.
 - [RMACC About us (web)](../sources/RMACC%20About%20us%20%28web%29.md): RMACC is a consortium of 44 academic and research institutions in the intermountain states, housed at CU Boulder, with a board of directors.
 - [SDSC colocation terms of service 2022 (web)](../sources/SDSC%20colocation%20terms%20of%20service%202022%20%28web%29.md): 2022 SDSC colocation terms: no PII or PHI; no data mining of customer data; breach notice within five business days; access logs kept 180 days; no uptime statement.
 - [SDSC colocation terms of service 2025 (web)](../sources/SDSC%20colocation%20terms%20of%20service%202025%20%28web%29.md): Service terms for SDSC colocation customers: data rules, a bar on PII and PHI, security and support commitments.
@@ -366,6 +375,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [UC AI Council roster (web)](../sources/UC%20AI%20Council%20roster%20%28web%29.md): Roster of 35 UC AI Council members with biographies; co-chairs Alex Bui (UCLA) and Alexander Bustamante (UC Chief Compliance and Audit Officer).
 - [UC AI Council subcommittees (web)](../sources/UC%20AI%20Council%20subcommittees%20%28web%29.md): UC AI Council subcommittees: Innovation and Impact (AI inventory, alignment with state and federal initiatives) and Risk, Transparency, and Awareness.
 - [UC AI governance and transparency (web)](../sources/UC%20AI%20governance%20and%20transparency%20%28web%29.md): Eight UC Responsible AI Principles from the UC Presidential Working Group on AI; existing law applies to AI; links the UC AI Transparency Report.
+- [UC AI Steering Committee release (web)](../sources/UC%20AI%20Steering%20Committee%20release%20%28web%29.md): UCOP release, May 26, 2026: President Milliken forms the UC AI Steering Committee; three co-chairs; reports to the Regents.
 - [UC Appendix Data Security 2021 (web)](../sources/UC%20Appendix%20Data%20Security%202021%20%28web%29.md): UC's Appendix DS for suppliers (Aug. 20, 2021): security plan on a recognized framework with third-party review, UC data only for the contract, 72-hour breach notice, data returned within 30 days.
 - [UC Classification of Information and IT Resources (web)](../sources/UC%20Classification%20of%20Information%20and%20IT%20Resources%20%28web%29.md): UC IS-3 classification: Protection Levels P1 to P4 and Availability Levels A1 to A4, with sample definitions.
 - [UC press release systemwide AI expertise (web)](../sources/UC%20press%20release%20systemwide%20AI%20expertise%20%28web%29.md): UC AI Steering Committee's first report to the Regents: five working groups, Google and Amazon credits, no reliance on a single vendor.
@@ -383,9 +393,10 @@ This list groups the library's sources for this element by tier. It does not say
 - [VISION Project Review and Allocation Committee (web)](../sources/VISION%20Project%20Review%20and%20Allocation%20Committee%20%28web%29.md): VISION committee of 18 to 22 members, most of them faculty, that decides allocations by merit and system priorities.
 - [VISION project review process (web)](../sources/VISION%20project%20review%20process%20%28web%29.md): VISION review of each application, export control review of every request, no CUI, more review for AI training and large GPU use.
 
-### Trade (15)
+### Trade (17)
 
 - [AI Weekly OpenAI embedded safety assessments (web)](../sources/AI%20Weekly%20OpenAI%20embedded%20safety%20assessments%20%28web%29.md): News item: OpenAI embeds researchers of Apollo Research, METR, Transluce and Goodfire in its training runs, with limits on access and redaction
+- [Americans for Responsible Innovation about (web)](../sources/Americans%20for%20Responsible%20Innovation%20about%20%28web%29.md): ARI, a 501(c)(4) for AI policy advocacy founded in late 2023: mission, ten principles, funders; takes no money from for-profit corporations or non-U.S. entities.
 - [Anthropic detecting and countering misuse Aug 2025 (web)](../sources/Anthropic%20detecting%20and%20countering%20misuse%20Aug%202025%20%28web%29.md): Vendor post: three cases of Claude misuse (data extortion, North Korean job fraud, AI-made ransomware) and Anthropic's bans and detection updates.
 - [AWS GovCloud US (web)](../sources/AWS%20GovCloud%20US%20%28web%29.md): Two isolated AWS regions run by U.S. citizens for controlled unclassified information; only verified U.S. government agencies and entities.
 - [Azure Government overview (web)](../sources/Azure%20Government%20overview%20%28web%29.md): Azure Government: isolated U.S.-only cloud for federal, state and local government, with screened U.S. personnel
@@ -400,5 +411,6 @@ This list groups the library's sources for this element by tier. It does not say
 - [Parallel Works and CoreWeave DARPA NODES managed AI cloud 2026-09-09 (web)](../sources/Parallel%20Works%20and%20CoreWeave%20DARPA%20NODES%20managed%20AI%20cloud%202026-09-09%20%28web%29.md): Parallel Works runs a managed AI and HPC environment on CoreWeave's cloud for DARPA NODES; dedicated H100 reservation divided into guaranteed team allocations.
 - [Schneier Farrell Sanders How AI Can Aid Democracy 2023 (web)](../sources/Schneier%20Farrell%20Sanders%20How%20AI%20Can%20Aid%20Democracy%202023%20%28web%29.md): Opinion essay (Slate, 2023, reprinted on schneier.com) for a government-developed "public option" LLM; names DOE labs, NIST, universities and nonprofits as overseers; experiments in states and cities first.
 - [StateScoop California CTO Ayushi Roy](../sources/StateScoop%20California%20CTO%20Ayushi%20Roy.md): Roy replaces Jonathan Porat; CIO Chris Given's priorities include digital identity and AI.
+- [StateScoop California researchers mapping public AI resources (web)](../sources/StateScoop%20California%20researchers%20mapping%20public%20AI%20resources%20%28web%29.md): News story on the work toward the Report on CalCompute under SB 53; summarizes the GovOps report of Nov. 16, 2026 and the state's Anthropic contract.
 
 Know a source this list is missing? Use **Suggest reading** on the site, or write to team@californiacompute.org with the subject "Suggested reading".

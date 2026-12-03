@@ -6,7 +6,7 @@
   "folder": false,
   "id": "1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-12-02T18:11:09.375Z",
+  "modified": "2026-12-03T19:30:53.411Z",
   "name": "0 - LIBRARY GUIDE",
   "path": "CalCompute Library",
   "url": "https://docs.google.com/document/d/1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk/edit?usp=drivesdk"
@@ -818,6 +818,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-02 Governor's Budget May Revision 2026-27 summary.md",
+  "folder": false,
+  "id": "166sfiZUB0r-n37BkJnf_rMYVK7HhkiIL",
+  "mime": "application/pdf",
+  "modified": "2026-12-03T18:59:36.713Z",
+  "name": "Governor's Budget May Revision 2026-27 summary (California Department of Finance, 2026-05-14)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/166sfiZUB0r-n37BkJnf_rMYVK7HhkiIL/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-18 Heim et al 2024 Governing Through the Cloud.md",
   "folder": false,
   "id": "1aIM688M8ccM7oRY0iyudeaqiugDvlSc-",
@@ -1458,7 +1470,7 @@
   "folder": false,
   "id": "1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-12-02T17:57:06.694Z",
+  "modified": "2026-12-03T19:20:13.127Z",
   "name": "0 - LEGISLATIVE CONTENTS",
   "path": "CalCompute Library/Legislative Sources",
   "url": "https://docs.google.com/document/d/1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ/edit?usp=drivesdk"
@@ -1486,6 +1498,54 @@
   "name": "2026-11-09 Senate Budget Committee hearing agenda 2026-06-29.pdf",
   "path": "CalCompute Library/Legislative Sources",
   "url": "https://drive.google.com/file/d/1lwESsXBpHK0yWUkPY1UWuFgp94f0zd9o/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/legislative/2026-12-02 SB-53 Assembly Appropriations analysis 2025-08-18.md",
+  "folder": false,
+  "id": "122HrVq5pyS3iBU2tbsYU_EBIDTJMtGPG",
+  "mime": "application/pdf",
+  "modified": "2026-12-03T18:59:38.849Z",
+  "name": "2026-12-02 SB-53 Assembly Appropriations analysis 2025-08-18.pdf",
+  "path": "CalCompute Library/Legislative Sources",
+  "url": "https://drive.google.com/file/d/122HrVq5pyS3iBU2tbsYU_EBIDTJMtGPG/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/legislative/2026-12-02 SB-53 Senate Appropriations analysis 2025-04-18.md",
+  "folder": false,
+  "id": "1U0mpmiZlvjzWfphyDCvdHp-HdPC0FUgt",
+  "mime": "application/pdf",
+  "modified": "2026-12-03T18:59:41.761Z",
+  "name": "2026-12-02 SB-53 Senate Appropriations analysis 2025-04-18.pdf",
+  "path": "CalCompute Library/Legislative Sources",
+  "url": "https://drive.google.com/file/d/1U0mpmiZlvjzWfphyDCvdHp-HdPC0FUgt/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/legislative/2026-12-02 SB-53 Senate Appropriations analysis 2025-05-23.md",
+  "folder": false,
+  "id": "1qE187XOvi9qva4Y6q0sHtUNEJ6RZhmiN",
+  "mime": "application/pdf",
+  "modified": "2026-12-03T18:59:43.839Z",
+  "name": "2026-12-02 SB-53 Senate Appropriations analysis 2025-05-23.pdf",
+  "path": "CalCompute Library/Legislative Sources",
+  "url": "https://drive.google.com/file/d/1qE187XOvi9qva4Y6q0sHtUNEJ6RZhmiN/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/legislative/2026-12-02 SB-53 Senate Floor analysis unfinished business 2026-07-21.md",
+  "folder": false,
+  "id": "1eTHC7ninVTUpXJxnmQgE4YJOThNiMA0a",
+  "mime": "application/pdf",
+  "modified": "2026-12-03T18:59:46.070Z",
+  "name": "2026-12-02 SB-53 Senate Floor analysis unfinished business 2026-07-21.pdf",
+  "path": "CalCompute Library/Legislative Sources",
+  "url": "https://drive.google.com/file/d/1eTHC7ninVTUpXJxnmQgE4YJOThNiMA0a/view?usp=drivesdk"
  },
  {
   "bot": "writes",

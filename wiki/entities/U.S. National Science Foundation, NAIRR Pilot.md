@@ -2,8 +2,8 @@
 title: "U.S. National Science Foundation, NAIRR Pilot"
 type: entity
 created: 2026-11-01
-updated: 2026-11-11
-source_count: 7
+updated: 2026-12-01
+source_count: 8
 tags: [institution, publisher]
 kind: institution
 ---
@@ -14,13 +14,15 @@ kind: institution
 
 - Its Deep Partnerships track pairs a project with one industry partner for no more than 12 months. Results "must be open and publishable" ([NAIRR Pilot deep partnerships (web)](../sources/NAIRR%20Pilot%20deep%20partnerships%20%28web%29.md)).
 - Its About page expands NAIRR as "National Architecture for Innovation, Research, and Resource-sharing" and lists the pilot's operations teams ([NAIRR Pilot overview (web)](../sources/NAIRR%20Pilot%20overview%20%28web%29.md)).
+- Its first annual meeting report says that 278 projects had resource awards by February 2025. It says that projects used "less than 10% of allocations" on average ([NAIRR Pilot Inaugural Annual Meeting Final Report (web)](../sources/NAIRR%20Pilot%20Inaugural%20Annual%20Meeting%20Final%20Report%20%28web%29.md)).
 
 ## Sources
 
-Publisher of 7 sources in this library.
+Publisher of 8 sources in this library.
 
 - [NAIRR Pilot allocation management policy](../sources/NAIRR%20Pilot%20allocation%20management%20policy.md)
 - [NAIRR Pilot deep partnerships (web)](../sources/NAIRR%20Pilot%20deep%20partnerships%20%28web%29.md)
+- [NAIRR Pilot Inaugural Annual Meeting Final Report (web)](../sources/NAIRR%20Pilot%20Inaugural%20Annual%20Meeting%20Final%20Report%20%28web%29.md)
 - [NAIRR Pilot overview (web)](../sources/NAIRR%20Pilot%20overview%20%28web%29.md)
 - [NAIRR Pilot proposal instructions](../sources/NAIRR%20Pilot%20proposal%20instructions.md)
 - [NAIRR Pilot resource allocations (web)](../sources/NAIRR%20Pilot%20resource%20allocations%20%28web%29.md)

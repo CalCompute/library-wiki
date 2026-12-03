@@ -2,8 +2,8 @@
 title: B - Cost & Funding
 type: element
 created: 2026-11-01
-updated: 2026-11-30
-source_count: 364
+updated: 2026-12-02
+source_count: 377
 tags: [B]
 element: B
 elements: [B]
@@ -23,7 +23,7 @@ Source: [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md).
 
 This list groups the library's sources for this element by tier. It does not say what the Report will recommend.
 
-### Primary (151)
+### Primary (160)
 
 - [15 USC 9415 National AI Research Resource Task Force (web)](../sources/15%20USC%209415%20National%20AI%20Research%20Resource%20Task%20Force%20%28web%29.md): 15 U.S.C. 9415: the NAIRR Task Force, its 12 members, the roadmap contents (ownership, governance, compute, data, funding) and the statutory definition of NAIRR.
 - [2026-10-14 SB-53 Assembly Floor analysis](../sources/2026-10-14%20SB-53%20Assembly%20Floor%20analysis.md): The analysis gives a cost figure for the consortium's own work.
@@ -81,6 +81,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Ed Code 92900-92901 Cal ISI](../sources/Ed%20Code%2092900-92901%20Cal%20ISI.md): Education Code chapter that lets the UC Regents set up four Institutes for Science and Innovation, with a two-to-one nonstate match.
 - [ED eligibility designations for higher education programs (web)](../sources/ED%20eligibility%20designations%20for%20higher%20education%20programs%20%28web%29.md): Yearly Title III and V eligibility designation on HEPIS, with a one-year waiver of the non-Federal cost share; Pell and expense thresholds by year from 1997 to 2026.
 - [ED Title III and V eligibility notice FY2025 (web)](../sources/ED%20Title%20III%20and%20V%20eligibility%20notice%20FY2025%20%28web%29.md): FY 2025 eligibility for HEA Title III and V grants (HSI and other programs): needy-student and Core Expenses tests by institution type.
+- [Edwards AFB AI data center lease FAQ (web)](../sources/Edwards%20AFB%20AI%20data%20center%20lease%20FAQ%20%28web%29.md): Air Force Q&A (2025-12-08): long-term leases of Edwards AFB land to private AI data center builders; DAF first right to power in a grid outage; bidders plan for local energy and water.
 - [EIA Electric Power Monthly Table 5.6.A (web)](../sources/EIA%20Electric%20Power%20Monthly%20Table%205.6.A%20%28web%29.md): August 2026 average electricity price: California 29.02 cents/kWh all sectors, 24.12 industrial; U.S. 14.87 and 9.64.
 - [Equinix Form 10-K 2025 (web)](../sources/Equinix%20Form%2010-K%202025%20%28web%29.md): Equinix annual report for 2025: 280 data centers in 77 markets, offices in Redwood City; SV18 in Silicon Valley for $440 million in two phases; power, not space, limits many of its data centers.
 - [ESP Action CalCompute public cloud release 2024-02-08 (web)](../sources/ESP%20Action%20CalCompute%20public%20cloud%20release%202024-02-08%20%28web%29.md): The co-sponsor calls CalCompute a "public cloud". Teri Olle: people with ideas "do not have access to the tools they need".
@@ -97,6 +98,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Governor Anthropic partnership release 2026-06-29 (web)](../sources/Governor%20Anthropic%20partnership%20release%202026-06-29%20%28web%29.md): State agencies, cities and counties get Claude at 50 percent off per seat, with free training, through CDT's SITeS portal.
 - [Governor California 4th largest economy 2025-04-23 (web)](../sources/Governor%20California%204th%20largest%20economy%202025-04-23%20%28web%29.md): California becomes the fourth-largest economy, $4.1 trillion against Japan's $4.02 trillion (IMF and BEA). No CalCompute.
 - [Governor economy tops 4.5 trillion 2026-10-05 (web)](../sources/Governor%20economy%20tops%204.5%20trillion%202026-10-05%20%28web%29.md): California output tops $4.5 trillion in 2025 (BEA) and "remains" the fourth-largest economy. No CalCompute.
+- [Governor's Budget May Revision 2026-27 summary (web)](../sources/Governor%27s%20Budget%20May%20Revision%202026-27%20summary%20%28web%29.md): The Governor's revised 2026-27 budget plan: small agency AI items (Caltrans GenAI, CDCR notetaking), UC and CSU base increases, and an AI-driven growth forecast with stock-market risk.
 - [GovOps AI Safety in 2026 and Beyond (web)](../sources/GovOps%20AI%20Safety%20in%202026%20and%20Beyond%20%28web%29.md): GovOps report to the Governor, Nov. 16, 2026: stand up CalCompute with a surcharge on IVO fees and reserve capacity for safety and security research.
 - [GovOps more efficient California](../sources/GovOps%20more%20efficient%20California.md)
 - [Hochul Empire AI Beta fully online (web)](../sources/Hochul%20Empire%20AI%20Beta%20fully%20online%20%28web%29.md): NY Governor: Empire AI Beta online at the University at Buffalo, 300+ projects queued, Gamma facility due end of 2027
@@ -112,6 +114,8 @@ This list groups the library's sources for this element by tier. It does not say
 - [LAO EdBudget Future of Creative Industries Pilot Program (web)](../sources/LAO%20EdBudget%20Future%20of%20Creative%20Industries%20Pilot%20Program%20%28web%29.md): LAO table of community college Proposition 98 spending:  million in 2026-27 for the Future of Creative Industries Pilot Project, a new line.
 - [Maine Workforce Pell fact sheet 2025-12 (web)](../sources/Maine%20Workforce%20Pell%20fact%20sheet%202025-12%20%28web%29.md): Workforce Pell under the OBBBA: Pell for 8-15 week training from July 1, 2026; states assess program eligibility; 70% completion and job placement tests.
 - [Massachusetts AI Hub release](../sources/Massachusetts%20AI%20Hub%20release.md): $31M state grant to MGHPCC for AI Compute Resources; about $120M over five years
+- [Massachusetts H.5576 bill history (web)](../sources/Massachusetts%20H.5576%20bill%20history%20%28web%29.md): Bill history of the Massachusetts economic development bill of 2026: House and Senate versions, then a committee of conference; no enactment shown.
+- [Massachusetts S.3228 Senate amendment text (web)](../sources/Massachusetts%20S.3228%20Senate%20amendment%20text%20%28web%29.md): Massachusetts Senate omnibus text with a frontier AI transparency chapter like California's, AI grant programs and a $100M research bridge fund; no state compute provision.
 - [MassTech AICR builder selection (web)](../sources/MassTech%20AICR%20builder%20selection%20%28web%29.md): Cambridge Computer, with Dell and VAST Data, to build AICR at MGHPCC in Holyoke: hundreds of NVIDIA B200 and RTX GPUs; $31 million state grant matched by six universities.
 - [MassTech AICR program page (web)](../sources/MassTech%20AICR%20program%20page%20%28web%29.md): MassTech AI Hub program page: $31 million grant for the AICR cluster at MGHPCC; at least 40% of compute time for startups, entrepreneurs, non-member colleges and nonprofits; first phase of a planned $120 million.
 - [MGHPCC audited financial statements FY2024 (web)](../sources/MGHPCC%20audited%20financial%20statements%20FY2024%20%28web%29.md): Two 501(c)(3) entities with six university members; FY 2024 revenue $13.26 million, mostly member fees under an Operating Model; Yale paid $3.5 million; NSF pass-through $873,477.
@@ -150,9 +154,14 @@ This list groups the library's sources for this element by tier. It does not say
 - [Poppy service page](../sources/Poppy%20service%20page.md): CDT charges state departments for Poppy.
 - [SAM 4983.1 cloud computing (web)](../sources/SAM%204983.1%20cloud%20computing%20%28web%29.md): State cloud policy (rev. Aug. 2025): cloud through CDT or DGS, data in the U.S., exit strategy, IT staff and total cost of ownership.
 - [SB 1047 CalCompute section 2024-08-29](../sources/SB%201047%20CalCompute%20section%202024-08-29.md): SB 1047's CalCompute section: the same elements as SB-53, report due Jan. 1, 2026; vetoed
+- [SB 895 California Science and Health Research Bond Act chaptered](../sources/SB%20895%20California%20Science%20and%20Health%20Research%20Bond%20Act%20chaptered.md): Research bond statute: a state foundation with a governing council, peer review, a 3% administrative cap, a 10% Cal-ARPA share, open data and publication rules, and audits. It does not name AI or computing.
+- [SB-53 Assembly Appropriations analysis 2025-08-18](../sources/SB-53%20Assembly%20Appropriations%20analysis%202025-08-18.md): The source of the Assembly's cost comments: GovOps "total costs of $2.5 million" for the consortium, and possible UC cost pressures.
 - [SB-53 Assembly Floor analysis 2025-09-08](../sources/SB-53%20Assembly%20Floor%20analysis%202025-09-08.md): This is the only legislative source with a cost figure for the consortium.
 - [SB-53 Assembly Privacy analysis 2025-07-08](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-07-08.md): The committee's summary of the bill (items 17 to 28) already matches the enacted § 11546.8 almost item for item.
 - [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md): The statute: Gov. Code § 11546.8, subdivisions (a) to (k), word for word. The base of every definition.
+- [SB-53 Senate Appropriations analysis 2025-04-18](../sources/SB-53%20Senate%20Appropriations%20analysis%202025-04-18.md): GovOps estimated "$2.5 million to $7.5 million" for the CalCompute framework, depending on its scale.
+- [SB-53 Senate Appropriations analysis 2025-05-23](../sources/SB-53%20Senate%20Appropriations%20analysis%202025-05-23.md): The suspense-file addendum keeps the GovOps estimate of $2.5 to $7.5 million and adds court costs.
+- [SB-53 Senate Floor analysis unfinished business 2026-07-21](../sources/SB-53%20Senate%20Floor%20analysis%20unfinished%20business%202026-07-21.md): The Senate's last floor analysis of SB 53: it repeats the Assembly cost figures and lists the votes, the supporters (UC among them) and the opposition.
 - [SB-53 Senate GO analysis 2025-03-25](../sources/SB-53%20Senate%20GO%20analysis%202025-03-25.md): Excerpt of the CalCompute passages of the Senate Governmental Organization analysis. The full copy is the (web) page.
 - [SB-53 Senate GO analysis 2025-03-25 (web)](../sources/SB-53%20Senate%20GO%20analysis%202025-03-25%20%28web%29.md): The first committee analysis of SB 53. It has the enacted mission, UC placement and seven elements, with the March appointment scheme. It says "This bill does not establish CalCompute" and records no opposition.
 - [Senate Budget and Fiscal Review Committee members (web)](../sources/Senate%20Budget%20and%20Fiscal%20Review%20Committee%20members%20%28web%29.md): 18 members, chair John Laird, vice chair Roger W. Niello; Staff Director Elisa Wynne, Deputy Scott Ogus, eight consultants.
@@ -184,7 +193,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [SciPy Majora-4af1f417-002 JupyterHub paper (web)](../sources/SciPy%20Majora-4af1f417-002%20JupyterHub%20paper%20%28web%29.md): Suen et al. 2018: equity, scale and sustainability of JupyterHub teaching infrastructure; cloud credits, staffing, regional hubs.
 - [Wu et al Sustainable AI MLSys 2022 (web)](../sources/Wu%20et%20al%20Sustainable%20AI%20MLSys%202022%20%28web%29.md): Wu et al. 2022: operational and embodied carbon of AI computing at Meta, and limits of carbon-free energy.
 
-### Institutional (148)
+### Institutional (150)
 
 - [ABCI about (web)](../sources/ABCI%20about%20%28web%29.md): Japan's ABCI: open AI compute built by AIST, run by AISol; ABCI 3.0 since January 2025; from FY2024 mainly for domestic industry, academia and government.
 - [ACCESS Project types](../sources/ACCESS%20Project%20types.md): ACCESS has four project types: Explore, Discover, Accelerate and Maximize.
@@ -270,6 +279,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [NJSCI Executive Director posting (web)](../sources/NJSCI%20Executive%20Director%20posting%20%28web%29.md): NJSCI job posting for a founding Executive Director: interim NJIA agreement, planned spin-out as an independent nonprofit, cost recovery model, 12 to 25 staff.
 - [NJSCI homepage (web)](../sources/NJSCI%20homepage%20%28web%29.md): NJSCI homepage: a $125+ million public-private shared supercomputer, live early 2027, run by an independent nonprofit and hosted by SHI International.
 - [NMCAC about page (web)](../sources/NMCAC%20about%20page%20%28web%29.md): New Mexico state computing nonprofit, approved 2007, opened 2008; 172 teraflop Encanto at Intel Rio Rancho; plans for 44 college Gateways.
+- [NPS NVIDIA DGX GB300 launch (web)](../sources/NPS%20NVIDIA%20DGX%20GB300%20launch%20%28web%29.md): NPS release (2026-07-22): NVIDIA donates a DGX GB300 (72 GPUs) to NPS through its Foundation, for defense research and graduate education in Monterey.
 - [NRP about (web)](../sources/NRP%20about%20%28web%29.md): What the National Research Platform is, who runs it, its contribution model and its seven NSF awards.
 - [NTEN Bridgespan State of Nonprofit AI 2026 (web)](../sources/NTEN%20Bridgespan%20State%20of%20Nonprofit%20AI%202026%20%28web%29.md): NTEN and Bridgespan survey of 917 nonprofit professionals: 57% of executives have no AI budget, and only 24% report sufficient tools or infrastructure for AI.
 - [Ohio Supercomputer Center service costs (web)](../sources/Ohio%20Supercomputer%20Center%20service%20costs%20%28web%29.md): OSC fees: Ohio academics pay $0.003 a core hour and $0.090 a GPU hour, about 20% of cost, with a $1,000 yearly credit; outside clients pay set rates.
@@ -312,6 +322,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Texas A&M System triples supercomputing capacity (web)](../sources/Texas%20A%26M%20System%20triples%20supercomputing%20capacity%20%28web%29.md): The A&M System buys an NVIDIA DGX SuperPOD with 760 Hopper GPUs for $45 million; the Chancellor says it will triple capacity.
 - [Texas A&M System VISION supercomputer TOP500 (web)](../sources/Texas%20A%26M%20System%20VISION%20supercomputer%20TOP500%20%28web%29.md): VISION, a $45 million NVIDIA DGX H200 SuperPOD with 760 GPUs, is No. 66 on the June 2026 TOP500; serves 12 universities and eight state agencies.
 - [TritonAI developer API FAQ (web)](../sources/TritonAI%20developer%20API%20FAQ%20%28web%29.md): UC San Diego AI gateway: UC-hosted and cloud models for P1 to P3 data; other UC campuses by recharge; research and cloud use charged.
+- [UC Accountability Report 2026 research chapter (web)](../sources/UC%20Accountability%20Report%202026%20research%20chapter%20%28web%29.md): UC research: over $9.5 billion in 2024, $5 billion federal; 68,000+ research jobs; three DOE national laboratories.
 - [UC Davis HPC rates](../sources/UC%20Davis%20HPC%20rates.md)
 - [UC MRPI current awards (web)](../sources/UC%20MRPI%20current%20awards%20%28web%29.md): 2025 UC MRPI: 14 awards, more than $15 million over four years, from 153 eligible applications; three on AI or computing.
 - [UC Noyce Initiative homepage (web)](../sources/UC%20Noyce%20Initiative%20homepage%20%28web%29.md): Five-campus UC research initiative in computational health, cybersecurity and quantum science, launched by a 2020 Robert N. Noyce Trust gift.
@@ -335,7 +346,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [WEF Rethinking AI Sovereignty 2026 (web)](../sources/WEF%20Rethinking%20AI%20Sovereignty%202026%20%28web%29.md): AI sovereignty as strategic interdependence; governments co-invest in compute through public-private partnerships.
 - [World Bank Morocco digital transformation release 2026-06-12 (web)](../sources/World%20Bank%20Morocco%20digital%20transformation%20release%202026-06-12%20%28web%29.md): World Bank approves $650 million for Morocco: a $250 million digital program (cloud for government, AI centres of excellence, startups, skills) and $400 million for risk finance.
 
-### Trade (61)
+### Trade (63)
 
 - [Anthropic Claude for Nonprofits (web)](../sources/Anthropic%20Claude%20for%20Nonprofits%20%28web%29.md): Anthropic gives nonprofits up to 75% off Claude plans, connectors and a free AI fluency course
 - [Anthropic researcher access programs (web)](../sources/Anthropic%20researcher%20access%20programs%20%28web%29.md): Anthropic has two credit programs.
@@ -354,6 +365,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [Azure NDm A100 v4 series sizes (web)](../sources/Azure%20NDm%20A100%20v4%20series%20sizes%20%28web%29.md): Azure Standard_ND96amsr_A100_v4 VM: 8 A100 GPUs of 80 GB, 96 vCPUs, 1,900 GiB memory, 200 GB/s InfiniBand for each GPU; no prices.
 - [Azure retail prices ND A100 v4 (web)](../sources/Azure%20retail%20prices%20ND%20A100%20v4%20%28web%29.md): Azure list prices of two 8-GPU A100 VMs: ND96amsr A100 v4 is $42.601 an hour in West US (California) and $32.77 in East US; ND96asr v4 is $27.197 and not offered in West US.
 - [Azure retail prices ND96isr H100 v5 (web)](../sources/Azure%20retail%20prices%20ND96isr%20H100%20v5%20%28web%29.md): Azure retail prices of the 8-H100 ND96isr H100 v5 VM: West US (California) $127.816 an hour Linux, Spot $23.620397; East US and West US 2 $98.32.
+- [CalMatters California colleges AI network (web)](../sources/CalMatters%20California%20colleges%20AI%20network%20%28web%29.md): News story: UC, CSU and community colleges weigh campus AI on open-weight models; CCC asks $21 million; about 20 campuses share AI compute over CalREN.
 - [ChatGPT pricing rendered (web)](../sources/ChatGPT%20pricing%20rendered%20%28web%29.md): ChatGPT individual plans: Free, Go $8, Plus $20, Pro from $100 a month; Teachers plan free to June 2027; up to 75% off Business or Enterprise for nonprofits.
 - [Chip supply chain homepage (web)](../sources/Chip%20supply%20chain%20homepage%20%28web%29.md): One-person explainer of the AI chip supply chain in 14 stages, 7 rated Extreme for concentration, with sourced shares, costs and export controls.
 - [Choose NJ NVIDIA supercomputer agreement (web)](../sources/Choose%20NJ%20NVIDIA%20supercomputer%20agreement%20%28web%29.md): Reprint of a business magazine story: New Jersey, its universities, NVIDIA and the NJ AI HUB sign an MOU; about $25 million from NJEDA.
@@ -397,6 +409,7 @@ This list groups the library's sources for this element by tier. It does not say
 - [OpenAI responsible AI infrastructure commitments 2026-11-05 (web)](../sources/OpenAI%20responsible%20AI%20infrastructure%20commitments%202026-11-05%20%28web%29.md): OpenAI publishes its National Community Compact and a Compute Campus Policy Blueprint: large customers pay the grid costs they add; public terms for tax incentives; public reporting.
 - [OpenRouter State of AI 100 Trillion Token Study (web)](../sources/OpenRouter%20State%20of%20AI%20100%20Trillion%20Token%20Study%20%28web%29.md): OpenRouter and a16z preprint on 100 trillion tokens of LLM requests: open-weight models about one-third of tokens by late 2025, programming over 50 percent, demand price-inelastic.
 - [Oracle Cloud Free Tier](../sources/Oracle%20Cloud%20Free%20Tier.md): US$300 credit for 30 days and Always Free services; no GPU in the free tier
+- [StateScoop California researchers mapping public AI resources (web)](../sources/StateScoop%20California%20researchers%20mapping%20public%20AI%20resources%20%28web%29.md): News story on the work toward the Report on CalCompute under SB 53; summarizes the GovOps report of Nov. 16, 2026 and the state's Anthropic contract.
 - [Wikipedia Alps supercomputer (web)](../sources/Wikipedia%20Alps%20supercomputer%20%28web%29.md): Encyclopedia article on the CSCS Alps system: GH200 chips, 2,688 nodes, 10 MW at full load, lake-water cooling; about CHF 100 million to build, CHF 37 million operating budget in 2024.
 
 Know a source this list is missing? Use **Suggest reading** on the site, or write to team@californiacompute.org with the subject "Suggested reading".

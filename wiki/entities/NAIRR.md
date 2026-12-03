@@ -2,8 +2,8 @@
 title: "NAIRR"
 type: entity
 created: 2026-10-15
-updated: 2026-11-11
-source_count: 10
+updated: 2026-12-01
+source_count: 11
 tags: [institution]
 kind: institution
 ---
@@ -29,6 +29,7 @@ kind: institution
 - [ACCESS homepage](../sources/ACCESS%20homepage.md)
 - [NAIRR Pilot allocation management policy](../sources/NAIRR%20Pilot%20allocation%20management%20policy.md)
 - [NAIRR Pilot deep partnerships (web)](../sources/NAIRR%20Pilot%20deep%20partnerships%20%28web%29.md)
+- [NAIRR Pilot Inaugural Annual Meeting Final Report (web)](../sources/NAIRR%20Pilot%20Inaugural%20Annual%20Meeting%20Final%20Report%20%28web%29.md)
 - [NAIRR Pilot overview (web)](../sources/NAIRR%20Pilot%20overview%20%28web%29.md)
 - [NAIRR Pilot proposal instructions](../sources/NAIRR%20Pilot%20proposal%20instructions.md)
 - [NAIRR Task Force final report 2023 (web)](../sources/NAIRR%20Task%20Force%20final%20report%202023%20%28web%29.md)

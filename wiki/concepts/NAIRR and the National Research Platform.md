@@ -2,8 +2,8 @@
 title: "NAIRR and the National Research Platform"
 type: concept
 created: 2026-10-15
-updated: 2026-11-29
-source_count: 36
+updated: 2026-12-01
+source_count: 37
 tags: [A, B, C, D, F]
 elements: [A, B, C, D, F]
 ---
@@ -29,6 +29,7 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **Hubs and NAIRR.** NSF's AI Infrastructure Hubs "are encouraged to integrate with national resources such as the NSF-led National AI Research Resource, providing the ability to surge and share resources beyond local capacity and enable dataset sharing" ([NSF news AI Infrastructure Hubs (web)](../sources/NSF%20news%20AI%20Infrastructure%20Hubs%20%28web%29.md)).
 - **National Data Platform.** NSF gave the NDP "a five-year, $24.5 million Cooperative Agreement" under its Integrated Data Systems and Services program. The NDP builds on the National Research Platform, Tapis and CloudBank. The award runs from July 1, 2026 to June 30, 2031 ([SDSC National Data Platform release 2026-08-10 (web)](../sources/SDSC%20National%20Data%20Platform%20release%202026-08-10%20%28web%29.md)).
 - **Start-Up allocations.** The NAIRR Pilot Start-Up call gives "three (3) months" on one resource, up to "2,000 GPU-hours", as "an ideal entry point for researchers who are new to NAIRR Pilot resources" ([NAIRR Pilot Start-Up projects (web)](../sources/NAIRR%20Pilot%20Start-Up%20projects%20%28web%29.md)).
+- **First-year use of the pilot.** The pilot's first annual meeting report (February 2025) says that "278 projects have received resource awards". It says: "Nearly 100 million GPU hours have been requested to date, far exceeding the Pilot's capacity". It says that "Only about 40% of awarded projects have made use of their allocations, with less than 10% of allocations used on average". Participants asked for "a universal credit system that could move between resources". They also asked for a user group "to function as a steering committee" ([NAIRR Pilot Inaugural Annual Meeting Final Report (web)](../sources/NAIRR%20Pilot%20Inaugural%20Annual%20Meeting%20Final%20Report%20%28web%29.md)).
 - **Resource catalog.** The NAIRR Pilot request system lists 49 resources: 25 compute, 13 cloud platform, 10 program and 1 observing facility. Anthropic, NVIDIA, OpenAI, Groq and SambaNova say they are "currently unable to accept additional NAIRR Pilot awards" ([NAIRR Pilot resource catalog feed (web)](../sources/NAIRR%20Pilot%20resource%20catalog%20feed%20%28web%29.md)).
 - **ACCESS and NAIRR.** 12 of the 26 active groups in the ACCESS resource catalog carry the feature "NAIRR Pilot", Expanse and Voyager at SDSC among them. The catalog lists the Prototype National Research Platform as "PNRP - COMING SOON" ([ACCESS resource catalog feed (web)](../sources/ACCESS%20resource%20catalog%20feed%20%28web%29.md)).
 - **NAIRR shares on NSF systems.** DeltaAI at NCSA allocates "A portion" of its time through the NAIRR Pilot, with requests "reviewed on a continual basis" ([NCSA DeltaAI allocations (web)](../sources/NCSA%20DeltaAI%20allocations%20%28web%29.md)). Expanse2 at SDSC "will also contribute to the NSF-led National AI Research Resource" and enters production in 2027 ([SDSC Expanse2 award release 2026-09-16 (web)](../sources/SDSC%20Expanse2%20award%20release%202026-09-16%20%28web%29.md)).

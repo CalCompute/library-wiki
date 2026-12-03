@@ -2,8 +2,8 @@
 title: "California Department of Finance"
 type: entity
 created: 2026-11-22
-updated: 2026-11-22
-source_count: 11
+updated: 2026-12-02
+source_count: 12
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -25,3 +25,5 @@ Publisher of 11 sources in this library.
 - [BCP 2026-27 Department of Technology SB 53 large developers (web)](../sources/BCP%202026-27%20Department%20of%20Technology%20SB%2053%20large%20developers%20%28web%29.md)
 - [BCP 2026-27 FPPC AI disclaimer campaign ads AB 2355 (web)](../sources/BCP%202026-27%20FPPC%20AI%20disclaimer%20campaign%20ads%20AB%202355%20%28web%29.md)
 - [BCP 2026-27 May Revision Caltrans generative AI roadways (web)](../sources/BCP%202026-27%20May%20Revision%20Caltrans%20generative%20AI%20roadways%20%28web%29.md)
+
+- [Governor's Budget May Revision 2026-27 summary (web)](../sources/Governor%27s%20Budget%20May%20Revision%202026-27%20summary%20%28web%29.md)

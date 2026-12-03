@@ -2,8 +2,8 @@
 title: "California Energy Commission"
 type: entity
 created: 2026-11-20
-updated: 2026-11-22
-source_count: 13
+updated: 2026-12-02
+source_count: 14
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -28,3 +28,5 @@ Publisher of 13 sources in this library.
 - [Energy Commission backup generating project San Jose Data Center 04 (web)](../sources/Energy%20Commission%20backup%20generating%20project%20San%20Jose%20Data%20Center%2004%20%28web%29.md)
 - [Energy Commission backup generating project Silver Creek (web)](../sources/Energy%20Commission%20backup%20generating%20project%20Silver%20Creek%20%28web%29.md)
 - [Energy Commission backup generating project Vernon (web)](../sources/Energy%20Commission%20backup%20generating%20project%20Vernon%20%28web%29.md)
+
+- [Energy Commission Small Power Plant Exemption Program (web)](../sources/Energy%20Commission%20Small%20Power%20Plant%20Exemption%20Program%20%28web%29.md)
