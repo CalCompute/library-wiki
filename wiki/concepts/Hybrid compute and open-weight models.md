@@ -2,8 +2,8 @@
 title: "Hybrid compute and open-weight models"
 type: concept
 created: 2026-10-15
-updated: 2026-12-01
-source_count: 14
+updated: 2026-12-11
+source_count: 16
 tags: [A, B, C, D, E]
 elements: [A, B, C, D, E]
 ---
@@ -28,3 +28,5 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **Open-weight models for sensitive state uses.** A memo for incoming governors says "Include open-source LLMs and agentic frameworks in evaluations for sensitive use cases." It says that open-source AI "offers greater control over data, customization, auditability and long-term vendor flexibility, but it also requires tech staff, infrastructure, security review and ongoing maintenance" ([Tech Talent Project 2026 State Memo Artificial Intelligence (web)](../sources/Tech%20Talent%20Project%202026%20State%20Memo%20Artificial%20Intelligence%20%28web%29.md)).
 - **College systems weigh their own AI.** CalMatters reports that California's public college systems discuss campus AI built on open-weight models, "even as they continue to work with commercial providers". A UC San Diego director says open-weight platforms are adequate for the "vast majority of users", but "heavy AI users" may need commercial models. A UC spokesperson says "OpenAI models are more advanced than open-weight models" ([CalMatters California colleges AI network (web)](../sources/CalMatters%20California%20colleges%20AI%20network%20%28web%29.md)).
 - **One campus platform for partner institutions.** UC San Diego's TritonAI is expanding "as a governed multi-tenant service shared across UC and partner institutions". "Partner instances inherit the same hosting, model choice, trust, and observability controls as the UC San Diego deployment" ([UC San Diego TritonAI roadmap (web)](../sources/UC%20San%20Diego%20TritonAI%20roadmap%20%28web%29.md), Q2–Q3 2026).
+- **Open-weight benefits and risks.** The International AI Safety Report 2026 says that open-weight models "offer significant research and commercial benefits, particularly for lesser-resourced actors". It adds: "they cannot be recalled once released, their safeguards are easier to remove, and actors can use them outside of monitored environments" ([International AI Safety Report 2026 (web), p. 13](../sources/International%20AI%20Safety%20Report%202026%20%28web%29.md)).
+- **A model licence limits commercial use on a campus cluster (UCSF CoreHPC, 2026).** "The Google AlphaFold 3 model parameters license does not allow commercial use of predictions. For commercial applications CoreHPC can run predictions with OpenFold 3 or Boltz 2." ([UCSF RBVI AlphaFold 3 on CoreHPC (web)](../sources/UCSF%20RBVI%20AlphaFold%203%20on%20CoreHPC%20%28web%29.md)).

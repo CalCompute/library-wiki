@@ -2,8 +2,8 @@
 title: "The White House"
 type: entity
 created: 2026-11-11
-updated: 2026-11-11
-source_count: 3
+updated: 2026-12-08
+source_count: 4
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -23,8 +23,9 @@ mirror: yes
 
 ## Sources
 
-Publisher of 3 sources in this library.
+Publisher of 4 sources in this library.
 
 - [Executive Order 14363 Launching the Genesis Mission (web)](../sources/Executive%20Order%2014363%20Launching%20the%20Genesis%20Mission%20%28web%29.md)
 - [White House Genesis Mission 5 billion release 2026-07 (web)](../sources/White%20House%20Genesis%20Mission%205%20billion%20release%202026-07%20%28web%29.md)
 - [White House science initiatives fact sheet 2026-10 (web)](../sources/White%20House%20science%20initiatives%20fact%20sheet%202026-10%20%28web%29.md)
+- [White House EO Inaugurating the Era of Super Intelligence (web)](../sources/White%20House%20EO%20Inaugurating%20the%20Era%20of%20Super%20Intelligence%20%28web%29.md)

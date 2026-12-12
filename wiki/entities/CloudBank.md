@@ -29,7 +29,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 3 sources in this library.
 
 - [CloudBank Acceptable Use Policy (web)](../sources/CloudBank%20Acceptable%20Use%20Policy%20%28web%29.md)
 - [CloudBank FAQ (web)](../sources/CloudBank%20FAQ%20%28web%29.md)

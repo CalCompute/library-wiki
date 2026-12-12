@@ -1,0 +1,959 @@
+<!DOCTYPE html><html lang="en" class=" svg audio inlinesvg no-fullscreen"><head><style type="text/css">.turbo-progress-bar {
+  position: fixed;
+  display: block;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: #0076ff;
+  z-index: 2147483647;
+  transition:
+    width 300ms ease-out,
+    opacity 150ms 150ms ease-in;
+  transform: translate3d(0, 0, 0);
+}
+</style>
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<title>Data Vista: Data View - Single Metric - General Admit Students</title>
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="LMCZOHd-0RJc7AKWW8HhrpOnpKSP1fZp5g2w_PdfuNa5Tjmd9tIXAov6KEqLW3G-BxWBZu_N-J0xGau91iLCng">
+
+<link rel="stylesheet" href="/assets/application-2a7b74a9ad767a9e200498faef30a835d5b65402d49738bf56560a70793736fc.css" data-turbo-track="reload">
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-ZNBY74TS85&amp;cx=c&amp;gtm=4e6c41h1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-MSPCBNF8"></script><script type="importmap" data-turbo-track="reload">{
+  "imports": {
+    "application": "/assets/application-9ee753cd4c871843634b2eade3367e3a05b9cb41b140c8b0de22b5267203ed03.js",
+    "@rails/activestorage": "/assets/activestorage.esm-3f2e9c040e7870f701a98bbbb1c77c979bbbdab80af967b59174f14d9388a0c1.js",
+    "@hotwired/turbo-rails": "/assets/turbo.min-b86d83036ff04169e5bf3ebbc82e0ad528456259e47091b448f41a3cadabdb40.js",
+    "@hotwired/stimulus": "/assets/@hotwired--stimulus-379f09adbcd004e5b2c2793635d128b6e72c08d1ef5337bf8a5d1e260aaa403e.js",
+    "@hotwired/stimulus-loading": "/assets/stimulus-loading-3576ce92b149ad5d6959438c6f291e2426c86df3b874c525b30faad51b0d96b3.js",
+    "jquery": "https://code.jquery.com/jquery-3.7.1.min.js",
+    "bootstrap": "/assets/bootstrap.min-3f5446dc6e97c9688ec7afa6695204306f885d628cd7bcb2d08295662d0978b4.js",
+    "@popperjs/core": "/assets/popper-003a40d80fd205e1fa00da117d5bdc19720ba330706eaa17f9ba9513fa502304.js",
+    "slim.jquery.min": "/assets/slim.jquery.min-698a745d333bef0fc350c3c5beef98f8083f5be1493975820afbb082bef425e7.js",
+    "@stimulus-components/auto-submit": "/assets/@stimulus-components--auto-submit-8da7c8b6c237ef68a0a616349af3c800718764915cacbe569460348fa10f1c14.js",
+    "slim-select": "/assets/slim-select-a7fadbf01a60702d7cf3ec19aa8a80b124b546728b47e65a35a7f50a214ac9bf.js",
+    "modernizr-custom": "/assets/modernizr-custom-bb0358f79eb23b31afd141fb0dae1613eb6e71f00bdb7a2476e9c284f8208f8e.js",
+    "stimulus-textarea-autogrow": "/assets/stimulus-textarea-autogrow-53ee76a833017f12fa629bfeeb34e97a5d1f713a134a8043e755ca4926d8b634.js",
+    "tableau.js": "https://tableau.cccco.edu/javascripts/api/tableau.embedding.3.latest.js",
+    "@stimulus-components/read-more": "/assets/@stimulus-components--read-more-eee7d7ba6027e07db4404935b1885342d62876239c4a5cca1b51b62cc2a7da9b.js",
+    "sortablejs": "/assets/sortablejs-e2de1e9c2e1c5e97996e98058993739d81c0270041b659b88b9f99594c824d70.js",
+    "diff": "/assets/diff.min-6e9db826e9368a6bbc0b18a55e40232de7511d84e6640df871cadf8dfc218255.js",
+    "@stimulus-components/scroll-to": "/assets/@stimulus-components--scroll-to-f674996091cb0f0c9c918919712b3b1b937848b7a3223d8993b5e8356ebb391d.js",
+    "swiper": "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs",
+    "echarts": "https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.esm.min.js",
+    "controllers/admin_dashboard_controller": "/assets/controllers/admin_dashboard_controller-d03424ee0b0d65c1bba71e7aaf316c7a721e3ec940c570025522bf3ba172b6f6.js",
+    "controllers/admin_metric_blocks_sort_controller": "/assets/controllers/admin_metric_blocks_sort_controller-cd2f3b160c828c1bfd2a64a1c0d9d70197e99c96c873672a187706a3c175a8ce.js",
+    "controllers/analytics_controller": "/assets/controllers/analytics_controller-e0d6e25b38b868f77c56c32c7eacf860fb464a9fb71edbb36a642eaa20144481.js",
+    "controllers/analytics_test_controller": "/assets/controllers/analytics_test_controller-148ddb4db6a8f9cb09ec57ce71d358695e08a439cc5f211f4c50687cf1233135.js",
+    "controllers/application": "/assets/controllers/application-0dd2534d92cc38ae4e3bc05e19e8987c87de657e0cda68d3ae3bd399431e0645.js",
+    "controllers/background_info_tinymce_controller": "/assets/controllers/background_info_tinymce_controller-373846dfacaa951ac3c489175d43c6ffd3a13d5363ad2657066e99ed6c2e2651.js",
+    "controllers/completion_badge_controller": "/assets/controllers/completion_badge_controller-ad8083e75e2acc5632f54254e2d8a897ebc8037c7e55136f09aa36f2e76c980d.js",
+    "controllers/diff_highlight_controller": "/assets/controllers/diff_highlight_controller-162d399c3b556c5fa74c6076191eb3ae9090f187ff994d435efe6cd003d8e437.js",
+    "controllers/direct_upload_controller": "/assets/controllers/direct_upload_controller-df4da8b5b2658e13a62b908c8612535bf34969adbd5dd7d1b49530dc4cf0dcd3.js",
+    "controllers/drag_drop_upload_controller": "/assets/controllers/drag_drop_upload_controller-6995dd123a6b0061e6b893a3790de21a157a3886610907328eb1ca2fb7887f26.js",
+    "controllers/draggable_modal_controller": "/assets/controllers/draggable_modal_controller-56866425f2c2c68a969f5fc6dabc89ef44a8a72d9e822802deea287b23e77070.js",
+    "controllers/echarts_controller": "/assets/controllers/echarts_controller-d8c060aab0bfee28f2c1c4a125889992e4b7b904f22ae9df7170a498feeede5e.js",
+    "controllers/element_type_controller": "/assets/controllers/element_type_controller-6c340c029148fb5e507d7ec6e1afead7f37eaa0e9cbb8afe647eceea6a87a788.js",
+    "controllers/element_type_updater_controller": "/assets/controllers/element_type_updater_controller-36b4fc11941fa9a208f220e8ad16fe5e185006a1f3c9632a843bf2686635d1aa.js",
+    "controllers/exception_request_form_controller": "/assets/controllers/exception_request_form_controller-4681064665539ba211f6f7df1cecbe405d7e772f67897c77ee57fad7ac7872d1.js",
+    "controllers/export_form_controller": "/assets/controllers/export_form_controller-7c437deaf2e852cbec498d20b6fc5d20ad38a76231ea72987ded32bf07dd48b2.js",
+    "controllers/featured_resources_controller": "/assets/controllers/featured_resources_controller-da1e5cbedc348309bbfe415c7f95b11a6fe92ab1ceb7694e104cfb275efbf851.js",
+    "controllers/guide_controller": "/assets/controllers/guide_controller-3a0edc1194ad81da1e9ebd77d5a8e69704e7d95ff2c333a897d22cd328fe42e1.js",
+    "controllers/hello_controller": "/assets/controllers/hello_controller-549135e8e7c683a538c3d6d517339ba470fcfb79d62f738a0a089ba41851a554.js",
+    "controllers/hero_upload_controller": "/assets/controllers/hero_upload_controller-2ff97f5a40fb2c24c459b76220607909ae01837f7285dbe125849cc7273ade21.js",
+    "controllers/hero_video_controller": "/assets/controllers/hero_video_controller-a17dac9f3e02721687909eeb3b76f3a01a1c3d7d837b02eb1408a7287019ada2.js",
+    "controllers": "/assets/controllers/index-04b682d3d714cda1f4934d99fa722cf82edd31acdae7b198aa71c373879bf16a.js",
+    "controllers/job_status_controller": "/assets/controllers/job_status_controller-30dde657ac1ea68dcf5a70b2e03d09a2b94f6927590736f89c703fcd662177b2.js",
+    "controllers/metric_autocomplete_controller": "/assets/controllers/metric_autocomplete_controller-8e99f476d7f023a0e128906455025ce81e602a04887482dea148d7fe064ab92f.js",
+    "controllers/metrics_controller": "/assets/controllers/metrics_controller-5d564c4520448fcb1da0fef7b48bd884adbd43738d8e8b758a04faad6669e2a3.js",
+    "controllers/modaldata_controller": "/assets/controllers/modaldata_controller-8c01cae07625d0dff32528ebc16ffa8f579d5e6a479300b02f7f014c34c5999a.js",
+    "controllers/mou_modal_controller": "/assets/controllers/mou_modal_controller-58ba78a84c8decf875682a53207863853dbde674848a531aa1349839629febfb.js",
+    "controllers/nested_form_controller": "/assets/controllers/nested_form_controller-cf46b84dac1ad2a7017984ba8a2e801462c14be42baa85a31d621fb90be3cdd0.js",
+    "controllers/news_event_controller": "/assets/controllers/news_event_controller-5a0ffbd81a753bb1cc12323c00660280486d48c9e957d21bd8503a14b23ca518.js",
+    "controllers/org_access_preview_controller": "/assets/controllers/org_access_preview_controller-d4b59884d424e9f2bf8e11cf67480a7750833f2f80317b985f576ca1ee60a398.js",
+    "controllers/org_assignments_controller": "/assets/controllers/org_assignments_controller-4c43ccae7b75ff95c33da61c6df752114c4ba6245446f9a99038d1e61afeccc5.js",
+    "controllers/pseudocode_toggle_controller": "/assets/controllers/pseudocode_toggle_controller-2883bbfe8115a0e183b2c2cb868337e04c067dfe431df71598d612e70ecd4a05.js",
+    "controllers/registration_org_search_controller": "/assets/controllers/registration_org_search_controller-b465a05eb74e393e0b1e78d3d5f58703d2ad4fa59e0a6d26d948ec32c0ce7a27.js",
+    "controllers/resource_controller": "/assets/controllers/resource_controller-3ec0e6685f0243ce5b5560c45eb6e31d9fbcd30dc7c75f730240338c9a9f11ee.js",
+    "controllers/resource_filter_controller": "/assets/controllers/resource_filter_controller-753e17fc44fa80b9c6a70bf8a663a7c12f2e8be059bf85d172c69b30b7297217.js",
+    "controllers/school_detail_modal_controller": "/assets/controllers/school_detail_modal_controller-b75ecfeb3aa396f96a54e76463bf4f87992e62b5e61eed1def2d8d0fa7472289.js",
+    "controllers/section_adder_controller": "/assets/controllers/section_adder_controller-c031e57e0f55f77a099deac52f4df641438cea3664dc07fed4befdffe22ad28c.js",
+    "controllers/slim_select_controller": "/assets/controllers/slim_select_controller-38153e9ad49c00f6397ce1ca94059872e0e28c6fe72185d2b1862dde448d7757.js",
+    "controllers/sortable_controller": "/assets/controllers/sortable_controller-faccecaca12f77b1be9a4d6e603afd952949ab767161d9572e578536296f529f.js",
+    "controllers/sortable_form_controller": "/assets/controllers/sortable_form_controller-63c7585abd992510d97083da55d6b8a5bb9c96afc42e5af776237d334f385e79.js",
+    "controllers/tableau_controller": "/assets/controllers/tableau_controller-a95214b74058f632fe85506d54159723c8059ee2f6994f1ea93d53626a8f549d.js",
+    "controllers/tinymce_controller": "/assets/controllers/tinymce_controller-bb94dfb3960bd3cc4dadcb87005402887527f2d2bbae8bd3be79dae5cda94cf2.js",
+    "controllers/toolkit_controller": "/assets/controllers/toolkit_controller-8aea1c0e1e24e4f6c8455c1988b9968bde6487936d5d2e54e87b20825585d56d.js",
+    "controllers/turbo_announcer_controller": "/assets/controllers/turbo_announcer_controller-472312be395a333843337bb200305cdb0ae96cb95acc748c1ceca9efc13fe194.js"
+  }
+}</script>
+<link rel="modulepreload" href="/assets/application-9ee753cd4c871843634b2eade3367e3a05b9cb41b140c8b0de22b5267203ed03.js">
+<link rel="modulepreload" href="/assets/activestorage.esm-3f2e9c040e7870f701a98bbbb1c77c979bbbdab80af967b59174f14d9388a0c1.js">
+<link rel="modulepreload" href="/assets/turbo.min-b86d83036ff04169e5bf3ebbc82e0ad528456259e47091b448f41a3cadabdb40.js">
+<link rel="modulepreload" href="/assets/@hotwired--stimulus-379f09adbcd004e5b2c2793635d128b6e72c08d1ef5337bf8a5d1e260aaa403e.js">
+<link rel="modulepreload" href="/assets/stimulus-loading-3576ce92b149ad5d6959438c6f291e2426c86df3b874c525b30faad51b0d96b3.js">
+<link rel="modulepreload" href="https://code.jquery.com/jquery-3.7.1.min.js">
+<link rel="modulepreload" href="/assets/bootstrap.min-3f5446dc6e97c9688ec7afa6695204306f885d628cd7bcb2d08295662d0978b4.js">
+<link rel="modulepreload" href="/assets/popper-003a40d80fd205e1fa00da117d5bdc19720ba330706eaa17f9ba9513fa502304.js">
+<link rel="modulepreload" href="/assets/slim.jquery.min-698a745d333bef0fc350c3c5beef98f8083f5be1493975820afbb082bef425e7.js">
+<link rel="modulepreload" href="/assets/@stimulus-components--auto-submit-8da7c8b6c237ef68a0a616349af3c800718764915cacbe569460348fa10f1c14.js">
+<link rel="modulepreload" href="/assets/slim-select-a7fadbf01a60702d7cf3ec19aa8a80b124b546728b47e65a35a7f50a214ac9bf.js">
+<link rel="modulepreload" href="/assets/modernizr-custom-bb0358f79eb23b31afd141fb0dae1613eb6e71f00bdb7a2476e9c284f8208f8e.js">
+<link rel="modulepreload" href="/assets/stimulus-textarea-autogrow-53ee76a833017f12fa629bfeeb34e97a5d1f713a134a8043e755ca4926d8b634.js">
+<link rel="modulepreload" href="https://tableau.cccco.edu/javascripts/api/tableau.embedding.3.latest.js">
+<link rel="modulepreload" href="/assets/@stimulus-components--read-more-eee7d7ba6027e07db4404935b1885342d62876239c4a5cca1b51b62cc2a7da9b.js">
+<link rel="modulepreload" href="/assets/sortablejs-e2de1e9c2e1c5e97996e98058993739d81c0270041b659b88b9f99594c824d70.js">
+<link rel="modulepreload" href="/assets/diff.min-6e9db826e9368a6bbc0b18a55e40232de7511d84e6640df871cadf8dfc218255.js">
+<link rel="modulepreload" href="/assets/@stimulus-components--scroll-to-f674996091cb0f0c9c918919712b3b1b937848b7a3223d8993b5e8356ebb391d.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.esm.min.js">
+<link rel="modulepreload" href="/assets/controllers/admin_dashboard_controller-d03424ee0b0d65c1bba71e7aaf316c7a721e3ec940c570025522bf3ba172b6f6.js">
+<link rel="modulepreload" href="/assets/controllers/admin_metric_blocks_sort_controller-cd2f3b160c828c1bfd2a64a1c0d9d70197e99c96c873672a187706a3c175a8ce.js">
+<link rel="modulepreload" href="/assets/controllers/analytics_controller-e0d6e25b38b868f77c56c32c7eacf860fb464a9fb71edbb36a642eaa20144481.js">
+<link rel="modulepreload" href="/assets/controllers/analytics_test_controller-148ddb4db6a8f9cb09ec57ce71d358695e08a439cc5f211f4c50687cf1233135.js">
+<link rel="modulepreload" href="/assets/controllers/application-0dd2534d92cc38ae4e3bc05e19e8987c87de657e0cda68d3ae3bd399431e0645.js">
+<link rel="modulepreload" href="/assets/controllers/background_info_tinymce_controller-373846dfacaa951ac3c489175d43c6ffd3a13d5363ad2657066e99ed6c2e2651.js">
+<link rel="modulepreload" href="/assets/controllers/completion_badge_controller-ad8083e75e2acc5632f54254e2d8a897ebc8037c7e55136f09aa36f2e76c980d.js">
+<link rel="modulepreload" href="/assets/controllers/diff_highlight_controller-162d399c3b556c5fa74c6076191eb3ae9090f187ff994d435efe6cd003d8e437.js">
+<link rel="modulepreload" href="/assets/controllers/direct_upload_controller-df4da8b5b2658e13a62b908c8612535bf34969adbd5dd7d1b49530dc4cf0dcd3.js">
+<link rel="modulepreload" href="/assets/controllers/drag_drop_upload_controller-6995dd123a6b0061e6b893a3790de21a157a3886610907328eb1ca2fb7887f26.js">
+<link rel="modulepreload" href="/assets/controllers/draggable_modal_controller-56866425f2c2c68a969f5fc6dabc89ef44a8a72d9e822802deea287b23e77070.js">
+<link rel="modulepreload" href="/assets/controllers/echarts_controller-d8c060aab0bfee28f2c1c4a125889992e4b7b904f22ae9df7170a498feeede5e.js">
+<link rel="modulepreload" href="/assets/controllers/element_type_controller-6c340c029148fb5e507d7ec6e1afead7f37eaa0e9cbb8afe647eceea6a87a788.js">
+<link rel="modulepreload" href="/assets/controllers/element_type_updater_controller-36b4fc11941fa9a208f220e8ad16fe5e185006a1f3c9632a843bf2686635d1aa.js">
+<link rel="modulepreload" href="/assets/controllers/exception_request_form_controller-4681064665539ba211f6f7df1cecbe405d7e772f67897c77ee57fad7ac7872d1.js">
+<link rel="modulepreload" href="/assets/controllers/export_form_controller-7c437deaf2e852cbec498d20b6fc5d20ad38a76231ea72987ded32bf07dd48b2.js">
+<link rel="modulepreload" href="/assets/controllers/featured_resources_controller-da1e5cbedc348309bbfe415c7f95b11a6fe92ab1ceb7694e104cfb275efbf851.js">
+<link rel="modulepreload" href="/assets/controllers/guide_controller-3a0edc1194ad81da1e9ebd77d5a8e69704e7d95ff2c333a897d22cd328fe42e1.js">
+<link rel="modulepreload" href="/assets/controllers/hello_controller-549135e8e7c683a538c3d6d517339ba470fcfb79d62f738a0a089ba41851a554.js">
+<link rel="modulepreload" href="/assets/controllers/hero_upload_controller-2ff97f5a40fb2c24c459b76220607909ae01837f7285dbe125849cc7273ade21.js">
+<link rel="modulepreload" href="/assets/controllers/hero_video_controller-a17dac9f3e02721687909eeb3b76f3a01a1c3d7d837b02eb1408a7287019ada2.js">
+<link rel="modulepreload" href="/assets/controllers/index-04b682d3d714cda1f4934d99fa722cf82edd31acdae7b198aa71c373879bf16a.js">
+<link rel="modulepreload" href="/assets/controllers/job_status_controller-30dde657ac1ea68dcf5a70b2e03d09a2b94f6927590736f89c703fcd662177b2.js">
+<link rel="modulepreload" href="/assets/controllers/metric_autocomplete_controller-8e99f476d7f023a0e128906455025ce81e602a04887482dea148d7fe064ab92f.js">
+<link rel="modulepreload" href="/assets/controllers/metrics_controller-5d564c4520448fcb1da0fef7b48bd884adbd43738d8e8b758a04faad6669e2a3.js">
+<link rel="modulepreload" href="/assets/controllers/modaldata_controller-8c01cae07625d0dff32528ebc16ffa8f579d5e6a479300b02f7f014c34c5999a.js">
+<link rel="modulepreload" href="/assets/controllers/mou_modal_controller-58ba78a84c8decf875682a53207863853dbde674848a531aa1349839629febfb.js">
+<link rel="modulepreload" href="/assets/controllers/nested_form_controller-cf46b84dac1ad2a7017984ba8a2e801462c14be42baa85a31d621fb90be3cdd0.js">
+<link rel="modulepreload" href="/assets/controllers/news_event_controller-5a0ffbd81a753bb1cc12323c00660280486d48c9e957d21bd8503a14b23ca518.js">
+<link rel="modulepreload" href="/assets/controllers/org_access_preview_controller-d4b59884d424e9f2bf8e11cf67480a7750833f2f80317b985f576ca1ee60a398.js">
+<link rel="modulepreload" href="/assets/controllers/org_assignments_controller-4c43ccae7b75ff95c33da61c6df752114c4ba6245446f9a99038d1e61afeccc5.js">
+<link rel="modulepreload" href="/assets/controllers/pseudocode_toggle_controller-2883bbfe8115a0e183b2c2cb868337e04c067dfe431df71598d612e70ecd4a05.js">
+<link rel="modulepreload" href="/assets/controllers/registration_org_search_controller-b465a05eb74e393e0b1e78d3d5f58703d2ad4fa59e0a6d26d948ec32c0ce7a27.js">
+<link rel="modulepreload" href="/assets/controllers/resource_controller-3ec0e6685f0243ce5b5560c45eb6e31d9fbcd30dc7c75f730240338c9a9f11ee.js">
+<link rel="modulepreload" href="/assets/controllers/resource_filter_controller-753e17fc44fa80b9c6a70bf8a663a7c12f2e8be059bf85d172c69b30b7297217.js">
+<link rel="modulepreload" href="/assets/controllers/school_detail_modal_controller-b75ecfeb3aa396f96a54e76463bf4f87992e62b5e61eed1def2d8d0fa7472289.js">
+<link rel="modulepreload" href="/assets/controllers/section_adder_controller-c031e57e0f55f77a099deac52f4df641438cea3664dc07fed4befdffe22ad28c.js">
+<link rel="modulepreload" href="/assets/controllers/slim_select_controller-38153e9ad49c00f6397ce1ca94059872e0e28c6fe72185d2b1862dde448d7757.js">
+<link rel="modulepreload" href="/assets/controllers/sortable_controller-faccecaca12f77b1be9a4d6e603afd952949ab767161d9572e578536296f529f.js">
+<link rel="modulepreload" href="/assets/controllers/sortable_form_controller-63c7585abd992510d97083da55d6b8a5bb9c96afc42e5af776237d334f385e79.js">
+<link rel="modulepreload" href="/assets/controllers/tableau_controller-a95214b74058f632fe85506d54159723c8059ee2f6994f1ea93d53626a8f549d.js">
+<link rel="modulepreload" href="/assets/controllers/tinymce_controller-bb94dfb3960bd3cc4dadcb87005402887527f2d2bbae8bd3be79dae5cda94cf2.js">
+<link rel="modulepreload" href="/assets/controllers/toolkit_controller-8aea1c0e1e24e4f6c8455c1988b9968bde6487936d5d2e54e87b20825585d56d.js">
+<link rel="modulepreload" href="/assets/controllers/turbo_announcer_controller-472312be395a333843337bb200305cdb0ae96cb95acc748c1ceca9efc13fe194.js">
+<script type="module">import "application"</script>
+<script src="/assets/tinymce-95a215bb6f2f0c0136687470ac4862b3da06f2d91c1c96c895f58b61379f9024.js" data-turbolinks-track="reload"></script>
+<link rel="icon" type="image/x-icon" href="/assets/favicon-6067ab7ec0427188e6e71eb9c642d1672962b2249ce444f925f8dc955e97e866.ico">
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-ZNBY74TS85"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  
+  gtag('config', 'G-ZNBY74TS85');
+</script>
+
+<script></script>
+<script>
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-MSPCBNF8');
+</script>
+
+<!-- Contentsquare tracking -->
+<script async="" src="https://t.contentsquare.net/uxa/3548bbae00f90.js"></script>
+
+<script src="https://t.contentsquare.net/releases/15.288.1/es2019/1300104-2758f6be.js" async="" fetchpriority="high" crossorigin="anonymous"></script></head>
+<body class="data_views show " data-controller="turbo-announcer" data-job-status-poll-url-value="/exports/poll_status" id="data_views-controller">
+<div aria-atomic="true" aria-live="polite" class="visually-hidden" data-turbo-permanent="" id="turbo-live-region" role="status">Data Vista: Data View - Single Metric - General Admit Students</div>
+<noscript>
+<iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-MSPCBNF8" style="display:none;visibility:hidden" width="0"></iframe>
+</noscript>
+
+<div aria-hidden="true" aria-labelledby="tour" class="modal fade" data-controller="modaldata" id="tour" tabindex="-1">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body"></div>
+</div>
+</div>
+</div>
+
+<div aria-hidden="true" aria-labelledby="heroCaptionModalLabel" class="modal fade" id="heroCaptionModal" role="dialog" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content hero-caption-modal">
+<div class="modal-header">
+<button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body">
+<h2 id="heroCaptionModalLabel">Spotlight on our schools</h2>
+<p>You can spot the following schools in our homepage video (in order of appearance):</p>
+<ul aria-label="Colleges featured in video">
+<li>Butte College</li>
+<li>Laney College</li>
+<li>Cypress College</li>
+<li>Moorpark College</li>
+<li>Solano Community College</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<div class="position-fixed bottom-0 end-0 p-3 job-status-indicator" data-job-status-target="indicator" style="display: none; z-index: 1050;">
+<div class="card shadow" style="background-color: #F4FAFF; border: none;">
+<div class="card-body d-flex align-items-center p-3">
+<div class="bee-spinner me-3"></div>
+<div>
+<small class="text-muted">Export in progress...</small>
+<br>
+<small class="text-muted">We'll notify you when ready</small>
+</div>
+</div>
+</div>
+</div>
+
+<div class="modal fade download-modal" data-controller="draggable-modal" data-draggable-modal-target="modal" data-job-status-target="modal" style="display: none; position: fixed; z-index: 1000;">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h2 class="modal-title">Export Complete</h2>
+<button type="button" class="modal-move-btn" aria-label="Move video player. Use arrow keys to reposition, Escape to stop." role="application">Move</button><button aria-label="Close" class="btn-close" data-action="click-&gt;job-status#closeModal click-&gt;draggable-modal#close" type="button"></button>
+</div>
+<div class="modal-body">
+<template id="download-success-template">
+<div class="complete mb-3">
+<div class="d-flex justify-content-between align-items-center">
+<span>Your export is complete!</span>
+<a class="btn btn-primary" href="#" id="export-link">Get Files</a>
+</div>
+</div>
+</template>
+<template id="download-error-template">
+<div class="alert alert-danger">
+<div id="error-message"></div>
+</div>
+</template>
+</div>
+</div>
+</div>
+</div>
+
+<div id="skiptocontent">
+<a href="#main">Skip to main content</a>
+</div>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+<div class="container">
+<a class="navbar-brand" href="https://datavista.cccco.edu/">Data Vista</a>
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarSupportedContent" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarSupportedContent">
+<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+<li class="nav-item dropdown" data-controller="analytics">
+<a aria-expanded="false" class="nav-link dropdown-toggle active" data-bs-toggle="dropdown" href="#" role="button">
+Data Views
+</a>
+<ul class="dropdown-menu">
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/data_views/reports">Reports</a>
+</li>
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/data_views/insights">Insights</a>
+</li>
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/data_views/metric_themes">Metric Themes</a>
+</li>
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/data_views/single_metric">Single Metric</a>
+</li>
+<li>
+<hr class="dropdown-divider">
+</li>
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/exports/new">Download Data</a>
+</li>
+<hr class="dropdown-divider">
+<li>
+<a class="dropdown-item" href="/data-exchange">Upload Data</a>
+</li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/resources">Resources</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/metrics">Dictionary</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/news">News &amp; Events</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/about">About</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/contact">Contact</a>
+</li>
+<li class="nav-item">
+<a class="nav-link btn" data-bs-target="#tour" data-bs-toggle="modal" data-modaldata-body="#tour_body" data-modaldata-title="#tour_title" tabindex="0">Take a tour</a>
+<template id="tour_title">
+Tour: DataVista Platform
+</template>
+<template id="tour_body">
+<div class="embed-container">
+<iframe allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube.com/embed/god1h3V3aL8?enablejsapi=1&amp;origin=https%3A%2F%2Fdatavista.cccco.edu" width="560"></iframe>
+</div>
+<p class="transcript">
+<a target="_blank" href="/resources/81/transcript">View the transcript</a>
+</p>
+</template>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+<main class="container" id="main">
+<h1 class="visually-hidden">Data Views</h1>
+<section class="data-views" data-controller="tableau">
+<div class="wrapper">
+<div class="" id="content">
+<div class="tableau-container">
+<tableau-viz class="object-fit-fill" height="879" hide-tabs="1" id="viz" src="https://tableau.cccco.edu/views/ProductionSingleMetricSnapshot/PageMain" token="eyJraWQiOiJjODhkNWJhMS1jYzIxLTQ0YWItYWM0MS03MTk2MzNjOWM4MzUiLCJpc3MiOiI2OTkyZDM1Mi01MWI3LTRiNDQtOWYwMC0wYmI3NmQwM2IwOWQiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiI2OTkyZDM1Mi01MWI3LTRiNDQtOWYwMC0wYmI3NmQwM2IwOWQiLCJleHAiOjE3OTY2ODI1NDYsImp0aSI6IjQ0MDM5ZjU3LTEyMGYtNGMzMC1hMjA3LWU2Mjg4NTRiNDQ5ZCIsImF1ZCI6InRhYmxlYXUiLCJzdWIiOiJzdmNfd2VidGllcl90YWJsZWF1Iiwic2NwIjpbInRhYmxlYXU6dmlld3M6ZW1iZWQiXX0.SF1yWw2FmZOJVcoboSioC3j7RqR5kjF2MgKYjUcEz_k" toolbar="hidden" width="100%" style="display: flex;"><template shadowrootmode="open"><iframe title="Data Visualization" allowtransparency="true" allowfullscreen="true" loading="lazy" style="margin: 0px; padding: 0px; border: medium; position: relative; height: 879px; width: 100%;" id="viz" name="viz" src="https://tableau.cccco.edu/views/ProductionSingleMetricSnapshot/PageMain?%3Aembed=y&amp;%3AapiID=embhost0&amp;%3Aembcount=1&amp;%3AapiInternalVersion=1.196.0&amp;%3AapiExternalVersion=3.16.0&amp;navType=0&amp;navSrc=Opt&amp;%3AdisableUrlActionsPopups=n&amp;%3Atabs=n&amp;%3Atoolbar=n&amp;%3Adevice=default&amp;mobile=n&amp;%3AhideEditButton=n&amp;%3AhideEditInDesktopButton=n&amp;%3AsuppressDefaultEditBehavior=n&amp;%3Ajsdebug=n"></iframe></template></tableau-viz>
+</div>
+
+</div>
+<div class="collapse show" data-controller="toolkit" id="sidebar">
+<turbo-frame id="toolkit_sidebar"><button aria-controls="sidebar" aria-expanded="true" class="toggle" data-bs-target="#sidebar" data-bs-toggle="collapse" type="button">
+<span class="visually-hidden">Sidebar Toggle</span>
+</button>
+<h2>
+<span>Toolkit</span>
+</h2>
+<div class="accordion" id="accordionGroup">
+<div class="accordion-item" data-controller="draggable-modal">
+<h3 class="accordion-header guidance">
+<button aria-controls="collapseOne" aria-expanded="true" class="accordion-button" data-bs-target="#collapseOne" data-bs-toggle="collapse" type="button">
+<span>Guidance</span>
+</button>
+</h3>
+<div class="accordion-collapse collapse show" data-bs-parent="#accordionGroup" id="collapseOne">
+<div class="accordion-body">
+<div class="Video">
+<div class="h4">
+<a data-action="draggable-modal#show" data-template="#tkvid-133" data-title="Single Metric View Tour" aria-label="Open video: Single Metric View Tour" href="#">Single Metric View Tour
+</a></div>
+<template id="tkvid-133">
+<div class="embed-container">
+<iframe allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" data-ad-url="" data-regular-url="https://www.youtube.com/embed/aiUtjmV_r7E?enablejsapi=1&amp;origin=https%3A%2F%2Fdatavista.cccco.edu" frameborder="0" src="https://www.youtube.com/embed/aiUtjmV_r7E?enablejsapi=1&amp;origin=https%3A%2F%2Fdatavista.cccco.edu" title="Video: Single Metric View Tour"></iframe>
+</div>
+<div class="d-flex justify-content-between">
+<p class="transcript">
+<a target="_blank" href="/resources/133/transcript">Show Transcript
+</a></p>
+</div>
+</template>
+
+</div>
+<div class="Document">
+<p>
+<a target="_new" href="/resources/13">Mapping of Colleges and Districts to Regions
+</a></p>
+</div>
+<div class="Document">
+<p>
+<a target="_new" href="/resources/8">CTE TOP Codes to Sectors
+</a></p>
+</div>
+<div class="Document">
+<p>
+<a target="_new" href="/resources/107">2025 Changes Explained: General Admit and General Admit Cohort Students Mar 2025
+</a></p>
+</div>
+<div class="Document">
+<p>
+<a target="_new" href="/resources/15">Alignment of Key Success Metrics Across Initiatives and Programs
+</a></p>
+</div>
+<div class="AllResources">
+<p>
+<a target="_new" href="/resources">View Full Resource Library</a>
+</p>
+</div>
+</div>
+<div aria-hidden="true" aria-labelledby="draggable_label" aria-modal="false" class="modal" data-action="mousedown-&gt;draggable-modal#dragStart mousemove-&gt;draggable-modal#drag mouseup-&gt;draggable-modal#dragEnd" data-draggable-modal-target="modal" id="draggable_modal" role="dialog" tabindex="-1" style="position: fixed; z-index: 1000;">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h2 aria-live="polite" class="modal-title fs-5" id="draggable_label">Video Player</h2>
+<button type="button" class="modal-move-btn" aria-label="Move video player. Use arrow keys to reposition, Escape to stop." role="application">Move</button><button aria-label="Close modal" class="btn-close" data-action="draggable-modal#close" type="button"></button>
+</div>
+<div class="modal-body"></div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+
+<div class="accordion-item">
+<h3 class="accordion-header terminology">
+<button aria-controls="metricDefinitionsBody" aria-expanded="false" class="accordion-button collapsed" data-bs-target="#metricDefinitionsBody" data-bs-toggle="collapse" type="button">
+<span>Metric Definitions</span>
+</button>
+</h3>
+<div aria-labelledby="metricDefinitionsHeader" class="accordion-collapse collapse" data-bs-parent="#accordionGroup" id="metricDefinitionsBody">
+<div class="accordion-body">
+<div class="tabbed-metrics">
+<ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+<li class="nav-item" role="presentation"><button id="pills-1s-tab" class="nav-link active" data-bs-toggle="pill" data-bs-target="#pills-1s" type="button" role="tab" aria-controls="pills-1s" aria-selected="true">1s
+</button></li><li class="nav-item" role="presentation"><button id="pills-2s-tab" class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-2s" type="button" role="tab" aria-controls="pills-2s" aria-selected="false" tabindex="-1">2s
+</button></li><li class="nav-item" role="presentation"><button id="pills-3s-tab" class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-3s" type="button" role="tab" aria-controls="pills-3s" aria-selected="false" tabindex="-1">3s
+</button></li><li class="nav-item" role="presentation"><button id="pills-4s-tab" class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-4s" type="button" role="tab" aria-controls="pills-4s" aria-selected="false" tabindex="-1">4s
+</button></li><li class="nav-item" role="presentation"><button id="pills-5s-tab" class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-5s" type="button" role="tab" aria-controls="pills-5s" aria-selected="false" tabindex="-1">5s
+</button></li><li class="nav-item" role="presentation"><button id="pills-6s-tab" class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-6s" type="button" role="tab" aria-controls="pills-6s" aria-selected="false" tabindex="-1">6s
+</button></li><li class="nav-item" role="presentation"><button id="pills-7s-tab" class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-7s" type="button" role="tab" aria-controls="pills-7s" aria-selected="false" tabindex="-1">7s
+</button></li><li class="nav-item" role="presentation"><button id="pills-8s-tab" class="nav-link" data-bs-toggle="pill" data-bs-target="#pills-8s" type="button" role="tab" aria-controls="pills-8s" aria-selected="false" tabindex="-1">8s
+</button></li></ul>
+<div class="tab-content" id="pills-tabContent">
+<div id="pills-1s" class="tab-pane fade show active" role="tabpanel" aria-labelledby="pills-1s-tab"><p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="122S (W): All General Admit Students" data-modaldata-body="#metric-249" href="#">122S (W): All General Admit Students</a>
+<template id="metric-249">
+<p>All students who had an enrollment as a general admit student in at least one term of the selected year</p>
+<p><a target="_blank" href="/metrics/249">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="122S (X): Adult Education or English as a Second Language Students" data-modaldata-body="#metric-250" href="#">122S (X): Adult Education or English as a Second Language Students</a>
+<template id="metric-250">
+<p>Students who enrolled in the selected year with a goal of building foundational literacy, quantitative, and English-language skills</p>
+<p><a target="_blank" href="/metrics/250">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="122S (Y): Short-Term Career Education Students" data-modaldata-body="#metric-251" href="#">122S (Y): Short-Term Career Education Students</a>
+<template id="metric-251">
+<p>Students who enrolled in the selected year with a goal of building skills to enter or advance in their careers</p>
+<p><a target="_blank" href="/metrics/251">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="122S (Z): Degree/Transfer Students" data-modaldata-body="#metric-252" href="#">122S (Z): Degree/Transfer Students</a>
+<template id="metric-252">
+<p>Students who enrolled in the selected year with a goal of earning a two-year and/or four-year degree</p>
+<p><a target="_blank" href="/metrics/252">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="122S (U): Undecided/Other Students" data-modaldata-body="#metric-253" href="#">122S (U): Undecided/Other Students</a>
+<template id="metric-253">
+<p>Students who enrolled in the selected year with a goal of life-long learning, fulfilling requirements of a four-year institution while already enrolled in a four-year institution, or those undecided as to their goal</p>
+<p><a target="_blank" href="/metrics/253">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="129S (W): Skills-Builder Students" data-modaldata-body="#metric-466" href="#">129S (W): Skills-Builder Students</a>
+<template id="metric-466">
+<p>Students who passed all vocational courses and did not earn a California community college award, and who did not enroll in any postsecondary institution in the following year</p>
+<p><a target="_blank" href="/metrics/466">View Metric from Dictionary</a></p>
+</template>
+</p>
+</div><div id="pills-2s" class="tab-pane fade" role="tabpanel" aria-labelledby="pills-2s-tab"><p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="206S (W): Student Centered Funding Formula Economically Disadvantaged" data-modaldata-body="#metric-457" href="#">206S (W): Student Centered Funding Formula Economically Disadvantaged</a>
+<template id="metric-457">
+<p>Students considered economically disadvantaged using the Student Centered Funding Formula definition</p>
+<p><a target="_blank" href="/metrics/457">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="207S (W): Students Who Took Non-Introductory Courses" data-modaldata-body="#metric-465" href="#">207S (W): Students Who Took Non-Introductory Courses</a>
+<template id="metric-465">
+<p>Students who took at least one non-introductory course in the selected year</p>
+<p><a target="_blank" href="/metrics/465">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="211S (W): Students Who Ever Participated in EOPS" data-modaldata-body="#metric-458" href="#">211S (W): Students Who Ever Participated in EOPS</a>
+<template id="metric-458">
+<p>Students who were ever flagged as participating in Extended Opportunity Programs and Services (EOPS), at any California community college</p>
+<p><a target="_blank" href="/metrics/458">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="212S (W): Students Who Ever Took a Math or English Basic Skills Course" data-modaldata-body="#metric-459" href="#">212S (W): Students Who Ever Took a Math or English Basic Skills Course</a>
+<template id="metric-459">
+<p>Students who were ever took a credit or noncredit math, English or reading basic skills course</p>
+<p><a target="_blank" href="/metrics/459">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="213S (W): Students Who Were Ever English Language Learners" data-modaldata-body="#metric-460" href="#">213S (W): Students Who Were Ever English Language Learners</a>
+<template id="metric-460">
+<p>Students who ever took a credit or noncredit ESL course at any California community college</p>
+<p><a target="_blank" href="/metrics/460">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="215S (W): Part-Time Students with Less Than 12 Units in Any Primary Term of Enrollment in the Selected Year" data-modaldata-body="#metric-461" href="#">215S (W): Part-Time Students with Less Than 12 Units in Any Primary Term of Enrollment in the Selected Year</a>
+<template id="metric-461">
+<p>Students who were enrolled part time in any term in which they were enrolled during the selected year at the selected institution</p>
+<p><a target="_blank" href="/metrics/461">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="217S (W): First-Time Students" data-modaldata-body="#metric-462" href="#">217S (W): First-Time Students</a>
+<template id="metric-462">
+<p>Students, who had never previously attended any postsecondary institution, who enrolled as a non-special admit for the first time at any community college</p>
+<p><a target="_blank" href="/metrics/462">View Metric from Dictionary</a></p>
+</template>
+</p>
+</div><div id="pills-3s" class="tab-pane fade" role="tabpanel" aria-labelledby="pills-3s-tab"><p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="300S (U,W,X,Y,Z): Applicants Who Enrolled in the Same Community College in the Selected Year" data-modaldata-body="#metric-290" href="#">300S (U,W,X,Y,Z): Applicants Who Enrolled in the Same Community College in the Selected Year</a>
+<template id="metric-290">
+<p>Among applicants who indicated an intent to enroll in the selected college in the selected year, who indicated a goal to place them in the selected student journey, the proportion who enrolled in at least one term as a general admit student in the same community college in the selected year</p>
+<p><a target="_blank" href="/metrics/290">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="301S (U,W,X,Y,Z): Applicants Who Enrolled in Any Community College in the Selected Year" data-modaldata-body="#metric-291" href="#">301S (U,W,X,Y,Z): Applicants Who Enrolled in Any Community College in the Selected Year</a>
+<template id="metric-291">
+<p>Among applicants who indicated an intent to enroll in the selected college in the selected year, who indicated a goal to place them in the selected student journey, the proportion who enrolled in at least one term as a general admit student at any community college in the selected year</p>
+<p><a target="_blank" href="/metrics/291">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="304S (W): Students Who Persisted in All Three Consecutive Primary Terms at the Same College" data-modaldata-body="#metric-504" href="#">304S (W): Students Who Persisted in All Three Consecutive Primary Terms at the Same College</a>
+<template id="metric-504">
+<p>Among students who enrolled in at least one course in a TOP code in any term of the selected year at the selected institution who did not transfer or who did not earn an award in the selected year, the percentage who enrolled in at least one course in any TOP code in the next two consecutive primary semesters or in the next three consecutive primary quarters at the selected college</p>
+<p><a target="_blank" href="/metrics/504">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="305S (W): Students Who Persisted in All Three Consecutive Primary Terms at Any College" data-modaldata-body="#metric-479" href="#">305S (W): Students Who Persisted in All Three Consecutive Primary Terms at Any College</a>
+<template id="metric-479">
+<p>Among students who enrolled in at least one course in a TOP code in any term of the selected year at the selected institution who did not transfer or who did not earn an award in the selected year, the percentage who enrolled in at least one course in any TOP code in the next two consecutive primary semesters or in the next three consecutive primary quarters at any college</p>
+<p><a target="_blank" href="/metrics/479">View Metric from Dictionary</a></p>
+</template>
+</p>
+</div><div id="pills-4s" class="tab-pane fade" role="tabpanel" aria-labelledby="pills-4s-tab"><p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="400S (U,W,X): Students Who Completed an Educational Functioning Level Gain (EFL and Course Progression)" data-modaldata-body="#metric-292" href="#">400S (U,W,X): Students Who Completed an Educational Functioning Level Gain (EFL and Course Progression)</a>
+<template id="metric-292">
+<p>Among students in selected student journey, the percentage who had one or more skills gains, measured by advancing one or more CB21 or SA07 levels or by improving one or more educational functioning levels in the selected year</p>
+<p><a target="_blank" href="/metrics/292">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="401S (W):  Number of Locally Issued Certificates Awarded" data-modaldata-body="#metric-488" href="#">401S (W):  Number of Locally Issued Certificates Awarded</a>
+<template id="metric-488">
+<p>Count of locally-issued certificates awarded in the selected year on the selected TOP code for students and who were enrolled in the district in the selected year where and when the student earned the award</p>
+<p><a target="_blank" href="/metrics/488">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="402S (U,W,Y): Students Who Earned Nine or More Career Education Units Within the District in a Single Year" data-modaldata-body="#metric-302" href="#">402S (U,W,Y): Students Who Earned Nine or More Career Education Units Within the District in a Single Year</a>
+<template id="metric-302">
+<p>Among students in selected student journey, the proportion who successfully completed nine or more career education semester units in the selected year within the district</p>
+<p><a target="_blank" href="/metrics/302">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="403S (U,W,Y): Students Who Completed a Noncredit CTE or Workforce Preparation Course" data-modaldata-body="#metric-301" href="#">403S (U,W,Y): Students Who Completed a Noncredit CTE or Workforce Preparation Course</a>
+<template id="metric-301">
+<p>Among all students with a noncredit enrollment on a CTE TOP code or a noncredit enrollment in a workforce preparation course, the proportion who completed a noncredit career education or workforce preparation course or had 48 or more contact hours in noncredit career education course(s) or workforce preparation course(s) in the selected year</p>
+<p><a target="_blank" href="/metrics/301">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="406S (U,W,Z): Students Who Persisted from Fall to Spring at the Same Community College" data-modaldata-body="#metric-306" href="#">406S (U,W,Z): Students Who Persisted from Fall to Spring at the Same Community College</a>
+<template id="metric-306">
+<p>Among students in selected student journey, the proportion who persisted from fall to spring at the same college in the selected year, excluding students who completed an award or transferred to a postsecondary institution</p>
+<p><a target="_blank" href="/metrics/306">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="407S (U,W,Z): Students Who Persisted from Fall to Spring at Any Community College" data-modaldata-body="#metric-307" href="#">407S (U,W,Z): Students Who Persisted from Fall to Spring at Any Community College</a>
+<template id="metric-307">
+<p>Among students in selected student journey, the proportion who persisted from fall to spring at any community college in the selected year, excluding students who completed an award or transferred to a postsecondary institution</p>
+<p><a target="_blank" href="/metrics/307">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="408S (A,B,D,T,U,W,Y): Course Success Rate" data-modaldata-body="#metric-293" href="#">408S (A,B,D,T,U,W,Y): Course Success Rate</a>
+<template id="metric-293">
+<p>Among enrollments by students in selected student journey, the course success rate in the selected year</p>
+<p><a target="_blank" href="/metrics/293">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="409S (W): Course Retention Rate" data-modaldata-body="#metric-477" href="#">409S (W): Course Retention Rate</a>
+<template id="metric-477">
+<p>Among all credit enrollments, percentage of enrollments where students did not withdraw and received a valid grade in the selected year</p>
+<p><a target="_blank" href="/metrics/477">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="420S (W): Number of Chancellor’s Office Approved Credit or Noncredit Certificates Awarded" data-modaldata-body="#metric-492" href="#">420S (W): Number of Chancellor’s Office Approved Credit or Noncredit Certificates Awarded</a>
+<template id="metric-492">
+<p>Count of Chancellor’s Office-approved credit or noncredit certificates awarded in the selected year on the selected TOP code for students and who were enrolled in the district in the selected year where and when the student earned the award</p>
+<p><a target="_blank" href="/metrics/492">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="433S (W): Number of Chancellor’s Office Approved Credit Certificates Awarded" data-modaldata-body="#metric-491" href="#">433S (W): Number of Chancellor’s Office Approved Credit Certificates Awarded</a>
+<template id="metric-491">
+<p>Count of Chancellor’s Office-approved credit certificates awarded in the selected year on the selected TOP code for students and who were enrolled in the district in the selected year where and when the student earned the award</p>
+<p><a target="_blank" href="/metrics/491">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="434S (W): Number of AA or AS Degrees (Not for Transfer) Awarded" data-modaldata-body="#metric-493" href="#">434S (W): Number of AA or AS Degrees (Not for Transfer) Awarded</a>
+<template id="metric-493">
+<p>Count of AA or AS Degrees (not for transfer) awarded in the selected year on the selected TOP code for students and who were enrolled in the district in the selected year where and when the student earned the award</p>
+<p><a target="_blank" href="/metrics/493">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="435S (W): Number of Associate Degrees for Transfer Awarded" data-modaldata-body="#metric-494" href="#">435S (W): Number of Associate Degrees for Transfer Awarded</a>
+<template id="metric-494">
+<p>Count of AA or AS Degrees for Transfer awarded in the selected year on the selected TOP code for students and who were enrolled in the district in the selected year where and when the student earned the award</p>
+<p><a target="_blank" href="/metrics/494">View Metric from Dictionary</a></p>
+</template>
+</p>
+</div><div id="pills-5s" class="tab-pane fade" role="tabpanel" aria-labelledby="pills-5s-tab"><p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="500S (U,W,X): Students Who Transitioned to ASE" data-modaldata-body="#metric-300" href="#">500S (U,W,X): Students Who Transitioned to ASE</a>
+<template id="metric-300">
+<p>Among students in selected student journey who were enrolled in noncredit adult basic education or noncredit English as a Second Language in the selected year, the proportion who completed one or more levels of adult education by transitioning from ABE or ESL to adult secondary education in the selected year or subsequent year for the first time ever at any institution</p>
+<p><a target="_blank" href="/metrics/300">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="501S (A,B,D,T,U,W,Z): Students Who Completed Both Transfer-Level Math and English Within the District in the First Year Aligned with SCFF" data-modaldata-body="#metric-294" href="#">501S (A,B,D,T,U,W,Z): Students Who Completed Both Transfer-Level Math and English Within the District in the First Year Aligned with SCFF</a>
+<template id="metric-294">
+<p>Among students in selected student journey, the proportion who completed both transfer-level math and English in their first academic year of credit enrollment within the district</p>
+<p><a target="_blank" href="/metrics/294">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="502S (A,B,D,T,U,W,Z): Students Who Completed Transfer-Level Math Within the District in the First Year Aligned with SCFF" data-modaldata-body="#metric-295" href="#">502S (A,B,D,T,U,W,Z): Students Who Completed Transfer-Level Math Within the District in the First Year Aligned with SCFF</a>
+<template id="metric-295">
+<p>Among students in selected student journey, the proportion who completed transfer-level math in their first academic year of credit enrollment within the district</p>
+<p><a target="_blank" href="/metrics/295">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="503S (A,B,D,T,U,W,Z): Students Who Completed Transfer-Level English Within the District in the First Year Aligned with SCFF" data-modaldata-body="#metric-296" href="#">503S (A,B,D,T,U,W,Z): Students Who Completed Transfer-Level English Within the District in the First Year Aligned with SCFF</a>
+<template id="metric-296">
+<p>Among students in selected student journey, the proportion who completed transfer-level English in their first academic year of credit enrollment within the district</p>
+<p><a target="_blank" href="/metrics/296">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="541S (D,T,U,W,Z): Students Who Completed Both Transfer-Level Math and English Within the District in Their First Academic Year or Within Three Years for Credit ESL Students" data-modaldata-body="#metric-297" href="#">541S (D,T,U,W,Z): Students Who Completed Both Transfer-Level Math and English Within the District in Their First Academic Year or Within Three Years for Credit ESL Students</a>
+<template id="metric-297">
+<p>Among students in selected student journey, the proportion who completed both transfer-level math and English in their first academic year of credit enrollment from their first term within the CC district allowing for students who enrolled in credit ESL to complete transfer-level math and English within three complete years from first term</p>
+<p><a target="_blank" href="/metrics/297">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="542S (D,T,U,W,Z): Students Who Completed Transfer-Level Math Within the District in Their First Academic Year or Within Three Years for Credit ESL Students" data-modaldata-body="#metric-298" href="#">542S (D,T,U,W,Z): Students Who Completed Transfer-Level Math Within the District in Their First Academic Year or Within Three Years for Credit ESL Students</a>
+<template id="metric-298">
+<p>Among students in selected student journey, the proportion who completed transfer-level math in their first academic year of credit enrollment from their first term within the CC district allowing for students who ever enrolled in credit ESL to complete transfer-level math within three complete years from first term</p>
+<p><a target="_blank" href="/metrics/298">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="543S (D,T,U,W,Z): Students Who Completed Transfer-Level English Within the District in Their First Academic Year or Within Three Years for Credit ESL Students" data-modaldata-body="#metric-299" href="#">543S (D,T,U,W,Z): Students Who Completed Transfer-Level English Within the District in Their First Academic Year or Within Three Years for Credit ESL Students</a>
+<template id="metric-299">
+<p>Among students in selected student journey, the proportion who completed transfer-level English in their first academic year of credit enrollment from their first term within the CC district allowing for students who ever enrolled in credit ESL to complete transfer-level English within three complete years from first term</p>
+<p><a target="_blank" href="/metrics/299">View Metric from Dictionary</a></p>
+</template>
+</p>
+</div><div id="pills-6s" class="tab-pane fade" role="tabpanel" aria-labelledby="pills-6s-tab"><p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="602S (U,W,X): Students Who Transitioned to Postsecondary for the First-Time" data-modaldata-body="#metric-308" href="#">602S (U,W,X): Students Who Transitioned to Postsecondary for the First-Time</a>
+<template id="metric-308">
+<p>Among students in selected student journey, the number of students who took a noncredit adult basic education, noncredit adult secondary education, or noncredit ESL course and subsequently enrolled in either a career education course or any college level credit course or was flagged as pre-apprenticeship in the selected or subsequent year for the first-time in the system</p>
+<p><a target="_blank" href="/metrics/308">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="603S (U,W,X,Y,Z): Students Who Earned a Chancellor's Office Approved Credit Certificate" data-modaldata-body="#metric-309" href="#">603S (U,W,X,Y,Z): Students Who Earned a Chancellor's Office Approved Credit Certificate</a>
+<template id="metric-309">
+<p>Among students in selected student journey, the number who earned a Chancellor's Office approved credit certificate and had an enrollment in the selected year in the district</p>
+<p><a target="_blank" href="/metrics/309">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="604S (U,W,X,Y,Z): Students Who Earned Noncredit Certificate" data-modaldata-body="#metric-310" href="#">604S (U,W,X,Y,Z): Students Who Earned Noncredit Certificate</a>
+<template id="metric-310">
+<p>Among all students, the number who earned a noncredit certificate and had an enrollment in the selected year in the district</p>
+<p><a target="_blank" href="/metrics/310">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="606S (W): Students Who Earned Locally Issued Certificates" data-modaldata-body="#metric-485" href="#">606S (W): Students Who Earned Locally Issued Certificates</a>
+<template id="metric-485">
+<p>Number of unduplicated students who earned locally issued certificates or certificates not approved by the Chancellor’s Office on the selected TOP code in the selected year and who were enrolled in the same district in the selected year where and when the student earned the award</p>
+<p><a target="_blank" href="/metrics/485">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="607S (U,W,X,Y,Z): Students Who Earned an AA or AS Degree Not for Transfer" data-modaldata-body="#metric-311" href="#">607S (U,W,X,Y,Z): Students Who Earned an AA or AS Degree Not for Transfer</a>
+<template id="metric-311">
+<p>Among students in selected student journey, the number who earned an AA or AS degree not for transfer and had an enrollment in the selected year in the district</p>
+<p><a target="_blank" href="/metrics/311">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="608S (D,T,U,W,X,Y,Z): Students Who Earned an Associate Degree for Transfer (ADT)" data-modaldata-body="#metric-312" href="#">608S (D,T,U,W,X,Y,Z): Students Who Earned an Associate Degree for Transfer (ADT)</a>
+<template id="metric-312">
+<p>Among students in selected student journey, the number who earned an associate degree for transfer (ADT) and had an enrollment in the selected year in the CC district</p>
+<p><a target="_blank" href="/metrics/312">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="609S (T,U,W,X,Y,Z): Students Who Earned a Community College Bachelor's Degree" data-modaldata-body="#metric-314" href="#">609S (T,U,W,X,Y,Z): Students Who Earned a Community College Bachelor's Degree</a>
+<template id="metric-314">
+<p>Among students in selected student journey, the number who earned a community college bachelor's degree and had an enrollment in the selected year in the CC district</p>
+<p><a target="_blank" href="/metrics/314">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="610S (U,W,X,Y,Z): Students Who Attained Apprenticeship Journey Level Status" data-modaldata-body="#metric-316" href="#">610S (U,W,X,Y,Z): Students Who Attained Apprenticeship Journey Level Status</a>
+<template id="metric-316">
+<p>Among students in selected student journey, the number of students who attained apprenticeship journey status in the selected year and who were enrolled at any community college in the year that they started the apprenticeship program</p>
+<p><a target="_blank" href="/metrics/316">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="613S (D,T,U,W,Z): Average Number of Semester Units Accumulated by All First-Time Associate Degree Earners" data-modaldata-body="#metric-318" href="#">613S (D,T,U,W,Z): Average Number of Semester Units Accumulated by All First-Time Associate Degree Earners</a>
+<template id="metric-318">
+<p>Among students in the selected student journey who were enrolled and who earned an associate degree for the first time in the selected year, the average number of semester units in the California community college system earned up to and including the selected year</p>
+<p><a target="_blank" href="/metrics/318">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="614S (D,T,U,W,Z): Students Who Transferred to a CSU or UC Institution" data-modaldata-body="#metric-325" href="#">614S (D,T,U,W,Z): Students Who Transferred to a CSU or UC Institution</a>
+<template id="metric-325">
+<p>Among students in selected student journey, the number of students who earned 12 or more units at any time and at any college up to and including the selected year, who exited the community college system, and who enrolled in a CSU or UC in the subsequent year</p>
+<p><a target="_blank" href="/metrics/325">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="615S (D,T,U,W,Z): Students Who Transferred to a Private Four-Year College In-State" data-modaldata-body="#metric-326" href="#">615S (D,T,U,W,Z): Students Who Transferred to a Private Four-Year College In-State</a>
+<template id="metric-326">
+<p>Among students in selected student journey, the number of students who earned 12 or more units at any time and at any college up to and including the selected year, who exited the community college system, and who enrolled in a private college in-state in the subsequent year</p>
+<p><a target="_blank" href="/metrics/326">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="616S (D,T,U,W,Z): Students Who Transferred to Out of State Four-Year College" data-modaldata-body="#metric-327" href="#">616S (D,T,U,W,Z): Students Who Transferred to Out of State Four-Year College</a>
+<template id="metric-327">
+<p>Among students in selected student journey, the number of students who earned 12 or more units at any time and at any college up to and including the selected year, who exited the community college system, and who enrolled in any out of state four-year institution in the subsequent year</p>
+<p><a target="_blank" href="/metrics/327">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="617S (U,W,Z): Average Number of Semester Units Accumulated by All First-Time AA/AS Degree (Not for Transfer) Earners" data-modaldata-body="#metric-319" href="#">617S (U,W,Z): Average Number of Semester Units Accumulated by All First-Time AA/AS Degree (Not for Transfer) Earners</a>
+<template id="metric-319">
+<p>Among students in the selected student journey who earned an associate degree (not for transfer) for the first time in the selected year, the average number of semester units in the California community college system earned up to and including the selected year</p>
+<p><a target="_blank" href="/metrics/319">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="618S (D,T,U,W,Z): Average Number of Semester Units Accumulated by All First-Time Associate Degree for Transfer Earners" data-modaldata-body="#metric-320" href="#">618S (D,T,U,W,Z): Average Number of Semester Units Accumulated by All First-Time Associate Degree for Transfer Earners</a>
+<template id="metric-320">
+<p>Among students in the selected student journey who earned an associate degree for transfer for the first time in the selected year, the average number of semester units in the California community college system earned up to and including the selected year</p>
+<p><a target="_blank" href="/metrics/320">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="619S (A,B,D,T,U,W,X,Y,Z): Students Who Attained the Vision Goal Completion Definition" data-modaldata-body="#metric-315" href="#">619S (A,B,D,T,U,W,X,Y,Z): Students Who Attained the Vision Goal Completion Definition</a>
+<template id="metric-315">
+<p>Among students in selected student journey, the number of students who earned one or more of the following: Chancellor's Office approved certificate, associate degree, and/or CCC baccalaureate degree, and had an enrollment in the selected year in the district</p>
+<p><a target="_blank" href="/metrics/315">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="621S (D,T,U,W,Z): Students Who Transferred to Non-Profit Independent Private Four-Year College" data-modaldata-body="#metric-328" href="#">621S (D,T,U,W,Z): Students Who Transferred to Non-Profit Independent Private Four-Year College</a>
+<template id="metric-328">
+<p>Among students in selected student journey, the number of students who earned 12 or more units at any time and at any college up to and including the selected year, who exited the community college system, and who enrolled in any non-profit independent private college in the subsequent year</p>
+<p><a target="_blank" href="/metrics/328">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="622S (W): Average Time to Attain an Associate or Bachelor’s Degree" data-modaldata-body="#metric-487" href="#">622S (W): Average Time to Attain an Associate or Bachelor’s Degree</a>
+<template id="metric-487">
+<p>Among students who attained an associate or bachelor’s degree, the average time for attainment of that degree</p>
+<p><a target="_blank" href="/metrics/487">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="625S (W): Students Who Earned a Degree or Certificate (Completers)" data-modaldata-body="#metric-484" href="#">625S (W): Students Who Earned a Degree or Certificate (Completers)</a>
+<template id="metric-484">
+<p>Number of unduplicated students who earned one or more noncredit certificates, Chancellor's Office approved credit certificates, associate degrees, or community college bachelor’s degrees in the selected year and who were also enrolled within the same district in the selected year where and when the student earned the award</p>
+<p><a target="_blank" href="/metrics/484">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="626S (W): Students Who Earned a Chancellor’s Office Approved Credit or Noncredit Certificate" data-modaldata-body="#metric-486" href="#">626S (W): Students Who Earned a Chancellor’s Office Approved Credit or Noncredit Certificate</a>
+<template id="metric-486">
+<p>Number of unduplicated students who earned a  Chancellor’s Office approved credit or noncredit certificate on the selected TOP code in the selected year and who were enrolled in the same district in the selected year where and when the student earned the award</p>
+<p><a target="_blank" href="/metrics/486">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="627S (D,T,U,W,Z): Average Number of Quarter Units Accumulated by All First-Time Associate Degree Earners" data-modaldata-body="#metric-321" href="#">627S (D,T,U,W,Z): Average Number of Quarter Units Accumulated by All First-Time Associate Degree Earners</a>
+<template id="metric-321">
+<p>Among students in the selected student journey who earned an associate degree for the first time in the selected year, the average number of quarter units in the California community college system earned up to and including the selected year</p>
+<p><a target="_blank" href="/metrics/321">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="628S (U,W,Z): Average Number of Quarter Units Accumulated by All First-Time AA/AS Degree (Not for Transfer) Earners" data-modaldata-body="#metric-322" href="#">628S (U,W,Z): Average Number of Quarter Units Accumulated by All First-Time AA/AS Degree (Not for Transfer) Earners</a>
+<template id="metric-322">
+<p>Among students in the selected student journey who earned an associate degree (not for transfer) for the first-time in the selected year, the average number of quarter units in the California community college system earned up to and including the selected year</p>
+<p><a target="_blank" href="/metrics/322">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="629S (D,T,U,W,Z): Average Number of Quarter Units Accumulated by All First-Time Associate Degree for Transfer Earners" data-modaldata-body="#metric-323" href="#">629S (D,T,U,W,Z): Average Number of Quarter Units Accumulated by All First-Time Associate Degree for Transfer Earners</a>
+<template id="metric-323">
+<p>Among students in the selected student journey who earned an associate degree for transfer for the first-time in the selected year, the average number of quarter units in the California community college system earned up to and including the selected year</p>
+<p><a target="_blank" href="/metrics/323">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="631S (D,T,U,W,X,Y,Z): Students Who Earned any Associate Degree" data-modaldata-body="#metric-313" href="#">631S (D,T,U,W,X,Y,Z): Students Who Earned any Associate Degree</a>
+<template id="metric-313">
+<p>Among students in selected student journey, the number who earned an associate degree and had an enrollment in the selected year in the CC district</p>
+<p><a target="_blank" href="/metrics/313">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="641S (A,B,U,W,Z): Students Who Attained the Vision Definition of Success or Who Transferred to any Four-Year Institution" data-modaldata-body="#metric-329" href="#">641S (A,B,U,W,Z): Students Who Attained the Vision Definition of Success or Who Transferred to any Four-Year Institution</a>
+<template id="metric-329">
+<p>EITHER among students in selected student journey, the number of students who earned one or more of the following: Chancellor's Office approved certificate, associate degree, and/or CCC baccalaureate degree, and had an enrollment in the selected year in the district
+OR among students in selected student journey who earned 12 or more units at any time and at any college up to and including the selected year and who exited the community college system, the number of students who enrolled in any four-year postsecondary institution in the subsequent year</p>
+<p><a target="_blank" href="/metrics/329">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="650S (A,B,D,T,U,W,X,Y,Z): Students Who Transferred to any Four-Year Postsecondary Institution" data-modaldata-body="#metric-324" href="#">650S (A,B,D,T,U,W,X,Y,Z): Students Who Transferred to any Four-Year Postsecondary Institution</a>
+<template id="metric-324">
+<p>Among students in selected student journey, the number of students who earned 12 or more units at any time and at any college up to and including the selected year, who exited the community college system and who enrolled in any four-year postsecondary institution in the subsequent year</p>
+<p><a target="_blank" href="/metrics/324">View Metric from Dictionary</a></p>
+</template>
+</p>
+</div><div id="pills-7s" class="tab-pane fade" role="tabpanel" aria-labelledby="pills-7s-tab"><p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="700S (U,W,X): Unemployed Students Who Became Employed" data-modaldata-body="#metric-334" href="#">700S (U,W,X): Unemployed Students Who Became Employed</a>
+<template id="metric-334">
+<p>Among students in selected student journey who exited the community college system and did not transfer to any postsecondary institution, the proportion of students who were unemployed and became employed after exiting college</p>
+<p><a target="_blank" href="/metrics/334">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="701S (U,W,Y,Z): CTE Exiters Who Reported Working in a Job Closely Related to Their Field of Study" data-modaldata-body="#metric-335" href="#">701S (U,W,Y,Z): CTE Exiters Who Reported Working in a Job Closely Related to Their Field of Study</a>
+<template id="metric-335">
+<p>Among CTE students in selected student journey who responded to the CTE Outcomes Survey and who did not transfer to any postsecondary institution, the proportion who reported that they are working in a job very closely or closely related to their field of study</p>
+<p><a target="_blank" href="/metrics/335">View Metric from Dictionary</a></p>
+</template>
+</p>
+</div><div id="pills-8s" class="tab-pane fade" role="tabpanel" aria-labelledby="pills-8s-tab"><p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="800S (U,W,X,Y,Z): Median Annual Earnings of Students After Exit" data-modaldata-body="#metric-336" href="#">800S (U,W,X,Y,Z): Median Annual Earnings of Students After Exit</a>
+<template id="metric-336">
+<p>Among students in selected student journey who exited the community college system and who did not transfer to any postsecondary institution, median earnings following the academic year of exit</p>
+<p><a target="_blank" href="/metrics/336">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="801S (U,W,X,Y,Z): Median Change in Earnings of Students After Exit" data-modaldata-body="#metric-337" href="#">801S (U,W,X,Y,Z): Median Change in Earnings of Students After Exit</a>
+<template id="metric-337">
+<p>Among students in selected student journey who exited the community college system and who did not transfer to any postsecondary institution, median change in earnings between the fiscal quarter two quarters prior to the academic year of entry and the fiscal quarter two quarters after the academic year of exit from the last college attended</p>
+<p><a target="_blank" href="/metrics/337">View Metric from Dictionary</a></p>
+</template>
+</p>
+<p class="toolkit-metric">
+<a data-bs-toggle="modal" data-bs-target="#tour" data-modaldata-title="802S (T,U,W,Y,Z): Proportion of Students After Exit Who Attained the Living Wage" data-modaldata-body="#metric-338" href="#">802S (T,U,W,Y,Z): Proportion of Students After Exit Who Attained the Living Wage</a>
+<template id="metric-338">
+<p>Among students in selected student journey who exited the community college system and who did not transfer to any postsecondary institution, the proportion who attained the district county living wage for a single adult measured immediately following the academic year of exit</p>
+<p><a target="_blank" href="/metrics/338">View Metric from Dictionary</a></p>
+</template>
+</p>
+</div></div>
+</div>
+<div class="metric-search mb-3">
+<form data-turbo-frame="metric-definitions-list" data-controller="metric-autocomplete" data-metric-autocomplete-target="form" action="" accept-charset="UTF-8" method="get"><input type="text" name="search" id="search" class="form-control" placeholder="Search metrics..." data-action="input-&gt;metric-autocomplete#search" data-metric-autocomplete-target="input" data-minimum-characters="3">
+</form></div>
+<turbo-frame id="metric-definitions-list"><p>
+<a class="view-dictionary" target="_new" href="/metrics?q%5Bwith_data_view_sids%5D%5B%5D=single_metric_nsa">View Dictionary</a>
+</p>
+
+</turbo-frame></div>
+</div>
+</div>
+
+
+</div>
+</turbo-frame></div>
+
+</div>
+</section>
+
+</main>
+<footer>
+<div class="container">
+<a class="backtop" href="#skiptocontent" title="back to top">
+<span class="visually-hidden">
+back to top
+</span>
+</a>
+<div class="row">
+<div class="col-lg-4">
+<a class="logo-ccc" href="https://www.cccco.edu">
+<img alt="Powered by California Community Colleges" src="/assets/logo-ccc-8d09c740e0634de978270b2c38e67cec3a42145c447488773ecbcb4bd7d7754f.svg">
+</a>
+</div>
+<div class="col-lg-8">
+<p>
+<strong>
+Built in partnership with
+<a href="https://www.wested.org">WestEd</a>
+</strong>
+</p>
+<p>
+Copyright ©2024-2026 California Community Colleges Chancellor's Office
+</p>
+<p>
+<a href="/contact">Contact Us</a>
+|
+<a href="https://www.cccco.edu/Privacy-Statement">Privacy Statement</a>
+|
+<a href="https://www.cccco.edu/Terms-of-Use">Terms of Use</a>
+|
+<a href="https://www.cccco.edu/Accessibility">Accessibility</a>
+|
+<a href="/users/sign_in">Admin Login</a>
+</p>
+</div>
+</div>
+</div>
+</footer>
+
+
+<div id="draggable-modal-live" aria-live="polite" aria-atomic="true" class="visually-hidden"></div></body><cs-native-frame-holder hidden=""><template shadowrootmode="closed"><iframe id="cs-native-frame" title="Intentionally blank" hidden="" sandbox="allow-same-origin"></iframe></template></cs-native-frame-holder></html>

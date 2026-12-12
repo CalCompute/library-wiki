@@ -2,8 +2,8 @@
 title: "Empire AI"
 type: entity
 created: 2026-10-15
-updated: 2026-11-12
-source_count: 9
+updated: 2026-12-07
+source_count: 11
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C]
@@ -21,7 +21,7 @@ elements: [A, B, C]
 
 ## Sources
 
-Publisher of 4 sources in this library.
+Publisher of 6 sources in this library.
 
 - [2026-10-14 SB-53 Assembly Floor analysis](../sources/2026-10-14%20SB-53%20Assembly%20Floor%20analysis.md)
 - [California Report on Frontier AI Policy 2025-06-17](../sources/California%20Report%20on%20Frontier%20AI%20Policy%202025-06-17.md)
@@ -32,3 +32,5 @@ Publisher of 4 sources in this library.
 - [Hochul Empire AI expansion 2025-05-09 (web)](../sources/Hochul%20Empire%20AI%20expansion%202025-05-09%20%28web%29.md)
 - [NY Economic Development Law 361 Empire AI (web)](../sources/NY%20Economic%20Development%20Law%20361%20Empire%20AI%20%28web%29.md)
 - [Hochul NY AI science and safety research launch (web)](../sources/Hochul%20NY%20AI%20science%20and%20safety%20research%20launch%20%28web%29.md)
+- [Empire AI Consortium Form 990 FY2025 (web)](../sources/Empire%20AI%20Consortium%20Form%20990%20FY2025%20%28web%29.md)
+- [Empire AI Consortium Form 990 FY2025 Schedule O (web)](../sources/Empire%20AI%20Consortium%20Form%20990%20FY2025%20Schedule%20O%20%28web%29.md)

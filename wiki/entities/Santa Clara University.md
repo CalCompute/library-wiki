@@ -22,7 +22,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [Santa Clara University Sobrato 100 million gift 2017 (web)](../sources/Santa%20Clara%20University%20Sobrato%20100%20million%20gift%202017%20%28web%29.md)
 

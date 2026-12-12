@@ -2,7 +2,7 @@
 title: CCC AI microsite home (web)
 type: source
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-12-07
 source_count: 1
 tags: [E, F, C, community-colleges, ai-in-education, ai-literacy, common-cloud, vision-2030, industry-partnerships]
 elements: [E, F, C]
@@ -45,4 +45,4 @@ This is a state agency's overview page. It describes programs and principles in 
 
 - The page gives no details of the agreements with Google, Microsoft, Adobe and IBM. It shows only the start of a news item.
 - It does not say who runs the Common Cloud Data Platform or what computing it uses.
-- The page does not give the text of the HUMANS principles or the members of the AI Council.
+- The page does not give the text of the HUMANS principles or the members of the AI Council. The library now holds the text of the principles: [CCC AI guidance and policy page (web)](CCC%20AI%20guidance%20and%20policy%20page%20%28web%29.md).

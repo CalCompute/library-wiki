@@ -2,8 +2,8 @@
 title: "Stanford HAI"
 type: entity
 created: 2026-10-15
-updated: 2026-11-20
-source_count: 13
+updated: 2026-12-07
+source_count: 15
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F]
@@ -32,7 +32,7 @@ elements: [A, B, C, D, F]
 
 ## Sources
 
-Publisher of 7 sources in this library.
+Publisher of 9 sources in this library.
 
 - [California Report on Frontier AI Policy 2025-06-17](../sources/California%20Report%20on%20Frontier%20AI%20Policy%202025-06-17.md)
 - [Reich Stanford HAI profile (web)](../sources/Reich%20Stanford%20HAI%20profile%20%28web%29.md)
@@ -47,3 +47,5 @@ Publisher of 7 sources in this library.
 - [Governor AI working group release 2025-03-18](../sources/Governor%20AI%20working%20group%20release%202025-03-18.md)
 - [SB-53 Senate Judiciary analysis 2025-04-08](../sources/SB-53%20Senate%20Judiciary%20analysis%202025-04-08.md)
 - [Wiener SB 294 announcement 2023-09-13](../sources/Wiener%20SB%20294%20announcement%202023-09-13.md)
+- [Bommasani Stanford HAI profile (web)](../sources/Bommasani%20Stanford%20HAI%20profile%20%28web%29.md)
+- [Wald Stanford HAI profile (web)](../sources/Wald%20Stanford%20HAI%20profile%20%28web%29.md)

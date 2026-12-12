@@ -20,7 +20,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library. The CFA is also a party to the other sources below.
+Publisher of 3 sources in this library. The CFA is also a party to the other sources below.
 
 - [CFA PERB hearing on management's AI initiative (web)](../sources/CFA%20PERB%20hearing%20on%20management%27s%20AI%20initiative%20%28web%29.md)
 - [CSU CFA Unit 3 contract 2022-2026 (web)](../sources/CSU%20CFA%20Unit%203%20contract%202022-2026%20%28web%29.md)

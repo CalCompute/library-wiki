@@ -2,6 +2,21 @@
 
 This file is the schema of the library. It tells any agent or person how the library is built and how to keep it. Read it at the start of every session. It works with any coding agent, or with a person and a text editor. The step lists for each operation are skills in [`.agents/skills/`](.agents/skills/), linked from [Operations](#operations).
 
+## Set up
+
+- **What this is.** The public library of research sources for the CalCompute Framework Report. Anyone can read it at https://research.californiacompute.org. A clone lets a person ask a coding agent questions about the sources.
+- **Clone it, do not download the ZIP:** `git clone https://github.com/CalCompute/library-wiki.git`. A pull keeps a clone current. README.md, Read it, has a lighter clone that leaves out the PDFs and saved web pages.
+- **Its pair.** The website is `https://github.com/CalCompute/library-site.git`. Clone it beside this folder only to see the site on this computer, then follow its `AGENTS.md`, Set up. To ask questions, this folder is enough.
+
+| You want to | Do this |
+|---|---|
+| Ask what the sources say | Clone, pull, read. The Query skill, steps 1 and 2. Change nothing. |
+| See the site on this computer | Clone `library-site` beside this folder and follow its Set up. |
+| Suggest a source, a correction or a question | The site's **Suggest or correct** form. Open no pull request and no issue. |
+
+- **What a clone cannot do.** Ingest, Suggestions, Lint and the Drive push are the maintainers' operations.
+- **A reader's session.** A clone has no `.cache/`: for a source that is not rehosted, read its source page and the publisher's address. In a reader's session, do steps 1 and 2 of Start of a session, write nothing, and skip End of a session.
+
 ## Bottom line
 
 - This library holds the public research sources for the CalCompute Framework Report. The Report is due to the California Legislature by January 1, 2027, under Government Code section 11546.8 (SB 53).
@@ -211,7 +226,7 @@ Write every page to ASD-STE100 (Simplified Technical English) at about 80 percen
 
 ## Operations
 
-Each operation is a skill: a step list in `.agents/skills/<name>/SKILL.md`. Any agent or person can follow it. Open the skill before you do the work.
+Each operation is a skill: a step list in `.agents/skills/<name>/SKILL.md`. Open the skill before you do the work. Query, without its filing step, is open to anyone. The other four are the maintainers' (Set up).
 
 - [Suggestions](.agents/skills/suggestions/SKILL.md): Record a visitor's suggested source or question on the Suggestions page and take it to a consortium member for a decision.
 - [Ingest](.agents/skills/ingest/SKILL.md): Add an approved source to the CalCompute Research Library: download, source page, reading lists, entities, index, log.

@@ -6,10 +6,22 @@
   "folder": false,
   "id": "1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-12-03T19:30:53.411Z",
+  "modified": "2026-12-12T01:39:07.675Z",
   "name": "0 - LIBRARY GUIDE",
   "path": "CalCompute Library",
   "url": "https://docs.google.com/document/d/1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk/edit?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Alameda County GenAI policy.md",
+  "folder": false,
+  "id": "1ZkNmp_ljV4KdU9N1bmithkwdgjZZJau1",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:00.634Z",
+  "name": "Alameda County GenAI policy (Alameda County Information Technology Department)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1ZkNmp_ljV4KdU9N1bmithkwdgjZZJau1/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -58,6 +70,18 @@
   "name": "Assembly Journal record of agency reports March 2026 (California State Assembly, Chief Clerk, 2026-03)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1TKbTelfgkakaRCGAXremFXY8kudRxdOv/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-04 Attorney General Bagley-Keene Open Meeting Act Guide 2026.md",
+  "folder": false,
+  "id": "1ZNoGts3nCgs-Zr7rwAll_T5gZkP6rsO3",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:52:36.565Z",
+  "name": "Attorney General Bagley-Keene Open Meeting Act Guide 2026 (California Attorney General)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1ZNoGts3nCgs-Zr7rwAll_T5gZkP6rsO3/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -194,6 +218,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-04 Banking Act of 1935 49 Stat 684.md",
+  "folder": false,
+  "id": "1Ii0m7Vw9wIbQQabyrSW-SXn94xUOEFxz",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:52:41.300Z",
+  "name": "Banking Act of 1935 49 Stat 684 (U.S. Government Publishing Office (govinfo), United States Statutes at Large, 1935-08-23)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Ii0m7Vw9wIbQQabyrSW-SXn94xUOEFxz/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-11 C2C DTAB 5 research request and secure enclave update.md",
   "folder": false,
   "id": "1A_LMPgeP33EbMFZiAMRpDDas3vf1wXb0",
@@ -226,6 +262,18 @@
   "name": "CCC 2027-28 Shared Advocacy Request Executive Summary (California Community Colleges Board of Governors and Chancellor's Office)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1NBZFmQKB4uTgQ4TnyLZwun6OzjYYoeaC/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCC Data Vista region explanation.md",
+  "folder": false,
+  "id": "1llBaCAdwgWfsRAskTOXj6c9WRyPXG59I",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:02.288Z",
+  "name": "CCC Data Vista region explanation (California Community Colleges Chancellor's Office, 2025-01-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1llBaCAdwgWfsRAskTOXj6c9WRyPXG59I/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -290,6 +338,126 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO AI Workplan Accomplishments May 2026.md",
+  "folder": false,
+  "id": "1AEF_f-gjmpKV-3jpk2ea37iItZ6Pp7IO",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:04.189Z",
+  "name": "CCCCO AI Workplan Accomplishments May 2026 (California Community Colleges Chancellor's Office, 2026-05)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1AEF_f-gjmpKV-3jpk2ea37iItZ6Pp7IO/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO AI Workplan Accomplishments November 2026.md",
+  "folder": false,
+  "id": "1vXKOCZy_0ulMXkZOQ968YAI3_SZF6Ta3",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:05.957Z",
+  "name": "CCCCO AI Workplan Accomplishments November 2026 (California Community Colleges Chancellor's Office, 2026-11)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1vXKOCZy_0ulMXkZOQ968YAI3_SZF6Ta3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO Case for Change Common ERP January 2024.md",
+  "folder": false,
+  "id": "1Ce-ATd9C4Af9Q5Cw2H3p6A9v43s12Ks3",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:07.941Z",
+  "name": "CCCCO Case for Change Common ERP January 2024 (California Community Colleges Chancellor's Office, 2024-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Ce-ATd9C4Af9Q5Cw2H3p6A9v43s12Ks3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-08 CCCCO Case for Change Common ERP executive summary January 2024.md",
+  "folder": false,
+  "id": "1fiXUeiPcHpccgvATvytvdXvSLYw5dQgI",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:55:07.308Z",
+  "name": "CCCCO Case for Change Common ERP executive summary January 2024 (California Community Colleges Chancellor's Office)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1fiXUeiPcHpccgvATvytvdXvSLYw5dQgI/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO DGAW kick-off meeting recap November 2024.md",
+  "folder": false,
+  "id": "1B-BKZM3cjPWBTU9QBsjaJcsKRaPLK_IY",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:10.339Z",
+  "name": "CCCCO DGAW kick-off meeting recap November 2024 (California Community Colleges Chancellor's Office, 2024-11)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1B-BKZM3cjPWBTU9QBsjaJcsKRaPLK_IY/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO DGAW meeting recap August 2025.md",
+  "folder": false,
+  "id": "1apQyMPWounlkNCGLpand7FFOj4p9T75O",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:12.746Z",
+  "name": "CCCCO DGAW meeting recap August 2025 (California Community Colleges Chancellor's Office, 2025-08)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1apQyMPWounlkNCGLpand7FFOj4p9T75O/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO DGAW meeting recap February 2025.md",
+  "folder": false,
+  "id": "1RVsQqbbhXhsynAJb6GtOPjGZ380-p0yF",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:14.958Z",
+  "name": "CCCCO DGAW meeting recap February 2025 (California Community Colleges Chancellor's Office, 2025-02)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1RVsQqbbhXhsynAJb6GtOPjGZ380-p0yF/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO DGAW meeting recap February 2026.md",
+  "folder": false,
+  "id": "1vXt27KocZzyB9dGnQoTOSdDGGSLGDSXJ",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:19.731Z",
+  "name": "CCCCO DGAW meeting recap February 2026 (California Community Colleges Chancellor's Office, 2026-02)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1vXt27KocZzyB9dGnQoTOSdDGGSLGDSXJ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO DGAW meeting recap May 2025.md",
+  "folder": false,
+  "id": "1OuloUyYj_rH8KDS8q-aXqPwkBo5Zsmr2",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:22.343Z",
+  "name": "CCCCO DGAW meeting recap May 2025 (California Community Colleges Chancellor's Office, 2025-05)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1OuloUyYj_rH8KDS8q-aXqPwkBo5Zsmr2/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO DGAW meeting recap November 2025.md",
+  "folder": false,
+  "id": "1hAYar1RgqKU0f1R0_72JurZ6t5umleFG",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:24.697Z",
+  "name": "CCCCO DGAW meeting recap November 2025 (California Community Colleges Chancellor's Office, 2025-11)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1hAYar1RgqKU0f1R0_72JurZ6t5umleFG/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-11 CCCCO Data Science ADT form.md",
   "folder": false,
   "id": "1iybXWz4BmiSJuaNfZ6arcFwfx163Yonu",
@@ -302,6 +470,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO ESS 26-52 AI in Teaching and Learning Building Local Frameworks memo.md",
+  "folder": false,
+  "id": "1hfA5-4jG-sCkbeAdgB1gXFTpW3rEAsBk",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:26.488Z",
+  "name": "CCCCO ESS 26-52 AI in Teaching and Learning Building Local Frameworks memo (California Community Colleges Chancellor's Office)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1hfA5-4jG-sCkbeAdgB1gXFTpW3rEAsBk/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-11 CCCCO ESS 26-71 Data Science TMC memo.md",
   "folder": false,
   "id": "1Yd8VUXjCfWU5pLJ_oHjplJ0jrUygzx-_",
@@ -310,6 +490,54 @@
   "name": "CCCCO ESS 26-71 Data Science TMC memo (California Community Colleges Chancellor's Office, 2026-10-23)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1Yd8VUXjCfWU5pLJ_oHjplJ0jrUygzx-_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO Generative AI and the Future of Teaching and Learning 2024.md",
+  "folder": false,
+  "id": "1guN0oHDNJmMsFdpwUKx9TI8OHFfT3ebX",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:28.385Z",
+  "name": "CCCCO Generative AI and the Future of Teaching and Learning 2024 (California Community Colleges Chancellor's Office, 2024-07-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1guN0oHDNJmMsFdpwUKx9TI8OHFfT3ebX/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO SCTP Task Force February 2024 kick-off presentation.md",
+  "folder": false,
+  "id": "1oVy4mUUtA_R__5IjFqKAJFpOvFIDUykR",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:30.542Z",
+  "name": "CCCCO SCTP Task Force February 2024 kick-off presentation (California Community Colleges Chancellor's Office, 2024-02-21)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1oVy4mUUtA_R__5IjFqKAJFpOvFIDUykR/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO Vision 2030 Artificial Intelligence Workplan.md",
+  "folder": false,
+  "id": "1IFvGkV05EShujuZHwD0MY9uuLv99DBHA",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:32.217Z",
+  "name": "CCCCO Vision 2030 Artificial Intelligence Workplan (California Community Colleges Chancellor's Office)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1IFvGkV05EShujuZHwD0MY9uuLv99DBHA/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 CCCCO Vision 2030 July 2025 Edition.md",
+  "folder": false,
+  "id": "15_aUI-4SsggxZdvRQIhTNVXJ1UpWbdQh",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:35.447Z",
+  "name": "CCCCO Vision 2030 July 2025 Edition (California Community Colleges Chancellor's Office, 2025-07)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/15_aUI-4SsggxZdvRQIhTNVXJ1UpWbdQh/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -458,6 +686,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 Cal Atty Gen Opinion 05-309 gift of public funds public purpose.md",
+  "folder": false,
+  "id": "1ouKZtYjRLhojQhMgyzthyrUR05tUVCqg",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:37.272Z",
+  "name": "Cal Atty Gen Opinion 05-309 gift of public funds public purpose (California Office of the Attorney General, 2005-12-06)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1ouKZtYjRLhojQhMgyzthyrUR05tUVCqg/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-14 Cal-Secure 2.0.md",
   "folder": false,
   "id": "1RP-rk1HQjUFw5EgslVmzJYUhXQxIaeUu",
@@ -554,6 +794,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 CalHR Generalist Classification Consolidation board memo 2025-08-11.md",
+  "folder": false,
+  "id": "1_--urHPxX24DakuI5K0LTMpS9Wn9E4tF",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:39.413Z",
+  "name": "CalHR Generalist Classification Consolidation board memo 2025-08-11 (California Department of Human Resources, 2025-08-11)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1_--urHPxX24DakuI5K0LTMpS9Wn9E4tF/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 California 2026-27 enacted budget 7120 Workforce Development Board.md",
+  "folder": false,
+  "id": "1iYajPoaflBedubh-os9TqJVqPJ0Pj_tK",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:41.227Z",
+  "name": "California 2026-27 enacted budget 7120 Workforce Development Board (California Department of Finance)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1iYajPoaflBedubh-os9TqJVqPJ0Pj_tK/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/shared/2026-10-19 California Executive Branch org chart 2025-11-04.md",
   "folder": false,
   "id": "1D7IjYNo-vN53qkYA6fw4yG4YqTvC9JBZ",
@@ -574,6 +838,18 @@
   "name": "California GenAI guidelines for public sector procurement uses and training 2024-03 (California Government Operations Agency)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1kt4HbpWnEJyjTaoScr6wdQn57UKiPdUt/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 California Jobs First State Economic Blueprint PDF.md",
+  "folder": false,
+  "id": "1KAYupN4HxC1WZu4hnmy1LeDifa-TtSGy",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:45.825Z",
+  "name": "California Jobs First State Economic Blueprint PDF (Governor's Office of Business and Economic Development (GO-Biz), California Jobs First)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1KAYupN4HxC1WZu4hnmy1LeDifa-TtSGy/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -602,6 +878,102 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 Census BTOS AI Core Questions original 2023-2025.md",
+  "folder": false,
+  "id": "1K0oJcTbjq7A574IAMVhin3ymfzyNVrww",
+  "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "modified": "2026-12-12T00:53:47.880Z",
+  "name": "Census BTOS AI Core Questions original 2023-2025 (U.S. Census Bureau)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/spreadsheets/d/1K0oJcTbjq7A574IAMVhin3ymfzyNVrww/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-08 Census BTOS AI Question Wording Updates.md",
+  "folder": false,
+  "id": "17RJxUL9psaAK_aqfQ3oaRdRznRBt_cp6",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:55:09.115Z",
+  "name": "Census BTOS AI Question Wording Updates (U.S. Census Bureau)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/17RJxUL9psaAK_aqfQ3oaRdRznRBt_cp6/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Census BTOS Content V5 Core Round 3 and 4.md",
+  "folder": false,
+  "id": "1TYlB4HRhtutmWKZq27ghd0ZKJAKaUNhu",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:53:49.789Z",
+  "name": "Census BTOS Content V5 Core Round 3 and 4 (U.S. Census Bureau)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1TYlB4HRhtutmWKZq27ghd0ZKJAKaUNhu/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Census BTOS Employment Size Class file 2026-12-03.md",
+  "folder": false,
+  "id": "19MVkwRatgqEhwJ1oC6SsedXSvOigduso",
+  "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "modified": "2026-12-12T00:53:51.618Z",
+  "name": "Census BTOS Employment Size Class file 2026-12-03 (U.S. Census Bureau, 2026-12-03)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/spreadsheets/d/19MVkwRatgqEhwJ1oC6SsedXSvOigduso/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Census BTOS National file 2026-12-03.md",
+  "folder": false,
+  "id": "1muKffZ8yAUAozbpJwW_-NH6nyYKZ0qIO",
+  "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "modified": "2026-12-12T00:53:53.483Z",
+  "name": "Census BTOS National file 2026-12-03 (U.S. Census Bureau, 2026-12-03)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/spreadsheets/d/1muKffZ8yAUAozbpJwW_-NH6nyYKZ0qIO/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Census BTOS State file 2026-12-03.md",
+  "folder": false,
+  "id": "1RN9BqjV2uLVU3Sh5tTO_2Q907ZwB6Kpw",
+  "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "modified": "2026-12-12T00:53:57.320Z",
+  "name": "Census BTOS State file 2026-12-03 (U.S. Census Bureau, 2026-12-03)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/spreadsheets/d/1RN9BqjV2uLVU3Sh5tTO_2Q907ZwB6Kpw/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 City of Santa Clara data centers document 90938.md",
+  "folder": false,
+  "id": "1T3mnjoPj-sEmQv_XYeDcELQtSgosOBZM",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:00.000Z",
+  "name": "City of Santa Clara data centers document 90938 (City of Santa Clara)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1T3mnjoPj-sEmQv_XYeDcELQtSgosOBZM/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Colorado JBC FY 2026-27 figure setting Labor and Employment.md",
+  "folder": false,
+  "id": "17ZBHeSZe2ekmCsAo14SSP2lDuvHQ-FAS",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:03.183Z",
+  "name": "Colorado JBC FY 2026-27 figure setting Labor and Employment (Colorado Joint Budget Committee staff, 2026-02-11)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/17ZBHeSZe2ekmCsAo14SSP2lDuvHQ-FAS/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-19 Colorado SB 24-205 consumer protections for artificial intelligence.md",
   "folder": false,
   "id": "1C461fJ6S95aFsJ8xthqR9SW-LHRtrC46",
@@ -622,6 +994,18 @@
   "name": "Cradle-to-Career data provider bios 2025-07 (California Cradle-to-Career Data System)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1B0BCeAnozkuTHrpXnWcp9jxiUClHiWuH/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 DGS IT General Provisions Cloud 402ITGP 2025-02-20.md",
+  "folder": false,
+  "id": "1fP3o0_NxIDgr5g03Pvwcx0ReaONQfvfn",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:04.914Z",
+  "name": "DGS IT General Provisions Cloud 402ITGP 2025-02-20 (California Department of General Services, 2025-02-20)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1fP3o0_NxIDgr5g03Pvwcx0ReaONQfvfn/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -710,6 +1094,42 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 Energy Commission 2025 IEPR preliminary data center forecast.md",
+  "folder": false,
+  "id": "16PVaqcZ1uI1o3ojE7wTQUQfhhD7tIwhu",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:06.654Z",
+  "name": "Energy Commission 2025 IEPR preliminary data center forecast (California Energy Commission, 2025-11-13)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/16PVaqcZ1uI1o3ojE7wTQUQfhhD7tIwhu/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Energy Commission 2026 IEPR data center forecast presentation.md",
+  "folder": false,
+  "id": "1SqUnyMRfeDAqhYk5vChj3pN3LQMuw9qe",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:08.414Z",
+  "name": "Energy Commission 2026 IEPR data center forecast presentation (California Energy Commission)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1SqUnyMRfeDAqhYk5vChj3pN3LQMuw9qe/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Energy Commission review of Silicon Valley Power 2023 IRP.md",
+  "folder": false,
+  "id": "1CTWP_XytIYr733h9PVtQBGULXkfYmJ2X",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:11.439Z",
+  "name": "Energy Commission review of Silicon Valley Power 2023 IRP (California Energy Commission, 2025-09-10)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1CTWP_XytIYr733h9PVtQBGULXkfYmJ2X/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-19 Executive Order N-10-26.md",
   "folder": false,
   "id": "14H6bzGTpX0R6IR9yFZ3dI9eFHa9RKNPZ",
@@ -766,6 +1186,18 @@
   "name": "FCC Consumer Advisory Committee twelfth term members (web) (Federal Communications Commission, 2024-02-20)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/15X8EWE4SMg0QJKh7YYGNCJBu2iQ4fxH8/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-04 FOMC Rules and Authorizations 2026-01-27.md",
+  "folder": false,
+  "id": "16wl9E6kksdANnaUCQkZ17LqbpJXmUIuu",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:52:43.848Z",
+  "name": "FOMC Rules and Authorizations 2026-01-27 (Federal Open Market Committee (Board of Governors of the Federal Reserve System), 2026-01-27)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/16wl9E6kksdANnaUCQkZ17LqbpJXmUIuu/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -830,6 +1262,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 H.R. 2385 CREATE AI Act 119th Congress introduced text.md",
+  "folder": false,
+  "id": "1QM_oqZXD46yFMjKR_KkxJmlqjloLkc3A",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:13.218Z",
+  "name": "H.R. 2385 CREATE AI Act 119th Congress introduced text (U.S. Congress, Congress.gov)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1QM_oqZXD46yFMjKR_KkxJmlqjloLkc3A/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-18 Heim et al 2024 Governing Through the Cloud.md",
   "folder": false,
   "id": "1aIM688M8ccM7oRY0iyudeaqiugDvlSc-",
@@ -862,6 +1306,30 @@
   "name": "IRS Form 990 (Internal Revenue Service)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1SUN1AsQ9xQhbm0O6uVw-1Rv6gmMJcVjm/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 LA County Board Policy 6.106 AI Policy board letter 2026-10-06.md",
+  "folder": false,
+  "id": "11xRa6Aqip3gAsYTg1W2FXNs-JL--uA0l",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:15.016Z",
+  "name": "LA County Board Policy 6.106 AI Policy board letter 2026-10-06 (County of Los Angeles Chief Executive Office, 2026-10-06)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/11xRa6Aqip3gAsYTg1W2FXNs-JL--uA0l/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 LA County Board of Supervisors transcript 2026-11-17.md",
+  "folder": false,
+  "id": "1F9Z2pJpicR0gpEiaKN4q5rfxc8I6b059",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:16.792Z",
+  "name": "LA County Board of Supervisors transcript 2026-11-17 (Los Angeles County Board of Supervisors, 2026-11-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1F9Z2pJpicR0gpEiaKN4q5rfxc8I6b059/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -938,6 +1406,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 Minimum Qualifications for Faculty and Administrators in CCC 20th edition 2026.md",
+  "folder": false,
+  "id": "1X300LGUfIyAg2Fb7TKm5PaA-fZPn-j1H",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:19.004Z",
+  "name": "Minimum Qualifications for Faculty and Administrators in CCC 20th edition 2026 (California Community Colleges Chancellor's Office, 2026-11)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1X300LGUfIyAg2Fb7TKm5PaA-fZPn-j1H/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-04 Monetary Control Act of 1980 94 Stat 132.md",
+  "folder": false,
+  "id": "163bdzcoEguBjlmmhKnI37e2hSYvLwxlD",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:52:48.628Z",
+  "name": "Monetary Control Act of 1980 94 Stat 132 (U.S. Government Publishing Office (govinfo), United States Statutes at Large, 1980-03-31)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/163bdzcoEguBjlmmhKnI37e2hSYvLwxlD/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-01 NAIRR Pilot Inaugural Annual Meeting Final Report.md",
   "folder": false,
   "id": "14YysY6zZox39wsLzukSb15lJp3Gju6_3",
@@ -998,6 +1490,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 NIH Security Best Practices for Users of Controlled-Access Data.md",
+  "folder": false,
+  "id": "12kCFDxHOLxjJUKrkWnFfKYko8sE4KGoH",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:20.809Z",
+  "name": "NIH Security Best Practices for Users of Controlled-Access Data (National Institutes of Health)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/12kCFDxHOLxjJUKrkWnFfKYko8sE4KGoH/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-19 NIST AI 600-1 Generative AI Profile.md",
   "folder": false,
   "id": "1VAzgBB43H9abVMzkw9vsKrIw8Pm3M4OX",
@@ -1006,6 +1510,30 @@
   "name": "NIST AI 600-1 Generative AI Profile (National Institute of Standards and Technology)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1VAzgBB43H9abVMzkw9vsKrIw8Pm3M4OX/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 NM LFC supercomputer and NMCAC evaluation 2009-05-12.md",
+  "folder": false,
+  "id": "192MPG9TM9ItIDRLPzGURs7btGacDamIi",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:22.857Z",
+  "name": "NM LFC supercomputer and NMCAC evaluation 2009-05-12 (New Mexico Legislative Finance Committee, 2009-05-12)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/192MPG9TM9ItIDRLPzGURs7btGacDamIi/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 NMCAC Bowles STTC presentation 2011-07-21.md",
+  "folder": false,
+  "id": "1EBDPDG8XiAFswSK0V9NGbubtLnbRYs3v",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:24.704Z",
+  "name": "NMCAC Bowles STTC presentation 2011-07-21 (New Mexico Computing Applications Center, 2011-07-21)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1EBDPDG8XiAFswSK0V9NGbubtLnbRYs3v/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1034,6 +1562,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 NSF NAIRR 2-Year Progress Update.md",
+  "folder": false,
+  "id": "1oOA7Y8tRAEonGMJ4H8x00sqaKa8AmgR9",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:28.355Z",
+  "name": "NSF NAIRR 2-Year Progress Update (U.S. National Science Foundation)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1oOA7Y8tRAEonGMJ4H8x00sqaKa8AmgR9/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-18 NSF cooperative agreement terms CA-FATC 2024-10.md",
   "folder": false,
   "id": "18sqMKWAb62daCanVrfhYiUGWX3N1nMqD",
@@ -1042,6 +1582,18 @@
   "name": "NSF cooperative agreement terms CA-FATC 2024-10 (U.S. National Science Foundation, 2024-10-01)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/18sqMKWAb62daCanVrfhYiUGWX3N1nMqD/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-05 New York S8828 RAISE Act chapter amendment bill text.md",
+  "folder": false,
+  "id": "1kK3gPRkZ9USY_XY67uFmAbXUCLM4Ia8m",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:52:55.118Z",
+  "name": "New York S8828 RAISE Act chapter amendment bill text (New York State Senate)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1kK3gPRkZ9USY_XY67uFmAbXUCLM4Ia8m/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1070,6 +1622,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 OSU Private Activity Bond Report OSC C23 Supercomputer and Storage FY24.md",
+  "folder": false,
+  "id": "1TUZYlwYtgdsrjPtwi2TteiwuvFf69Zfl",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:30.226Z",
+  "name": "OSU Private Activity Bond Report OSC C23 Supercomputer and Storage FY24 (The Ohio State University (attachment to Ohio Controlling Board request OSU0105105), 2023-10-24)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1TUZYlwYtgdsrjPtwi2TteiwuvFf69Zfl/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-18 Ohio LSC 2025 catalog of budget line items, Higher Education.md",
   "folder": false,
   "id": "12qQ63GkPXJIYk6QIHkjllTAHXDYhDtZy",
@@ -1082,6 +1646,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 Open FI$Cal Transparency Data Handbook 2026-05-22.md",
+  "folder": false,
+  "id": "1eaPKAnAticfX90de8LzJKywyibMUFF5i",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:31.931Z",
+  "name": "Open FI$Cal Transparency Data Handbook 2026-05-22 (FI$Cal (Financial Information System for California), 2026-05-22)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1eaPKAnAticfX90de8LzJKywyibMUFF5i/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-11 Oregon HB 5005 2023 A-Engrossed.md",
   "folder": false,
   "id": "1XoWehUy1b5L8bRhj9phF5BUw48O9VME7",
@@ -1090,6 +1666,18 @@
   "name": "Oregon HB 5005 2023 A-Engrossed (Oregon Legislative Assembly)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1XoWehUy1b5L8bRhj9phF5BUw48O9VME7/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Oregon HECC NVIDIA MOU implementation update 2025-11-18.md",
+  "folder": false,
+  "id": "1R_ezgxax1FV5eGp1jNfgLuFK2D3tbb5A",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:33.682Z",
+  "name": "Oregon HECC NVIDIA MOU implementation update 2025-11-18 (Oregon Higher Education Coordinating Commission, 2025-11-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1R_ezgxax1FV5eGp1jNfgLuFK2D3tbb5A/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1130,6 +1718,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-05 RAND SL3 controls Appendix B.md",
+  "folder": false,
+  "id": "1dsFWwBDDolJAx8VPGRJLd5u-OeLiJRhJ",
+  "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "modified": "2026-12-12T00:52:57.039Z",
+  "name": "RAND SL3 controls Appendix B (RAND Corporation, 2026-06-16)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/spreadsheets/d/1dsFWwBDDolJAx8VPGRJLd5u-OeLiJRhJ/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-05 RAND SL3 threat model Appendix A.md",
+  "folder": false,
+  "id": "1rqUps1JTeflW8WfJaIeyPpftMBbvdGcB",
+  "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "modified": "2026-12-12T00:52:58.907Z",
+  "name": "RAND SL3 threat model Appendix A (RAND Corporation, 2026-06-16)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/spreadsheets/d/1rqUps1JTeflW8WfJaIeyPpftMBbvdGcB/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-06 Rivas Assembly Daily Journal 2023-06-30 (web).md",
   "folder": false,
   "id": "1bdEJtq7Y2CBsGGXvLujgB-JHZ-i4zkyz",
@@ -1142,6 +1754,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 S. 4441 CREATE AI Act 119th Congress introduced text.md",
+  "folder": false,
+  "id": "1CMilcvmPoqttFkhpGQot3_JbSWYon16F",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:35.533Z",
+  "name": "S. 4441 CREATE AI Act 119th Congress introduced text (U.S. Congress, Congress.gov, 2026-04-29)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1CMilcvmPoqttFkhpGQot3_JbSWYon16F/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/shared/2026-10-28 S.2714 CREATE AI Act reported in the Senate.md",
   "folder": false,
   "id": "1SHeCU8aGBC9fDioqqa386d3dB6luicL_",
@@ -1150,6 +1774,66 @@
   "name": "S.2714 CREATE AI Act reported in the Senate (U.S. Government Publishing Office)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1SHeCU8aGBC9fDioqqa386d3dB6luicL_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 SB 1047 Assembly Appropriations analysis 2024-08-07.md",
+  "folder": false,
+  "id": "19gErPVZ_KXLehkvIkl-DNRQUqHJjF0YZ",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:37.153Z",
+  "name": "SB 1047 Assembly Appropriations analysis 2024-08-07 (California State Assembly, Committee on Appropriations, 2024-08-07)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/19gErPVZ_KXLehkvIkl-DNRQUqHJjF0YZ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 SB 1047 Assembly Privacy analysis 2024-06-18.md",
+  "folder": false,
+  "id": "1ZlTP6O1OdjN2JjXeQjgs6uItY5dpC4Sw",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:38.842Z",
+  "name": "SB 1047 Assembly Privacy analysis 2024-06-18 (California State Assembly, Committee on Privacy and Consumer Protection, 2024-06-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1ZlTP6O1OdjN2JjXeQjgs6uItY5dpC4Sw/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 SB 1047 Senate GO analysis 2024-04-23.md",
+  "folder": false,
+  "id": "1yqXhYWY-_TEZaafTxxO5zFBlYFwk9JO8",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:41.522Z",
+  "name": "SB 1047 Senate GO analysis 2024-04-23 (California State Senate, Committee on Governmental Organization, 2024-04-23)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1yqXhYWY-_TEZaafTxxO5zFBlYFwk9JO8/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 SB 1047 Senate Judiciary analysis 2024-04-02.md",
+  "folder": false,
+  "id": "1rRQ_yr97zTu9eJsUwFfVzepjszFbzgwE",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:43.244Z",
+  "name": "SB 1047 Senate Judiciary analysis 2024-04-02 (California State Senate, Committee on Judiciary, 2024-04-02)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1rRQ_yr97zTu9eJsUwFfVzepjszFbzgwE/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 SB 928 Assembly Higher Education analysis 2026-06.md",
+  "folder": false,
+  "id": "1r0Ao10JC6R3DLPMLcYsyTyEfxEmmbIWx",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:44.914Z",
+  "name": "SB 928 Assembly Higher Education analysis 2026-06 (California State Assembly Committee on Higher Education)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1r0Ao10JC6R3DLPMLcYsyTyEfxEmmbIWx/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1238,6 +1922,42 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 Texas Sunset staff report TWC and TWIC 2026-06.md",
+  "folder": false,
+  "id": "1V2C8v4hMc8SUZ8MG_sTKFFnckCHZxAmX",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:49.398Z",
+  "name": "Texas Sunset staff report TWC and TWIC 2026-06 (Texas Sunset Advisory Commission, 2026-06-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1V2C8v4hMc8SUZ8MG_sTKFFnckCHZxAmX/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-04 The Fed Explained 11th ed 2021.md",
+  "folder": false,
+  "id": "1Cvk_ORsFEpdEbGzKYMhSfe__wiQzp6SD",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:52:51.483Z",
+  "name": "The Fed Explained 11th ed 2021 (Board of Governors of the Federal Reserve System, 2021-08)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Cvk_ORsFEpdEbGzKYMhSfe__wiQzp6SD/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-04 Trump v. Cook 25A312 2026-06-29.md",
+  "folder": false,
+  "id": "1FlMyNn5Dv07LArS-QbbllKGL2W_DH__3",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:52:53.328Z",
+  "name": "Trump v. Cook 25A312 2026-06-29 (Supreme Court of the United States, 2026-06-29)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1FlMyNn5Dv07LArS-QbbllKGL2W_DH__3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-20 UC AFSCME EX contract.md",
   "folder": false,
   "id": "1u7vSj7py14iR0ELSxrKIOT-_okZNzu2Y",
@@ -1262,6 +1982,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 UC AI Steering Committee charge.md",
+  "folder": false,
+  "id": "1syHPg0aCsQSQIA53pBqtzYbNDmuwci2M",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:51.133Z",
+  "name": "UC AI Steering Committee charge (University of California Office of the President)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1syHPg0aCsQSQIA53pBqtzYbNDmuwci2M/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 UC Academic Council letter on OpenAI purchase agreement 2026-10-30.md",
+  "folder": false,
+  "id": "17DWwIEkhWWReO7Df8aNaxtGQ5Mrn7z6I",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:52.914Z",
+  "name": "UC Academic Council letter on OpenAI purchase agreement 2026-10-30 (University of California Academic Senate, 2026-10-30)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/17DWwIEkhWWReO7Df8aNaxtGQ5Mrn7z6I/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-20 UC CNA NX nurse contract 2025-2030.md",
   "folder": false,
   "id": "1Bc_bUHvAXuWX9YG2jC_rEGscmbZ0DlB7",
@@ -1282,6 +2026,30 @@
   "name": "UC Regents B4 Update on Artificial Intelligence (University of California, Office of the President, 2026-09-16)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1bEgvsnJ87GEOsFA5aTjkXwQfYVRr73YK/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 UC Regents F4 2027-28 Budget for Current Operations 2026-11-18.md",
+  "folder": false,
+  "id": "1gbS23-NsY4I9JYtn2jPs1-ValhA25e9_",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:54.596Z",
+  "name": "UC Regents F4 2027-28 Budget for Current Operations 2026-11-18 (The Regents of the University of California, 2026-11-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1gbS23-NsY4I9JYtn2jPs1-ValhA25e9_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 UC Regents Finance Committee actions 2026-11-18.md",
+  "folder": false,
+  "id": "14sZQkm5BlXkk8L91xfSHj621mnTOqpd2",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:56.319Z",
+  "name": "UC Regents Finance Committee actions 2026-11-18 (The Regents of the University of California, 2026-11-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/14sZQkm5BlXkk8L91xfSHj621mnTOqpd2/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1442,6 +2210,66 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-07 Vision 2030 Demonstration Projects Executive Brief Fall 2026.md",
+  "folder": false,
+  "id": "1FzzR6StU_pF8Gg9UmlEutcBcO6oldM7m",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:58.045Z",
+  "name": "Vision 2030 Demonstration Projects Executive Brief Fall 2026 (California Community Colleges Chancellor's Office, 2026-11)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1FzzR6StU_pF8Gg9UmlEutcBcO6oldM7m/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Vision 2030 Goals and Metrics October 2026.md",
+  "folder": false,
+  "id": "1kDQpKoseRNQS3XXI_HAEcZ51cSgLoL5K",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:54:59.864Z",
+  "name": "Vision 2030 Goals and Metrics October 2026 (California Community Colleges Chancellor's Office, 2026-10)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1kDQpKoseRNQS3XXI_HAEcZ51cSgLoL5K/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Vision 2030 Slides Data Notes October 2025.md",
+  "folder": false,
+  "id": "1V6H7im8-Mrk3e9pwjCTBcOZWlcvckhUr",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:55:01.503Z",
+  "name": "Vision 2030 Slides Data Notes October 2025 (California Community Colleges Chancellor's Office, 2025-10-02)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1V6H7im8-Mrk3e9pwjCTBcOZWlcvckhUr/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Vision 2030 Workplan Accomplishments Executive Summary May 2026.md",
+  "folder": false,
+  "id": "1lQQ7CVnax7QgxjCNrTS032ahyhnqRbz7",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:55:03.636Z",
+  "name": "Vision 2030 Workplan Accomplishments Executive Summary May 2026 (California Community Colleges Chancellor's Office, 2026-05)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1lQQ7CVnax7QgxjCNrTS032ahyhnqRbz7/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-07 Vision 2030 demonstration projects progress report Fall 2026.md",
+  "folder": false,
+  "id": "1cdwqZPWsI1j5ZczsM1JvGVWSHbXKR_Ad",
+  "mime": "application/pdf",
+  "modified": "2026-12-12T00:55:05.580Z",
+  "name": "Vision 2030 demonstration projects progress report Fall 2026 (California Community Colleges Chancellor's Office, 2026)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1cdwqZPWsI1j5ZczsM1JvGVWSHbXKR_Ad/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-11 Washington OFM GenAI impact on state workforce.md",
   "folder": false,
   "id": "1tVwrllgj7qDHKuz4XlmjoNfuKK3rA-GV",
@@ -1470,7 +2298,7 @@
   "folder": false,
   "id": "1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-12-03T19:20:13.127Z",
+  "modified": "2026-12-12T01:20:17.300Z",
   "name": "0 - LEGISLATIVE CONTENTS",
   "path": "CalCompute Library/Legislative Sources",
   "url": "https://docs.google.com/document/d/1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ/edit?usp=drivesdk"

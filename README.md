@@ -12,6 +12,15 @@ This library is a tool to navigate and explore the research. An AI agent keeps i
 - In this repository: start at [wiki/index.md](wiki/index.md). The seven reading lists are in [wiki/elements/](wiki/elements/).
 - The calendar of element calls, and a dated marker in the graph for each of the consortium's calls, email threads and chat topics. Their content is not public.
 - Original documents: government documents and open-licensed files are in [raw/](raw/) and in the public Google Drive "CalCompute Library". Other sources link to their publisher.
+- With a coding agent: clone this repository and ask the agent questions about the sources. [AGENTS.md](AGENTS.md), Set up, tells the agent what to do.
+- A lighter clone, without the PDFs and saved web pages (about 70 MB instead of about 700 MB). Each one has a Markdown copy beside it. Do not run the site or a `bin/` script in it.
+
+  ```bash
+  git clone --filter=blob:none --no-checkout https://github.com/CalCompute/library-wiki.git
+  cd library-wiki
+  git sparse-checkout set --no-cone '/*' '!*.pdf' '!*.html'
+  git checkout main
+  ```
 
 ## Suggest reading or ask a question
 

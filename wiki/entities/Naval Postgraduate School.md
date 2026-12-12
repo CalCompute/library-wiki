@@ -2,7 +2,7 @@
 title: "Naval Postgraduate School"
 type: entity
 created: 2026-11-10
-updated: 2026-12-02
+updated: 2026-12-04
 source_count: 3
 tags: [institution, target, A, F]
 kind: institution

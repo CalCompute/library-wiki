@@ -2,8 +2,8 @@
 title: "Washington State Office of Financial Management"
 type: entity
 created: 2026-11-11
-updated: 2026-11-11
-source_count: 1
+updated: 2026-12-08
+source_count: 2
 tags: [institution, publisher, G, E]
 kind: institution
 mirror: yes
@@ -25,6 +25,7 @@ The Washington Office of Financial Management (OFM) is a Washington state agency
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [Washington OFM GenAI impact on state workforce (web)](../sources/Washington%20OFM%20GenAI%20impact%20on%20state%20workforce%20%28web%29.md)
+- [Washington OFM agency activity inventory 354 Workforce Training and Education Coordinating Board (web)](../sources/Washington%20OFM%20agency%20activity%20inventory%20354%20Workforce%20Training%20and%20Education%20Coordinating%20Board%20%28web%29.md)

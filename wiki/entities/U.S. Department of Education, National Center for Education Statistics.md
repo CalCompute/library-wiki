@@ -17,7 +17,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [IPEDS HD2025 Directory information (web)](../sources/IPEDS%20HD2025%20Directory%20information%20%28web%29.md)
 - [IPEDS C2024 completions California computing (web)](../sources/IPEDS%20C2024_A%20completions%20dictionary%20%28web%29.md)

@@ -13,6 +13,6 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 1 source in this library.
 
 - [Provan and Kenis 2008 JPART record (web)](../sources/Provan%20and%20Kenis%202008%20JPART%20venue%20record%20%28web%29.md)

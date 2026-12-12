@@ -25,7 +25,7 @@ Members of the WISE Community SCI Working Group wrote the WISE Baseline Acceptab
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [WISE Baseline AUP v1 (web)](../sources/WISE%20Baseline%20AUP%20v1%20%28web%29.md)
 

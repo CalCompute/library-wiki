@@ -2,8 +2,8 @@
 title: "Ohio Supercomputer Center"
 type: entity
 created: 2026-11-09
-updated: 2026-11-20
-source_count: 12
+updated: 2026-12-07
+source_count: 16
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -23,10 +23,13 @@ mirror: yes
 - Its state line is GRF 235510, $5,086,000 in each of FY 2026 and FY 2027, legal basis R.C. 3333.04(T) ([Ohio LSC 2025 catalog of budget line items, Higher Education (web)](../sources/Ohio%20LSC%202025%20catalog%20of%20budget%20line%20items%2C%20Higher%20Education%20%28web%29.md)).
 - Under Ohio Revised Code § 3333.04(T), the chancellor appoints consortia of college and university personnel for OSC. The chancellor names a college or university as fiscal agent and employer ([Ohio Revised Code 3333.04 (web)](../sources/Ohio%20Revised%20Code%203333.04%20%28web%29.md)).
 - The OSC-OARnet Advisory Board has 12 members. They are campus IT leaders, staff of Honda R&D Americas and Procter & Gamble, and the Chancellor of the Ohio Department of Higher Education. The OSC and OARnet executive directors also sit on it ([OSC and OARnet Advisory Board (web)](../sources/OSC%20and%20OARnet%20Advisory%20Board%20%28web%29.md)).
+- The Ohio State University buys OSC's equipment with state capital funds. It bought "the C23 HPC Cluster" from Dell Marketing LP for $8,476,044.46 ([Ohio Controlling Board OSU0105105 OSC C23 Supercomputer and Storage (web)](../sources/Ohio%20Controlling%20Board%20OSU0105105%20OSC%20C23%20Supercomputer%20and%20Storage%20%28web%29.md)), and network switches from Cambridge Computer for $544,287.40 ([Ohio Controlling Board OSU0105126 OSC Core Ethernet Network Upgrade (web)](../sources/Ohio%20Controlling%20Board%20OSU0105126%20OSC%20Core%20Ethernet%20Network%20Upgrade%20%28web%29.md)). (B)
+- For the C23 cluster, Ohio State certifies that it "owns" the equipment "or [...] has an interest" in it. It counts $593,323.11 of the cost as private business use, because "OSC provides high performance computing services to Ohio private higher education institutions and private organizations" ([OSU Private Activity Bond Report OSC C23 Supercomputer and Storage FY24 (web)](../sources/OSU%20Private%20Activity%20Bond%20Report%20OSC%20C23%20Supercomputer%20and%20Storage%20FY24%20%28web%29.md)). (B, C)
+- Ohio State's financial statements count the Ohio Technology Consortium (OH-TECH) in the university's "primary government". OH-TECH is "an umbrella organization that includes [...] Ohio Supercomputer Center" ([Ohio State University 2025 Annual Financial Report (web)](../sources/Ohio%20State%20University%202025%20Annual%20Financial%20Report%20%28web%29.md), pages 7 and 26). (C)
 
 ## Sources
 
-Publisher of 9 sources in this library.
+Publisher of 16 sources in this library.
 
 - [Ohio Supercomputer Center homepage (web)](../sources/Ohio%20Supercomputer%20Center%20homepage%20%28web%29.md)
 - [OSC 2025-2026 research report (web)](../sources/OSC%202025-2026%20research%20report%20%28web%29.md)
@@ -43,3 +46,7 @@ Also cited:
 - [Ohio Revised Code 3333.04 (web)](../sources/Ohio%20Revised%20Code%203333.04%20%28web%29.md)
 - [Ohio LSC 2025 catalog of budget line items, Higher Education (web)](../sources/Ohio%20LSC%202025%20catalog%20of%20budget%20line%20items%2C%20Higher%20Education%20%28web%29.md)
 - [Ohio Supercomputer Center service costs (web)](../sources/Ohio%20Supercomputer%20Center%20service%20costs%20%28web%29.md)
+- [Ohio Controlling Board OSU0105105 OSC C23 Supercomputer and Storage (web)](../sources/Ohio%20Controlling%20Board%20OSU0105105%20OSC%20C23%20Supercomputer%20and%20Storage%20%28web%29.md)
+- [Ohio Controlling Board OSU0105126 OSC Core Ethernet Network Upgrade (web)](../sources/Ohio%20Controlling%20Board%20OSU0105126%20OSC%20Core%20Ethernet%20Network%20Upgrade%20%28web%29.md)
+- [OSU Private Activity Bond Report OSC C23 Supercomputer and Storage FY24 (web)](../sources/OSU%20Private%20Activity%20Bond%20Report%20OSC%20C23%20Supercomputer%20and%20Storage%20FY24%20%28web%29.md)
+- [Ohio State University 2025 Annual Financial Report (web)](../sources/Ohio%20State%20University%202025%20Annual%20Financial%20Report%20%28web%29.md)

@@ -2,8 +2,8 @@
 title: "Economic Security Project"
 type: entity
 created: 2026-10-15
-updated: 2026-10-30
-source_count: 7
+updated: 2026-12-04
+source_count: 8
 tags: [institution, publisher]
 kind: institution
 elements: [B, C, D, E, F]
@@ -22,8 +22,9 @@ elements: [B, C, D, E, F]
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 3 sources in this library.
 
+- [Economic Security California team page (web)](../sources/Economic%20Security%20California%20team%20page%20%28web%29.md)
 - [ESP Action CalCompute public cloud release 2024-02-08 (web)](../sources/ESP%20Action%20CalCompute%20public%20cloud%20release%202024-02-08%20%28web%29.md)
 - [ESP Governor signs SB-53 release 2025-09-29 (web)](../sources/ESP%20Governor%20signs%20SB-53%20release%202025-09-29%20%28web%29.md)
 - [ESP launches Economic Security California 2024-01-30 (web)](../sources/ESP%20launches%20Economic%20Security%20California%202024-01-30%20%28web%29.md)

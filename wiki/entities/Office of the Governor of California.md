@@ -2,8 +2,8 @@
 title: "Office of the Governor of California"
 type: entity
 created: 2026-11-01
-updated: 2026-11-29
-source_count: 23
+updated: 2026-12-07
+source_count: 24
 tags: [institution, publisher]
 kind: institution
 ---
@@ -16,7 +16,7 @@ _Logo: Office of the Governor, [home page](https://www.gov.ca.gov/). Fetched 202
 
 ## Sources
 
-Publisher of 23 sources in this library.
+Publisher of 24 sources in this library.
 
 - [California Executive Branch org chart 2025-11-04](../sources/California%20Executive%20Branch%20org%20chart%202025-11-04.md)
 - [Executive Order N-10-26 (web)](../sources/Executive%20Order%20N-10-26%20%28web%29.md)
@@ -41,3 +41,4 @@ Publisher of 23 sources in this library.
 - [Governor appointments 2025-02-13 (web)](../sources/Governor%20appointments%202025-02-13%20%28web%29.md)
 - [Governor AI Cyber Defense Program release (web)](../sources/Governor%20AI%20Cyber%20Defense%20Program%20release%20%28web%29.md)
 - [California NVIDIA MOU 2024-08 OCR (web)](../sources/California%20NVIDIA%20MOU%202024-08%20OCR%20%28web%29.md)
+- [Governor AI permitting tool for LA fire rebuild 2025-04-30 (web)](../sources/Governor%20AI%20permitting%20tool%20for%20LA%20fire%20rebuild%202025-04-30%20%28web%29.md)

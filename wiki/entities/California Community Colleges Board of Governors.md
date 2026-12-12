@@ -2,8 +2,8 @@
 title: "California Community Colleges Board of Governors"
 type: entity
 created: 2026-11-09
-updated: 2026-11-11
-source_count: 3
+updated: 2026-12-08
+source_count: 4
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -22,8 +22,9 @@ mirror: yes
 
 ## Sources
 
-Publisher of 3 sources in this library.
+Publisher of 4 sources in this library.
 
 - [CCC 2027-28 Shared Advocacy Request Appendix E (web)](../sources/CCC%202027-28%20Shared%20Advocacy%20Request%20Appendix%20E%20%28web%29.md)
 - [CCC 2027-28 Shared Advocacy Request Executive Summary (web)](../sources/CCC%202027-28%20Shared%20Advocacy%20Request%20Executive%20Summary%20%28web%29.md)
 - [CCC work experience regulations final text 2023 (web)](../sources/CCC%20work%20experience%20regulations%20final%20text%202023%20%28web%29.md)
+- [CCC Board of Governors July 2024 item 4.3 Disciplines List Revisions AI Nursing Art (web)](../sources/CCC%20Board%20of%20Governors%20July%202024%20item%204.3%20Disciplines%20List%20Revisions%20AI%20Nursing%20Art%20%28web%29.md)

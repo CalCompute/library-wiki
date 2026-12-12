@@ -2,8 +2,8 @@
 title: "CENIC"
 type: entity
 created: 2026-11-01
-updated: 2026-11-19
-source_count: 10
+updated: 2026-12-07
+source_count: 11
 tags: [institution, publisher]
 kind: institution
 ---
@@ -16,7 +16,7 @@ _Logo: CENIC, [home page](https://cenic.org/). Fetched 2026-10-29._
 
 ## Sources
 
-Publisher of 10 sources in this library.
+Publisher of 11 sources in this library.
 
 - [CENIC About (web)](../sources/CENIC%20About%20%28web%29.md)
 - [CENIC AIR initiative (web)](../sources/CENIC%20AIR%20initiative%20%28web%29.md)
@@ -28,3 +28,4 @@ Publisher of 10 sources in this library.
 - [CENIC 2024-2026 Community Report (web)](../sources/CENIC%202024-2026%20Community%20Report%20%28web%29.md)
 - [CENIC 2024-2026 Community Report PDF (web)](../sources/CENIC%202024-2026%20Community%20Report%20PDF%20%28web%29.md)
 - [CENIC member benefits (web)](../sources/CENIC%20member%20benefits%20%28web%29.md)
+- [CENIC Annual Report 2000-2001 (web)](../sources/CENIC%20Annual%20Report%202000-2001%20%28web%29.md)

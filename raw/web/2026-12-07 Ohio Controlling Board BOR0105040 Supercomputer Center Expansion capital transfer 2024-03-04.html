@@ -1,0 +1,1018 @@
+<!DOCTYPE html><html lang="en-US"><head>
+
+<style type="text/css">
+    .authTestData {
+        display: none;
+        background-color: red;
+        color: white;
+        padding: 0.5rem;
+    }
+</style>
+
+</head><body><strong id="appAuthentication_authTestData" class="authTestData"></strong><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1"><title>
+	Print CB Request (BOR0105040 - Capital Funds Transfer - Supercomputer Center Expansion)
+</title><link rel="icon" type="image/png" href="https://webresources.obm.ohio.gov/SharedFiles/Images/FavIcon/favicon.ico"><link rel="shortcut icon" href="https://webresources.obm.ohio.gov/SharedFiles/Images/FavIcon/favicon.ico" type="image/png">
+    
+    <link href="https://webresources.obm.ohio.gov/getResources.aspx?type=css&amp;app=fontawesomepro" media="screen" type="text/css" rel="StyleSheet">
+    <script src="https://webresources.obm.ohio.gov/getResources.aspx?type=js&amp;app=jquery" type="text/javascript"></script>
+    
+    
+
+
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&amp;family=Homemade+Apple&amp;family=Marck+Script&amp;family=Qwigley&amp;family=Sacramento&amp;display=swap" rel="stylesheet">
+
+<style type="text/css">
+    .signature-alex-brush {
+        font-family: 'Alex Brush', cursive;
+        font-size: 1.5rem;
+    }
+    .signature-homemade-apple {
+        font-family: 'Homemade Apple', cursive;
+        font-size: 1.1rem;
+    }
+    .signature-marck-script {
+        font-family: 'Marck Script', cursive;
+        font-size: 1.5rem;
+    }
+    .signature-qwigley {
+        font-family: 'Qwigley', cursive;
+        font-size: 2.2rem;
+    }
+    .signature-sacramento {
+        font-family: 'Sacramento', cursive;
+        font-size: 1.8rem;
+    }
+</style>
+
+<script type="text/javascript">
+    const signatureFonts =
+        [
+            { name: "Alex Brush", class: "signature-alex-brush" },
+            { name: "Homemade Apple", class: "signature-homemade-apple" },
+            { name: "Marck Script", class: "signature-marck-script" },
+            { name: "Qwigley", class: "signature-qwigley" },
+            { name: "Sacramento", class: "signature-sacramento" }
+        ];
+</script>
+
+    <style>
+        /* Screen Styles */      
+        @media screen {
+            body {
+                background: rgba(227,227,227,0.9);
+            }
+
+            form {
+                margin: 0 calc(50vw - 4.25in);
+            }
+
+            #pageArea {
+                margin: 0 auto;
+                padding: 0;
+                min-height: 11in;
+                width: 8.5in;
+                background-color: #fff;
+                border: 1px solid #a1a1a1;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25), 0 0 10px rgba(0, 0, 0, 0.25);
+            }
+
+            ul.watermark {
+                /*position: fixed;*/
+                display: none; 
+           }
+
+            ul.watermark > li:not(:first-child) {
+                display: none !important;
+            }
+
+            ul.watermark > li {
+                height: 100vh;
+            }
+
+            #printableArea {
+                padding: 0.5in;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            @page {
+                size: 8.5in 11in;               
+                padding: 0;               
+                margin:0 0 0 0;               
+            }
+                    
+
+            body, form { 
+                margin: 0 0 0 0;
+                background-color: #fff;
+                margin: 0;
+                padding: 0;
+            }
+
+            #noPrintableHeader, #errorList, #pageHeightGuide {
+                display: none !important;
+            }
+
+            #pageArea {
+                margin: 0 0 0 0;
+                min-height: 0;
+                padding: 0;               
+                width: 100%;
+                border: none;
+                box-shadow: none;
+                height: 99% !important;
+            }
+
+            #printableArea {
+                padding: 0;
+                margin: 0.5in;
+            }
+
+            ul.watermark {
+                position: absolute;
+            }
+
+            ul.watermark > li {
+                height: 10in;
+                /* Used to see cutoff points */
+                /*outline: 3px double red;*/
+            }
+
+            a.ohio-checkbook-link {
+                display: none;
+            }
+        }
+
+        /* General Tag Body Styles */
+        html 
+        {
+            margin: 0;
+            padding: 0;
+            font-size: 16px;
+        }
+
+        * 
+        {
+            box-sizing: border-box;
+            font-family: "Source Sans Pro", Tahoma, Verdana, Segoe, sans-serif;
+        }
+
+        /* Error List */
+        #errorList {
+            list-style: none;
+            padding: 0;
+            color: #700017;
+            background-color: #FCE;
+            padding: 1rem;
+            border: 2px solid #700017;
+        }
+
+        #errorList > li {
+            padding: 1rem 0;
+            display: grid;
+            grid-gap: 0.5rem;
+            grid-template-areas: "icon message" "icon stacktrace"
+        }
+
+        #errorList > li:before {
+            font-family: "Font Awesome 5 Pro";
+            content: '\f188';
+            font-size: 2rem;
+            grid-area: icon;
+        }
+
+        #errorList > li > div > label {
+            font-size: 0.8rem;
+        }
+
+        #errorList > li > div.error-message {
+            grid-area: message;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #errorList > li > div.stack-trace {
+            grid-area: stacktrace;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #pageArea {
+            position: relative;
+            background-color: #fff;
+        }
+
+        /* Printable Section Styling */
+        #printableArea {
+            font-size: 0.83rem;
+            color: #555;
+            position: static;
+        }
+
+        #printableArea > section:not(:first-child) {
+            margin-top: 0.2rem;
+        }
+
+        #printableArea a {
+            color: inherit;
+        }
+
+        #printableArea > section > h2 {
+            padding-bottom: 0.2rem;
+            margin: 0 0 0.2rem;
+            border-bottom: 1px dotted;
+            font-size: 1rem;
+        }
+
+        /* Watermark Styling (used for Draft, Withdrawn, Denied, or Deferred) */
+        ul.watermark  {
+            right: 0;
+            left: 0;
+            opacity: 0.6;
+            letter-spacing: 1.3rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        ul.watermark > li {
+            display: flex;
+            justify-content: center;
+        }
+
+        ul.watermark > li > span {
+            transform: rotate(65deg);
+            text-align: center;
+            align-self: center;
+            opacity: 0.2;
+        }
+
+        /* Button Layout */
+        #noPrintableHeader {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            margin: 0 auto 1rem;
+        }
+
+        #noPrintableHeader #headerTitle h1 {
+            margin: 0;
+            display: flex;
+            gap: 0.3rem;
+            margin-top: 0.2rem;
+            color: #00305c
+        }
+
+            #noPrintableHeader #headerTitle h1, #noPrintableHeader #headerTitle h1 i {
+                margin-top: 0.2rem;
+            }
+
+            #noPrintableHeader #controlBtns {
+                display: flex;
+                justify-self: end;
+                gap:0.5rem;
+            }
+
+                #noPrintableHeader #controlBtns button {
+                    font-size: 0.8rem;
+                    box-shadow: inset 0px 10px 14px -7px #276873;
+                    background: linear-gradient(to bottom, #599bb3 5%, #408c99 100%);
+                    background-color: #599bb3;
+                    color: #fff;
+                    border: 1px solid #1B367A;
+                    text-decoration: none;
+                    text-shadow: 0px 1px 0px #3d768a;
+                    padding: 0.4rem 0.6rem;
+                    border-radius: 5px;
+                    font-weight: 500;
+                    cursor: pointer;
+                }
+
+                    #noPrintableHeader #controlBtns button:hover {
+                        background: linear-gradient(to bottom, #408c99 5%, #599bb3 100%);
+                        background-color: #408c99;
+                    }
+
+                    #noPrintableHeader #controlBtns button i {
+                        color: #fff;
+                    }
+
+        /* Text Alignment Classes */
+        .text-center {
+            text-align: center;
+        }
+
+        .text-left {
+            text-align: left;
+        }
+
+        .text-right {
+            text-align: right;
+        }
+
+        .text-justify {
+            text-align: justify;
+            display: block;
+        }
+
+        .rotate90 {
+            transform: rotate(90deg);
+        }
+
+        /* Content Area Standard Styling */
+        #header 
+        {
+            display: grid;
+            grid-template-columns: 2fr 3fr 2fr;
+            margin-bottom: 1rem;
+            grid-gap: 1rem;
+        }
+
+        #header > div 
+        {
+            display: grid;
+            grid-gap: 0.2rem;
+            margin: 0;
+        }
+
+        #header ul
+        {
+            margin: 0; 
+            padding: 0; 
+            list-style: none;
+        }
+
+        #header ul li
+        {
+            margin: 0; 
+            padding: 0;
+        }
+
+        /* 00 - Header - cell 1 */
+        #header .header_logo figure {
+            width: unset;
+            margin: 0;
+        }
+
+            #header .header_logo img#ohiologo {
+                padding-right: 5px;
+                display: inline-block;
+                width: 90px;
+                margin-top: -3px;
+            }
+
+            #header .header_logo figcaption#applicationTitle {
+                padding-left: 8px;
+                font-weight: bold;
+                display: inline-block;
+                font-size: 0.8rem;
+                text-align: left;
+                border-left: 1px solid;
+            }
+
+                #header .header_fy_bill ul#fiscalYearList li {
+                    display: inline-block;
+                }
+
+                    #header .header_fy_bill ul#fiscalYearList li:first-child:not(:last-child):after {
+                        content: " & "
+                    }
+
+            /* 00 - Header - cell 4 - Bill Number */
+            #header .header_fy_bill label {
+                display: block;
+            }
+
+                #header .header_fy_bill ul#billList li {
+                    display: inline-block;
+                }
+
+            #header .header_status_date label {
+                display: block;
+            }
+
+            .director-approval-box {
+                padding: 0.2rem;
+            }
+
+        /* Approved/Denied Stamp */
+        .approvedOrDenied {
+            list-style: none;
+            display: grid;
+            grid-auto-flow: row;
+            grid-gap: 0.2rem;
+            padding-left: 0;
+            width: max-content;
+            border: 1px solid rgba(255, 0, 0, 0.75);
+            outline: 3px solid rgba(255, 0, 0, 0.75);
+            outline-offset: 5px;
+            padding: 1ch;
+            border-radius: 3px;
+            transform: rotate(-2deg);
+            grid-column: 2 / -1;
+            transform: rotate(-2deg);
+            margin: 10px auto !important;
+            text-shadow: 1px 1px 2px black;
+            opacity: 0.75;
+            background-color: #ffffff;
+        }
+
+            .approvedOrDenied > li > * {
+                display: flex;
+                justify-content: center;
+                font-family: monospace;
+            }
+
+        .stamp {
+            transform: rotate(6deg);
+            font-size: 1.2rem;
+            color: red;
+        }
+
+            .stamp:before, .stamp:after {
+                content: '-';
+            }
+
+        /* Section Dividers */
+        #printableArea > section:not(:first-child):not(:last-child) {
+            padding: 0 5px 5px 5px;
+            page-break-inside: avoid;
+        }
+
+        /* Table Styling */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            font-size: inherit;
+        }
+
+        table > caption {
+            text-align: right;
+        }
+
+        table > caption > label {
+            margin-right: 0.5ch;
+        }
+
+        /* .th-spoof is making table body cells look like table header columns. Used in real estate section. */
+        /* .q-table-total-spacer is used for sub-totals in questionnaire tables */
+        table tr th, .th-spoof, .q-table-total-spacer {
+            background-color: #ededed;
+            font-weight: bold;
+        }
+
+        table tr td, table tr th {
+            border: 1px solid #eee;
+            padding: 3px;
+        }
+
+        table td.accomplishRowQuestion {
+            font-weight: 400;
+        }
+
+        /* Request Summary */
+        .narrativeSummary p, .narrativeSummary h1, .narrativeSummary h2, .narrativeSummary h3, .narrativeSummary h4 {
+            margin: 5px 0 15px 0 !important;
+        }
+
+        .fundSection_Fund > table:not(:last-child), .fundSection_CapitalOperating > table:not(:last-child) {
+            margin-bottom: 1rem;
+        }
+
+        /* Signatures */
+        #signatureGrid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-gap: 1rem;
+        }
+
+        .signature-element {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            grid-row-gap: 0.2rem;
+        }
+
+        .request-signature-name, .request-signature-date {
+            border-bottom: 1px solid #000;
+            margin-top: 10px;
+            margin-bottom: 3px;
+            display: flex;
+            align-self: end;
+        }
+
+        .request-signature-name, .signature-element > label {
+            padding-left: 1ch;
+            height: 1.5rem;
+        }
+
+        /* Agency Contact */
+        .contactAgency {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            margin-top: 5px
+        }
+
+        /* Questionnaire Styling */
+        section.questionnaire-container {
+            /*page-break-inside: avoid;*/
+        }
+
+        ol.questionnaire {
+            margin: 0;
+            padding: 0 0 0 1rem;
+        }
+
+        ol.questionnaire > li {
+            padding: 0.2rem 0;
+            page-break-inside: avoid;
+        }
+
+        ol.questionnaire > li > ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ol.questionnaire > li > ul > li {
+            padding: 0.2rem 0;
+        }
+
+        .supplier_info > h3 {
+            font-size: 0.85rem;
+            margin: 0.3rem 0;
+        }
+
+        .supplier_info > h3 > label {
+            font-weight: 400;
+        }
+
+        section.questionnaire-container h4 {
+            font-size: 0.8rem;
+            margin: 0.3rem 0;
+            border-top: dotted 1px;
+            padding-top: 0.3rem;
+        }
+
+        section.supplier > table > caption {
+            margin: 0.75rem 0 0.2rem;
+            text-align: left;
+        }
+
+        .in-draft {
+            font-size: 2rem;
+            margin: 1rem;
+        }
+
+        em.q-anticipated {
+            display: none
+        }
+
+
+        /* Amended Stamp */
+        /*
+        .amendedStamp{
+            display:none;
+            position:absolute;
+            background-image: url("../content/Amended.png");
+            mix-blend-mode: multiply;
+            width: 120px;
+            height: 50px;
+            background-repeat: no-repeat;
+            background-size: contain;
+            rotate: 35deg;
+            right: 190px;
+            top: 100px;
+        }
+        @media print {
+            .amendedStamp{
+                position:absolute;
+                top: 55px;
+            }
+        }
+        */
+
+    </style>
+
+    <script>
+        $(function() {
+
+            //Get the height of an 11 tall page (used to determine total printable section height)
+            let pageHeight = $("#pageHeightGuide").height();
+            $("#pageHeightGuide").remove();
+            //Total page count (estimated)
+            let pageCount = Math.ceil($("#pageArea").height() / pageHeight);
+            $("#pageArea").css("height", pageHeight  * pageCount);
+            let watermarkText = $("#watermark > li > span").text();
+            if (watermarkText && pageCount > 1) {
+                for (let pc = 0; pc < pageCount; pc++) {
+                    let $span = $("<span>").text(watermarkText);
+                    let $li = $("<li>").append($span);
+                    $("ul.watermark").append($li);
+                }
+            }
+            $("#watermark > li > span").css("font-size", "12rem");
+
+            $("#PrintBtn").on('click',function(e) {
+                e.preventDefault();
+                window.print();
+            });
+
+            $("#CloseBtn").on('click',function(e) {
+                e.preventDefault();
+                window.top.close();
+            });
+            
+            //Calculate grand totals
+            var prevAmountGrantTotal = 0.00;           
+            $("#projectBudgetElements .pb-detail-prevamount").each(function () {              
+                let v = $(this).text().replace("$", "").replace(/,/g, '');
+                if (!isNaN(v)) {
+                    prevAmountGrantTotal += parseFloat(v);
+                }
+            });     
+           
+            $("#projectBudgetPrevTotal").text(number_to_price(prevAmountGrantTotal ));
+
+             var currAmountGrantTotal = 0;
+             $("#projectBudgetElements .pb-detail-currentamount").each(function () {
+                 let v = $(this).text().replace("$", "").replace(/,/g, '');
+                 if (!isNaN(v)) {
+                     currAmountGrantTotal += parseFloat(v);
+                 }
+              });
+             $("#projectBudgetCurrTotal").text(number_to_price(currAmountGrantTotal));
+             $("#projectBudgetGrandTotal").text(number_to_price(prevAmountGrantTotal + currAmountGrantTotal) );
+
+
+             if( $(".isAmended").text().toLowerCase().indexOf("amended") !== -1){
+                 $(".amendedStamp").show();
+             }
+
+        });
+
+        function number_to_price(v){
+               if(v==0){return '0.00';}
+               v=parseFloat(v);
+               v = v.toFixed(2).replace(/(\d)(?=(\d\d\d)+(?!\d))/g, "$1,");
+               v = "$" + v.toString()                  
+               return v;
+                }
+    
+
+        // Sort Fiscal Years in header
+        $(function(){
+            var $list = $("#fiscalYearList");
+
+            $list.children().detach().sort(function(a, b) {
+             return $(a).text().localeCompare($(b).text());
+            }).appendTo($list);
+
+        });
+        </script>
+
+
+    <form method="post" action="./PrintCBRequest.aspx?id=24a1e01a-35e3-4475-a1f7-8d0626fa5a08" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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">
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D48B1A6F">
+</div>
+
+        <section id="noPrintableHeader">
+            <section id="headerTitle">
+                <h1><i class="fas fa-file-alt"></i> Print Controlling Board Request</h1>
+            </section>
+
+            <section id="controlBtns">
+                <button id="PrintBtn"><i class="fas fa-print" id="printBtn"></i> Print Page</button>
+                <button id="CloseBtn"><i class="fas fa-window-close"></i> Close Window</button>
+            </section>
+        </section>
+
+        
+
+        
+
+        <section id="pageArea" style="height: 20px;">
+            
+
+            <section id="printableArea">
+                <section id="header" class="text-center">
+                    <!-- cell 1 -->
+                    <div class="header_logo">
+                        <figure>
+                            <img id="ohiologo" src="https://webresources.obm.ohio.gov/SharedFiles/Images/Svg/ohio.svg" alt="Ohio">
+                            <figcaption id="applicationTitle">Controlling<br>Board</figcaption>
+                        </figure>
+                    </div>
+                
+                    <!-- cell 2 -->
+                    <div class="header_agencyName">
+                        <strong id="cbAgencyName">Department Of Higher Education</strong>
+                        <span id="cbDivName">Department of Higher Education</span>
+                    </div>
+
+                
+                    <!-- cell 3 -->
+                    <div class="header_number">
+                        <label>Controlling Board Number</label>
+                        <strong id="cbNumber">BOR0105040</strong>
+                    </div>
+                
+                    <!-- cell 4 -->
+                    <div class="header_fy_bill">
+                     
+                        <div>
+                            <label>Fiscal Year(s)</label>
+                            <ul id="fiscalYearList">
+                                
+                                        
+                                    
+                            <li><strong>2024</strong></li></ul>
+                        </div>
+                        <div>
+                            <label>Bill Number(s)</label>
+                            <ul id="billList">
+                                
+                                        <li><strong>HB 597</strong></li>
+                                    
+                            </ul>
+                        </div>
+                         <div class="director-approval-box">
+                            <em><strong id="directorApproval"></strong></em>
+                        </div>
+                    </div>
+                
+                    <!-- cell 5 -->
+                    <div class="header_request">
+                        <div>
+                            <label>Request Type: </label>
+                            <strong id="cbRequestType">Capital</strong>
+                        </div>
+                        <div>
+                            <strong>
+                                <em id="OFCCApproval">Agency Managed Project</em>
+                            </strong>
+                        </div>
+                        <div id="authTypesContainer" class="header-auth-types">
+                            <label>Authorization Type</label>
+                            <ul class="authTypesList">
+                                
+                                        <li>
+                                            <strong>Transfer of Capital Funds
+                                            
+                                                    <em>ORC §127.14G </em>
+                                                
+                                                    <em>ORC §127.15 </em>
+                                                
+                                            </strong>
+                                        </li>
+                                    
+                            </ul>
+                        </div>
+                    </div>
+                
+                    <!-- cell 6 -->
+                    <div class="header_status_date">
+                        <div id="headerStatus">
+                            <label>Status</label>
+                            <strong id="cbStatus" class="isAmended">Approved</strong><span class="amendedStamp"></span>
+                        </div>
+
+                        
+
+                        <div>
+                            <label>Meeting Date</label>
+                            <strong id="cbMeetingDate">3/4/2024</strong>
+                        </div>
+                    </div>
+                </section>
+                
+                <section id="narrative" class="narrativeSection">
+                    <h2>Request Summary</h2>
+                                    
+                    <div class="narrativeExplanation">                   
+                        <span id="Nsummary" class="text-justify">The Department of Higher Education respectfully requests Controlling Board approval to transfer capital funds in the amount of $544,287.40 from Fund 7034, C23501 (Supercomputer Center Expansion) to Fund 7034, ALI C315D2 (Supercomputer Center Expansion) and $1,074,976.48 from Fund 7034, ALI C23560 (HEI Critical Maintenance and Upgrades) to Fund 7034, ALI C315FA (HEI System Critical Maintenance and Upgrades) in FY 2024, to allow The Ohio State University to purchase Supercomputer equipment for statewide higher education shared systems projects for the Ohio Department of Higher Education and statewide educational entities in Ohio and for the HEI system Critical Maintenance/Upgrade project in Columbus, Franklin County.</span>
+                    </div>
+                </section>
+
+                
+
+                
+
+                
+            
+                
+            
+                <section id="transfer" class="transfer">
+                    <h2>Transfer</h2>
+                
+                    <table>
+                        <thead>
+                            <tr>
+                                <th class="text-center">From Agency</th>
+                                <th class="text-center">To Agency</th>
+                                <th class="text-center">Fiscal Year</th>
+                                <th class="text-left">Fund </th>
+                                <th class="text-left">ALI</th>
+                                <th class="text-center">Transfer Amount</th>
+                                <th class="text-center">Prev. Released Amount</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+                                    <tr>
+                                        <td class="text-center">BOR</td>
+                                        <td>&nbsp;</td>
+                                        <td class="text-center">2024</td>
+                                        <td class="text-left">7034 - Higher Education Improvement</td>
+                                        <td class="text-left">C23501 - SUPERCOMPUTER CENTER EXPANSION</td>
+                                        <td class="text-right">$544,287.40</td>
+                                        <td class="text-right">$0.00</td>
+                                    </tr>
+
+                                    
+                                            <tr>
+                                                <td class="text-center" style="font-size: 1rem;"><i class="fas fa-level-up-alt rotate90"></i></td>
+                                                <td class="text-center">OSU</td>
+                                                <td class="text-center">2024</td>
+                                                <td class="text-left">7034 - Higher Education Improvement</td>
+                                                <td class="text-left">C315D2 - SUPERCOMPUTER CENTER EXPANSION</td>
+                                                <td class="text-right">$544,287.40</td>
+                                                <td class="text-right">$0.00</td>
+                                            </tr>
+                                        
+                                
+                                
+                                    <tr>
+                                        <td class="text-center">BOR</td>
+                                        <td>&nbsp;</td>
+                                        <td class="text-center">2024</td>
+                                        <td class="text-left">7034 - Higher Education Improvement</td>
+                                        <td class="text-left">C23560 - HEI Re-Write</td>
+                                        <td class="text-right">$1,074,976.48</td>
+                                        <td class="text-right">$0.00</td>
+                                    </tr>
+
+                                    
+                                            <tr>
+                                                <td class="text-center" style="font-size: 1rem;"><i class="fas fa-level-up-alt rotate90"></i></td>
+                                                <td class="text-center">OSU</td>
+                                                <td class="text-center">2024</td>
+                                                <td class="text-left">7034 - Higher Education Improvement</td>
+                                                <td class="text-left">C315FA - HEI SYS CRITICAL MAINT / UPGRD</td>
+                                                <td class="text-right">$1,074,976.48</td>
+                                                <td class="text-right">$0.00</td>
+                                            </tr>
+                                        
+                                
+                                
+                        </tbody>
+                    </table>
+
+                </section>
+
+                <section id="Explanation" class="explanationSection">
+                    <h2>Explanation</h2>
+
+                    <div class="narrativeSummary">              
+                        <span id="Nexplanation" class="text-justify"><div class="obm-html"><b>Supercomputer Center Expansion</b></div><div class="obm-html"><b>Purpose of this Request</b>: Transfer state capital funds to The Ohio State University to continue the Supercomputer Center Expansion project. This request will fund The Ohio State University Controlling Board request OSU0105126. Please see Controlling Board request OSU0105126 for specific vendor and project details.<div><br></div><div><b>Transfer Justification</b>: House Bill 597 of the 134th General Assembly re-appropriated capital funds for Supercomputer projects to the Department of Higher Education in order to provide the fiscal agent (The Ohio State University) funding to acquire new equipment.</div><div><br></div><div><b>HEI Critical Maintenance and Upgrades</b></div><div><b>Purpose of this request</b>: Transfer state appropriation to The Ohio State University to continue the Higher Education Information (HEI) System Critical Maintenance and Upgrades project. The HEI system is a comprehensive relational database that includes student enrollment, course, financial aid, personnel, facilities, and finance data submitted by Ohio's public colleges and universities. The data is used for a variety of purposes that include reporting on higher education outcomes, funding formula and financial aid program support, policy analysis, research and strategic planning. The HEI system was successfully deployed in 1998. The system has essentially been running unchanged, with the same architecture and infrastructure, for over 18 years. Increasing demand for timely access to information, the expanding complexity of data relationships, the growing volume of data, and the proliferation of data silos to accommodate new needs for information has degraded system functionality and performance over time. At the same time, consistent system maintenance and upgrade efforts have not been prioritized. These challenging conditions require that the current HEI system undergo a significant analysis and requirements definition effort that will eventually determine the extent of a system upgrade. This request will fund The Ohio State University Controlling Board request, OSU0105122. Please see Controlling Board request OSU0105122 for specific vendor and project details.<br></div></div></span>
+                    </div>
+                </section>
+
+                
+        
+                               
+
+                <section id="projectBudget" class="projectBudget">
+                                       
+                
+                    
+                </section>   
+
+                
+
+                <section id="fundQuestionnaireContainer" class="fundQuestionnaire">
+                    <h2 id="fundTitle"></h2>
+                    <section class="questionnaire-container" aria-describedby="fundTitle">
+                        
+                    </section>
+               
+                </section>
+
+                     <section id="transferQuestionnaireContainer" class="transferQuestionnaire">
+         <h2 id="transferTitle">Transfer Questionnaire</h2>
+         <section class="questionnaire-container" aria-describedby="transferTitle">
+             
+                     <ol class="questionnaire">
+                 
+                     <li>
+                         <em>How will the appropriation and/or cash be used?</em>
+                         <ul>
+                             
+                                     <li>
+                                         <label>Maintain current service levels:</label>
+                                         <strong>Yes</strong>
+                                     </li>
+                                 
+                                     <li>
+                                         <label>Expand an existing program or activity:</label>
+                                         <strong>Yes</strong>
+                                     </li>
+                                 
+                                     <li>
+                                         <label>Begin a new program:</label>
+                                         <strong>No</strong>
+                                     </li>
+                                 
+                         </ul>
+                     </li>
+                 
+                     <li>
+                         <em>Provide the following information below relative to this budgetary adjustment. For each entry, include a short description of what the dollars will be used to accomplish.</em>
+                         <ul>
+                             
+                                     <li>
+                                         <label></label>
+                                         <strong><table class="q-table q-table-account-category"><thead><tr><th class="text-center">Account Category</th><th class="text-center">Current Appropriation Authority</th><th class="text-center">Requested Increase in Appropriation</th><th class="text-center">Total Appropriation Authority</th></tr></thead><tbody><tr><td>570 - Capital Items</td><td class="text-right">$9,064,999.78</td><td class="text-right">$544,287.40</td><td class="text-right">$9,609,287.18</td></tr><tr><td class="accomplishRowQuestion" colspan="2">What will the dollars accomplish?</td><td class="accomplishRowAnswer" colspan="2">OSU will upgrade core Ethernet network switches and cables for the Ohio Supercomputer Center.</td></tr><tr><td>570 - Capital Items</td><td class="text-right">$48,065.04</td><td class="text-right">$1,074,976.48</td><td class="text-right">$1,123,041.52</td></tr><tr><td class="accomplishRowQuestion" colspan="2">What will the dollars accomplish?</td><td class="accomplishRowAnswer" colspan="2">OSU will obtain a zero-loss recovery appliance for the HEI System Critical Maintenance-Upgrade.</td></tr></tbody></table></strong>
+                                     </li>
+                                 
+                         </ul>
+                     </li>
+                 
+                     <li>
+                         <em>Is there a planned use of expense account category 500 Personal Services?</em>
+                         <ul>
+                             
+                                     <li>
+                                         <label></label>
+                                         <strong>No</strong>
+                                     </li>
+                                 
+                                     <li>
+                                         <label>Will new staff be hired as a result of the additional funds?</label>
+                                         <strong></strong>
+                                     </li>
+                                 
+                         </ul>
+                     </li>
+                 
+                     </ol>
+                 
+         </section>
+
+     </section>
+
+                <section id="supplierQuestionnaire" class="supplierQuestionnaire">
+                    
+
+                      
+                </section>
+
+                <section id="AgencyContact">
+                    <h2>Agency Contact</h2>
+
+                    <div class="contactAgency">
+                        <div>
+                            <span id="contactName" class="request-contact-name">Kevin Holtsberry</span>, 
+                            <span id="contactTitle" class="request-contact-title">Assoc. Director, Constituent Relations</span>
+                        </div>
+                        <div>
+                            Phone: <span id="contactPhone" class="request-contact-phone">614-466-0885</span>
+                        </div>
+                        <div>
+                            Email: <span id="contactEmail" class="request-contact-Email">kholtsberry@highered.ohio.gov</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="signature">
+                    <h2>Signatures</h2>
+                
+                    <div id="signatureGrid">
+                        <div id="signatureAgency" class="signature-element">
+                            <div id="requestSignatureAgency" class="signature-alex-brush request-signature-name signature-name">Mike Duffey</div>
+                            <div id="requestSignatureAgencyDate" class="request-signature-date text-right">Date 02/12/2024</div>
+                            <label>Agency Director/Authorized Agent</label>
+                        </div>
+
+                        <div id="signatureControllingBoard" class="signature-element">
+                            <div id="requestSignatureCB" class="signature-alex-brush request-signature-name signature-name">Jill N. Schuler</div>
+                            <div id="requestSignatureCBDate" class="request-signature-date text-right">Date 03/04/2024</div>
+                            <label>Controlling Board President</label>
+                        </div>
+
+                        
+                    </div>
+                </section>
+
+            </section> <!-- /printableArea -->
+        </section><!-- /pageArea -->
+    </form>
+    
+
+
+</body></html>

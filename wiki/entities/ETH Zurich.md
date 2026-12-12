@@ -25,7 +25,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 3 sources in this library.
 
 - [ETH Zurich Alps inauguration release 2024-09 (web)](../sources/ETH%20Zurich%20Alps%20inauguration%20release%202024-09%20%28web%29.md), with CSCS
 - [ETH Zurich RSETHZ 437.1 CSCS terms (web)](../sources/ETH%20Zurich%20RSETHZ%20437.1%20CSCS%20regulations%20%28web%29.md)

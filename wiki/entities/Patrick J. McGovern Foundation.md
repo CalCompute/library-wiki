@@ -26,7 +26,7 @@ The Patrick J. McGovern Foundation is a grantmaker. It says that it "has awarded
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [McGovern Foundation Our Grants (web)](../sources/McGovern%20Foundation%20Our%20Grants%20%28web%29.md)
 

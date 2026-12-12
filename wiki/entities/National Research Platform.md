@@ -2,8 +2,8 @@
 title: "National Research Platform"
 type: entity
 created: 2026-11-01
-updated: 2026-11-28
-source_count: 7
+updated: 2026-12-07
+source_count: 9
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F]
@@ -24,13 +24,15 @@ mirror: yes
 
 ## Sources
 
-Publisher of 5 sources in this library.
+Publisher of 8 sources in this library.
 
 - [NRP about (web)](../sources/NRP%20about%20%28web%29.md)
 - [NRP Acceptable Use Policy (web)](../sources/NRP%20Acceptable%20Use%20Policy%20%28web%29.md)
 - [NRP Getting started (web)](../sources/NRP%20Getting%20started%20%28web%29.md)
 - [NRP Policies (web)](../sources/NRP%20Policies%20%28web%29.md)
 - [Würthwein National Research Platform homepage](../sources/W%C3%BCrthwein%20National%20Research%20Platform%20homepage.md)
+- [NRP Nautilus dashboard (web)](../sources/NRP%20Nautilus%20dashboard%20%28web%29.md)
+- [NRP managed LLMs fair use policy (web)](../sources/NRP%20managed%20LLMs%20fair%20use%20policy%20%28web%29.md)
 
 Other sources that describe it:
 

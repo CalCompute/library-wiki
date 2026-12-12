@@ -32,7 +32,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 8 sources in this library, and the subject of 1 more.
+Publisher of 7 sources in this library, and the subject of 1 more.
 
 - [Purdue RCAC 2025 annual report (web)](../sources/Purdue%20RCAC%202025%20annual%20report%20%28web%29.md)
 - [Purdue RCAC Gautschi overview (web)](../sources/Purdue%20RCAC%20Gautschi%20overview%20%28web%29.md)

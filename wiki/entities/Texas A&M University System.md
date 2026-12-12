@@ -24,7 +24,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 5 sources in this library.
+Publisher of 6 sources in this library.
 
 - [VISION supercomputer homepage (web)](../sources/VISION%20supercomputer%20homepage%20%28web%29.md)
 - [VISION governance structure (web)](../sources/VISION%20governance%20structure%20%28web%29.md)

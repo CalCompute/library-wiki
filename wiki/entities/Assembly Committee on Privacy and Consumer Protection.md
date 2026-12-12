@@ -2,8 +2,8 @@
 title: "Assembly Committee on Privacy and Consumer Protection"
 type: entity
 created: 2026-10-15
-updated: 2026-11-19
-source_count: 3
+updated: 2026-12-07
+source_count: 4
 tags: [institution]
 kind: institution
 ---
@@ -23,3 +23,4 @@ _Logo: California State Assembly, [home page](https://www.assembly.ca.gov/). Fet
 - [SB-53 Assembly Privacy analysis 2025-07-08](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-07-08.md)
 - [SB-53 Assembly Privacy analysis 2025-09-05](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-09-05.md)
 - [SB-53 Gov Code 11546.8](../sources/SB-53%20Gov%20Code%2011546.8.md)
+- [SB 1047 Assembly Privacy analysis 2024-06-18 (web)](../sources/SB%201047%20Assembly%20Privacy%20analysis%202024-06-18%20%28web%29.md)

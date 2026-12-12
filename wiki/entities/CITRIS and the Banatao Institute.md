@@ -26,7 +26,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 4 sources in this library.
+Publisher of 6 sources in this library.
 
 - [CITRIS About (web)](../sources/CITRIS%20About%20%28web%29.md)
 - [CITRIS mission and history (web)](../sources/CITRIS%20mission%20and%20history%20%28web%29.md)

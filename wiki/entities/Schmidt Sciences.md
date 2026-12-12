@@ -2,8 +2,8 @@
 title: "Schmidt Sciences"
 type: entity
 created: 2026-11-30
-updated: 2026-11-30
-source_count: 4
+updated: 2026-12-07
+source_count: 7
 tags: [institution, publisher, philanthropy]
 kind: institution
 elements: [A, B, F]
@@ -33,9 +33,12 @@ _This page reports what the sources say. It is not a position of the consortium.
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 7 sources in this library.
 
 - [Schmidt Science Computing Network page (web)](../sources/Schmidt%20Science%20Computing%20Network%20page%20%28web%29.md)
+- [Schmidt Sciences FAQs (web)](../sources/Schmidt%20Sciences%20FAQs%20%28web%29.md)
+- [Schmidt Sciences Opportunities for Funding (web)](../sources/Schmidt%20Sciences%20Opportunities%20for%20Funding%20%28web%29.md)
+- [Schmidt Sciences AI and Advanced Computing center (web)](../sources/Schmidt%20Sciences%20AI%20and%20Advanced%20Computing%20center%20%28web%29.md)
 
 Other sources:
 

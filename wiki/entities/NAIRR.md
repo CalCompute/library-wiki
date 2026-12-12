@@ -2,8 +2,8 @@
 title: "NAIRR"
 type: entity
 created: 2026-10-15
-updated: 2026-12-01
-source_count: 11
+updated: 2026-12-07
+source_count: 13
 tags: [institution]
 kind: institution
 ---
@@ -37,3 +37,5 @@ kind: institution
 - [SDSC NAIRR Operations Center launch](../sources/SDSC%20NAIRR%20Operations%20Center%20launch.md)
 - [Stanford HAI National Research Cloud blueprint 2021 (web)](../sources/Stanford%20HAI%20National%20Research%20Cloud%20blueprint%202021%20%28web%29.md)
 - [Wiener SB 294 announcement 2023-09-13](../sources/Wiener%20SB%20294%20announcement%202023-09-13.md)
+- [NAIRR Pilot homepage counters (web)](../sources/NAIRR%20Pilot%20homepage%20counters%20%28web%29.md)
+- [NAIRR 2026 Annual Meeting Final Report (web)](../sources/NAIRR%202026%20Annual%20Meeting%20Final%20Report%20%28web%29.md)

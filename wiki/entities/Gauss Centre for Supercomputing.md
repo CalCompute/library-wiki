@@ -33,7 +33,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 6 sources in this library.
+Publisher of 8 sources in this library.
 
 - [Gauss Centre for Supercomputing about (web)](../sources/Gauss%20Centre%20for%20Supercomputing%20about%20%28web%29.md)
 - [GCS organization (web)](../sources/GCS%20organization%20%28web%29.md)

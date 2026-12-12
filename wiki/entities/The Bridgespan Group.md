@@ -26,7 +26,7 @@ The Bridgespan Group "is a global nonprofit that strives to make the world more 
 
 ## Sources
 
-Publisher of 1 source in this library, with NTEN.
+Publisher of 2 sources in this library, with NTEN.
 
 - [NTEN Bridgespan State of Nonprofit AI 2026 (web)](../sources/NTEN%20Bridgespan%20State%20of%20Nonprofit%20AI%202026%20%28web%29.md)
 
