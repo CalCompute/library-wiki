@@ -27,7 +27,7 @@ NTEN "is a community of nonprofit professionals who want to make the world a bet
 
 ## Sources
 
-Publisher of 1 source in this library, with The Bridgespan Group.
+Publisher of 2 sources in this library, with The Bridgespan Group.
 
 - [NTEN Bridgespan State of Nonprofit AI 2026 (web)](../sources/NTEN%20Bridgespan%20State%20of%20Nonprofit%20AI%202026%20%28web%29.md)
 

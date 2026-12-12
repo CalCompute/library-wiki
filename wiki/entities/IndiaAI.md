@@ -31,7 +31,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 5 sources in this library.
 
 - [IndiaAI compute capacity (web)](../sources/IndiaAI%20compute%20capacity%20%28web%29.md)
 - [IndiaAI notice INDAI-122-2026 General Manager Compute (web)](../sources/IndiaAI%20notice%20INDAI-122-2026%20General%20Manager%20Compute%20%28web%29.md)

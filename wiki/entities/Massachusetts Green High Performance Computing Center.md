@@ -2,8 +2,8 @@
 title: "Massachusetts Green High Performance Computing Center"
 type: entity
 created: 2026-11-11
-updated: 2026-11-29
-source_count: 5
+updated: 2026-12-07
+source_count: 7
 tags: [institution, publisher, massachusetts, state-compute]
 kind: institution
 elements: [A, C, F]
@@ -28,13 +28,17 @@ mirror: yes
 ## Background
 
 - Board chair: Robert Brown, Boston University. Executive director: John Goodhue ([MGHPCC governance (web)](../sources/MGHPCC%20governance%20%28web%29.md)).
+
+> ⚠️ Contradiction: the governance page names "Robert Brown Board Chair" and 12 directors ([MGHPCC governance (web)](../sources/MGHPCC%20governance%20%28web%29.md)). The FY2025 tax return counts 16 voting members (Part VI, line 1a). Its Part VII lists "ROBERT A BROWN" as "FORMER DIRECTOR AND CHAIR", and both "JAMES KUROSE" and "JAMES KUROS" as "DIRECTOR AND CHAIR" ([MGHPCC Form 990 FY2025 (web)](../sources/MGHPCC%20Form%20990%20FY2025%20%28web%29.md)). Its Schedule O gives "TWO (2) REPRESENTATIVES FROM EACH OF THE MEMBERS", which is 12 for six members ([MGHPCC Form 990 FY2025 Schedule O (web)](../sources/MGHPCC%20Form%20990%20FY2025%20Schedule%20O%20%28web%29.md)).
 - Address: 100 Bigelow Street, Holyoke, MA 01040 ([MGHPCC governance (web)](../sources/MGHPCC%20governance%20%28web%29.md)).
 
 ## Sources
 
-Publisher of 3 sources in this library, and the subject of 1 more.
+Publisher of 5 sources in this library, and the subject of 1 more.
 
 - [MGHPCC governance (web)](../sources/MGHPCC%20governance%20%28web%29.md)
 - [MassTech AICR builder selection (web)](../sources/MassTech%20AICR%20builder%20selection%20%28web%29.md)
 - [MGHPCC AI Compute Resource page (web)](../sources/MGHPCC%20AI%20Compute%20Resource%20page%20%28web%29.md)
 - [MGHPCC AICR RFP release 2025-03-25 (web)](../sources/MGHPCC%20AICR%20RFP%20release%202025-03-25%20%28web%29.md)
+- [MGHPCC Form 990 FY2025 (web)](../sources/MGHPCC%20Form%20990%20FY2025%20%28web%29.md)
+- [MGHPCC Form 990 FY2025 Schedule O (web)](../sources/MGHPCC%20Form%20990%20FY2025%20Schedule%20O%20%28web%29.md)

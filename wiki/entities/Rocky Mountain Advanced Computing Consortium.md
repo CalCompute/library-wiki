@@ -33,7 +33,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library, and the subject of 3 more.
+Publisher of 1 source in this library, and the subject of 3 more.
 
 - [RMACC About us (web)](../sources/RMACC%20About%20us%20%28web%29.md)
 - [RMACC Member Resources (web)](../sources/RMACC%20Member%20Resources%20%28web%29.md)

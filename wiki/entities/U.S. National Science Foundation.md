@@ -2,8 +2,8 @@
 title: "U.S. National Science Foundation"
 type: entity
 created: 2026-11-01
-updated: 2026-11-22
-source_count: 23
+updated: 2026-12-07
+source_count: 27
 tags: [institution, publisher]
 kind: institution
 ---
@@ -29,7 +29,7 @@ _Logo: Adrian Apodaca for the National Science Foundation, public domain, via [W
 
 ## Sources
 
-Publisher of 23 sources in this library.
+Publisher of 27 sources in this library.
 
 - [NSF 26-508 TechAccess solicitation (web)](../sources/NSF%2026-508%20TechAccess%20solicitation%20%28web%29.md)
 - [NSF 26-512 AI Datasets solicitation (web)](../sources/NSF%2026-512%20AI%20Datasets%20solicitation%20%28web%29.md)
@@ -54,3 +54,7 @@ Publisher of 23 sources in this library.
 - [NSF computing awards to California campuses 2019-2026 API record (web)](../sources/NSF%20computing%20awards%20to%20California%20campuses%202019-2026%20API%20record%20%28web%29.md)
 - [NAIRR Task Force RFI 2021 responses (web)](../sources/NAIRR%20Task%20Force%20RFI%202021%20responses%20%28web%29.md)
 - [NAIRR Task Force RFI 2022 responses (web)](../sources/NAIRR%20Task%20Force%20RFI%202022%20responses%20%28web%29.md)
+- [NSF NAIRR 2-Year Progress Update (web)](../sources/NSF%20NAIRR%202-Year%20Progress%20Update%20%28web%29.md)
+- [NSF PAPPG landing page current version (web)](../sources/NSF%20PAPPG%20landing%20page%20current%20version%20%28web%29.md)
+- [NSF TechAccess AI-Ready America program page (web)](../sources/NSF%20TechAccess%20AI-Ready%20America%20program%20page%20%28web%29.md)
+- [NSF award 9710738 CalREN-2 API record (web)](../sources/NSF%20award%209710738%20CalREN-2%20API%20record%20%28web%29.md)

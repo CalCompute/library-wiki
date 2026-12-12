@@ -25,7 +25,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [ITU OSEE project page (web)](../sources/ITU%20OSEE%20project%20page%20%28web%29.md)
 

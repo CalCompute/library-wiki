@@ -2,8 +2,8 @@
 title: "UC Santa Cruz"
 type: entity
 created: 2026-10-29
-updated: 2026-11-10
-source_count: 3
+updated: 2026-12-07
+source_count: 4
 tags: [institution, publisher]
 kind: institution
 ---
@@ -18,10 +18,11 @@ kind: institution
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [CROSS About](../sources/CROSS%20About.md)
 - [Gilpin UCSC homepage](../sources/Gilpin%20UCSC%20homepage.md)
+- [UCSC Currents CENIC consortium CalREN-2 1997-06-02 (web)](../sources/UCSC%20Currents%20CENIC%20consortium%20CalREN-2%201997-06-02%20%28web%29.md)
 
 Other sources that describe it:
 

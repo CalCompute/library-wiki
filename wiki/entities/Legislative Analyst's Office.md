@@ -2,8 +2,8 @@
 title: "Legislative Analyst's Office"
 type: entity
 created: 2026-11-11
-updated: 2026-11-20
-source_count: 2
+updated: 2026-12-07
+source_count: 3
 tags: [institution, publisher]
 kind: institution
 elements: [B, E]
@@ -23,7 +23,8 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 3 sources in this library.
 
 - [LAO California State Library spending by program 2026-09 (web)](../sources/LAO%20California%20State%20Library%20spending%20by%20program%202026-09%20%28web%29.md)
 - [LAO EdBudget Future of Creative Industries Pilot Project](../sources/LAO%20EdBudget%20Future%20of%20Creative%20Industries%20Pilot%20Program%20%28web%29.md)
+- [LAO 2027-28 Budget California Fiscal Outlook (web)](../sources/LAO%202027-28%20Budget%20California%20Fiscal%20Outlook%20%28web%29.md)

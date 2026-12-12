@@ -2,8 +2,8 @@
 title: "San Diego Supercomputer Center"
 type: entity
 created: 2026-10-15
-updated: 2026-11-28
-source_count: 15
+updated: 2026-12-07
+source_count: 17
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F]
@@ -29,7 +29,7 @@ elements: [A, B, C, D, F]
 
 ## Sources
 
-Publisher of 15 sources in this library.
+Publisher of 17 sources in this library.
 
 - [SDSC colocation services (web)](../sources/SDSC%20colocation%20services%20%28web%29.md)
 - [SDSC colocation terms of service 2022 (web)](../sources/SDSC%20colocation%20terms%20of%20service%202022%20%28web%29.md)
@@ -46,3 +46,5 @@ Publisher of 15 sources in this library.
 - [SDSC Sherlock homepage (web)](../sources/SDSC%20Sherlock%20homepage%20%28web%29.md)
 - [SDSC Sherlock legal (web)](../sources/SDSC%20Sherlock%20legal%20%28web%29.md)
 - [Würthwein SDSC leadership](../sources/W%C3%BCrthwein%20SDSC%20leadership.md)
+- [SDSC TSCC user guide (web)](../sources/SDSC%20TSCC%20user%20guide%20%28web%29.md)
+- [Norman SDSC experts profile (web)](../sources/Norman%20SDSC%20experts%20profile%20%28web%29.md)

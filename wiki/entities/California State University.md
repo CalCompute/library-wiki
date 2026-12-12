@@ -2,8 +2,8 @@
 title: "California State University"
 type: entity
 created: 2026-11-09
-updated: 2026-11-20
-source_count: 9
+updated: 2026-12-07
+source_count: 13
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -21,11 +21,14 @@ mirror: yes
 
 ## Sources
 
-Publisher of 3 sources in this library.
+Publisher of 12 sources in this library.
 
 - [Cielo V. Castro CSU Foundation profile (web)](../sources/Cielo%20V.%20Castro%20CSU%20Foundation%20profile%20%28web%29.md)
 - [CSU GenAI Advisory Committee 2026 report (web)](../sources/CSU%20GenAI%20Advisory%20Committee%202026%20report%20%28web%29.md)
 - [CSU GenAI FAQ (web)](../sources/CSU%20GenAI%20FAQ%20%28web%29.md)
+- [CSU guidelines for safe and responsible use of GenAI tools (web)](../sources/CSU%20guidelines%20for%20safe%20and%20responsible%20use%20of%20GenAI%20tools%20%28web%29.md)
+- [CalStatePays FAQ (web)](../sources/CalStatePays%20FAQ%20%28web%29.md)
+- [CSU AI-Empowered initiative release 2025-02-04 (web)](../sources/CSU%20AI-Empowered%20initiative%20release%202025-02-04%20%28web%29.md)
 
 Other sources that describe it:
 

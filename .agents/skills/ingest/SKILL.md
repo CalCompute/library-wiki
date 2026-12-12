@@ -17,7 +17,7 @@ The consortium's wiki fetches each source from the web once (Nov. 20, 2026). A r
 2. Run `python3 bin/grab.py <URL> "<short title>" --publisher "<publisher>" --published <date>`, with the row's URL. Add `--file "<filename>"` for a row with a `file:` note: the script then copies that file and does not download. Add `--folder legislative` for a legislative record, `--license "<license>"` for an open-licensed file. A consortium row's Notes give these values. The rehost rule does not change: the row's URL and licence decide `raw/` or `.cache/`. If the library already has the document under another address, set the row's status to `duplicate` and stop.
 3. Read the Markdown copy, in `raw/` or `.cache/`.
 4. Write the source page in the format above. Tag its elements. Cite the row's URL, and give the date at the start of the file name as its fetch date.
-5. Add it to each tagged element's reading list, under its tier.
+5. Add it to each tagged element's reading list, under its tier. A profile page (tag `people`) goes on no reading list.
 6. If the publisher's entity page has no `mirror: yes`, add the source to it. A page with `mirror: yes`, or a publisher with no page, is the consortium wiki's: leave it.
 7. If a concept page covers the topic, add what the source says there.
    Never edit a page with `mirror: yes`: the directory pages and their institution pages come from the consortium's wiki.

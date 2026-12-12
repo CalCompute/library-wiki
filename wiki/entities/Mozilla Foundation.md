@@ -2,7 +2,7 @@
 title: Mozilla Foundation
 type: entity
 created: 2026-11-19
-updated: 2026-11-28
+updated: 2026-12-04
 source_count: 4
 tags: [target, institution, publisher, B, F]
 kind: institution

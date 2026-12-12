@@ -15,6 +15,6 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 1 source in this library.
 
 - [HPCwire GCS 36th large-scale call 2026-07-14](../sources/HPCwire%20GCS%2036th%20call%20for%20large-scale%20projects%20%28web%29.md)

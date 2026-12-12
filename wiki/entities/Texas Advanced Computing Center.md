@@ -35,7 +35,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 5 sources in this library.
 
 - [TACC user policies (web)](../sources/TACC%20user%20policies%20%28web%29.md)
 - [TACC LCCF Horizon allocations (web)](../sources/TACC%20LCCF%20Horizon%20allocations%20%28web%29.md)

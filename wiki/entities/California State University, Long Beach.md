@@ -25,7 +25,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 3 sources in this library.
 
 - [CSULB High Performance Computing article (web)](../sources/CSULB%20High%20Performance%20Computing%20article%20%28web%29.md)
 

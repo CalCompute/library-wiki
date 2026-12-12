@@ -2,8 +2,8 @@
 title: "UC Irvine"
 type: entity
 created: 2026-11-09
-updated: 2026-11-11
-source_count: 3
+updated: 2026-12-03
+source_count: 4
 tags: [institution, publisher]
 kind: institution
 ---
@@ -21,8 +21,9 @@ kind: institution
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
+- [Calit2 at UCI leadership (web)](../sources/Calit2%20at%20UCI%20leadership%20%28web%29.md)
 - [UCI data infrastructure award 2026-08-27 (web)](../sources/UCI%20data%20infrastructure%20award%202026-08-27%20%28web%29.md)
 
 Other sources that describe it:

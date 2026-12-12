@@ -2,8 +2,8 @@
 title: "California Energy Commission"
 type: entity
 created: 2026-11-20
-updated: 2026-12-02
-source_count: 14
+updated: 2026-12-07
+source_count: 17
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -13,7 +13,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 13 sources in this library.
+Publisher of 17 sources in this library.
 
 - [Energy Commission power plant listing backup generating systems (web)](../sources/Energy%20Commission%20power%20plant%20listing%20backup%20generating%20systems%20%28web%29.md)
 - [Energy Commission backup generating project AVAIO Pittsburg (web)](../sources/Energy%20Commission%20backup%20generating%20project%20AVAIO%20Pittsburg%20%28web%29.md)
@@ -28,5 +28,8 @@ Publisher of 13 sources in this library.
 - [Energy Commission backup generating project San Jose Data Center 04 (web)](../sources/Energy%20Commission%20backup%20generating%20project%20San%20Jose%20Data%20Center%2004%20%28web%29.md)
 - [Energy Commission backup generating project Silver Creek (web)](../sources/Energy%20Commission%20backup%20generating%20project%20Silver%20Creek%20%28web%29.md)
 - [Energy Commission backup generating project Vernon (web)](../sources/Energy%20Commission%20backup%20generating%20project%20Vernon%20%28web%29.md)
+- [Energy Commission 2025 IEPR preliminary data center forecast (web)](../sources/Energy%20Commission%202025%20IEPR%20preliminary%20data%20center%20forecast%20%28web%29.md)
+- [Energy Commission 2026 IEPR data center forecast presentation (web)](../sources/Energy%20Commission%202026%20IEPR%20data%20center%20forecast%20presentation%20%28web%29.md)
+- [Energy Commission review of Silicon Valley Power 2023 IRP (web)](../sources/Energy%20Commission%20review%20of%20Silicon%20Valley%20Power%202023%20IRP%20%28web%29.md)
 
 - [Energy Commission Small Power Plant Exemption Program (web)](../sources/Energy%20Commission%20Small%20Power%20Plant%20Exemption%20Program%20%28web%29.md)

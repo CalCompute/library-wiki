@@ -1,0 +1,1185 @@
+<!DOCTYPE html><html lang="en-US"><head>
+
+<style type="text/css">
+    .authTestData {
+        display: none;
+        background-color: red;
+        color: white;
+        padding: 0.5rem;
+    }
+</style>
+
+</head><body><strong id="appAuthentication_authTestData" class="authTestData"></strong><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1"><title>
+	Print CB Request (OSU0105126 - OSC Core Ethernet Network Upgrade)
+</title><link rel="icon" type="image/png" href="https://webresources.obm.ohio.gov/SharedFiles/Images/FavIcon/favicon.ico"><link rel="shortcut icon" href="https://webresources.obm.ohio.gov/SharedFiles/Images/FavIcon/favicon.ico" type="image/png">
+    
+    <link href="https://webresources.obm.ohio.gov/getResources.aspx?type=css&amp;app=fontawesomepro" media="screen" type="text/css" rel="StyleSheet">
+    <script src="https://webresources.obm.ohio.gov/getResources.aspx?type=js&amp;app=jquery" type="text/javascript"></script>
+    
+    
+
+
+<link rel="preconnect" href="https://fonts.gstatic.com">
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&amp;family=Homemade+Apple&amp;family=Marck+Script&amp;family=Qwigley&amp;family=Sacramento&amp;display=swap" rel="stylesheet">
+
+<style type="text/css">
+    .signature-alex-brush {
+        font-family: 'Alex Brush', cursive;
+        font-size: 1.5rem;
+    }
+    .signature-homemade-apple {
+        font-family: 'Homemade Apple', cursive;
+        font-size: 1.1rem;
+    }
+    .signature-marck-script {
+        font-family: 'Marck Script', cursive;
+        font-size: 1.5rem;
+    }
+    .signature-qwigley {
+        font-family: 'Qwigley', cursive;
+        font-size: 2.2rem;
+    }
+    .signature-sacramento {
+        font-family: 'Sacramento', cursive;
+        font-size: 1.8rem;
+    }
+</style>
+
+<script type="text/javascript">
+    const signatureFonts =
+        [
+            { name: "Alex Brush", class: "signature-alex-brush" },
+            { name: "Homemade Apple", class: "signature-homemade-apple" },
+            { name: "Marck Script", class: "signature-marck-script" },
+            { name: "Qwigley", class: "signature-qwigley" },
+            { name: "Sacramento", class: "signature-sacramento" }
+        ];
+</script>
+
+    <style>
+        /* Screen Styles */      
+        @media screen {
+            body {
+                background: rgba(227,227,227,0.9);
+            }
+
+            form {
+                margin: 0 calc(50vw - 4.25in);
+            }
+
+            #pageArea {
+                margin: 0 auto;
+                padding: 0;
+                min-height: 11in;
+                width: 8.5in;
+                background-color: #fff;
+                border: 1px solid #a1a1a1;
+                box-shadow: 0 5px 10px rgba(0, 0, 0, 0.25), 0 0 10px rgba(0, 0, 0, 0.25);
+            }
+
+            ul.watermark {
+                /*position: fixed;*/
+                display: none; 
+           }
+
+            ul.watermark > li:not(:first-child) {
+                display: none !important;
+            }
+
+            ul.watermark > li {
+                height: 100vh;
+            }
+
+            #printableArea {
+                padding: 0.5in;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            @page {
+                size: 8.5in 11in;               
+                padding: 0;               
+                margin:0 0 0 0;               
+            }
+                    
+
+            body, form { 
+                margin: 0 0 0 0;
+                background-color: #fff;
+                margin: 0;
+                padding: 0;
+            }
+
+            #noPrintableHeader, #errorList, #pageHeightGuide {
+                display: none !important;
+            }
+
+            #pageArea {
+                margin: 0 0 0 0;
+                min-height: 0;
+                padding: 0;               
+                width: 100%;
+                border: none;
+                box-shadow: none;
+                height: 99% !important;
+            }
+
+            #printableArea {
+                padding: 0;
+                margin: 0.5in;
+            }
+
+            ul.watermark {
+                position: absolute;
+            }
+
+            ul.watermark > li {
+                height: 10in;
+                /* Used to see cutoff points */
+                /*outline: 3px double red;*/
+            }
+
+            a.ohio-checkbook-link {
+                display: none;
+            }
+        }
+
+        /* General Tag Body Styles */
+        html 
+        {
+            margin: 0;
+            padding: 0;
+            font-size: 16px;
+        }
+
+        * 
+        {
+            box-sizing: border-box;
+            font-family: "Source Sans Pro", Tahoma, Verdana, Segoe, sans-serif;
+        }
+
+        /* Error List */
+        #errorList {
+            list-style: none;
+            padding: 0;
+            color: #700017;
+            background-color: #FCE;
+            padding: 1rem;
+            border: 2px solid #700017;
+        }
+
+        #errorList > li {
+            padding: 1rem 0;
+            display: grid;
+            grid-gap: 0.5rem;
+            grid-template-areas: "icon message" "icon stacktrace"
+        }
+
+        #errorList > li:before {
+            font-family: "Font Awesome 5 Pro";
+            content: '\f188';
+            font-size: 2rem;
+            grid-area: icon;
+        }
+
+        #errorList > li > div > label {
+            font-size: 0.8rem;
+        }
+
+        #errorList > li > div.error-message {
+            grid-area: message;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #errorList > li > div.stack-trace {
+            grid-area: stacktrace;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #pageArea {
+            position: relative;
+            background-color: #fff;
+        }
+
+        /* Printable Section Styling */
+        #printableArea {
+            font-size: 0.83rem;
+            color: #555;
+            position: static;
+        }
+
+        #printableArea > section:not(:first-child) {
+            margin-top: 0.2rem;
+        }
+
+        #printableArea a {
+            color: inherit;
+        }
+
+        #printableArea > section > h2 {
+            padding-bottom: 0.2rem;
+            margin: 0 0 0.2rem;
+            border-bottom: 1px dotted;
+            font-size: 1rem;
+        }
+
+        /* Watermark Styling (used for Draft, Withdrawn, Denied, or Deferred) */
+        ul.watermark  {
+            right: 0;
+            left: 0;
+            opacity: 0.6;
+            letter-spacing: 1.3rem;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        ul.watermark > li {
+            display: flex;
+            justify-content: center;
+        }
+
+        ul.watermark > li > span {
+            transform: rotate(65deg);
+            text-align: center;
+            align-self: center;
+            opacity: 0.2;
+        }
+
+        /* Button Layout */
+        #noPrintableHeader {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            margin: 0 auto 1rem;
+        }
+
+        #noPrintableHeader #headerTitle h1 {
+            margin: 0;
+            display: flex;
+            gap: 0.3rem;
+            margin-top: 0.2rem;
+            color: #00305c
+        }
+
+            #noPrintableHeader #headerTitle h1, #noPrintableHeader #headerTitle h1 i {
+                margin-top: 0.2rem;
+            }
+
+            #noPrintableHeader #controlBtns {
+                display: flex;
+                justify-self: end;
+                gap:0.5rem;
+            }
+
+                #noPrintableHeader #controlBtns button {
+                    font-size: 0.8rem;
+                    box-shadow: inset 0px 10px 14px -7px #276873;
+                    background: linear-gradient(to bottom, #599bb3 5%, #408c99 100%);
+                    background-color: #599bb3;
+                    color: #fff;
+                    border: 1px solid #1B367A;
+                    text-decoration: none;
+                    text-shadow: 0px 1px 0px #3d768a;
+                    padding: 0.4rem 0.6rem;
+                    border-radius: 5px;
+                    font-weight: 500;
+                    cursor: pointer;
+                }
+
+                    #noPrintableHeader #controlBtns button:hover {
+                        background: linear-gradient(to bottom, #408c99 5%, #599bb3 100%);
+                        background-color: #408c99;
+                    }
+
+                    #noPrintableHeader #controlBtns button i {
+                        color: #fff;
+                    }
+
+        /* Text Alignment Classes */
+        .text-center {
+            text-align: center;
+        }
+
+        .text-left {
+            text-align: left;
+        }
+
+        .text-right {
+            text-align: right;
+        }
+
+        .text-justify {
+            text-align: justify;
+            display: block;
+        }
+
+        .rotate90 {
+            transform: rotate(90deg);
+        }
+
+        /* Content Area Standard Styling */
+        #header 
+        {
+            display: grid;
+            grid-template-columns: 2fr 3fr 2fr;
+            margin-bottom: 1rem;
+            grid-gap: 1rem;
+        }
+
+        #header > div 
+        {
+            display: grid;
+            grid-gap: 0.2rem;
+            margin: 0;
+        }
+
+        #header ul
+        {
+            margin: 0; 
+            padding: 0; 
+            list-style: none;
+        }
+
+        #header ul li
+        {
+            margin: 0; 
+            padding: 0;
+        }
+
+        /* 00 - Header - cell 1 */
+        #header .header_logo figure {
+            width: unset;
+            margin: 0;
+        }
+
+            #header .header_logo img#ohiologo {
+                padding-right: 5px;
+                display: inline-block;
+                width: 90px;
+                margin-top: -3px;
+            }
+
+            #header .header_logo figcaption#applicationTitle {
+                padding-left: 8px;
+                font-weight: bold;
+                display: inline-block;
+                font-size: 0.8rem;
+                text-align: left;
+                border-left: 1px solid;
+            }
+
+                #header .header_fy_bill ul#fiscalYearList li {
+                    display: inline-block;
+                }
+
+                    #header .header_fy_bill ul#fiscalYearList li:first-child:not(:last-child):after {
+                        content: " & "
+                    }
+
+            /* 00 - Header - cell 4 - Bill Number */
+            #header .header_fy_bill label {
+                display: block;
+            }
+
+                #header .header_fy_bill ul#billList li {
+                    display: inline-block;
+                }
+
+            #header .header_status_date label {
+                display: block;
+            }
+
+            .director-approval-box {
+                padding: 0.2rem;
+            }
+
+        /* Approved/Denied Stamp */
+        .approvedOrDenied {
+            list-style: none;
+            display: grid;
+            grid-auto-flow: row;
+            grid-gap: 0.2rem;
+            padding-left: 0;
+            width: max-content;
+            border: 1px solid rgba(255, 0, 0, 0.75);
+            outline: 3px solid rgba(255, 0, 0, 0.75);
+            outline-offset: 5px;
+            padding: 1ch;
+            border-radius: 3px;
+            transform: rotate(-2deg);
+            grid-column: 2 / -1;
+            transform: rotate(-2deg);
+            margin: 10px auto !important;
+            text-shadow: 1px 1px 2px black;
+            opacity: 0.75;
+            background-color: #ffffff;
+        }
+
+            .approvedOrDenied > li > * {
+                display: flex;
+                justify-content: center;
+                font-family: monospace;
+            }
+
+        .stamp {
+            transform: rotate(6deg);
+            font-size: 1.2rem;
+            color: red;
+        }
+
+            .stamp:before, .stamp:after {
+                content: '-';
+            }
+
+        /* Section Dividers */
+        #printableArea > section:not(:first-child):not(:last-child) {
+            padding: 0 5px 5px 5px;
+            page-break-inside: avoid;
+        }
+
+        /* Table Styling */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            font-size: inherit;
+        }
+
+        table > caption {
+            text-align: right;
+        }
+
+        table > caption > label {
+            margin-right: 0.5ch;
+        }
+
+        /* .th-spoof is making table body cells look like table header columns. Used in real estate section. */
+        /* .q-table-total-spacer is used for sub-totals in questionnaire tables */
+        table tr th, .th-spoof, .q-table-total-spacer {
+            background-color: #ededed;
+            font-weight: bold;
+        }
+
+        table tr td, table tr th {
+            border: 1px solid #eee;
+            padding: 3px;
+        }
+
+        table td.accomplishRowQuestion {
+            font-weight: 400;
+        }
+
+        /* Request Summary */
+        .narrativeSummary p, .narrativeSummary h1, .narrativeSummary h2, .narrativeSummary h3, .narrativeSummary h4 {
+            margin: 5px 0 15px 0 !important;
+        }
+
+        .fundSection_Fund > table:not(:last-child), .fundSection_CapitalOperating > table:not(:last-child) {
+            margin-bottom: 1rem;
+        }
+
+        /* Signatures */
+        #signatureGrid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-gap: 1rem;
+        }
+
+        .signature-element {
+            display: grid;
+            grid-template-columns: 1fr auto;
+            grid-row-gap: 0.2rem;
+        }
+
+        .request-signature-name, .request-signature-date {
+            border-bottom: 1px solid #000;
+            margin-top: 10px;
+            margin-bottom: 3px;
+            display: flex;
+            align-self: end;
+        }
+
+        .request-signature-name, .signature-element > label {
+            padding-left: 1ch;
+            height: 1.5rem;
+        }
+
+        /* Agency Contact */
+        .contactAgency {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            margin-top: 5px
+        }
+
+        /* Questionnaire Styling */
+        section.questionnaire-container {
+            /*page-break-inside: avoid;*/
+        }
+
+        ol.questionnaire {
+            margin: 0;
+            padding: 0 0 0 1rem;
+        }
+
+        ol.questionnaire > li {
+            padding: 0.2rem 0;
+            page-break-inside: avoid;
+        }
+
+        ol.questionnaire > li > ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ol.questionnaire > li > ul > li {
+            padding: 0.2rem 0;
+        }
+
+        .supplier_info > h3 {
+            font-size: 0.85rem;
+            margin: 0.3rem 0;
+        }
+
+        .supplier_info > h3 > label {
+            font-weight: 400;
+        }
+
+        section.questionnaire-container h4 {
+            font-size: 0.8rem;
+            margin: 0.3rem 0;
+            border-top: dotted 1px;
+            padding-top: 0.3rem;
+        }
+
+        section.supplier > table > caption {
+            margin: 0.75rem 0 0.2rem;
+            text-align: left;
+        }
+
+        .in-draft {
+            font-size: 2rem;
+            margin: 1rem;
+        }
+
+        em.q-anticipated {
+            display: none
+        }
+
+
+        /* Amended Stamp */
+        /*
+        .amendedStamp{
+            display:none;
+            position:absolute;
+            background-image: url("../content/Amended.png");
+            mix-blend-mode: multiply;
+            width: 120px;
+            height: 50px;
+            background-repeat: no-repeat;
+            background-size: contain;
+            rotate: 35deg;
+            right: 190px;
+            top: 100px;
+        }
+        @media print {
+            .amendedStamp{
+                position:absolute;
+                top: 55px;
+            }
+        }
+        */
+
+    </style>
+
+    <script>
+        $(function() {
+
+            //Get the height of an 11 tall page (used to determine total printable section height)
+            let pageHeight = $("#pageHeightGuide").height();
+            $("#pageHeightGuide").remove();
+            //Total page count (estimated)
+            let pageCount = Math.ceil($("#pageArea").height() / pageHeight);
+            $("#pageArea").css("height", pageHeight  * pageCount);
+            let watermarkText = $("#watermark > li > span").text();
+            if (watermarkText && pageCount > 1) {
+                for (let pc = 0; pc < pageCount; pc++) {
+                    let $span = $("<span>").text(watermarkText);
+                    let $li = $("<li>").append($span);
+                    $("ul.watermark").append($li);
+                }
+            }
+            $("#watermark > li > span").css("font-size", "12rem");
+
+            $("#PrintBtn").on('click',function(e) {
+                e.preventDefault();
+                window.print();
+            });
+
+            $("#CloseBtn").on('click',function(e) {
+                e.preventDefault();
+                window.top.close();
+            });
+            
+            //Calculate grand totals
+            var prevAmountGrantTotal = 0.00;           
+            $("#projectBudgetElements .pb-detail-prevamount").each(function () {              
+                let v = $(this).text().replace("$", "").replace(/,/g, '');
+                if (!isNaN(v)) {
+                    prevAmountGrantTotal += parseFloat(v);
+                }
+            });     
+           
+            $("#projectBudgetPrevTotal").text(number_to_price(prevAmountGrantTotal ));
+
+             var currAmountGrantTotal = 0;
+             $("#projectBudgetElements .pb-detail-currentamount").each(function () {
+                 let v = $(this).text().replace("$", "").replace(/,/g, '');
+                 if (!isNaN(v)) {
+                     currAmountGrantTotal += parseFloat(v);
+                 }
+              });
+             $("#projectBudgetCurrTotal").text(number_to_price(currAmountGrantTotal));
+             $("#projectBudgetGrandTotal").text(number_to_price(prevAmountGrantTotal + currAmountGrantTotal) );
+
+
+             if( $(".isAmended").text().toLowerCase().indexOf("amended") !== -1){
+                 $(".amendedStamp").show();
+             }
+
+        });
+
+        function number_to_price(v){
+               if(v==0){return '0.00';}
+               v=parseFloat(v);
+               v = v.toFixed(2).replace(/(\d)(?=(\d\d\d)+(?!\d))/g, "$1,");
+               v = "$" + v.toString()                  
+               return v;
+                }
+    
+
+        // Sort Fiscal Years in header
+        $(function(){
+            var $list = $("#fiscalYearList");
+
+            $list.children().detach().sort(function(a, b) {
+             return $(a).text().localeCompare($(b).text());
+            }).appendTo($list);
+
+        });
+        </script>
+
+
+    <form method="post" action="./PrintCBRequest.aspx?id=cb4d2f0a-326f-43c0-ae9b-e5f8ad587715" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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">
+</div>
+
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="D48B1A6F">
+</div>
+
+        <section id="noPrintableHeader">
+            <section id="headerTitle">
+                <h1><i class="fas fa-file-alt"></i> Print Controlling Board Request</h1>
+            </section>
+
+            <section id="controlBtns">
+                <button id="PrintBtn"><i class="fas fa-print" id="printBtn"></i> Print Page</button>
+                <button id="CloseBtn"><i class="fas fa-window-close"></i> Close Window</button>
+            </section>
+        </section>
+
+        
+
+        
+
+        <section id="pageArea" style="height: 20px;">
+            
+
+            <section id="printableArea">
+                <section id="header" class="text-center">
+                    <!-- cell 1 -->
+                    <div class="header_logo">
+                        <figure>
+                            <img id="ohiologo" src="https://webresources.obm.ohio.gov/SharedFiles/Images/Svg/ohio.svg" alt="Ohio">
+                            <figcaption id="applicationTitle">Controlling<br>Board</figcaption>
+                        </figure>
+                    </div>
+                
+                    <!-- cell 2 -->
+                    <div class="header_agencyName">
+                        <strong id="cbAgencyName">Ohio State University</strong>
+                        <span id="cbDivName">OSC</span>
+                    </div>
+
+                
+                    <!-- cell 3 -->
+                    <div class="header_number">
+                        <label>Controlling Board Number</label>
+                        <strong id="cbNumber">OSU0105126</strong>
+                    </div>
+                
+                    <!-- cell 4 -->
+                    <div class="header_fy_bill">
+                     
+                        <div>
+                            <label>Fiscal Year(s)</label>
+                            <ul id="fiscalYearList">
+                                
+                                        
+                                    
+                            <li><strong>2024</strong></li></ul>
+                        </div>
+                        <div>
+                            <label>Bill Number(s)</label>
+                            <ul id="billList">
+                                
+                                        <li><strong>HB 597</strong></li>
+                                    
+                            </ul>
+                        </div>
+                         <div class="director-approval-box">
+                            <em><strong id="directorApproval"></strong></em>
+                        </div>
+                    </div>
+                
+                    <!-- cell 5 -->
+                    <div class="header_request">
+                        <div>
+                            <label>Request Type: </label>
+                            <strong id="cbRequestType">Capital</strong>
+                        </div>
+                        <div>
+                            <strong>
+                                <em id="OFCCApproval">Agency Managed Project</em>
+                            </strong>
+                        </div>
+                        <div id="authTypesContainer" class="header-auth-types">
+                            <label>Authorization Type</label>
+                            <ul class="authTypesList">
+                                
+                                        <li>
+                                            <strong>Release of Capital Funds
+                                            
+                                                    <em>ORC §126.14 </em>
+                                                
+                                            </strong>
+                                        </li>
+                                    
+                                        <li>
+                                            <strong>Waiver of Competitive Selection
+                                            
+                                                    <em>ORC §127.16 </em>
+                                                
+                                            </strong>
+                                        </li>
+                                    
+                                        <li>
+                                            <strong>Agency Released Competitive Opportunity
+                                            
+                                                    <em>ORC §127.162 </em>
+                                                
+                                            </strong>
+                                        </li>
+                                    
+                            </ul>
+                        </div>
+                    </div>
+                
+                    <!-- cell 6 -->
+                    <div class="header_status_date">
+                        <div id="headerStatus">
+                            <label>Status</label>
+                            <strong id="cbStatus" class="isAmended">Approved</strong><span class="amendedStamp"></span>
+                        </div>
+
+                        
+
+                        <div>
+                            <label>Meeting Date</label>
+                            <strong id="cbMeetingDate">3/4/2024</strong>
+                        </div>
+                    </div>
+                </section>
+                
+                <section id="narrative" class="narrativeSection">
+                    <h2>Request Summary</h2>
+                                    
+                    <div class="narrativeExplanation">                   
+                        <span id="Nsummary" class="text-justify">The Ohio State University respectfully requests Controlling Board approval to release capital funds in the amount of $544,287.40 from Fund 7024, ALI C315JD (Supercomputer Center Expansion-Taxable) in FY 2024 to purchase new network switches and implementation services from Cambridge Computer. An agency released competitive opportunity is requested for $405,296.14 of the project which will be purchased using the OMNIA Partners cooperative purchasing contract; a waiver of competitive selection is requested for the remaining amount of $138,991.26.</span>
+                    </div>
+                </section>
+
+                
+
+                
+
+                
+            
+                <section id="fundSection_CapitalOperating" class="fundSection_CapitalOperating">
+                    <h2>Funding</h2>
+                    
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th class="text-center">Fiscal Year</th>
+                                        <th class="text-left">Fund</th>
+                                        <th class="text-left">ALI</th>
+                                        <th class="text-center">Amount</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                        
+                                <tr>
+                                    <td class="text-center">2024</td>
+                                    <td class="text-left">7024 - Higher Education Improvement Taxable</td>
+                                    <td class="text-left">C315JD - Supercomputer Center Expansion-Tax</td>
+                                    <td class="text-right">$544,287.40</td>
+                                </tr>
+                        
+                                </tbody>
+                            </table>
+                        
+                </section>
+            
+                
+
+                <section id="Explanation" class="explanationSection">
+                    <h2>Explanation</h2>
+
+                    <div class="narrativeSummary">              
+                        <span id="Nexplanation" class="text-justify"><div class="obm-html"><div>The purchase is to upgrade the core Ethernet network switches and cables. The purchase is needed to support newer generations of supercomputers that need faster network connections that cannot be supported with the existing hardware at OSC. The switches will be used to interconnect all IT hardware that OSC manages and will connect OSC to OARnet so the supercomputers are accessible statewide. The purchase also includes implementation services to assist OSC in deploying the new network infrastructure.  OSC requests to procure the hardware $405,296.14 via pricing negotiated using the OMNIA cooperative purchasing agreement.  OSC requests an approval to waive competitive selection for the remaining $138,991.26, which will cover the implementation services and miscellaneous cables.  Cambridge Computer was chosen via an informal RFP process due to their technical response and service capabilities.<br></div><div><br></div><div> Cambridge Computers is an OMNIA Partners vendor. OMNIA Partners utilizes the lead agency contracting process that has become a strategic best practice in public procurement. All contracts available through OMNIA Partners are competitively solicited and publicly awarded by a lead agency (government entity/educational institution), using a competitive solicitation process consistent with applicable procurement laws and regulations. </div><div><br></div><div> The Ohio State University is a member of OMNIA in order to reduce costs and to optimize the supply chain efficiency. OH-TECH has complied with procurement policies established by the Ohio State University Board of Trustees. </div><div><br></div><div>The Ohio Supercomputer Center (OSC) enables Ohio's higher education institutions and industries to perform leading edge science and engineering by providing high performance super computing systems. As science, technology and engineering advance, the need for larger and more powerful computer systems is vital to meet the demands of Ohio's top researchers. In May 2018 (original purchase) and then again in December 2020 (expansion), the Controlling Board approved, and OSC subsequently has installed, the Dell/Intel-Xeon Pitzer Cluster and related storage components, to meet the high-performance computing and storage needs of university and industry users across Ohio.<br></div><div><br></div><div> The appropriation requested in this Controlling Board request is contingent upon approval of Controlling Board capital transfer request BOR0105040 from the Ohio Department of Higher Education.</div></div></span>
+                    </div>
+                </section>
+
+                
+        
+                <section id="supplier" class="supplier">
+                    <h2>Supplier / Release &amp; Permit</h2>
+
+                    
+                        
+                            <table>
+                                <caption>
+                                    <label>Supplier:</label>
+                                    <strong>
+                                        0000153011 - CAMBRIDGE COMPUTER SERVICES INC, WALTHAM, MA 
+                                    </strong>
+
+                                    <a style="display:inline;" class="ohio-checkbook-link" target="_blank" href="https://checkbook.ohio.gov/State/Resources/PayeeSearch.aspx?search=CAMBRIDGE COMPUTER SERVICES INC"><img src="../content/img/checkbook.svg" style="width: 140px; float:right;"></a>
+                                </caption>
+
+                                <thead>
+                                    <tr>
+                                        <th class="text-center">Agency</th>
+                                        <th class="text-center">Fiscal Year</th>
+                                        <th class="text-center">Request Amount</th>
+                                        <th class="text-center">Contract Start</th>
+                                        <th class="text-center">Contract End</th>
+                                        <th class="text-center">Account</th>
+                                        <th class="text-center">Release &amp; Permit Number</th>
+                                    </tr>
+                                </thead>
+                                
+                                        <tbody><tr>
+                                            <td class="text-center">OSU</td>
+                                            <td class="text-center">2024</td>
+                                            <td class="text-right">$544,287.40</td>
+                                            <td class="text-center">03/05/2024</td>
+                                            <td class="text-center">07/01/2024</td>
+                                            <td class="text-center">577052 - INFO TECH &amp; COMM EQUIP (CAP)</td>
+                                            <td class="text-center"></td>
+                                        </tr>
+                                    
+                            </tbody></table>
+                        
+
+                        
+                </section>               
+
+                <section id="projectBudget" class="projectBudget">
+                    <h2 id="projectBudgetTitle">Project Budget </h2>                   
+                
+                    
+
+                            <span>
+                                <strong>Project:</strong> OSC Core Ethernet Network Upgrade ()
+                            </span>
+                                      
+                            
+                                    <table>
+                                        <thead>
+                                            <tr>
+                                                <th>Category</th>
+                                                <th>Supplier</th>
+                                                <th>$ Previous Request</th>
+                                                <th>$ Current Request</th>
+                                                <th>% Change</th>
+                                                <th>Project Total</th>
+                                                <th>Explanation</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="projectBudgetElements">
+                                
+                                    <tr>
+                                        <td>
+                                            
+                                        </td>
+                                        <td>
+                                            0000153011 - CAMBRIDGE COMPUTER SERVICES INC
+                                        </td> 
+                                        <td class="pb-detail-prevamount">
+                                               
+                                                $0.00
+                                        </td>
+                                        <td class="pb-detail-currentamount">
+                                               
+                                                $544,287.40
+                                        </td>
+                                        <td>
+                                            N/A
+                                        </td>
+                                        <td>
+                                            
+                                            $544,287.40
+                                        </td>
+                                        <td>
+                                            
+                                        </td>   
+                                    </tr>
+                                
+                                        </tbody>                                                        
+                                        <tfoot>
+                                              <tr>
+                                                 <td colspan="2"><strong>Totals</strong></td>                                     
+                                                 <td><strong id="projectBudgetPrevTotal">0.00</strong></td>
+                                                 <td><strong id="projectBudgetCurrTotal">$544,287.40</strong></td>
+                                                 <td></td>
+                                                 <td><strong id="projectBudgetGrandTotal">$544,287.40</strong></td>
+                                             </tr>
+                                        </tfoot>
+                                    </table>   
+                                
+                        
+                </section>   
+
+                <section id="attachments" class="attachments">
+                    <h2>Attachments</h2>
+                
+                    
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th class="text-left">Type</th>
+                                        <th class="text-left">File Name <em>(link)</em></th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                        
+                                    <tr>
+                                        <td class="text-left">Bid tabulations/price quotations</td>
+                                        <td class="text-left"><a target="_blank" href="https://api.obm.ohio.gov/files/download/44/e11637b0-f639-403a-862c-40d9332e5d76/inline">
+                                            
+                                            <i class="fas fa-link"></i>
+                                            Cambridge Computer Quote 134505  48 991.26.pdf
+                                        </a></td>
+                                    </tr>
+                        
+                                    <tr>
+                                        <td class="text-left">Bid tabulations/price quotations</td>
+                                        <td class="text-left"><a target="_blank" href="https://api.obm.ohio.gov/files/download/44/9afe1d5d-6bf8-4cae-875d-910b71c7e5bf/inline">
+                                            
+                                            <i class="fas fa-link"></i>
+                                            Cambridge Computers Quote  134486  90 000.pdf
+                                        </a></td>
+                                    </tr>
+                        
+                                    <tr>
+                                        <td class="text-left">Bid tabulations/price quotations</td>
+                                        <td class="text-left"><a target="_blank" href="https://api.obm.ohio.gov/files/download/44/835429bd-eb0b-48ec-862f-03bf7d470c28/inline">
+                                            
+                                            <i class="fas fa-link"></i>
+                                            Cambridge Computers Quote 134485  405 296.14.pdf
+                                        </a></td>
+                                    </tr>
+                        
+                                    <tr>
+                                        <td class="text-left">Other</td>
+                                        <td class="text-left"><a target="_blank" href="https://api.obm.ohio.gov/files/download/44/371d6a98-ee4c-4857-b4e3-9eaff9fe3ce1/inline">
+                                            
+                                            <i class="fas fa-link"></i>
+                                            Cambridge Computer SOW for Ohio SuperComputer Center.pdf
+                                        </a></td>
+                                    </tr>
+                        
+                                    <tr>
+                                        <td class="text-left">Other</td>
+                                        <td class="text-left"><a target="_blank" href="https://api.obm.ohio.gov/files/download/44/56bd5b99-7747-45c3-bdda-4d711c593cd6/inline">
+                                            
+                                            <i class="fas fa-link"></i>
+                                            EDGE Participation Summary Upgrade of Core Ethernet Network Switches rev.pdf
+                                        </a></td>
+                                    </tr>
+                        
+                                    <tr>
+                                        <td class="text-left">Private Business Use Report</td>
+                                        <td class="text-left"><a target="_blank" href="https://api.obm.ohio.gov/files/download/44/78c4b81a-f45a-404d-83ac-c9f216f8eec5/inline">
+                                            
+                                            <i class="fas fa-link"></i>
+                                            Private_Activity_Bond_Report_FY24+Upgrade+to+Core+Ethernet+Network+Switches.pdf
+                                        </a></td>
+                                    </tr>
+                        
+                                </tbody>
+                            </table>
+                        
+                </section>
+
+                <section id="fundQuestionnaireContainer" class="fundQuestionnaire">
+                    <h2 id="fundTitle"></h2>
+                    <section class="questionnaire-container" aria-describedby="fundTitle">
+                        
+                    </section>
+               
+                </section>
+
+                     <section id="transferQuestionnaireContainer" class="transferQuestionnaire">
+         <h2 id="transferTitle"></h2>
+         <section class="questionnaire-container" aria-describedby="transferTitle">
+             
+         </section>
+
+     </section>
+
+                <section id="supplierQuestionnaire" class="supplierQuestionnaire">
+                    <h2 id="supplierQuestionnaireTitle">Supplier Questionnaire</h2>
+
+                    
+                            <div class="supplier_info">
+                                <h3>
+                                    <label>Supplier Name: </label>
+                                    <span>CAMBRIDGE COMPUTER SERVICES INC</span>
+                                </h3>
+                            
+                                
+
+                                
+
+                                
+                                        <section class="questionnaire-container" aria-describedby="questionnaire-contract-purchase-caption">
+                                        <h4 id="questionnaire-contract-purchase-caption">Capital Purchase</h4>
+                                        <ol class="questionnaire">
+                                    
+                                        <li>
+                                            <em>What process was used to select a supplier?</em>
+                                            <ul>
+                                                
+                                                        <li>
+                                                            <label></label>
+                                                            <strong>Request for Proposal (RFP)</strong>
+                                                        </li>
+                                                    
+                                                        <li>
+                                                            <label></label>
+                                                            <strong>$405,296.14 will be purchased using the OMNIA Partners cooperative purchasing contract, while the remaining amount of $138,991.26 will be a waiver of competitive selection.</strong>
+                                                        </li>
+                                                    
+                                                        <li>
+                                                            <label>Number of days opportunity was advertised:</label>
+                                                            <strong>0</strong>
+                                                        </li>
+                                                    
+                                                        <li>
+                                                            <label></label>
+                                                            <strong><table class="q-table q-table-proposals"><thead><tr><th class="text-left">Supplier</th><th class="text-left">City</th><th class="text-left">State</th><th class="text-left">County</th><th class="text-center">Proposal Amount</th><th class="text-center">Selected</th></tr></thead><tbody><tr><td><strong>CAMBRIDGE COMPUTER SERVICES INC</strong></td><td>WALTHAM</td><td>MA</td><td></td><td class="text-right">$544,287.40</td><td class="text-center">Yes</td></tr></tbody></table></strong>
+                                                        </li>
+                                                    
+                                                        <li>
+                                                            <label>Why was the supplier selected?</label>
+                                                            <strong>Lowest bid/quote</strong>
+                                                        </li>
+                                                    
+                                                        <li>
+                                                            <label></label>
+                                                            <strong>The Ohio State University is a member of OMNIA in order to reduce costs and to optimize the supply chain efficiency. OH-TECH has complied with procurement policies established by the Ohio State University Board of Trustees.</strong>
+                                                        </li>
+                                                    
+                                            </ul>
+                                        </li>
+                                    
+                                        <li>
+                                            <em>Identify the items and amount per unit:</em>
+                                            <ul>
+                                                
+                                                        <li>
+                                                            <label></label>
+                                                            <strong><table class="q-table q-table-purchaseitems"><thead><tr><th class="text-left">Item</th><th class="text-center">Price per Unit</th><th class="text-center"># of Units</th><th class="text-center">Total Amount</th></tr></thead><tbody><tr><td class="text-right"><strong>Quote 134485 - NVIDIA Switches</strong></td><td class="text-right">$0.00</td><td class="text-right">0</td><td class="text-right">$0.00</td></tr><tr><td class="text-right"><strong>Quote 134485 - Cables and Tranceivers</strong></td><td class="text-right">$405,296.14</td><td class="text-right">1</td><td class="text-right">$405,296.14</td></tr><tr><td class="text-right"><strong>Quote 134505 - Additional Cables and Tranceivers</strong></td><td class="text-right">$48,991.26</td><td class="text-right">1</td><td class="text-right">$48,991.26</td></tr><tr><td class="text-right"><strong>Professional Services/Project</strong></td><td class="text-right">$90,000.00</td><td class="text-right">1</td><td class="text-right">$90,000.00</td></tr></tbody><tfoot><tr><td colspan="3" class="q-table-total-spacer text-right">Total:</td><td class="q-table-grand-total text-right">$544,287.40</td></tr></tfoot></table></strong>
+                                                        </li>
+                                                    
+                                            </ul>
+                                        </li>
+                                    
+                                        </ol>
+                                        </section>
+                                    
+
+                                
+
+                                
+
+                                
+
+                                
+
+                                
+                            </div>
+                         
+                </section>
+
+                <section id="AgencyContact">
+                    <h2>Agency Contact</h2>
+
+                    <div class="contactAgency">
+                        <div>
+                            <span id="contactName" class="request-contact-name">Leeanne Chandler</span>, 
+                            <span id="contactTitle" class="request-contact-title">Contracts Administrator</span>
+                        </div>
+                        <div>
+                            Phone: <span id="contactPhone" class="request-contact-phone">614-292-0893</span>
+                        </div>
+                        <div>
+                            Email: <span id="contactEmail" class="request-contact-Email">chandler.63@osu.edu</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="signature">
+                    <h2>Signatures</h2>
+                
+                    <div id="signatureGrid">
+                        <div id="signatureAgency" class="signature-element">
+                            <div id="requestSignatureAgency" class="signature-alex-brush request-signature-name signature-name">Mark Conselyea</div>
+                            <div id="requestSignatureAgencyDate" class="request-signature-date text-right">Date 01/31/2024</div>
+                            <label>Agency Director/Authorized Agent</label>
+                        </div>
+
+                        <div id="signatureControllingBoard" class="signature-element">
+                            <div id="requestSignatureCB" class="signature-alex-brush request-signature-name signature-name">Jill N. Schuler</div>
+                            <div id="requestSignatureCBDate" class="request-signature-date text-right">Date 03/04/2024</div>
+                            <label>Controlling Board President</label>
+                        </div>
+
+                        
+                    </div>
+                </section>
+
+            </section> <!-- /printableArea -->
+        </section><!-- /pageArea -->
+    </form>
+    
+
+
+</body></html>

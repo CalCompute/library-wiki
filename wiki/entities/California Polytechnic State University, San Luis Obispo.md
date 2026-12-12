@@ -25,7 +25,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 3 sources in this library.
 
 - [Cal Poly AI Factory release (web)](../sources/Cal%20Poly%20AI%20Factory%20release%20%28web%29.md)
 - [Cal Poly AI Factory unveiling release (web)](../sources/Cal%20Poly%20AI%20Factory%20unveiling%20release%20%28web%29.md)

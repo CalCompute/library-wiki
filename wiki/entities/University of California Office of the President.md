@@ -2,8 +2,8 @@
 title: "University of California Office of the President"
 type: entity
 created: 2026-10-15
-updated: 2026-12-01
-source_count: 22
+updated: 2026-12-07
+source_count: 32
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, E]
@@ -32,10 +32,11 @@ _Logo: University of California Office of the President, [home page](https://www
 - UC Admissions publishes a Data Science Transfer Pathway for nine majors on eight campuses ([UC Data Science Transfer Pathway (web)](../sources/UC%20Data%20Science%20Transfer%20Pathway%20%28web%29.md)).
 - UCOP announced the UC AI Steering Committee on May 26, 2026. President Milliken is its executive sponsor. The committee "will provide periodic reports on its progress to the Board of Regents" ([UC AI Steering Committee release (web)](../sources/UC%20AI%20Steering%20Committee%20release%20%28web%29.md)).
 - UC research expenditures "exceeded $9.5 billion" in 2024, "including $5 billion in federally funded expenditures" ([UC Accountability Report 2026 research chapter (web)](../sources/UC%20Accountability%20Report%202026%20research%20chapter%20%28web%29.md), 9.1.1).
+- The Presidential Working Group on AI set eight UC Responsible AI Principles in October 2021. It recommended campus AI councils, risk assessment and public databases of higher-risk AI tools ([UC Presidential Working Group on AI final report 2021 (web)](../sources/UC%20Presidential%20Working%20Group%20on%20AI%20final%20report%202021%20%28web%29.md), pp. 8, 64-66). President Drake adopted the recommendations ([UC adopts recommendations for the responsible use of artificial intelligence (web)](../sources/UC%20adopts%20recommendations%20for%20the%20responsible%20use%20of%20artificial%20intelligence%20%28web%29.md)).
 
 ## Sources
 
-Publisher of 22 sources in this library.
+Publisher of 32 sources in this library.
 
 - [Chadalapaka UC Tech award 2023](../sources/Chadalapaka%20UC%20Tech%20award%202023.md)
 - [SB-53 Assembly Privacy analysis 2025-07-08](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-07-08.md)
@@ -55,7 +56,17 @@ Publisher of 22 sources in this library.
 - [UC Procurement OpenAI UC-wide agreement (web)](../sources/UC%20Procurement%20OpenAI%20UC-wide%20agreement%20%28web%29.md)
 - [UC Protection Level Classification Guide (web)](../sources/UC%20Protection%20Level%20Classification%20Guide%20%28web%29.md)
 - [UC Regents B4 Update on AI 2026-09-16](../sources/UC%20Regents%20B4%20Update%20on%20AI%202026-09-16.md)
+- [UC Regulation 4 special services to individuals and organizations APM-020 (web)](../sources/UC%20Regulation%204%20special%20services%20to%20individuals%20and%20organizations%20APM-020%20%28web%29.md)
 - [UCOP 2023-24 state general fund allocations (web)](../sources/UCOP%202023-24%20state%20general%20fund%20allocations%20%28web%29.md)
+- [UCOP bio Van Williams (web)](../sources/UCOP%20bio%20Van%20Williams%20%28web%29.md)
 - [UCOP emerging demographics of UC alumni (web)](../sources/UCOP%20emerging%20demographics%20of%20UC%20alumni%20%28web%29.md)
 - [UCOP Privacy Statement (web)](../sources/UCOP%20Privacy%20Statement%20%28web%29.md)
 - [UCOP Research and Innovation VP (web)](../sources/UCOP%20Research%20and%20Innovation%20VP%20%28web%29.md)
+- [UC AI Communities page (web)](../sources/UC%20AI%20Communities%20page%20%28web%29.md)
+- [UC AI Steering Committee charge (web)](../sources/UC%20AI%20Steering%20Committee%20charge%20%28web%29.md)
+- [UC AI Steering Committee conference series (web)](../sources/UC%20AI%20Steering%20Committee%20conference%20series%20%28web%29.md)
+- [UC AI Steering Committee members (web)](../sources/UC%20AI%20Steering%20Committee%20members%20%28web%29.md)
+- [UC Alumni Career Pathways dashboard release 2025-07-24 (web)](../sources/UC%20Alumni%20Career%20Pathways%20dashboard%20release%202025-07-24%20%28web%29.md)
+- [UC expands collaboration with OpenAI 2026-11-19 (web)](../sources/UC%20expands%20collaboration%20with%20OpenAI%202026-11-19%20%28web%29.md)
+- [UC Presidential Working Group on AI final report 2021 (web)](../sources/UC%20Presidential%20Working%20Group%20on%20AI%20final%20report%202021%20%28web%29.md)
+- [UC adopts recommendations for the responsible use of artificial intelligence (web)](../sources/UC%20adopts%20recommendations%20for%20the%20responsible%20use%20of%20artificial%20intelligence%20%28web%29.md)

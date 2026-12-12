@@ -2,11 +2,12 @@
 title: "California State University, Northridge"
 type: entity
 created: 2026-11-10
-updated: 2026-11-20
-source_count: 2
+updated: 2026-12-04
+source_count: 4
 tags: [institution]
 kind: institution
 mirror: yes
+elements: [A, D, E, F]
 ---
 
 # California State University, Northridge

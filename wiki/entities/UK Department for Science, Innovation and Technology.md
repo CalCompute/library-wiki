@@ -2,8 +2,8 @@
 title: "UK Department for Science, Innovation and Technology"
 type: entity
 created: 2026-11-11
-updated: 2026-11-11
-source_count: 1
+updated: 2026-12-05
+source_count: 2
 tags: [institution, publisher, united-kingdom]
 kind: institution
 elements: [A, D, F]
@@ -24,6 +24,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library, with the Department for Business, Innovation, Science and Trade and UKRI.
+Publisher of 2 sources in this library, with the Department for Business, Innovation, Science and Trade and UKRI.
 
 - [UK AI Research Resource publication page (web)](../sources/UK%20AI%20Research%20Resource%20publication%20page%20%28web%29.md)
+- [International AI Safety Report 2026 (web)](../sources/International%20AI%20Safety%20Report%202026%20%28web%29.md)

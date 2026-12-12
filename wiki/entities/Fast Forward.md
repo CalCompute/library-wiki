@@ -27,7 +27,7 @@ Fast Forward is a nonprofit accelerator ([Chronicle of Philanthropy nonprofits e
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [Fast Forward 2025 AI for Humanity Report (web)](../sources/Fast%20Forward%202025%20AI%20for%20Humanity%20Report%20%28web%29.md)
 

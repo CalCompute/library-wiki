@@ -2,8 +2,8 @@
 title: "DoD High Performance Computing Modernization Program"
 type: entity
 created: 2026-11-11
-updated: 2026-11-28
-source_count: 3
+updated: 2026-12-07
+source_count: 4
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -25,8 +25,9 @@ mirror: yes
 
 ## Sources
 
-Publisher of 3 sources in this library.
+Publisher of 4 sources in this library.
 
 - [DoD HPCMP computation centers (web)](../sources/DoD%20HPCMP%20computation%20centers%20%28web%29.md)
 - [DoD HPCMP program history (web)](../sources/DoD%20HPCMP%20program%20history%20%28web%29.md)
 - [DoD HPC Centers about (web)](../sources/DoD%20HPCMP%20centers%20about%20%28web%29.md)
+- [HPC Centers Getting Started for users (web)](../sources/HPC%20Centers%20Getting%20Started%20for%20users%20%28web%29.md)

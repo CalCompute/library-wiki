@@ -2,8 +2,8 @@
 title: "Internet2"
 type: entity
 created: 2026-11-12
-updated: 2026-11-12
-source_count: 1
+updated: 2026-12-07
+source_count: 2
 tags: [institution, publisher, research-computing]
 kind: institution
 mirror: yes
@@ -25,9 +25,10 @@ Internet2 developed the Research Computing and Data (RCD) Capabilities Model wit
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 3 sources in this library.
 
 - [CaRCC RCD Capabilities Model one-page overview (web)](../sources/CaRCC%20RCD%20Capabilities%20Model%20one-page%20overview%20%28web%29.md)
+- [Internet2 2025 higher education fee model details (web)](../sources/Internet2%202025%20higher%20education%20fee%20model%20details%20%28web%29.md)
 
 Other sources that describe it:
 

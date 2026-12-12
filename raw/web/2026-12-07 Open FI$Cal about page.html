@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge"><meta http-equiv="X-UA-Compatible" content="IE=11">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0">
+<title>State of California Expenditures | Open FISCal - About</title>
+<meta name="description" content="Open FISCal improves California's financial transparency by allowing citizens to search, explore, and download spending information for the State of California's departments.">
+<meta name="keywords" content="california department spending, california expenditure, california state spending, financial transparency, california budgetary expenditures, california spending, transparency in financial reporting, california spending budget, california government spending, california infrastructure spending, accountability and transparency in public financial management, california state expenditures, california expenditures, california spending chart, california tax spending, transparency in financial management, state of california department expenditures, state of california government expenditures">
+
+<link href="https://fonts.googleapis.com/css?family=Source+Sans+Pro:300,400,600,700" rel="stylesheet">
+<link href="/css/bootstrap.min.css" rel="stylesheet">
+<link type="text/css" href="/css/openfiscal-global-header.css?v=20260716-align6" rel="stylesheet">
+<link type="text/css" href="/css/openfiscal-global.css" rel="stylesheet">
+<link type="text/css" href="/css/dataTables.bootstrap5.min.css" rel="stylesheet">
+
+<!--<link href="//cdn.datatables.net/1.13.7/css/jquery.dataTables.min.css" rel="stylesheet">-->
+
+<!--[if lt IE 9]>
+      <script type="text/javascript" src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script type="text/javascript" src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+    <![endif]-->
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-NHBPVNXK18&amp;cx=c&amp;gtm=4e6c30"></script><script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-125643297-1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  gtag('js', new Date());
+
+  gtag('config', 'UA-125643297-1');
+</script>
+
+<script>
+  function myFunction() {
+
+    var r = confirm("You will be taken to our survey. Are you sure you want to leave Open FI$Cal?");
+    if (r == true) {
+      window.location.href = "https://www.surveymonkey.com/r/9L9YNLR";
+    } else {
+
+    }
+  }
+</script>
+</head>
+
+<body>
+  <!-- JavaScript
+    ================================================== -->
+  <!-- Should be placed at the end of the document so the pages load faster -->
+
+  <!-- Updating the following due to security vulnerability -->
+  <!--<script type="text/javascript" src="/js/jquery.min.js"></script>-->
+  <script type="text/javascript" src="/js/jquery-3.7.1.min.js"></script>
+
+  <script type="text/javascript" src="/js/bootstrap.min.js"></script>
+  <script type="text/javascript" src="/js/jquery.csv.min.js"></script>
+  <script type="text/javascript" src="/js/csv_to_html_table.js"></script>
+  <!--<script type="text/javascript" src="/js/jquery.dataTables.min.js"></script>-->
+  <script type="text/javascript" src="//cdn.datatables.net/1.13.7/js/jquery.dataTables.min.js"></script>
+  <script type="text/javascript" src="/js/dataTables.bootstrap5.min.js"></script>
+
+  <header>
+
+    <!--<div id="alertmsg" class="alert alert-warning" style="display:block; color:black;">
+      <strong>Alert&nbsp;:</strong>&nbsp;&nbsp;Underlying links for Explore and Download Expenditures have been changed on Open FI$Cal. If you have those links bookmarked you need to navigate to them from the homepage and bookmark them again.
+   </div>   -->
+    <script>
+      function isIE() {
+        ua = navigator.userAgent;
+        /* MSIE used to detect old browsers and Trident used to newer ones*/
+        var is_ie = ua.indexOf("MSIE ") > -1 || ua.indexOf("Trident/") > -1;
+        return is_ie;
+      }
+      //if (isIE()){
+      // document.getElementById("alertmsg").style.display="block";
+      //}
+    </script>
+    <!--<link rel="stylesheet" href="/css/font-awesome.min.css">-->
+<link rel="stylesheet" href="/css/all.min.css">
+
+<div class="topnavigation">
+    <div class="topcontent">
+        <div class="ca-logo">
+            <a href="https://www.ca.gov/" tabindex="3"><img src="/images/ca-logo.png" alt="CA.gov" height="25px" width="45px"></a>
+        </div>
+        <!--<p class="official-tag" style="margin: auto; color: white;">Official website of the State of California</p>-->
+
+        <div class="social-icons">
+            <!--<div><a href="https://www.linkedin.com/company/fi-cal-project" aria-label="to our LinkedIn" tabindex="7"><i class="fa fa-linkedin" aria-hidden="true"></i></a></div>
+      <div><a href="https://www.youtube.com/channel/UCw6Dnnb_djBG4fRTqKobQ5w" aria-label="to our YouTube channel" tabindex="6"><i class="fa fa-youtube-play" aria-hidden="true"></i></a></div>
+      <div><a href="https://twitter.com/calfiscal" aria-label="to our X" tabindex="5"><i class="fa fa-twitter" aria-hidden="true"></i></a></div>
+      <div><a href="https://www.facebook.com/CalFiscal" aria-label="to our Facebook" tabindex="4"><i class="fa fa-facebook" aria-hidden="true"></i></a></div>-->
+
+
+            <div><a href="https://www.linkedin.com/company/fi-cal-project" aria-label="to our LinkedIn" tabindex="7"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a></div>
+            <div><a href="https://www.youtube.com/channel/UCw6Dnnb_djBG4fRTqKobQ5w" aria-label="to our YouTube channel" tabindex="6"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></div>
+            <div><a href="https://x.com/calfiscal" aria-label="to our X" tabindex="5"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a></div>
+            <div><a href="https://www.facebook.com/CalFiscal" aria-label="to our Facebook" tabindex="4"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a></div>
+            <div><a href="https://www.Instagram.com/CalFiscal" aria-label="to our Instagram" tabindex="5"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></div>
+        </div>
+    </div>
+
+
+
+</div>
+
+<div class="navigation-of">
+    <nav>
+        <div class="logo">
+            <a href="http://fiscal.ca.gov/"><img src="/images/FICal-Logo-2026.png" style="max-width: 165px;" width="165" height="61" alt="FI$Cal  - One state. One system."></a>
+        </div>
+
+        <div class="menu-item">
+            <a href="/index.html" data-nav="home">Home</a>
+            <a href="/datasets.html" data-nav="datasets">Data Sets</a>
+            <a href="/about.html" data-nav="about" class="active" aria-current="page">About</a>
+            <a href="/learn.html" data-nav="learn">Learn</a>
+            <a href="/other-data.html" data-nav="other-data">Other Data</a>
+            <a href="#" onclick="myFunction()" role="button" data-nav="feedback" aria-label="You will be taken to our survey to provide feedback">Feedback</a>
+            <a href="/contacts.html" data-nav="contacts">Contacts</a>
+        </div>
+    </nav>
+</div>
+<script>
+function myFunction() {
+  var r = confirm("You will be taken to our survey. Are you sure you want to leave Open FI$Cal?");
+  if (r == true) {
+    window.location.href = "https://www.surveymonkey.com/r/9L9YNLR";
+  }
+}
+(function () {
+  var path = (window.location.pathname || "/").toLowerCase();
+  if (path.length > 1 && path.charAt(path.length - 1) === "/") {
+    path = path.slice(0, -1);
+  }
+
+  var section = null;
+  if (path.indexOf("/learning-center") === 0 || path === "/learn.html" || path === "/faq.html") {
+    section = "learn";
+  } else if (
+    path === "/datasets.html" ||
+    path === "/transparency.html" ||
+    path === "/transparency2.html" ||
+    path === "/download-expenditures.html" ||
+    path.indexOf("/monthly_") === 0 ||
+    path.indexOf("/dept_") === 0
+  ) {
+    section = "datasets";
+  } else if (
+    path === "/about.html" ||
+    path === "/included_dept.html" ||
+    path === "/terms-of-use.html"
+  ) {
+    section = "about";
+  } else if (path === "/other-data.html") {
+    section = "other-data";
+  } else if (path === "/contacts.html") {
+    section = "contacts";
+  } else if (path === "" || path === "/" || path === "/index.html") {
+    section = "home";
+  }
+
+  if (!section) {
+    return;
+  }
+
+  var links = document.querySelectorAll(".menu-item a[data-nav]");
+  for (var i = 0; i < links.length; i++) {
+    var link = links[i];
+    if (link.getAttribute("data-nav") === section) {
+      link.classList.add("active");
+      link.setAttribute("aria-current", "page");
+    }
+  }
+})();
+</script>
+  </header>
+
+<section id="subpage">
+	<div id="subpage_content">
+		<h1>About Open FI$Cal</h1>
+         <!-- dt:07-17-2024-->
+		<!--<p>Open FI$Cal presents non-confidential expenditure data extracted from the FI$Cal system. Currently, the site includes data from 184 departments. Data on Open FI$Cal is updated monthly, with a data lag of at least 60 days to allow departments to review their data before publication.</p>-->
+		<p>Open FI$Cal presents non-confidential expenditure data extracted from the FI$Cal system. Currently, the site includes data from 188 business units. Data on Open FI$Cal is updated monthly, with a data lag of at least 60 days to allow departments to review their data before publication.</p>
+		
+		<p>For more information, please refer to our <a href="faq.html">FAQs</a>, our <a href="/docs/Transparency MetadataADA.pdf">Metadata</a>, and our <a href="docs/Transparency Data Handbook (2026-05-22)ADA.pdf">Transparency Data Handbook</a>.</p>
+		
+		<p>We welcome your thoughts on Open FI$Cal via our <a href="#" onclick="myFunction()">Feedback survey</a> or <a href="mailto:transparency@fiscal.ca.gov">transparency@fiscal.ca.gov</a></p>
+
+		<h2>Included Departments</h2>
+		<!-- dt:07-17-2024-->
+		<!--<p>Open FI$Cal contains data from 153 departments that use FI$Cal, as well as 31 departments that are <a href="	https://fiscal.ca.gov/wp-content/uploads/Deferred-Departments-08.11.2023.xlsx">deferred</a> or <a href="	https://fiscal.ca.gov/wp-content/uploads/Exempt-Departments-08.11.2023.xlsx">exempt</a> from using FI$Cal for their accounting. This represents about 79% of California’s budgetary expenditures. Included departments are listed on our <a href="/included_dept.html">Included Departments</a> page.</p>	-->
+		
+		<p>Open FI$Cal contains data from 153 departments, totaling 191 business units. This includes departments that use FI$Cal, as well as some departments that are <a href="	https://fiscal.ca.gov/about-us/what-is-fiscal/" target="_blank" rel="noopener noreferrer">deferred or exempt</a> from using FI$Cal for their accounting. The data represents about 79% of California’s budgetary expenditures. Included departments are listed on our <a href="/included_dept.html">Included Departments</a> page.</p>
+		
+		<h2>Excluded Vendor Information</h2>
+		<p>Vendor name information is included in the Vendor Transactions report on Open FI$Cal. While the information in this report is as complete as possible, vendor name is not available for all expenditure transactions and is masked in some situations for which vendor identity must remain confidential. Specifically:</p>
+		<ul>
+			<li>Transactions that are not directly entered into FI$Cal’s Accounts Payable (AP) module are not linked to vendor names in FI$Cal. These include a number of bulk payments to beneficiaries, payroll payments to state employees, and all transactions for departments that do not use FI$Cal for their accounting. These payments do not appear at all in the Vendor Transactions report, though they do appear (without vendor names) in the other reports on Open FI$Cal.</li>
+			<li>Vendor names for all transactions with <strong>state employees</strong> are currently masked. While government employee salaries are a matter of public record, certain types of employee payments, such as disability and workers’ compensation payments, as well as payments to undercover employees, are confidential. Out of an abundance of caution, Open FI$Cal is currently masking recipient names for all employee transactions. These payments appear in the Vendor Transactions report with “Confidential” in place of the actual vendor name.</li>
+			<li>Certain payments to certain vendors by certain departments are required to remain confidential. These payments also appear in the Vendor Transactions report with “Confidential” in place of the actual vendor name. Masked payments for departments currently on Open FI$Cal include:
+				<ul>
+					<li><strong>Department of Resources Recycling and Recovery:</strong> Certain payments for the Beverage Container, E-Waste, and Used Oil programs pursuant to PRC §§ 14580, 14581, 42476, and 48653.</li>
+					<li><strong>Gambling Control Commission:</strong> Certain payments to tribes, cities, and counties pursuant to GOV §12019.55(a), GOV §12019.80, and the tribal-state gaming compact between the State of California and the Federated Indians of Graton Rancheria §8.4(c) and (d).</li>
+					<li><strong>High Speed Rail Authority:</strong> Relocation payments pursuant to 49 CFR 24.9(b).</li>
+					<li><strong>Office of the State Public Defender:</strong> Certain expert contracts pursuant to attorney client privilege as defined in EVID §954 and BPC §6068(e)(1) and §6149.</li>
+					<li><strong>Various Departments:</strong> Certain payments related to investigations, intelligence information, or security procedures pursuant to GOV §6254(f).</li>
+				</ul>
+			</li>
+		</ul>
+
+        
+		
+		<h2>Our Open Data Principles</h2>
+		<p>As Open FI$Cal evolves, we will follow these guiding principles:</p>
+		
+		<div class="about_principles">
+			<!--<div class="icon"><img src="/images/about/Icon_transparency.vsg" alt="Proactive Transparency"></div>-->
+			<!--<div class="icon"><img src="/images/About/Icon_transparency.webp" alt="Proactive Transparency"></div>-->
+			<div class="icon"><img src="/images/Icon_transparency.png" alt="Proactive Transparency" width="86px" height="86px"></div>
+			
+			<div class="info"><strong>Proactive transparency</strong>
+		<p>We will adopt a presumption in favor of openness for all data that is not protected, sensitive, or confidential; release data to promote civic engagement and government accountability; and prioritize the publication of high-value datasets.</p></div>
+		</div>
+		
+		<div class="about_principles">
+			<div class="icon"><img src="images/Icon_privacy.png" alt="Privacy and confidentiality" width="86px" height="86px"></div>
+			<div class="info"><strong>Privacy and confidentiality</strong>
+		<p>We will limit the publication of personally identifiable information to that which is both legally authorized and relevant, so as to minimize the risk of inappropriate identification and to protect the privacy rights of individuals. We will not disclose any information that is confidential per law, regulation, or contract.</p></div>
+		</div>
+		
+		<div class="about_principles">
+			<div class="icon"><img src="images/Icon_inclusivity.png" alt="Inclusivity" width="86px" height="86px"></div>
+			<div class="info"><strong>Inclusivity</strong>
+		<p>We will incorporate public perspectives into open data policy and explore partnerships to leverage the impact of open data.</p></div>
+		</div>
+		
+		<div class="about_principles">
+			<div class="icon"><img src="images/Icon_accessibility.png" alt="Broad accessibility" width="86px" height="86px"></div>
+			<div class="info"><strong>Broad accessibility</strong>
+		<p>We will publish data using open standards and machine-readable formats, utilize open-source solutions where possible, and work toward implementing Application Programming Interfaces (APIs) to our data. We will strive to make our data as understandable as possible to non-experts.</p></div>
+		</div>
+		
+		<div class="about_principles">
+			<div class="icon"><img src="images/Icon_data.png" alt="Data quality" width="86px" height="86px"></div>
+			<div class="info"><strong>Data quality</strong>
+		<p>We will develop processes to improve data quality and reporting.</p></div>
+		</div>
+		
+	</div>
+</section>
+
+
+
+<footer>
+	<div id="footer_content">
+		<a href="/terms-of-use.html">Terms of Use</a>
+	</div>
+</footer>
+
+</body></html>

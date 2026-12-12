@@ -99,7 +99,7 @@ def req(tok, method, url, body=None, ctype=None):
         with urllib.request.urlopen(r, context=TLS, timeout=300) as resp:
             return json.loads(resp.read() or b"{}")
     except urllib.error.HTTPError as e:
-        sys.exit("Drive said %d: %s" % (e.code, e.read().decode(errors="replace")[:300]))
+        sys.exit("Drive said %d to %s %s: %s" % (e.code, method, url.split("?")[0], e.read().decode(errors="replace")[:300]))
 
 
 def get(tok, path, **p):
@@ -346,6 +346,12 @@ def excerpt_paragraphs(md):
     return out
 
 
+CODE_TABS = [(r"(Gov|Government) Code\b", "Government Code"), (r"(Corp|Corporations) Code\b", "Corporations Code"),
+             (r"California Constitution\b", "California Constitution"), (r"(Educ|Education|Ed) Code\b", "Education Code"),
+             (r"(PRC|Public Resources Code)\b", "Public Resources Code"), (r"RTC\b", "Revenue and Taxation Code"),
+             (r"Lab Code\b", "Labor Code"), (r"Ins Code\b", "Insurance Code"), (r"Civ Code\b", "Civil Code")]
+
+
 def legislative_tabs(files):
     """Every legislative record with its CalCompute passages, oldest first: a list, then one tab each."""
     import gdoc
@@ -366,21 +372,40 @@ def legislative_tabs(files):
     a = lambda href, text: [(text, {"link": href, "bold": True})] if href else [(text, {"bold": True})]
     rows = [[a(copy or src, title), date, [("Official source", {"link": src})] if src else ""] for date, title, copy, src, md in docs]
     first = head("Legislative sources", "SB 53 and the state documents about CalCompute, with their CalCompute passages.", False)
-    first += [gdoc.p("Passages are word for word. [...] marks text left out. Each document has its own tab, oldest first. "
-                     "A title links to the copy in this Drive when there is one."),
+    first += [gdoc.p("Passages are word for word. [...] marks text left out. Each document with CalCompute passages has its own tab, "
+                     "oldest first. Every document is in the table below. A title links to the copy in this Drive when there is one."),
               gdoc.h1("Documents"), gdoc.table(["Document", "Date", "Source"], rows, [300, 84, 120])]
-    tabs, seen = [("Documents", "📜", first)], set()
+    tabs, seen, codes = [("Documents", "📜", first)], set(), {}
     for date, title, copy, src, md in docs:
+        fm = frontmatter(md)
+        if not (fm.get("passages") or fm.get("excerpt_lines")):
+            continue  # no CalCompute passage marked: a row in Documents, not a whole law quoted (a Doc holds about 1M characters)
+        links = ([("The copy in this Drive", {"link": copy})] if copy else []) + ([(" · ", {})] if copy and src else []) \
+            + ([("Official source", {"link": src})] if src else [])
+        # A Doc holds at most 100 tabs: the sections of one code share a tab named for the code.
+        code = next((c for pat, c in CODE_TABS if re.match(pat, re.sub(r"^\d{4}-\d\d-\d\d ", "", os.path.basename(md)))), None)
+        if code:
+            if code not in codes:
+                codes[code] = [gdoc.title(code)]
+                tabs.append((code, None, codes[code]))
+            codes[code] += [gdoc.h1(title), gdoc.lead(date)] + ([gdoc.p(links)] if links else []) \
+                + [gdoc.h2("CalCompute passages"), gdoc.quote(excerpt_paragraphs(md))]
+            continue
         name = re.sub(r"\s*\(.*?\)", "", title)
         name = (name[:44] + "...") if len(name) > 47 else name
         if name in seen:  # tab titles must be unique: two analyses share a name
             name = name[:34].rstrip(". ") + " " + date
+        if name in seen:  # same start and date (the Constitution's articles): the title's end tells them apart
+            clean = re.sub(r"\s*\(.*?\)", "", title)
+            name = "..." + re.sub(r"^\S*\s+", "", clean[-44:]) if len(clean) > 44 else clean
+        base, n = name, 2
+        while name in seen:
+            name, n = "%s %d" % (base, n), n + 1
         seen.add(name)
-        links = ([("The copy in this Drive", {"link": copy})] if copy else []) + ([(" · ", {})] if copy and src else []) \
-            + ([("Official source", {"link": src})] if src else [])
         blocks = [gdoc.title(title), gdoc.lead(date)] + ([gdoc.p(links)] if links else [])
         blocks += [gdoc.h1("CalCompute passages"), gdoc.quote(excerpt_paragraphs(md))]
         tabs.append((name, None, blocks))
+    assert len(tabs) <= 100, "0 - LEGISLATIVE CONTENTS needs %d tabs; a Doc holds 100: add a code to CODE_TABS" % len(tabs)
     return tabs, len(docs)
 
 

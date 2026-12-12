@@ -32,7 +32,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 7 sources in this library.
+Publisher of 8 sources in this library.
 
 - [NERSC 2026 allocation year call for proposals (web)](../sources/NERSC%202026%20allocation%20year%20call%20for%20proposals%20%28web%29.md)
 - [NERSC Appropriate Use Policy (web)](../sources/NERSC%20Appropriate%20Use%20Policy%20%28web%29.md)

@@ -2,8 +2,8 @@
 title: "U.S. National Science Foundation, NAIRR Pilot"
 type: entity
 created: 2026-11-01
-updated: 2026-12-01
-source_count: 8
+updated: 2026-12-07
+source_count: 10
 tags: [institution, publisher]
 kind: institution
 ---
@@ -18,7 +18,7 @@ kind: institution
 
 ## Sources
 
-Publisher of 8 sources in this library.
+Publisher of 10 sources in this library.
 
 - [NAIRR Pilot allocation management policy](../sources/NAIRR%20Pilot%20allocation%20management%20policy.md)
 - [NAIRR Pilot deep partnerships (web)](../sources/NAIRR%20Pilot%20deep%20partnerships%20%28web%29.md)
@@ -28,3 +28,5 @@ Publisher of 8 sources in this library.
 - [NAIRR Pilot resource allocations (web)](../sources/NAIRR%20Pilot%20resource%20allocations%20%28web%29.md)
 - [NAIRR Pilot resource catalog feed (web)](../sources/NAIRR%20Pilot%20resource%20catalog%20feed%20%28web%29.md)
 - [NAIRR Pilot Start-Up projects (web)](../sources/NAIRR%20Pilot%20Start-Up%20projects%20%28web%29.md)
+- [NAIRR Pilot homepage counters (web)](../sources/NAIRR%20Pilot%20homepage%20counters%20%28web%29.md)
+- [NAIRR 2026 Annual Meeting Final Report (web)](../sources/NAIRR%202026%20Annual%20Meeting%20Final%20Report%20%28web%29.md)

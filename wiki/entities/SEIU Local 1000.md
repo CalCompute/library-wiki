@@ -2,8 +2,8 @@
 title: "SEIU Local 1000"
 type: entity
 created: 2026-11-09
-updated: 2026-11-20
-source_count: 5
+updated: 2026-12-04
+source_count: 6
 tags: [institution, publisher, target, G, E, C]
 kind: institution
 mirror: yes

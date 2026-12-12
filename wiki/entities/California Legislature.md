@@ -2,8 +2,8 @@
 title: "California Legislature"
 type: entity
 created: 2026-11-14
-updated: 2026-12-02
-source_count: 41
+updated: 2026-12-11
+source_count: 105
 tags: [institution, publisher]
 kind: institution
 elements: [B, C, D, E, F, G]
@@ -18,6 +18,7 @@ mirror: yes
 
 ## Why they matter
 
+- AB 30 (2027-28), introduced Dec. 7, 2026, would let the University of California establish CalCompute, fund it with an annual charge on large frontier developers, and strike the consortium and its report from Gov. Code § 11546.8. It is an urgency bill, pending referral, and may be heard in committee from Jan. 7, 2027 (B, C, F) ([AB 30 bill text 2027](../sources/AB%2030%20introduced%20text%202027.md); [AB 30 bill status 2027](../sources/AB%2030%20bill%20status%202027.md)).
 - AB 1405 (2026) makes the Government Operations Agency set up an AI Auditor Registry by Jan. 1, 2029 (C) ([AB 1405 bill text](../sources/AB%201405%20bill%20text.md)).
 - SB 813 (2026) makes the same agency set criteria for independent verification organizations that assess AI risks by Jan. 1, 2028 (C) ([SB 813 bill text](../sources/SB%20813%20bill%20text.md)).
 - SB 1119 (2026) requires risk assessments and independent child safety audits for companion chatbots (C, D) ([SB 1119 companion chatbot child safety bill text](../sources/SB%201119%20companion%20chatbot%20child%20safety%20bill%20text.md)).
@@ -38,11 +39,15 @@ mirror: yes
 - Gov. Code § 9795 sets how a report goes to the Legislature. It asks for an electronic copy to three offices and a summary of one page or less (C, F) ([Gov Code 9795 (web)](../sources/Gov%20Code%209795%20reports%20to%20the%20Legislature.md)).
 - Two sections of the Corporations Code govern public benefit corporations: their purposes, and who may inspect their bylaws (C, D) ([Corp Code 5111 (web)](../sources/Corporations%20Code%205111.md); [Corp Code 5160](../sources/Corporations%20Code%205160.md)).
 - The Education Code defines a resident student for public colleges (D, E) ([Educ Code 68017 (web)](../sources/Education%20Code%2068017%20residency.md)).
+- The Legislature's code pages give the California law that the Federal Reserve model would meet: the Constitution on appropriations, initiative statutes and the CPUC; Bagley-Keene and the Public Records Act; the State Auditor; and the Independent System Operator ([California Constitution Article XVI Public Finance (web)](../sources/California%20Constitution%20Article%20XVI%20Public%20Finance.md); [Gov Code 11120-11132 Bagley-Keene Open Meeting Act (web)](../sources/Gov%20Code%2011120-11132%20Bagley-Keene%20Open%20Meeting%20Act.md); [PUC 337 Independent System Operator board (web)](../sources/PUC%20337%20Independent%20System%20Operator%20board.md)). (C, B)
+- The Unfair Practices Act bans sales below cost "for the purpose of injuring competitors or destroying competition". Its "person" includes a "corporation or municipal or other public corporation" (B, C) ([BPC 17043 sales below cost (web)](../sources/BPC%2017043%20sales%20below%20cost.md); [BPC 17020-17031 Unfair Practices Act definitions (web)](../sources/BPC%2017020-17030%20Unfair%20Practices%20Act%20definitions%20article%202.md)). State agencies bid out service contracts, and a contractor "firm" includes a "nonprofit organization" (B, C, F) ([PCC 10340 competitive bidding for state service contracts (web)](../sources/PCC%2010340%20competitive%20bidding%20for%20state%20service%20contracts.md); [Gov Code 19130 state personal services contracts (web)](../sources/Gov%20Code%2019130%20state%20personal%20services%20contracts.md)).
 
 ## Sources
 
-Publisher of 36 sources in this library.
+Publisher of 106 sources in this library.
 
+- [AB 30 bill status 2027](../sources/AB%2030%20bill%20status%202027.md)
+- [AB 30 bill text 2027](../sources/AB%2030%20introduced%20text%202027.md)
 - [AB 1331 bill text (web)](../sources/AB%201331%20chaptered%20text%20Chapter%20851%20of%202026.md)
 - [AB 1405 bill text](../sources/AB%201405%20bill%20text.md)
 - [AB 1883 bill text (web)](../sources/AB%201883%20chaptered%20text%20Chapter%20853%20of%202026.md)
@@ -57,9 +62,21 @@ Publisher of 36 sources in this library.
 - [AB 489 bill text (web)](../sources/AB%20489%20chaptered%20text%20Chapter%20615%20of%202025.md)
 - [AB 853 bill text (web)](../sources/AB%20853%20chaptered%20text%20Chapter%20674%20of%202025.md)
 - [AB 979 AI cybersecurity bill text](../sources/AB%20979%20AI%20cybersecurity%20bill%20text.md)
+- [BPC 17000-17002 Unfair Practices Act general provisions (web)](../sources/BPC%2017000-17002%20Unfair%20Practices%20Act%20general%20provisions.md)
+- [BPC 17020-17031 Unfair Practices Act definitions (web)](../sources/BPC%2017020-17030%20Unfair%20Practices%20Act%20definitions%20article%202.md)
+- [BPC 17043 sales below cost (web)](../sources/BPC%2017043%20sales%20below%20cost.md)
+- [BPC 17050 exceptions to the below-cost rule (web)](../sources/BPC%2017050%20exceptions%20to%20the%20below-cost%20rule.md)
+- [BPC 17070-17087 Unfair Practices Act civil liability (web)](../sources/BPC%2017070-17082%20Unfair%20Practices%20Act%20civil%20proceedings.md)
 - [California Constitution art XVI sec 6](../sources/California%20Constitution%20art%20XVI%20sec%206.md)
+- [California Constitution Article VII Public Officers and Employees (web)](../sources/California%20Constitution%20Article%20VII%20Public%20Officers%20and%20Employees.md)
+- [Corp Code 5111 (web)](../sources/Corporations%20Code%205111.md)
+- [Corp Code 5160](../sources/Corporations%20Code%205160.md)
+- [Educ Code 68017 (web)](../sources/Education%20Code%2068017%20residency.md)
 - [Gov Code 14837](../sources/Gov%20Code%2014837.md)
+- [Gov Code 19130 state personal services contracts (web)](../sources/Gov%20Code%2019130%20state%20personal%20services%20contracts.md)
 - [Gov Code 53051](../sources/Gov%20Code%2053051.md)
+- [Gov Code 9795 (web)](../sources/Gov%20Code%209795%20reports%20to%20the%20Legislature.md)
+- [PCC 10340 competitive bidding for state service contracts (web)](../sources/PCC%2010340%20competitive%20bidding%20for%20state%20service%20contracts.md)
 - [SB 1000 bill text (web)](../sources/SB%201000%20chaptered%20text%20Chapter%20861%20of%202026.md)
 - [SB 1111 bill text (web)](../sources/SB%201111%20chaptered%20text%20Chapter%20862%20of%202026.md)
 - [SB 1119 companion chatbot child safety bill text](../sources/SB%201119%20companion%20chatbot%20child%20safety%20bill%20text.md)
@@ -75,10 +92,11 @@ Publisher of 36 sources in this library.
 - [SB 942 bill text (web)](../sources/SB%20942%20chaptered%20text%20Chapter%20291%20of%202024.md)
 - [SB 947 bill text (web)](../sources/SB%20947%20chaptered%20text%20Chapter%20859%20of%202026.md)
 - [SB 951 bill text (web)](../sources/SB%20951%20chaptered%20text%20Chapter%20860%20of%202026.md)
-- [Gov Code 9795 (web)](../sources/Gov%20Code%209795%20reports%20to%20the%20Legislature.md)
-- [Corp Code 5111 (web)](../sources/Corporations%20Code%205111.md)
-- [Corp Code 5160](../sources/Corporations%20Code%205160.md)
-- [Educ Code 68017 (web)](../sources/Education%20Code%2068017%20residency.md)
+- [California Constitution Article XIII A Tax Limitation (web)](../sources/California%20Constitution%20Article%20XIII%20A%20Tax%20Limitation.md)
+- [Lab Code 18 person defined (web)](../sources/Lab%20Code%2018%20person%20defined.md)
+- [Lab Code 1400-1408 mass layoffs relocations and terminations (web)](../sources/Lab%20Code%201400-1408%20mass%20layoffs%20relocations%20and%20terminations.md)
+- [PUC 281 California Advanced Services Fund (web)](../sources/PUC%20281%20California%20Advanced%20Services%20Fund.md)
+- [RTC 41020-41028 911 and 988 surcharges imposition (web)](../sources/RTC%2041020-41028%20911%20and%20988%20surcharges%20imposition.md)
 
 - [Public Resources Code section 25120 (web)](../sources/Public%20Resources%20Code%20section%2025120.md)
 
@@ -87,3 +105,54 @@ Publisher of 36 sources in this library.
 - [Public Resources Code section 25541 (web)](../sources/Public%20Resources%20Code%20section%2025541.md)
 
 - [SB 895 California Science and Health Research Bond Act (web)](../sources/SB%20895%20California%20Science%20and%20Health%20Research%20Bond%20Act%20chaptered.md)
+- [AB 1577 bill page 2026 data center energy reporting (web)](../sources/AB%201577%20bill%20page%202026%20data%20center%20energy%20reporting.md)
+- [AB 222 bill page 2025 data center energy (web)](../sources/AB%20222%20bill%20history%202025.md)
+- [AB 93 bill page 2025 data center water use (web)](../sources/AB%2093%20bill%20history%202025.md)
+- [California Constitution Article II Voting, Initiative and Referendum (web)](../sources/California%20Constitution%20Article%20II%20Voting%2C%20Initiative%20and%20Referendum.md)
+- [California Constitution Article V Executive (web)](../sources/California%20Constitution%20Article%20V%20Executive.md)
+- [California Constitution Article XII Public Utilities (web)](../sources/California%20Constitution%20Article%20XII%20Public%20Utilities.md)
+- [California Constitution Article XIII B Government Spending Limitation (web)](../sources/California%20Constitution%20Article%20XIII%20B%20Government%20Spending%20Limitation.md)
+- [California Constitution Article XIII Taxation (web)](../sources/California%20Constitution%20Article%20XIII%20Taxation.md)
+- [California Constitution Article XVI Public Finance (web)](../sources/California%20Constitution%20Article%20XVI%20Public%20Finance.md)
+- [Corp Code 5049 distribution defined (web)](../sources/Corp%20Code%205049%20distribution%20defined.md)
+- [Corp Code 5110 Nonprofit Public Benefit Corporation Law (web)](../sources/Corp%20Code%205110%20Nonprofit%20Public%20Benefit%20Corporation%20Law.md)
+- [Corp Code 5410 no distributions by public benefit corporations (web)](../sources/Corp%20Code%205410%20no%20distributions%20by%20public%20benefit%20corporations.md)
+- [Corp Code 5056 member defined (web)](../sources/Corp%20Code%205056%20member%20defined.md)
+- [Corp Code 5110-6910 Nonprofit Public Benefit Corporation Law table of contents (web)](../sources/Corp%20Code%205110-6910%20Nonprofit%20Public%20Benefit%20Corporation%20Law%20table%20of%20contents.md)
+- [Corp Code 5120-5122.5 formation (web)](../sources/Corp%20Code%205120-5122.5%20formation.md)
+- [Corp Code 5130-5134 articles of incorporation (web)](../sources/Corp%20Code%205130-5134%20articles%20of%20incorporation.md)
+- [Corp Code 5140-5142 powers (web)](../sources/Corp%20Code%205140-5142%20powers.md)
+- [Corp Code 5150-5153 bylaws (web)](../sources/Corp%20Code%205150-5153%20bylaws.md)
+- [Corp Code 5210-5215 directors general provisions (web)](../sources/Corp%20Code%205210-5215%20directors%20general%20provisions.md)
+- [Corp Code 5220-5227 selection removal and resignation of directors (web)](../sources/Corp%20Code%205220-5227%20selection%20removal%20and%20resignation%20of%20directors.md)
+- [Corp Code 5230-5239 standards of conduct (web)](../sources/Corp%20Code%205230-5239%20standards%20of%20conduct.md)
+- [Corp Code 5250 examination by Attorney General (web)](../sources/Corp%20Code%205250%20examination%20by%20Attorney%20General.md)
+- [Corp Code 5260 compliance with Internal Revenue Code (web)](../sources/Corp%20Code%205260%20compliance%20with%20Internal%20Revenue%20Code.md)
+- [Corp Code 5310-5313 issuance of memberships (web)](../sources/Corp%20Code%205310-5313%20issuance%20of%20memberships.md)
+- [Corp Code 5330-5332 types of memberships (web)](../sources/Corp%20Code%205330-5332%20types%20of%20memberships.md)
+- [Corp Code 6320-6325 required records and reports (web)](../sources/Corp%20Code%206320-6325%20required%20records%20and%20reports.md)
+- [Corp Code 6330-6338 rights of inspection (web)](../sources/Corp%20Code%206330-6338%20rights%20of%20inspection.md)
+- [RTC 23701 exemption of organizations (web)](../sources/RTC%2023701%20exemption%20of%20organizations.md)
+- [RTC 23701d charitable organizations exemption (web)](../sources/RTC%2023701d%20charitable%20organizations%20exemption.md)
+- [Gov Code 11120-11132 Bagley-Keene Open Meeting Act (web)](../sources/Gov%20Code%2011120-11132%20Bagley-Keene%20Open%20Meeting%20Act.md)
+- [Gov Code 11340-11342.4 California APA general (web)](../sources/Gov%20Code%2011340-11342.4%20California%20APA%20general.md)
+- [Gov Code 11545-11548 Department of Technology (web)](../sources/Gov%20Code%2011545-11548%20Department%20of%20Technology.md)
+- [Gov Code 12320-12334 Treasurer duties (web)](../sources/Gov%20Code%2012320-12334%20Treasurer%20duties.md)
+- [Gov Code 12410-12431 Controller duties (web)](../sources/Gov%20Code%2012410-12431%20Controller%20duties.md)
+- [Gov Code 13070-13084 Department of Finance general (web)](../sources/Gov%20Code%2013070-13084%20Department%20of%20Finance%20general.md)
+- [Gov Code 1774 Senate confirmation of appointees (web)](../sources/Gov%20Code%201774%20Senate%20confirmation%20of%20appointees.md)
+- [Gov Code 57600-57607 Public Banks (web)](../sources/Gov%20Code%2057600-57607%20Public%20Banks.md)
+- [Gov Code 63000-63010 IBank Act general provisions (web)](../sources/Gov%20Code%2063000-63010%20IBank%20Act%20general%20provisions.md)
+- [Gov Code 7920.000-7920.200 California Public Records Act preliminary provisions (web)](../sources/Gov%20Code%207920.000-7920.200%20California%20Public%20Records%20Act%20preliminary%20provisions.md)
+- [Gov Code 7920.500-7920.545 California Public Records Act definitions (web)](../sources/Gov%20Code%207920.500-7920.545%20California%20Public%20Records%20Act%20definitions.md)
+- [Gov Code 8543-8548.9 California State Auditor (web)](../sources/Gov%20Code%208543-8548.9%20California%20State%20Auditor.md)
+- [Gov Code IBank Act chapter 2 the Bank (web)](../sources/Gov%20Code%20IBank%20Act%20chapter%202%20the%20Bank.md)
+- [Ins Code 10089.5-10089.55 California Earthquake Authority (web)](../sources/Ins%20Code%2010089.5-10089.55%20California%20Earthquake%20Authority.md)
+- [PRC 25000-25009 Warren-Alquist Act general provisions (web)](../sources/PRC%2025000-25009%20Warren-Alquist%20Act%20general%20provisions.md)
+- [PRC Warren-Alquist Act chapter 2 definitions (web)](../sources/PRC%20Warren-Alquist%20Act%20chapter%202%20definitions.md)
+- [PRC Warren-Alquist Act chapter 3 Energy Commission (web)](../sources/PRC%20Warren-Alquist%20Act%20chapter%203%20Energy%20Commission.md)
+- [PRC Warren-Alquist Act chapter 4 forecasting (web)](../sources/PRC%20Warren-Alquist%20Act%20chapter%204%20forecasting.md)
+- [PUC 337 Independent System Operator board (web)](../sources/PUC%20337%20Independent%20System%20Operator%20board.md)
+- [PUC 345-352.7 Independent System Operator (web)](../sources/PUC%20345-352.7%20Independent%20System%20Operator.md)
+- [SB 53 bill page 2025 (web)](../sources/SB-53%20Gov%20Code%2011546.8.md)
+- [SB 57 bill page 2025 data centers report (web)](../sources/SB%2057%20bill%20page%202025%20data%20centers%20report.md)

@@ -24,7 +24,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 3 sources in this library.
 
 - [DPI Safeguards resources page (web)](../sources/DPI%20Safeguards%20resources%20page%20%28web%29.md), with ODET
 - [UN OSET and UNDP 2024 DPI Safeguards](../sources/UN%20OSET%20and%20UNDP%202024%20DPI%20Safeguards.md), with OSET

@@ -50,6 +50,7 @@ except ImportError:
 
 def markdown(path):
     hint = ["-x", "html"] if path.lower().endswith(".xml") else []  # a bill's CAML XML holds XHTML
+    hint += ["-c", "utf-8"] if path.lower().endswith(".csv") else []  # markitdown guesses ascii for a CSV with one curly quote
     return subprocess.run([os.path.join(ROOT, ".venv", "bin", "markitdown"), os.path.basename(path)] + hint,
                           cwd=os.path.dirname(path), capture_output=True, text=True, check=True).stdout  # basename: a zip copy prints the path
 

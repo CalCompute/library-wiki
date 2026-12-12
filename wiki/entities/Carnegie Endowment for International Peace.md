@@ -20,6 +20,6 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 0 sources in this library.
 
 Other sources:

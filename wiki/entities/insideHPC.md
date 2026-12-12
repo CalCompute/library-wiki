@@ -17,7 +17,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 3 sources in this library.
+Publisher of 2 sources in this library.
 
 - [insideHPC OSC Cardinal cluster 2024-02-20](../sources/insideHPC%20OSC%20Cardinal%20cluster%202024-02%20%28web%29.md)
 - [insideHPC JUPITER launch 2025-09-05](../sources/insideHPC%20JUPITER%20launch%20ceremony%202025-09%20%28web%29.md)

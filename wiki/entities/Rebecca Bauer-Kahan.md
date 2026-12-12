@@ -2,11 +2,11 @@
 title: "Rebecca Bauer-Kahan"
 type: entity
 created: 2026-11-11
-updated: 2026-11-19
-source_count: 3
+updated: 2026-12-11
+source_count: 4
 tags: [person, people, assembly]
 kind: person
-elements: [C]
+elements: [B, C]
 ---
 
 # Rebecca Bauer-Kahan
@@ -24,6 +24,7 @@ Rebecca Bauer-Kahan represents Assembly District 16 in the California State Asse
 - As Chair of the Committee on Privacy and Consumer Protection, she "is helping California lead the way on regulating artificial intelligence tools" (C) ([Bauer-Kahan Assembly biography (web)](../sources/Bauer-Kahan%20Assembly%20biography%20%28web%29.md)).
 
 - She wrote AB 1405, Chapter 178 of 2026, which creates an AI Auditor Registry at the Government Operations Agency (C) ([AB 1405 bill text](../sources/AB%201405%20bill%20text.md)).
+- She introduced AB 30 on December 7, 2026. It lets the University of California establish CalCompute. An annual charge on large frontier developers funds it (B, C) ([AB 30 introduced text 2027](../sources/AB%2030%20introduced%20text%202027.md)).
 - She wrote AB 2885, Chapter 843 of 2024, which gives one definition of "artificial intelligence" to five sections of California law (C) ([AB 2885 chaptered text Chapter 843 of 2024](../sources/AB%202885%20chaptered%20text%20Chapter%20843%20of%202024.md)).
 
 ## Affiliations
@@ -42,3 +43,4 @@ Rebecca Bauer-Kahan represents Assembly District 16 in the California State Asse
 - [Bauer-Kahan Assembly biography (web)](../sources/Bauer-Kahan%20Assembly%20biography%20%28web%29.md)
 - [AB 1405 bill text](../sources/AB%201405%20bill%20text.md)
 - [AB 2885 chaptered text Chapter 843 of 2024](../sources/AB%202885%20chaptered%20text%20Chapter%20843%20of%202024.md)
+- [AB 30 introduced text 2027](../sources/AB%2030%20introduced%20text%202027.md)

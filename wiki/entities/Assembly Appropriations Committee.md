@@ -2,8 +2,8 @@
 title: "Assembly Appropriations Committee"
 type: entity
 created: 2026-10-15
-updated: 2026-12-02
-source_count: 3
+updated: 2026-12-07
+source_count: 4
 tags: [institution]
 kind: institution
 ---
@@ -24,3 +24,4 @@ _Logo: California State Assembly, [home page](https://www.assembly.ca.gov/). Fet
 - [SB-53 Assembly Appropriations analysis 2025-08-18](../sources/SB-53%20Assembly%20Appropriations%20analysis%202025-08-18.md)
 - [2026-10-14 SB-53 Assembly Floor analysis](../sources/2026-10-14%20SB-53%20Assembly%20Floor%20analysis.md)
 - [SB-53 Assembly Floor analysis 2025-09-08](../sources/SB-53%20Assembly%20Floor%20analysis%202025-09-08.md)
+- [SB 1047 Assembly Appropriations analysis 2024-08-07 (web)](../sources/SB%201047%20Assembly%20Appropriations%20analysis%202024-08-07%20%28web%29.md)
