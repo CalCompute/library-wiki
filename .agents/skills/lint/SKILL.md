@@ -14,7 +14,7 @@ When a person asks for a health check, find and report:
 - `rehost: yes` on a file that is not a government document and has no license, or a file in `raw/` with `rehost: no`;
 - any name of a person as the one who suggested or said something, outside a quotation;
 - a directory row with no link to a source page, or with no Checked date (an error);
-- a directory row with a Serves, Offers, Domains, Cost or California region value outside its fixed list in AGENTS.md (an error; a Cost value can have a note in parentheses);
+- a directory row with a Serves, Offers, Domains, Cost or California region value outside its fixed list in [page-formats.md](../ingest/page-formats.md) (an error; a Cost value can have a note in parentheses);
 - a directory row with a Link that no cited source page carries in its `url`, its text or its raw or cached copy (an error);
 - a directory row with an Operator that no cited source page states (an error);
 - a directory row with a Checked date more than 90 days old (a warning);

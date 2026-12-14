@@ -5,7 +5,7 @@ description: 'Add an approved source to the CalCompute Research Library: the han
 
 # Ingest
 
-The rules in [AGENTS.md](../../../AGENTS.md) apply to every step.
+The rules in [AGENTS.md](../../../AGENTS.md) apply to every step. [page-formats.md](page-formats.md) has the sections of each kind of page.
 
 Ingest a row of `wiki/analyses/Suggestions.md` with status `approved` whose Notes start with "from the consortium's research", as soon as it is queued. Only those rows: an approved visitor suggestion goes to the consortium's wiki first and comes back as such a row. Then set the visitor's row to `ingested` too. Never read any folder outside this repo.
 
