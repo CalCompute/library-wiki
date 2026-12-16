@@ -2,8 +2,8 @@
 title: "U.S. National Science Foundation"
 type: entity
 created: 2026-11-01
-updated: 2026-12-07
-source_count: 27
+updated: 2026-12-15
+source_count: 36
 tags: [institution, publisher]
 kind: institution
 ---
@@ -29,7 +29,7 @@ _Logo: Adrian Apodaca for the National Science Foundation, public domain, via [W
 
 ## Sources
 
-Publisher of 27 sources in this library.
+Publisher of 36 sources in this library.
 
 - [NSF 26-508 TechAccess solicitation (web)](../sources/NSF%2026-508%20TechAccess%20solicitation%20%28web%29.md)
 - [NSF 26-512 AI Datasets solicitation (web)](../sources/NSF%2026-512%20AI%20Datasets%20solicitation%20%28web%29.md)
@@ -58,3 +58,12 @@ Publisher of 27 sources in this library.
 - [NSF PAPPG landing page current version (web)](../sources/NSF%20PAPPG%20landing%20page%20current%20version%20%28web%29.md)
 - [NSF TechAccess AI-Ready America program page (web)](../sources/NSF%20TechAccess%20AI-Ready%20America%20program%20page%20%28web%29.md)
 - [NSF award 9710738 CalREN-2 API record (web)](../sources/NSF%20award%209710738%20CalREN-2%20API%20record%20%28web%29.md)
+- [NSF 24-584 ATE solicitation (web)](../sources/NSF%2024-584%20ATE%20solicitation%20%28web%29.md)
+- [NSF 26-506 PESOSE solicitation (web)](../sources/NSF%2026-506%20PESOSE%20solicitation%20%28web%29.md)
+- [Simpler Grants PESOSE listing (web)](../sources/Simpler%20Grants%20PESOSE%20listing%20%28web%29.md)
+- [NSF 26-509 IDSS solicitation (web)](../sources/NSF%2026-509%20IDSS%20solicitation%20%28web%29.md)
+- [NSF CyberTraining program page (web)](../sources/NSF%20CyberTraining%20program%20page%20%28web%29.md)
+- [NSF Engines program page (web)](../sources/NSF%20Engines%20program%20page%20%28web%29.md)
+- [NSF X-Labs three new topics announcement (web)](../sources/NSF%20X-Labs%20three%20new%20topics%20announcement%20%28web%29.md)
+- [NSF CloudBank 2 expansion announcement (web)](../sources/NSF%20CloudBank%202%20expansion%20announcement%20%28web%29.md)
+- [NSF NAIRR program page (web)](../sources/NSF%20NAIRR%20program%20page%20%28web%29.md)

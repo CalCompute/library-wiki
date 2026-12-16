@@ -2,8 +2,8 @@
 title: "AI Singapore"
 type: entity
 created: 2026-10-29
-updated: 2026-11-19
-source_count: 1
+updated: 2026-12-15
+source_count: 3
 tags: [institution, publisher]
 kind: institution
 ---
@@ -20,6 +20,8 @@ _Logo: AI Singapore, [AIAP page](https://aisingapore.org/innovation/aiap/). Fetc
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 3 sources in this library.
 
 - [AI Singapore AIAP page (web)](../sources/AI%20Singapore%20AIAP%20page%20%28web%29.md)
+- [AI Singapore industry projects page (web)](../sources/AI%20Singapore%20industry%20projects%20page%20%28web%29.md)
+- [AI Singapore homepage (web)](../sources/AI%20Singapore%20homepage%20%28web%29.md)

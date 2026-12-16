@@ -2,7 +2,7 @@
 title: Federal and state AI compute programs
 type: concept
 created: 2026-11-09
-updated: 2026-11-11
+updated: 2026-12-13
 source_count: 60
 tags: [A, B, C, F]
 elements: [A, B, C, F]
@@ -50,6 +50,6 @@ Each row is one federal or California state program or action that funds or gove
 | UC AI Science at Scale initiative | UC | A multicampus initiative on AI for science. | "$18 million to its own multicampus AI Science at Scale initiative" | No date in the source. | Funded | [UC Regents B4 Update on AI 2026-09-16](../sources/UC%20Regents%20B4%20Update%20on%20AI%202026-09-16.md) |
 | UC agreements with Amazon Web Services and Google | UC | Research awards and cloud credits. | Amazon: "more than $22 million in research awards" and cash and credits "including $14 million in AWS credits". Google: "more than $32.7 million across 61 funded projects". | Amazon: five-year agreement signed "in January 2023". Google: no date. |  | [UC Regents B4 Update on AI 2026-09-16](../sources/UC%20Regents%20B4%20Update%20on%20AI%202026-09-16.md); [UC press release systemwide AI expertise (web)](../sources/UC%20press%20release%20systemwide%20AI%20expertise%20%28web%29.md) |
 
-> ⚠️ Contradiction: [NSF 26-508 TechAccess solicitation (web)](../sources/NSF%2026-508%20TechAccess%20solicitation%20%28web%29.md) gives the round 2 letter of intent date as Dec. 15, 2026. [NJIT NSF 26-508 round dates (web)](../sources/NJIT%20NSF%2026-508%20round%20dates%20%28web%29.md) gives "December 15, 2027", which is after its own round 2 full proposal date of January 15, 2027.
+> ⚠️ Contradiction: [NSF 26-508 TechAccess solicitation (web)](../sources/NSF%2026-508%20TechAccess%20solicitation%20%28web%29.md) gives the round 2 letter of intent date as Dec. 15, 2026. [NJIT NSF 26-508 round dates (web)](../sources/NJIT%20NSF%2026-508%20round%20dates%20%28web%29.md) gives "December 15, 2027", which is after its own round 2 full proposal date of January 15, 2027. Update, Dec. 13, 2026: the program page's notice is now dated Dec. 10, 2026, and says the revised deadlines include "the second round of proposals". The solicitation still lists Dec. 15. NSF gives no new date ([NSF TechAccess AI-Ready America program page (web)](../sources/NSF%20TechAccess%20AI-Ready%20America%20program%20page%20%28web%29.md)).
 
 > ⚠️ Contradiction: [UC Regents B4 Update on AI 2026-09-16](../sources/UC%20Regents%20B4%20Update%20on%20AI%202026-09-16.md) says the President of UC formed the UC AI Steering Committee in March 2026 (pp. 1 to 2). [UC press release systemwide AI expertise (web)](../sources/UC%20press%20release%20systemwide%20AI%20expertise%20%28web%29.md) says "in May of 2026".

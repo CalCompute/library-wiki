@@ -2,8 +2,8 @@
 title: "California Department of Finance"
 type: entity
 created: 2026-11-22
-updated: 2026-12-07
-source_count: 13
+updated: 2026-12-15
+source_count: 15
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -11,9 +11,18 @@ mirror: yes
 
 # California Department of Finance
 
+## Bottom line
+
+- The California Department of Finance publishes the state budget and its chapters. Its enacted 2026-27 Budget Summary and its Government Operations chapter name no CalCompute line ([California State Budget 2026-27 enacted summary](../sources/California%20State%20Budget%202026-27%20summary%20%28web%29.md); [California 2026-27 enacted budget Government Operations detail](../sources/California%202026-27%20enacted%20budget%20Government%20Operations%20chapter%20%28web%29.md)).
+
+## Why they matter
+
+- Element B: the enacted budget funds the Department of Technology for the SB 53 workload in 2026-27. The amounts are $682 thousand from the General Fund and $-78 thousand from other funds ([California 2026-27 enacted budget Government Operations detail](../sources/California%202026-27%20enacted%20budget%20Government%20Operations%20chapter%20%28web%29.md)).
+- Element A: the Budget Summary gives $1 million from the Technology Services Revolving Fund to scale Poppy, the state's GenAI platform ([California State Budget 2026-27 enacted summary](../sources/California%20State%20Budget%202026-27%20summary%20%28web%29.md)).
+
 ## Sources
 
-Publisher of 12 sources in this library.
+Publisher of 14 sources in this library.
 
 - [BCP 2025-26 May Revision Public Health generative AI (web)](../sources/BCP%202025-26%20May%20Revision%20Public%20Health%20generative%20AI%20%28web%29.md)
 - [BCP 2025-26 Public Health AI in health care services AB 3030 (web)](../sources/BCP%202025-26%20Public%20Health%20AI%20in%20health%20care%20services%20AB%203030%20%28web%29.md)
@@ -28,3 +37,5 @@ Publisher of 12 sources in this library.
 - [California 2026-27 enacted budget 7120 Workforce Development Board (web)](../sources/California%202026-27%20enacted%20budget%207120%20Workforce%20Development%20Board%20%28web%29.md)
 
 - [Governor's Budget May Revision 2026-27 summary (web)](../sources/Governor%27s%20Budget%20May%20Revision%202026-27%20summary%20%28web%29.md)
+- [California 2026-27 enacted budget Government Operations detail](../sources/California%202026-27%20enacted%20budget%20Government%20Operations%20chapter%20%28web%29.md)
+- [California State Budget 2026-27 enacted summary](../sources/California%20State%20Budget%202026-27%20summary%20%28web%29.md)

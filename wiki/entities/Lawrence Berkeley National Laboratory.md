@@ -2,8 +2,8 @@
 title: "Lawrence Berkeley National Laboratory"
 type: entity
 created: 2026-11-01
-updated: 2026-11-29
-source_count: 7
+updated: 2026-12-15
+source_count: 12
 tags: [institution, publisher]
 kind: institution
 ---
@@ -23,9 +23,14 @@ kind: institution
 
 ## Sources
 
-Publisher of 4 sources in this library.
+Publisher of 9 sources in this library.
 
 - [Berkeley Lab Einsteinium GPU cluster (web)](../sources/Berkeley%20Lab%20Einsteinium%20GPU%20cluster%20%28web%29.md)
 - [Berkeley Lab Lawrencium recharge rates (web)](../sources/Berkeley%20Lab%20Lawrencium%20recharge%20rates%20%28web%29.md)
 - [LBNL 2024 US Data Center Energy Usage Report](../sources/LBNL%202024%20US%20Data%20Center%20Energy%20Usage%20Report.md)
 - [Berkeley Lab SSCN Berkeley Science AI Platform release 2026-11-16 (web)](../sources/Berkeley%20Lab%20SSCN%20Berkeley%20Science%20AI%20Platform%20release%202026-11-16%20%28web%29.md)
+- [Berkeley Lab ALS Computing page (web)](../sources/Berkeley%20Lab%20ALS%20Computing%20page%20%28web%29.md)
+- [ESnet interview on American Science Cloud (web)](../sources/ESnet%20interview%20on%20American%20Science%20Cloud%20%28web%29.md)
+- [Molecular Foundry User Program page (web)](../sources/Molecular%20Foundry%20User%20Program%20page%20%28web%29.md)
+- [Molecular Foundry DATM facility page (web)](../sources/Molecular%20Foundry%20DATM%20facility%20page%20%28web%29.md)
+- [Molecular Foundry home page (web)](../sources/Molecular%20Foundry%20home%20page%20%28web%29.md)

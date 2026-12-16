@@ -2,8 +2,8 @@
 title: "UC San Francisco"
 type: entity
 created: 2026-11-10
-updated: 2026-12-11
-source_count: 7
+updated: 2026-12-15
+source_count: 9
 tags: [institution, publisher]
 kind: institution
 ---
@@ -24,13 +24,15 @@ kind: institution
 
 ## Sources
 
-Publisher of 5 sources in this library.
+Publisher of 7 sources in this library.
 
 - [UCSF Childrens Hospital Benioff 100 million gift 2010 (web)](../sources/UCSF%20Childrens%20Hospital%20Benioff%20100%20million%20gift%202010%20%28web%29.md)
 - [UCSF Academic Research Services leadership (web)](../sources/UCSF%20Academic%20Research%20Services%20leadership%20%28web%29.md)
 - [UCSF ARS high-performance computing CoreHPC (web)](../sources/UCSF%20ARS%20high-performance%20computing%20CoreHPC%20%28web%29.md)
 - [UCSF RBVI AlphaFold 3 on CoreHPC (web)](../sources/UCSF%20RBVI%20AlphaFold%203%20on%20CoreHPC%20%28web%29.md)
 - [UCSF secure research analyze and compute large datasets (web)](../sources/UCSF%20secure%20research%20analyze%20and%20compute%20large%20datasets%20%28web%29.md)
+- [UCSF Information Commons infrastructure page (web)](../sources/UCSF%20Information%20Commons%20infrastructure%20page%20%28web%29.md)
+- [UCSF Wynton contributing member GPU shares (web)](../sources/UCSF%20Wynton%20contributing%20member%20GPU%20shares%20%28web%29.md)
 
 Other sources that describe it:
 

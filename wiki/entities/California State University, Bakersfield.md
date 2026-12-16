@@ -2,8 +2,8 @@
 title: "California State University, Bakersfield"
 type: entity
 created: 2026-11-10
-updated: 2026-11-20
-source_count: 2
+updated: 2026-12-15
+source_count: 3
 tags: [institution]
 kind: institution
 mirror: yes
@@ -19,6 +19,7 @@ mirror: yes
 ## Why they matter
 
 - Element A: it runs a campus HPC cluster in beta and is adding a Nautilus node ([CSU Bakersfield research computing (web)](../sources/CSU%20Bakersfield%20research%20computing%20%28web%29.md)).
+- Element A: in March 2026 it announced "new AI and Nautilus node capacity while bringing additional GPU infrastructure online", in collaboration with the San Diego Supercomputer Center ([CSU Bakersfield Generative AI Productivity Hub](../sources/CSUB%20Generative%20AI%20Productivity%20Hub%20%28web%29.md)).
 
 ## Sources
 
@@ -26,3 +27,4 @@ mirror: yes
 
 > 🔍 Gap: no source in this library yet describes this institution's research computing or its work on the elements.
 - [CSU Bakersfield research computing (web)](../sources/CSU%20Bakersfield%20research%20computing%20%28web%29.md)
+- [CSU Bakersfield Generative AI Productivity Hub](../sources/CSUB%20Generative%20AI%20Productivity%20Hub%20%28web%29.md)

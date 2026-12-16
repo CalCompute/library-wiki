@@ -2,8 +2,8 @@
 title: "California Community Colleges Chancellor's Office"
 type: entity
 created: 2026-10-15
-updated: 2026-12-10
-source_count: 47
+updated: 2026-12-15
+source_count: 50
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, E, F, G]
@@ -48,7 +48,7 @@ _Logo: California Community Colleges Chancellor's Office, [home page](https://ww
 
 ## Sources
 
-Publisher of 46 sources in this library.
+Publisher of 49 sources in this library.
 
 
 - [CCC 2027-28 Shared Advocacy Request Appendix E (web)](../sources/CCC%202027-28%20Shared%20Advocacy%20Request%20Appendix%20E%20%28web%29.md)
@@ -97,4 +97,7 @@ Publisher of 46 sources in this library.
 - [Vision 2030 demonstration projects progress report Fall 2026 (web)](../sources/Vision%202030%20demonstration%20projects%20progress%20report%20Fall%202026%20%28web%29.md)
 - [Vision 2030 Goals and Metrics October 2026 (web)](../sources/Vision%202030%20Goals%20and%20Metrics%20October%202026%20%28web%29.md)
 - [Vision 2030 Slides Data Notes October 2025 (web)](../sources/Vision%202030%20Slides%20Data%20Notes%20October%202025%20%28web%29.md)
+- [CCC AI about page (web)](../sources/CCC%20AI%20about%20page%20%28web%29.md)
+- [CCC Digital Futures CENIC article (web)](../sources/CCC%20Digital%20Futures%20CENIC%20article%20%28web%29.md)
+- [CCC Chancellor's Office AI Fellows announcement (web)](../sources/CCC%20Chancellor%27s%20Office%20AI%20Fellows%20announcement%20%28web%29.md)
 - [Vision 2030 Workplan Accomplishments Executive Summary May 2026 (web)](../sources/Vision%202030%20Workplan%20Accomplishments%20Executive%20Summary%20May%202026%20%28web%29.md)

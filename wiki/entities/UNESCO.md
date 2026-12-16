@@ -1,0 +1,37 @@
+---
+title: "UNESCO"
+type: entity
+created: 2026-12-13
+updated: 2026-12-14
+source_count: 4
+tags: [institution, publisher]
+kind: institution
+elements: [A, B, C, D, E]
+mirror: yes
+---
+
+# UNESCO
+
+![UNESCO](../../raw/assets/logos/UNESCO.svg)
+
+_Logo: UNESCO, public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:UNESCO_logo_English.svg). Fetched 2026-12-13._
+
+## Bottom line
+
+UNESCO is the publisher of 4 sources in this wiki ([Santo Domingo Declaration on the ethics of artificial intelligence](../sources/Santo%20Domingo%20Declaration%20on%20the%20ethics%20of%20artificial%20intelligence%20%28web%29.md); [UNESCO LAC AI Ethics Roadmap 2026-2027 (web)](../sources/UNESCO%20LAC%20AI%20Ethics%20Roadmap%202026-2027%20%28web%29.md); [UNESCO Recommendation on the Ethics of Artificial Intelligence](../sources/UNESCO%20Recommendation%20on%20the%20Ethics%20of%20Artificial%20Intelligence%20%28web%29.md); [Windhoek Statement on Artificial Intelligence in Southern Africa](../sources/Windhoek%20Statement%20on%20Artificial%20Intelligence%20in%20Southern%20Africa%20%28web%29.md)).
+
+## Why they matter
+
+- Third Latin American and Caribbean ministerial summit approves a 2026-2027 Roadmap with infrastructure studies and data sandboxes ([Santo Domingo Declaration on the ethics of artificial intelligence](../sources/Santo%20Domingo%20Declaration%20on%20the%20ethics%20of%20artificial%20intelligence%20%28web%29.md)).
+- The 2026-2027 Roadmap of the Latin American and Caribbean AI ethics process: a regional study of HPC demand and capacity, data sandboxes, and a Working Group of governments with CAF and UNESCO ([UNESCO LAC AI Ethics Roadmap 2026-2027 (web)](../sources/UNESCO%20LAC%20AI%20Ethics%20Roadmap%202026-2027%20%28web%29.md)).
+- Voluntary UNESCO ethics standard: bans social scoring and mass surveillance; ethical impact assessments, infrastructure access, researcher data access ([UNESCO Recommendation on the Ethics of Artificial Intelligence](../sources/UNESCO%20Recommendation%20on%20the%20Ethics%20of%20Artificial%20Intelligence%20%28web%29.md)).
+- Southern African ministers urge building on existing national and regional HPC and research networks, safeguards for high-risk AI, and shared funding ([Windhoek Statement on Artificial Intelligence in Southern Africa](../sources/Windhoek%20Statement%20on%20Artificial%20Intelligence%20in%20Southern%20Africa%20%28web%29.md)).
+
+## Sources
+
+Publisher of 4 sources in this library.
+
+- [Santo Domingo Declaration on the ethics of artificial intelligence](../sources/Santo%20Domingo%20Declaration%20on%20the%20ethics%20of%20artificial%20intelligence%20%28web%29.md)
+- [UNESCO LAC AI Ethics Roadmap 2026-2027 (web)](../sources/UNESCO%20LAC%20AI%20Ethics%20Roadmap%202026-2027%20%28web%29.md)
+- [UNESCO Recommendation on the Ethics of Artificial Intelligence](../sources/UNESCO%20Recommendation%20on%20the%20Ethics%20of%20Artificial%20Intelligence%20%28web%29.md)
+- [Windhoek Statement on Artificial Intelligence in Southern Africa](../sources/Windhoek%20Statement%20on%20Artificial%20Intelligence%20in%20Southern%20Africa%20%28web%29.md)

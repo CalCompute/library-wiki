@@ -2,8 +2,8 @@
 title: "University of California Office of the President"
 type: entity
 created: 2026-10-15
-updated: 2026-12-07
-source_count: 32
+updated: 2026-12-15
+source_count: 34
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, E]
@@ -36,7 +36,7 @@ _Logo: University of California Office of the President, [home page](https://www
 
 ## Sources
 
-Publisher of 32 sources in this library.
+Publisher of 34 sources in this library.
 
 - [Chadalapaka UC Tech award 2023](../sources/Chadalapaka%20UC%20Tech%20award%202023.md)
 - [SB-53 Assembly Privacy analysis 2025-07-08](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-07-08.md)
@@ -70,3 +70,5 @@ Publisher of 32 sources in this library.
 - [UC expands collaboration with OpenAI 2026-11-19 (web)](../sources/UC%20expands%20collaboration%20with%20OpenAI%202026-11-19%20%28web%29.md)
 - [UC Presidential Working Group on AI final report 2021 (web)](../sources/UC%20Presidential%20Working%20Group%20on%20AI%20final%20report%202021%20%28web%29.md)
 - [UC adopts recommendations for the responsible use of artificial intelligence (web)](../sources/UC%20adopts%20recommendations%20for%20the%20responsible%20use%20of%20artificial%20intelligence%20%28web%29.md)
+- [UC Health CDI2 page (web)](../sources/UC%20Health%20CDI2%20page%20%28web%29.md)
+- [UCSC Hummingbird cluster UC Tech News (web)](../sources/UCSC%20Hummingbird%20cluster%20UC%20Tech%20News%20%28web%29.md)

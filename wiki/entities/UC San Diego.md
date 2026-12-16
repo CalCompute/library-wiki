@@ -2,8 +2,8 @@
 title: "UC San Diego"
 type: entity
 created: 2026-11-09
-updated: 2026-12-07
-source_count: 7
+updated: 2026-12-15
+source_count: 9
 tags: [institution, publisher]
 kind: institution
 ---
@@ -19,13 +19,15 @@ kind: institution
 
 ## Sources
 
-Publisher of 5 sources in this library.
+Publisher of 7 sources in this library.
 
 - [TritonAI developer API FAQ (web)](../sources/TritonAI%20developer%20API%20FAQ%20%28web%29.md)
 - [UC San Diego sales and service recharge activities (web)](../sources/UC%20San%20Diego%20sales%20and%20service%20recharge%20activities%20%28web%29.md)
 - [UC San Diego TritonAI roadmap (web)](../sources/UC%20San%20Diego%20TritonAI%20roadmap%20%28web%29.md)
 - [UCSD job posting 139215 Senior HPC Systems and Storage Engineer (web)](../sources/UCSD%20job%20posting%20139215%20Senior%20HPC%20Systems%20and%20Storage%20Engineer%20%28web%29.md)
 - [SDSC and CENIC expand AI education infrastructure 2024-09-11 (web)](../sources/SDSC%20and%20CENIC%20expand%20AI%20education%20infrastructure%202024-09-11%20%28web%29.md)
+- [UC San Diego big data systems administrator posting (web)](../sources/UC%20San%20Diego%20big%20data%20systems%20administrator%20posting%20%28web%29.md)
+- [UCSD DSMLP student platform slides (web)](../sources/UCSD%20DSMLP%20student%20platform%20slides%20%28web%29.md)
 
 Other sources that describe it:
 

@@ -2,8 +2,8 @@
 title: "ACCESS, U.S. National Science Foundation"
 type: entity
 created: 2026-11-01
-updated: 2026-11-19
-source_count: 12
+updated: 2026-12-15
+source_count: 14
 tags: [institution, publisher]
 kind: institution
 ---
@@ -23,7 +23,7 @@ _Logo: ACCESS, [home page](https://access-ci.org/). Fetched 2026-10-29._
 
 ## Sources
 
-Publisher of 12 sources in this library.
+Publisher of 14 sources in this library.
 
 - [ACCESS acceptable use policy (web)](../sources/ACCESS%20acceptable%20use%20policy%20%28web%29.md)
 - [ACCESS Allocations policy](../sources/ACCESS%20Allocations%20policy.md)
@@ -37,3 +37,5 @@ Publisher of 12 sources in this library.
 - [ACCESS resource catalog feed (web)](../sources/ACCESS%20resource%20catalog%20feed%20%28web%29.md)
 - [ACCESS Executive Council charter (web)](../sources/ACCESS%20Executive%20Council%20charter%20%28web%29.md)
 - [ACCESS External Advisory Board page (web)](../sources/ACCESS%20External%20Advisory%20Board%20page%20%28web%29.md)
+- [ACCESS allocations how-to guide (web)](../sources/ACCESS%20allocations%20how-to%20guide%20%28web%29.md)
+- [ACCESS For Researchers page (web)](../sources/ACCESS%20For%20Researchers%20page%20%28web%29.md)

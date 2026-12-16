@@ -2,8 +2,8 @@
 title: "UC Merced"
 type: entity
 created: 2026-11-01
-updated: 2026-12-01
-source_count: 5
+updated: 2026-12-15
+source_count: 6
 tags: [institution, publisher]
 kind: institution
 ---
@@ -18,10 +18,11 @@ kind: institution
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 3 sources in this library.
 
 - [CENVAL-ARC homepage](../sources/CENVAL-ARC%20homepage.md)
 - [UC Merced SCOUT AI platform (web)](../sources/UC%20Merced%20SCOUT%20AI%20platform%20%28web%29.md)
+- [UC Merced CENVAL-ARC grant news (web)](../sources/UC%20Merced%20CENVAL-ARC%20grant%20news%20%28web%29.md)
 
 Other sources that describe it:
 

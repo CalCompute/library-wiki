@@ -2,8 +2,8 @@
 title: "California Department of Technology"
 type: entity
 created: 2026-10-15
-updated: 2026-11-29
-source_count: 37
+updated: 2026-12-15
+source_count: 40
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F, G]
@@ -38,6 +38,7 @@ _Logo: California Department of Technology, [home page](https://cdt.ca.gov/). Fe
 
 - Its Office of Information Security (OIS) published Cal-Secure 2.0, the Executive Branch's five-year cybersecurity roadmap. It has ten priorities and fifteen initiatives under People, Process and Technology, and shared security services for entities of all sizes ([Cal-Secure 2.0 (web)](../sources/Cal-Secure%202.0%20%28web%29.md)).
 - Business and Professions Code section 22757.14 tells CDT to review three definitions in the Transparency in Frontier Artificial Intelligence Act (TFAIA) each year. Its first review recommends changes to two of them. It also recommends a public registry of large frontier developers ([CDT TFAIA definitions review 2027 (web)](../sources/CDT%20TFAIA%20definitions%20review%202027%20%28web%29.md)).
+- Its TFAIA page repeats section 22757.14 and says CDT reviews only input that arrived before June 1, 2026. It sends reports of critical safety incidents to the California Cybersecurity Integration Center ([CDT Transparency in Frontier AI Act initiative page (web)](../sources/CDT%20Transparency%20in%20Frontier%20AI%20Act%20initiative%20page%20%28web%29.md)).
 - Its form SIMM 5305-F is the risk assessment for each GenAI procurement, renewal or internal system of a state entity. It also covers free GenAI tools that touch state data. The entity sends the form to CDT ([SIMM 5305-F Generative AI Risk Assessment (web)](../sources/SIMM%205305-F%20Generative%20AI%20Risk%20Assessment%20%28web%29.md)).
 
 ## Affiliations
@@ -46,7 +47,7 @@ _Logo: California Department of Technology, [home page](https://cdt.ca.gov/). Fe
 
 ## Sources
 
-Publisher of 37 sources in this library.
+Publisher of 40 sources in this library.
 
 - [Cal-Secure 2.0 (web)](../sources/Cal-Secure%202.0%20%28web%29.md)
 - [CDT About the Department](../sources/CDT%20About%20the%20Department.md)
@@ -67,6 +68,7 @@ Publisher of 37 sources in this library.
 - [CDT Statewide IT Annual Report 2024 (web)](../sources/CDT%20Statewide%20IT%20Annual%20Report%202024%20%28web%29.md)
 - [CDT Technology Letter 25-01 (web)](../sources/CDT%20Technology%20Letter%2025-01%20%28web%29.md)
 - [CDT TFAIA definitions review 2027 (web)](../sources/CDT%20TFAIA%20definitions%20review%202027%20%28web%29.md)
+- [CDT Transparency in Frontier AI Act initiative page (web)](../sources/CDT%20Transparency%20in%20Frontier%20AI%20Act%20initiative%20page%20%28web%29.md)
 - [CDT workforce development](../sources/CDT%20workforce%20development.md)
 - [Governor appointments 2026-04-29 (web)](../sources/Governor%20appointments%202026-04-29%20%28web%29.md)
 - [Governor appointments 2026-08-19](../sources/Governor%20appointments%202026-08-19.md)
@@ -85,3 +87,5 @@ Publisher of 37 sources in this library.
 - [CDT service rates page (web)](../sources/CDT%20service%20rates%20page%20%28web%29.md)
 - [SIMM 140 Cloud Security Guide 2026-08 (web)](../sources/SIMM%20140%20Cloud%20Security%20Guide%202026-08%20%28web%29.md)
 - [SIMM 5310-C Privacy Threshold and Impact Assessments (web)](../sources/SIMM%205310-C%20Privacy%20Threshold%20and%20Impact%20Assessments%20%28web%29.md)
+- [CDT Poppy statewide release 2026-07-01 (web)](../sources/CDT%20Poppy%20statewide%20release%202026-07-01%20%28web%29.md)
+- [CDT Tech Alert TA 26-10 Poppy dedicated environments (web)](../sources/CDT%20Tech%20Alert%20TA%2026-10%20Poppy%20dedicated%20environments%20%28web%29.md)

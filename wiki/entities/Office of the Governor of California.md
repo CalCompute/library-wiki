@@ -2,8 +2,8 @@
 title: "Office of the Governor of California"
 type: entity
 created: 2026-11-01
-updated: 2026-12-07
-source_count: 24
+updated: 2026-12-15
+source_count: 31
 tags: [institution, publisher]
 kind: institution
 ---
@@ -16,7 +16,7 @@ _Logo: Office of the Governor, [home page](https://www.gov.ca.gov/). Fetched 202
 
 ## Sources
 
-Publisher of 24 sources in this library.
+Publisher of 31 sources in this library.
 
 - [California Executive Branch org chart 2025-11-04](../sources/California%20Executive%20Branch%20org%20chart%202025-11-04.md)
 - [Executive Order N-10-26 (web)](../sources/Executive%20Order%20N-10-26%20%28web%29.md)
@@ -42,3 +42,10 @@ Publisher of 24 sources in this library.
 - [Governor AI Cyber Defense Program release (web)](../sources/Governor%20AI%20Cyber%20Defense%20Program%20release%20%28web%29.md)
 - [California NVIDIA MOU 2024-08 OCR (web)](../sources/California%20NVIDIA%20MOU%202024-08%20OCR%20%28web%29.md)
 - [Governor AI permitting tool for LA fire rebuild 2025-04-30 (web)](../sources/Governor%20AI%20permitting%20tool%20for%20LA%20fire%20rebuild%202025-04-30%20%28web%29.md)
+- [Newsom AskCA announcement 2026-09-09 (web)](../sources/Newsom%20AskCA%20announcement%202026-09-09%20%28web%29.md)
+- [Newsom signs seven data center laws release 2026-09-21 (web)](../sources/Newsom%20signs%20seven%20data%20center%20laws%20release%202026-09-21%20%28web%29.md)
+- [Newsom AI executive order experts release 2026-09-23 (web)](../sources/Newsom%20AI%20executive%20order%20experts%20release%202026-09-23%20%28web%29.md)
+- [Newsom AI workforce executive order release 2026-05-21 (web)](../sources/Newsom%20AI%20workforce%20executive%20order%20release%202026-05-21%20%28web%29.md)
+- [Newsom GenAI state government deployment release 2025-04-29 (web)](../sources/Newsom%20GenAI%20state%20government%20deployment%20release%202025-04-29%20%28web%29.md)
+- [California efficiency wins August 2026 release (web)](../sources/California%20efficiency%20wins%20August%202026%20release%20%28web%29.md)
+- [Newsom Innovation Council and Poppy release (web)](../sources/Newsom%20Innovation%20Council%20and%20Poppy%20release%20%28web%29.md)

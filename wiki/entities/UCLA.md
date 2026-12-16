@@ -2,8 +2,8 @@
 title: "UCLA"
 type: entity
 created: 2026-11-09
-updated: 2026-12-07
-source_count: 11
+updated: 2026-12-15
+source_count: 12
 tags: [institution, publisher]
 kind: institution
 ---
@@ -26,7 +26,7 @@ kind: institution
 
 ## Sources
 
-Publisher of 10 sources in this library.
+Publisher of 11 sources in this library.
 
 - [UCLA ChatGPT Enterprise campus (web)](../sources/UCLA%20ChatGPT%20Enterprise%20campus%20%28web%29.md)
 - [UCLA Samueli School Henry Samueli profile (web)](../sources/UCLA%20Samueli%20School%20Henry%20Samueli%20profile%20%28web%29.md) (profile page, by the UCLA Samueli School of Engineering)
@@ -38,6 +38,7 @@ Publisher of 10 sources in this library.
 - [UCLA Library AI Tools guide Resources for Students June 2025 archived (web)](../sources/UCLA%20Library%20AI%20Tools%20guide%20Resources%20for%20Students%20June%202025%20archived%20%28web%29.md) (by UCLA Library)
 - [UCLA TLC Advisory Committee on AI in Teaching and Learning (web)](../sources/UCLA%20TLC%20Advisory%20Committee%20on%20AI%20in%20Teaching%20and%20Learning%20%28web%29.md) (by the UCLA Teaching and Learning Center)
 - [UCLA TLC Using generative AI reflectively and responsibly (web)](../sources/UCLA%20TLC%20Using%20generative%20AI%20reflectively%20and%20responsibly%20%28web%29.md) (by the UCLA Teaching and Learning Center)
+- [UCLA Hoffman2 system overview (web)](../sources/UCLA%20Hoffman2%20system%20overview%20%28web%29.md)
 
 Other sources that describe it:
 

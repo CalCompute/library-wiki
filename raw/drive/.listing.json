@@ -6,10 +6,58 @@
   "folder": false,
   "id": "1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-12-12T01:39:07.675Z",
+  "modified": "2026-12-16T17:15:57.283Z",
   "name": "0 - LIBRARY GUIDE",
   "path": "CalCompute Library",
   "url": "https://docs.google.com/document/d/1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk/edit?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 AB 1864 Assembly floor analysis 2026-08-19.md",
+  "folder": false,
+  "id": "1BT_ylR3B3He-3cy2YhvVfTVrjcDUTKgd",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:31.188Z",
+  "name": "AB 1864 Assembly floor analysis 2026-08-19 (California Legislature, 2026-08-19)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1BT_ylR3B3He-3cy2YhvVfTVrjcDUTKgd/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 AB 1864 Senate floor analysis 2026-08-17.md",
+  "folder": false,
+  "id": "1PtDVgUjfWbbdT_vEPS_nep9XWUJ2R0fq",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:33.003Z",
+  "name": "AB 1864 Senate floor analysis 2026-08-17 (California Legislature, 2026-08-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1PtDVgUjfWbbdT_vEPS_nep9XWUJ2R0fq/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 AG final text of regulations online filing service effective 2027-01-01.md",
+  "folder": false,
+  "id": "10D4zwHhxLlhwfgTZjcI_6XCPGCTSn7cP",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:37.005Z",
+  "name": "AG final text of regulations online filing service effective 2027-01-01 (California Department of Justice, Office of the Attorney General, 2026-10-13)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/10D4zwHhxLlhwfgTZjcI_6XCPGCTSn7cP/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 AG regulations supervision of trustees and fundraisers 11 CCR 300.md",
+  "folder": false,
+  "id": "14hlr28iYK6EROn3msodismD0TutaSkSa",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:38.928Z",
+  "name": "AG regulations supervision of trustees and fundraisers 11 CCR 300 (California Department of Justice, Office of the Attorney General, 2026)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/14hlr28iYK6EROn3msodismD0TutaSkSa/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -230,6 +278,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-15 Boettiger Jupyter-AI and open LLMs NAIRR workshop slides.md",
+  "folder": false,
+  "id": "1lVjYbJfjsZiWJ49PevofmXG0wgjWjOkH",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:19.956Z",
+  "name": "Boettiger Jupyter-AI and open LLMs NAIRR workshop slides (UC Berkeley)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1lVjYbJfjsZiWJ49PevofmXG0wgjWjOkH/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-11 C2C DTAB 5 research request and secure enclave update.md",
   "folder": false,
   "id": "1A_LMPgeP33EbMFZiAMRpDDas3vf1wXb0",
@@ -238,6 +298,18 @@
   "name": "C2C DTAB 5 research request and secure enclave update (California Cradle-to-Career Data System, Data and Tools Advisory Board)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1A_LMPgeP33EbMFZiAMRpDDas3vf1wXb0/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 CARB FY26-27 research solicitation slides.md",
+  "folder": false,
+  "id": "1WhQd8Sd8KUCCntoEQlYebSFrZ77tJUa-",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:23.095Z",
+  "name": "CARB FY26-27 research solicitation slides (California Air Resources Board, 2026-06-23)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1WhQd8Sd8KUCCntoEQlYebSFrZ77tJUa-/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -674,6 +746,42 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-14 CPUC 2025 AB 1338 annual report.md",
+  "folder": false,
+  "id": "1EHfkvjA5LoaARi27fvouVZW2OxvFImbI",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:40.580Z",
+  "name": "CPUC 2025 AB 1338 annual report (California Public Utilities Commission, 2026-02-02)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1EHfkvjA5LoaARi27fvouVZW2OxvFImbI/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 CPUC Decision 05-11-028 SBC AT&T merger CETF.md",
+  "folder": false,
+  "id": "11UDIcAd4JGfDLnY-YvD8vvN1BIdgY7MQ",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:42.841Z",
+  "name": "CPUC Decision 05-11-028 SBC AT&T merger CETF (California Public Utilities Commission, 2005-11-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/11UDIcAd4JGfDLnY-YvD8vvN1BIdgY7MQ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 CPUC Decision 05-11-029 Verizon MCI CETF.md",
+  "folder": false,
+  "id": "1lleqpjOukb0fpbVSQAcS-Mbq_W2ZoQDZ",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:44.771Z",
+  "name": "CPUC Decision 05-11-029 Verizon MCI CETF (California Public Utilities Commission, 2005-11-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1lleqpjOukb0fpbVSQAcS-Mbq_W2ZoQDZ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-19 CPUC Decision 25-07-039 interim Electric Rule 30.md",
   "folder": false,
   "id": "1kbqeiKDbbSjQCTi7LQqRLjmATwCiR_Rf",
@@ -682,6 +790,42 @@
   "name": "CPUC Decision 25-07-039 interim Electric Rule 30 (California Public Utilities Commission, 2025-07-28)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1kbqeiKDbbSjQCTi7LQqRLjmATwCiR_Rf/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 CPUC Decision 26-01-023 Appendix B Verizon CETF MOU.md",
+  "folder": false,
+  "id": "1u4DK3xKEv7Up2rHKh2gh5xe0AbrngtE_",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:46.595Z",
+  "name": "CPUC Decision 26-01-023 Appendix B Verizon CETF MOU (California Public Utilities Commission, 2026-01-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1u4DK3xKEv7Up2rHKh2gh5xe0AbrngtE_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 CPUC Decision 26-01-023 Verizon Frontier.md",
+  "folder": false,
+  "id": "1jllSmw_nXJS4Y-YlsMaK0k2NtipR9dYQ",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:49.156Z",
+  "name": "CPUC Decision 26-01-023 Verizon Frontier (California Public Utilities Commission, 2026-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1jllSmw_nXJS4Y-YlsMaK0k2NtipR9dYQ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 CPUC Decision 26-08-033 Charter Cox merger.md",
+  "folder": false,
+  "id": "1TtPh4AGsImFe_VqEvV_Bo_YaAIRK0Itr",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:51.224Z",
+  "name": "CPUC Decision 26-08-033 Charter Cox merger (California Public Utilities Commission, 2026-08-13)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1TtPh4AGsImFe_VqEvV_Bo_YaAIRK0Itr/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -789,7 +933,7 @@
   "modified": "2026-11-12T19:41:12.863Z",
   "name": "CalHR 5102 Statewide Report 2026-06-30 (California Department of Human Resources, 2026-06-30)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1L9vIsTexUeg9G4oCbnoiLkFoGY3fifLD/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1L9vIsTexUeg9G4oCbnoiLkFoGY3fifLD/edit?usp=drivesdk&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -814,6 +958,42 @@
   "name": "California 2026-27 enacted budget 7120 Workforce Development Board (California Department of Finance)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1iYajPoaflBedubh-os9TqJVqPJ0Pj_tK/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 California 2026-27 enacted budget Government Operations chapter.md",
+  "folder": false,
+  "id": "1JmjqJugAt-sHF1D1flWAQPpJzWdFTSAz",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:26.244Z",
+  "name": "California 2026-27 enacted budget Government Operations chapter (California Department of Finance)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1JmjqJugAt-sHF1D1flWAQPpJzWdFTSAz/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 California Building Industry Assn v State Water Resources Control Bd 2018-05-07.md",
+  "folder": false,
+  "id": "1WBjA7wy3mcwAalJNwqxzKVrzJZSQzcCx",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:52.826Z",
+  "name": "California Building Industry Assn v State Water Resources Control Bd 2018-05-07 (California Supreme Court, 2018-05-07)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1WBjA7wy3mcwAalJNwqxzKVrzJZSQzcCx/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 California Chamber of Commerce v State Air Resources Bd 2017.md",
+  "folder": false,
+  "id": "1WMHp9u5tB3_Gd4ZCMMD8iD3MoXwIj8ne",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:54.771Z",
+  "name": "California Chamber of Commerce v State Air Resources Bd 2017 (California Court of Appeal, Third District, 2017)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1WMHp9u5tB3_Gd4ZCMMD8iD3MoXwIj8ne/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -866,6 +1046,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-15 California State Budget 2026-27 summary.md",
+  "folder": false,
+  "id": "1pUXiWDRqrQCyLDpDVsYcggCJ4gGRyEYZ",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:28.139Z",
+  "name": "California State Budget 2026-27 summary (California Department of Finance)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1pUXiWDRqrQCyLDpDVsYcggCJ4gGRyEYZ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-28 California State Library LDS Annual Update 2023-2024.md",
   "folder": false,
   "id": "1LNjB_ua5girtE2zvLuwn9-CBvuSS9DXQ",
@@ -885,7 +1077,7 @@
   "modified": "2026-12-12T00:53:47.880Z",
   "name": "Census BTOS AI Core Questions original 2023-2025 (U.S. Census Bureau)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1K0oJcTbjq7A574IAMVhin3ymfzyNVrww/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1K0oJcTbjq7A574IAMVhin3ymfzyNVrww/edit?usp=drivesdk&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -921,7 +1113,7 @@
   "modified": "2026-12-12T00:53:51.618Z",
   "name": "Census BTOS Employment Size Class file 2026-12-03 (U.S. Census Bureau, 2026-12-03)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/19MVkwRatgqEhwJ1oC6SsedXSvOigduso/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/19MVkwRatgqEhwJ1oC6SsedXSvOigduso/edit?usp=drivesdk&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -933,7 +1125,7 @@
   "modified": "2026-12-12T00:53:53.483Z",
   "name": "Census BTOS National file 2026-12-03 (U.S. Census Bureau, 2026-12-03)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1muKffZ8yAUAozbpJwW_-NH6nyYKZ0qIO/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1muKffZ8yAUAozbpJwW_-NH6nyYKZ0qIO/edit?usp=drivesdk&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -945,7 +1137,19 @@
   "modified": "2026-12-12T00:53:57.320Z",
   "name": "Census BTOS State file 2026-12-03 (U.S. Census Bureau, 2026-12-03)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1RN9BqjV2uLVU3Sh5tTO_2Q907ZwB6Kpw/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1RN9BqjV2uLVU3Sh5tTO_2Q907ZwB6Kpw/edit?usp=drivesdk&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 Charter CETF joint motion and MOU 2026-05-01.md",
+  "folder": false,
+  "id": "1_zxNWxkaVLGIUMeYNh5_FWh4M_2QIWuG",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:56.703Z",
+  "name": "Charter CETF joint motion and MOU 2026-05-01 (California Public Utilities Commission (docket A.25-07-016), 2026-05-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1_zxNWxkaVLGIUMeYNh5_FWh4M_2QIWuG/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -982,6 +1186,18 @@
   "name": "Colorado SB 24-205 consumer protections for artificial intelligence (Colorado General Assembly)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1C461fJ6S95aFsJ8xthqR9SW-LHRtrC46/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 County of Orange Legislative Bulletin September 2026.md",
+  "folder": false,
+  "id": "1W8n4j6TDAnhdfQWjI-yg6IFwUf6BiArJ",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:29.838Z",
+  "name": "County of Orange Legislative Bulletin September 2026 (County of Orange, 2026-09-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1W8n4j6TDAnhdfQWjI-yg6IFwUf6BiArJ/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1126,6 +1342,66 @@
   "name": "Energy Commission review of Silicon Valley Power 2023 IRP (California Energy Commission, 2025-09-10)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1CTWP_XytIYr733h9PVtQBGULXkfYmJ2X/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Executive Order 13859 Maintaining American Leadership in AI.md",
+  "folder": false,
+  "id": "1IPOFciI3CP0w0Kqbhx2KB_ZoOptKwG6V",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:03.572Z",
+  "name": "Executive Order 13859 Maintaining American Leadership in AI (Office of the Federal Register, National Archives and Records Administration (govinfo.gov), 2019-02-14)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1IPOFciI3CP0w0Kqbhx2KB_ZoOptKwG6V/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Executive Order 13960 Trustworthy AI in the Federal Government.md",
+  "folder": false,
+  "id": "1SQ9La73e4WsMEihNGqEILR7G3vVLUUgt",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:06.773Z",
+  "name": "Executive Order 13960 Trustworthy AI in the Federal Government (Office of the Federal Register, National Archives and Records Administration (govinfo.gov), 2020-12-08)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1SQ9La73e4WsMEihNGqEILR7G3vVLUUgt/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Executive Order 14110 Safe Secure and Trustworthy AI.md",
+  "folder": false,
+  "id": "1UA6sUQCKAi-pkdPJHvFhWBdbuXefnsvx",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:08.869Z",
+  "name": "Executive Order 14110 Safe Secure and Trustworthy AI (Office of the Federal Register, National Archives and Records Administration (govinfo.gov), 2023-11-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1UA6sUQCKAi-pkdPJHvFhWBdbuXefnsvx/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Executive Order 14141 AI Infrastructure.md",
+  "folder": false,
+  "id": "1Y_VQEx4gHs5sNTgegTlXX9orhhbkkGM0",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:10.848Z",
+  "name": "Executive Order 14141 AI Infrastructure (Office of the Federal Register, National Archives and Records Administration (govinfo.gov), 2025-01-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Y_VQEx4gHs5sNTgegTlXX9orhhbkkGM0/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Executive Order 14179 Removing Barriers to American Leadership in AI.md",
+  "folder": false,
+  "id": "1zs1yeq7MaNcoi8luULLROvr4Qx-zqq8h",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:13.036Z",
+  "name": "Executive Order 14179 Removing Barriers to American Leadership in AI (Office of the Federal Register, National Archives and Records Administration (govinfo.gov), 2025-01-31)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1zs1yeq7MaNcoi8luULLROvr4Qx-zqq8h/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1286,6 +1562,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-14 Howard Jarvis Taxpayers Assn v Bay Area Toll Authority 2020-06-29.md",
+  "folder": false,
+  "id": "1VUiL26Slx8qfHmbx2SKEzmZcZ7xBt0PW",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:58.391Z",
+  "name": "Howard Jarvis Taxpayers Assn v Bay Area Toll Authority 2020-06-29 (California Court of Appeal, First District, 2020-06-29)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1VUiL26Slx8qfHmbx2SKEzmZcZ7xBt0PW/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-11 IRS EO BMF field layout.md",
   "folder": false,
   "id": "1Mh92rHMFKtd4VBLDbiN4h4jqI-spEO4I",
@@ -1306,6 +1594,18 @@
   "name": "IRS Form 990 (Internal Revenue Service)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1SUN1AsQ9xQhbm0O6uVw-1Rv6gmMJcVjm/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 LA County AI policy framework report 2024-09-12.md",
+  "folder": false,
+  "id": "1hPlxZMKtTVTA9gsGcM_VdMoCpxZOcS-j",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:31.949Z",
+  "name": "LA County AI policy framework report 2024-09-12 (County of Los Angeles, Chief Executive Office, 2024-09-12)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1hPlxZMKtTVTA9gsGcM_VdMoCpxZOcS-j/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1334,6 +1634,42 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-15 LA County ISD Strategic Plan 2026-2030.md",
+  "folder": false,
+  "id": "1wVupJvMXO64sWZaa4iwokBFjiZLVAy7N",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:36.469Z",
+  "name": "LA County ISD Strategic Plan 2026-2030 (County of Los Angeles Internal Services Department)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1wVupJvMXO64sWZaa4iwokBFjiZLVAy7N/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 LACDA Microsoft Enterprise Volume Licensing contract 2026-08-04.md",
+  "folder": false,
+  "id": "1L2tDlNXo3J4V040mJits2JPd-12nURqA",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:42.463Z",
+  "name": "LACDA Microsoft Enterprise Volume Licensing contract 2026-08-04 (Los Angeles County Development Authority, 2026-08-04)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1L2tDlNXo3J4V040mJits2JPd-12nURqA/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 LACERA Board of Retirement minutes 2025-07-10.md",
+  "folder": false,
+  "id": "1g3Sjp1LS-kfGFeZNbAtK7cH-pyFTcJ1V",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:45.619Z",
+  "name": "LACERA Board of Retirement minutes 2025-07-10 (Los Angeles County Employees Retirement Association, 2025-07-10)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1g3Sjp1LS-kfGFeZNbAtK7cH-pyFTcJ1V/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-18 LAO 2021-22 Cal Institutes for Science and Innovation.md",
   "folder": false,
   "id": "1BjnoZMSNOwUWDO-VqgeNzRDmuf7kvmP-",
@@ -1358,6 +1694,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-15 Legislative Appointments Volume Two 2025-12.md",
+  "folder": false,
+  "id": "1aL6sfM-2yeoc9CHEALNYMXnB6nGcIdm3",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:49.568Z",
+  "name": "Legislative Appointments Volume Two 2025-12 (not stated (hosted on gov.ca.gov))",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1aL6sfM-2yeoc9CHEALNYMXnB6nGcIdm3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": null,
   "folder": true,
   "id": "1Al9nu5b_8P1atUhVuwreFF8rC7Z5-ale",
@@ -1366,6 +1714,18 @@
   "name": "Legislative Sources",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/drive/folders/1Al9nu5b_8P1atUhVuwreFF8rC7Z5-ale"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 Little Hoover Commission Report 284 AI and California State Government.md",
+  "folder": false,
+  "id": "1kyb4BlwtReJ2euzXZSkq96dShCPNQU5j",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:51.239Z",
+  "name": "Little Hoover Commission Report 284 AI and California State Government (Little Hoover Commission, 2024-12-09)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1kyb4BlwtReJ2euzXZSkq96dShCPNQU5j/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1430,6 +1790,78 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-13 Montana HB 178 government use of AI systems 2025.md",
+  "folder": false,
+  "id": "1oxhIiiZ0YIwVA8M5onLY15tWPTK9fVIS",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:14.900Z",
+  "name": "Montana HB 178 government use of AI systems 2025 (Montana Legislature, 2025)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1oxhIiiZ0YIwVA8M5onLY15tWPTK9fVIS/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Montana SB 163 neurotechnology data privacy 2025.md",
+  "folder": false,
+  "id": "1sX6399nH-MjZXL233Y_DJqlYZ-Cp7im5",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:17.756Z",
+  "name": "Montana SB 163 neurotechnology data privacy 2025 (Montana Legislature, 2025)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1sX6399nH-MjZXL233Y_DJqlYZ-Cp7im5/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Montana SB 212 Right to Compute Act 2025.md",
+  "folder": false,
+  "id": "1aIoqd_jFm8w7na0P4zYD-WEetNRb8uzL",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:20.541Z",
+  "name": "Montana SB 212 Right to Compute Act 2025 (Montana Legislature, 2025)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1aIoqd_jFm8w7na0P4zYD-WEetNRb8uzL/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Montana SB 282 government purchase of electronic data 2025.md",
+  "folder": false,
+  "id": "1H2i6_QR7jrjLk944raIKV-BCEukgmEW_",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:22.511Z",
+  "name": "Montana SB 282 government purchase of electronic data 2025 (Montana Legislature, 2025)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1H2i6_QR7jrjLk944raIKV-BCEukgmEW_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Montana SB 351 Genetic Information Privacy Act 2023.md",
+  "folder": false,
+  "id": "1nlW_HKnyj70dMHVgID0bc72b-W0h6LBZ",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:24.481Z",
+  "name": "Montana SB 351 Genetic Information Privacy Act 2023 (Montana Legislature, 2023)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1nlW_HKnyj70dMHVgID0bc72b-W0h6LBZ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Montana SB 397 Facial Recognition for Government Use Act 2023.md",
+  "folder": false,
+  "id": "1ogvlNgyCSoqVRGUwwpTFn20zpc9pkIjl",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:26.362Z",
+  "name": "Montana SB 397 Facial Recognition for Government Use Act 2023 (Montana Legislature, 2023)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1ogvlNgyCSoqVRGUwwpTFn20zpc9pkIjl/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-01 NAIRR Pilot Inaugural Annual Meeting Final Report.md",
   "folder": false,
   "id": "14YysY6zZox39wsLzukSb15lJp3Gju6_3",
@@ -1474,6 +1906,18 @@
   "name": "NAIRR Task Force final report 2023 (National Artificial Intelligence Research Resource Task Force (NSF and OSTP), 2023-01-24)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1EmwQPa6l7qV5wp4CEBqvb_oSpdLHTt_x/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 NERSC AI software usage NAIRR workshop talk.md",
+  "folder": false,
+  "id": "1MAtgPF2kfYQBa_fWS5syy9UHUnEu9evb",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:53.114Z",
+  "name": "NERSC AI software usage NAIRR workshop talk (NERSC AI Services Team, 2024-12-03)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1MAtgPF2kfYQBa_fWS5syy9UHUnEu9evb/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1706,6 +2150,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-15 Placer County Microsoft licensing agreement memo.md",
+  "folder": false,
+  "id": "1B3BEzrnYcZK544MC00fehuqm7u2NK_ue",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:54.765Z",
+  "name": "Placer County Microsoft licensing agreement memo (County of Placer, 2026-01-20)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1B3BEzrnYcZK544MC00fehuqm7u2NK_ue/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-10-15 Poppy Terms of Use.md",
   "folder": false,
   "id": "1mSb9YAcM3glnu9k2JwJs7VOz48jCYURe",
@@ -1725,7 +2181,7 @@
   "modified": "2026-12-12T00:52:57.039Z",
   "name": "RAND SL3 controls Appendix B (RAND Corporation, 2026-06-16)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1dsFWwBDDolJAx8VPGRJLd5u-OeLiJRhJ/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1dsFWwBDDolJAx8VPGRJLd5u-OeLiJRhJ/edit?usp=drivesdk&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -1737,7 +2193,7 @@
   "modified": "2026-12-12T00:52:58.907Z",
   "name": "RAND SL3 threat model Appendix A (RAND Corporation, 2026-06-16)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1rqUps1JTeflW8WfJaIeyPpftMBbvdGcB/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1rqUps1JTeflW8WfJaIeyPpftMBbvdGcB/edit?usp=drivesdk&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -1826,6 +2282,90 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-14 SB 886 Assembly floor analysis of July 2 version.md",
+  "folder": false,
+  "id": "1j-uP9-gFnrIFKTMAFOT6B65OtfmLzJ-H",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:00.697Z",
+  "name": "SB 886 Assembly floor analysis of July 2 version (California Legislature, 2026)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1j-uP9-gFnrIFKTMAFOT6B65OtfmLzJ-H/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 SB 886 Senate Energy Utilities and Communications analysis 2026-03-17.md",
+  "folder": false,
+  "id": "1nImYMY8kHzO71TmBxgfKy9-JhHRPJI5B",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:02.577Z",
+  "name": "SB 886 Senate Energy Utilities and Communications analysis 2026-03-17 (California Legislature, 2026-03-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1nImYMY8kHzO71TmBxgfKy9-JhHRPJI5B/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 SB 886 Senate floor analysis 2026-05-18.md",
+  "folder": false,
+  "id": "1RSNi4vlu6sn02CkuXJfWZId8Z-Uhm9Dg",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:04.243Z",
+  "name": "SB 886 Senate floor analysis 2026-05-18 (California Legislature, 2026-05-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1RSNi4vlu6sn02CkuXJfWZId8Z-Uhm9Dg/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 SB 893 Assembly Appropriations analysis 2024-08-05.md",
+  "folder": false,
+  "id": "1cWu5vJLbcM-59bwtBewuDMeK-YQggzja",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:05.923Z",
+  "name": "SB 893 Assembly Appropriations analysis 2024-08-05 (California Legislature, 2024-08-05)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1cWu5vJLbcM-59bwtBewuDMeK-YQggzja/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 SB 893 Assembly Privacy analysis 2024-06-30.md",
+  "folder": false,
+  "id": "1w2IgBrBOzIW-igfG1MrWDGEFxzNqhR83",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:07.706Z",
+  "name": "SB 893 Assembly Privacy analysis 2024-06-30 (California Legislature, 2024-06-30)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1w2IgBrBOzIW-igfG1MrWDGEFxzNqhR83/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 SB 893 Senate GO analysis 2024-04-05.md",
+  "folder": false,
+  "id": "1j39jADYgjLyIQsPBTaxOGZPqiFaj5PAo",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:09.578Z",
+  "name": "SB 893 Senate GO analysis 2024-04-05 (California Legislature, 2024-04-05)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1j39jADYgjLyIQsPBTaxOGZPqiFaj5PAo/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 SB 893 Senate floor analysis 2024-05-17.md",
+  "folder": false,
+  "id": "1_8cBGaFDTJRwU43DbBOSPgqSOv9dAZm7",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:11.385Z",
+  "name": "SB 893 Senate floor analysis 2024-05-17 (California Legislature, 2024-05-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1_8cBGaFDTJRwU43DbBOSPgqSOv9dAZm7/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-07 SB 928 Assembly Higher Education analysis 2026-06.md",
   "folder": false,
   "id": "1r0Ao10JC6R3DLPMLcYsyTyEfxEmmbIWx",
@@ -1893,7 +2433,31 @@
   "modified": "2026-11-30T08:48:55.479Z",
   "name": "SIMM 5310-C Privacy Threshold and Impact Assessments (California Department of Technology)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/document/d/18eM2V1j9XSPcUiZluJb8EGXnVMQ5H8Fd/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+  "url": "https://docs.google.com/document/d/18eM2V1j9XSPcUiZluJb8EGXnVMQ5H8Fd/edit?usp=drivesdk&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 San Francisco COIT technology proposals March 2026.md",
+  "folder": false,
+  "id": "1AxQCfZ7dDOyjtNRL6UpYr1I1OIriMIxl",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:56.674Z",
+  "name": "San Francisco COIT technology proposals March 2026 (City and County of San Francisco, 2026-03-06)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1AxQCfZ7dDOyjtNRL6UpYr1I1OIriMIxl/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-15 Senate Budget Subcommittee 4 agenda April 2026.md",
+  "folder": false,
+  "id": "1h_U2DHVBcSNoPQ5ovIygPKebKbC4xkFw",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:58.576Z",
+  "name": "Senate Budget Subcommittee 4 agenda April 2026 (California Senate Committee on Budget and Fiscal Review, 2026-04-23)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1h_U2DHVBcSNoPQ5ovIygPKebKbC4xkFw/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1910,6 +2474,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-14 Southern California Edison v Public Utilities Commission 2014-06-18.md",
+  "folder": false,
+  "id": "1_CvghYPXYc0hjtmi9hWY4fsYpwbBOpNB",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:14.388Z",
+  "name": "Southern California Edison v Public Utilities Commission 2014-06-18 (California Court of Appeal, Second District, 2014-06-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1_CvghYPXYc0hjtmi9hWY4fsYpwbBOpNB/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-14 Templo v State of California 2018.md",
+  "folder": false,
+  "id": "1lHz21k4YPTHcFG1IAihC9p5acnBN0JKu",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:15.953Z",
+  "name": "Templo v State of California 2018 (California Court of Appeal, First District, 2018-05-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1lHz21k4YPTHcFG1IAihC9p5acnBN0JKu/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-29 Texas General Appropriations Act 2026-27.md",
   "folder": false,
   "id": "1uVVzcV0TfpNRLKyiZoGe_CoHA9sYwXJu",
@@ -1918,6 +2506,18 @@
   "name": "Texas General Appropriations Act 2026-27 (Texas Legislative Budget Board, 2025-09-24)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1uVVzcV0TfpNRLKyiZoGe_CoHA9sYwXJu/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-13 Texas HB 149 Responsible Artificial Intelligence Governance Act.md",
+  "folder": false,
+  "id": "150hXKzZCZoadiA481IQD8AGhdQc-oPgv",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:51:28.670Z",
+  "name": "Texas HB 149 Responsible Artificial Intelligence Governance Act (Texas Legislature, 2025)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/150hXKzZCZoadiA481IQD8AGhdQc-oPgv/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -2282,6 +2882,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-14 Zolly v City of Oakland 2022-08-11.md",
+  "folder": false,
+  "id": "1su8hI3bafmnNXy0mtT-f2ZPNFJxMUl_d",
+  "mime": "application/pdf",
+  "modified": "2026-12-16T16:52:17.876Z",
+  "name": "Zolly v City of Oakland 2022-08-11 (California Supreme Court, 2022-08-11)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1su8hI3bafmnNXy0mtT-f2ZPNFJxMUl_d/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/human/universal-dpi-safeguards-framework-v1.0-sept2024.md",
   "folder": false,
   "id": "1uhLw0KdiBUK-fDgUEZy84ilVGPxpXTMs",
@@ -2298,7 +2910,7 @@
   "folder": false,
   "id": "1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-12-12T01:20:17.300Z",
+  "modified": "2026-12-16T16:54:01.767Z",
   "name": "0 - LEGISLATIVE CONTENTS",
   "path": "CalCompute Library/Legislative Sources",
   "url": "https://docs.google.com/document/d/1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ/edit?usp=drivesdk"
