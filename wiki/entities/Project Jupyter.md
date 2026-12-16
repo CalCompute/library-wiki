@@ -2,8 +2,8 @@
 title: "Project Jupyter"
 type: entity
 created: 2026-11-11
-updated: 2026-11-19
-source_count: 6
+updated: 2026-12-15
+source_count: 7
 tags: [institution, publisher]
 kind: institution
 elements: [B, C, F]
@@ -34,7 +34,7 @@ _Logo: Project Jupyter, [home page](https://jupyter.org/). Fetched 2026-10-29._
 
 ## Sources
 
-Publisher of 6 sources in this library.
+Publisher of 7 sources in this library.
 
 - [Jupyter decision-making guidelines (web)](../sources/Jupyter%20decision-making%20guidelines%20%28web%29.md)
 - [Jupyter Executive Council page (web)](../sources/Jupyter%20Executive%20Council%20page%20%28web%29.md)
@@ -42,3 +42,4 @@ Publisher of 6 sources in this library.
 - [Jupyter Software Steering Council (web)](../sources/Jupyter%20Software%20Steering%20Council%20%28web%29.md)
 - [Jupyter standing committees and working groups (web)](../sources/Jupyter%20standing%20committees%20and%20working%20groups%20%28web%29.md)
 - [Jupyter trademark guidelines (web)](../sources/Jupyter%20trademark%20guidelines%20%28web%29.md)
+- [Littlest JupyterHub documentation home (web)](../sources/Littlest%20JupyterHub%20documentation%20home%20%28web%29.md)

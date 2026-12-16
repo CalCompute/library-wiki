@@ -18,9 +18,14 @@ mirror: yes
 ## Why they matter
 
 - SP 800-171 Rev. 3 gives federal agencies "recommended security requirements for protecting the confidentiality of CUI when the information is resident in nonfederal systems and organizations" ([NIST SP 800-171 Rev 3 landing page (web)](../sources/NIST%20SP%20800-171%20Rev%203%20landing%20page%20%28web%29.md)). (C, D)
+- Element G: the NIST Center for AI Standards and Innovation (CAISI) will give GSA "tooling and methodological guidance" to evaluate AI models, with checklists for other agencies ([GSA and NIST AI evaluation partnership release 2026-03-18](../sources/GSA%20and%20NIST%20AI%20evaluation%20partnership%20release%202026-03-18%20%28web%29.md)).
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [NIST SP 800-171 Rev 3 landing page (web)](../sources/NIST%20SP%20800-171%20Rev%203%20landing%20page%20%28web%29.md)
+
+Other sources that describe it:
+
+- [GSA and NIST AI evaluation partnership release 2026-03-18](../sources/GSA%20and%20NIST%20AI%20evaluation%20partnership%20release%202026-03-18%20%28web%29.md)

@@ -2,8 +2,8 @@
 title: "Stanford HAI"
 type: entity
 created: 2026-10-15
-updated: 2026-12-07
-source_count: 15
+updated: 2026-12-15
+source_count: 16
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F]
@@ -24,6 +24,7 @@ elements: [A, B, C, D, F]
 - Its 2021 white paper recommends commercial cloud first and a pilot of public infrastructure for the National Research Cloud ([Stanford HAI National Research Cloud blueprint 2021 (web)](../sources/Stanford%20HAI%20National%20Research%20Cloud%20blueprint%202021%20%28web%29.md)).
 - Its AI Index counts 32 significant machine learning models from industry in 2022, and three from academia ([Stanford HAI AI Index Report 2023 (web)](../sources/Stanford%20HAI%20AI%20Index%20Report%202023%20%28web%29.md)).
 - The 2025 AI Index says "Nearly 90% of notable AI models in 2024 came from industry" ([Stanford HAI AI Index Report 2025 (web)](../sources/Stanford%20HAI%20AI%20Index%20Report%202025%20%28web%29.md)).
+- It hosted two workshops on Aug. 12 and 13, 2026 with four other hosts. They gave input to the California Department of Technology's first annual report under the TFAIA. The report says its recommendations are "the authors' alone" ([Stanford HAI and UC Berkeley Implementing the TFAIA report (web)](../sources/Stanford%20HAI%20and%20UC%20Berkeley%20Implementing%20the%20TFAIA%20report%20%28web%29.md)).
 - It manages Marlowe, which has "248 NVIDIA H100 GPUs", with the Vice Provost and Dean of Research and University IT ([Stanford Marlowe about (web)](../sources/Stanford%20Marlowe%20about%20%28web%29.md)). New faculty PIs get 5,000 free GPU-hours. Beyond that, Stanford bills use at a subsidized recharge rate ([Stanford Marlowe access and rates (web)](../sources/Stanford%20Marlowe%20access%20and%20rates%20%28web%29.md)).
 
 ## Affiliations
@@ -32,12 +33,13 @@ elements: [A, B, C, D, F]
 
 ## Sources
 
-Publisher of 9 sources in this library.
+Publisher of 10 sources in this library.
 
 - [California Report on Frontier AI Policy 2025-06-17](../sources/California%20Report%20on%20Frontier%20AI%20Policy%202025-06-17.md)
 - [Reich Stanford HAI profile (web)](../sources/Reich%20Stanford%20HAI%20profile%20%28web%29.md)
 - [Stanford HAI AI Index Report 2023 (web)](../sources/Stanford%20HAI%20AI%20Index%20Report%202023%20%28web%29.md)
 - [Stanford HAI AI Index Report 2025 (web)](../sources/Stanford%20HAI%20AI%20Index%20Report%202025%20%28web%29.md)
+- [Stanford HAI and UC Berkeley Implementing the TFAIA report (web)](../sources/Stanford%20HAI%20and%20UC%20Berkeley%20Implementing%20the%20TFAIA%20report%20%28web%29.md)
 - [Stanford HAI National Research Cloud blueprint 2021 (web)](../sources/Stanford%20HAI%20National%20Research%20Cloud%20blueprint%202021%20%28web%29.md)
 - [Stanford Marlowe about (web)](../sources/Stanford%20Marlowe%20about%20%28web%29.md)
 - [Stanford Marlowe access and rates (web)](../sources/Stanford%20Marlowe%20access%20and%20rates%20%28web%29.md)

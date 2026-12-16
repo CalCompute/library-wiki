@@ -2,8 +2,8 @@
 title: "Hybrid compute and open-weight models"
 type: concept
 created: 2026-10-15
-updated: 2026-12-11
-source_count: 16
+updated: 2026-12-15
+source_count: 17
 tags: [A, B, C, D, E]
 elements: [A, B, C, D, E]
 ---
@@ -30,3 +30,4 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **One campus platform for partner institutions.** UC San Diego's TritonAI is expanding "as a governed multi-tenant service shared across UC and partner institutions". "Partner instances inherit the same hosting, model choice, trust, and observability controls as the UC San Diego deployment" ([UC San Diego TritonAI roadmap (web)](../sources/UC%20San%20Diego%20TritonAI%20roadmap%20%28web%29.md), Q2–Q3 2026).
 - **Open-weight benefits and risks.** The International AI Safety Report 2026 says that open-weight models "offer significant research and commercial benefits, particularly for lesser-resourced actors". It adds: "they cannot be recalled once released, their safeguards are easier to remove, and actors can use them outside of monitored environments" ([International AI Safety Report 2026 (web), p. 13](../sources/International%20AI%20Safety%20Report%202026%20%28web%29.md)).
 - **A model licence limits commercial use on a campus cluster (UCSF CoreHPC, 2026).** "The Google AlphaFold 3 model parameters license does not allow commercial use of predictions. For commercial applications CoreHPC can run predictions with OpenFold 3 or Boltz 2." ([UCSF RBVI AlphaFold 3 on CoreHPC (web)](../sources/UCSF%20RBVI%20AlphaFold%203%20on%20CoreHPC%20%28web%29.md)).
+- **Open models in a large class (UC Berkeley, undated).** A UC Berkeley course of 122 students uses open large language models and models hosted on the National Research Platform. The slides conclude "Open models mitigate some risks (energy, privacy)" ([Boettiger Jupyter-AI and open LLMs NAIRR workshop slides (web)](../sources/Boettiger%20Jupyter-AI%20and%20open%20LLMs%20NAIRR%20workshop%20slides%20%28web%29.md), p. 10).

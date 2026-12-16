@@ -2,8 +2,8 @@
 title: "Lawrence Livermore National Laboratory"
 type: entity
 created: 2026-11-09
-updated: 2026-11-11
-source_count: 2
+updated: 2026-12-15
+source_count: 4
 tags: [institution, publisher]
 kind: institution
 ---
@@ -21,7 +21,9 @@ kind: institution
 
 ## Sources
 
-Publisher of 2 sources in this library.
+Publisher of 4 sources in this library.
 
 - [LLNL El Capitan (web)](../sources/LLNL%20El%20Capitan%20%28web%29.md)
 - [LLNL Tuolumne (web)](../sources/LLNL%20Tuolumne%20%28web%29.md)
+- [LLNL HPC4EI FAQs (web)](../sources/LLNL%20HPC4EI%20FAQs%20%28web%29.md)
+- [LLNL Livermore Computing new account setup (web)](../sources/LLNL%20Livermore%20Computing%20new%20account%20setup%20%28web%29.md)

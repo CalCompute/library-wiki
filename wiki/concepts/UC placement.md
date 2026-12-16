@@ -2,8 +2,8 @@
 title: "UC placement"
 type: concept
 created: 2026-10-15
-updated: 2026-12-11
-source_count: 13
+updated: 2026-12-14
+source_count: 14
 tags: [B, C, F]
 elements: [B, C, F]
 ---
@@ -23,3 +23,4 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **The Regents' request (Nov. 18, 2026).** The Regents' budget item asks the State for "$157 million in ongoing support and $43 million in one-time funding" to establish the California Artificial Intelligence Institute (CAII) at UC, for "independent safety testing of frontier artificial intelligence (AI)" and "public AI computing for every region" ([UC Regents F4 2027-28 Budget for Current Operations 2026-11-18 (web)](../sources/UC%20Regents%20F4%202027-28%20Budget%20for%20Current%20Operations%202026-11-18%20%28web%29.md), p. 11). The Finance Committee record lists the institute at $157.0 million ongoing and $43.0 million one-time ([UC Regents Finance Committee actions 2026-11-18 (web)](../sources/UC%20Regents%20Finance%20Committee%20actions%202026-11-18%20%28web%29.md)).
 - **Author commitment, 2024.** In the Assembly Privacy analysis of SB 1047, the author's commitments include "Positioning CalCompute in California’s university system, rather than in the Department of Technology." ([SB 1047 Assembly Privacy analysis 2024-06-18 (web)](../sources/SB%201047%20Assembly%20Privacy%20analysis%202024-06-18%20%28web%29.md), p. 19).
 - **A bill to let UC establish CalCompute (AB 30, introduced Dec. 7, 2026).** AB 30 would amend § 11546.8 to read: "The University of California may establish a public cloud computing cluster to be known as “CalCompute.”" It gives the duty to "The Office of the President of the University of California", which must report each year to the Legislature ([AB 30 introduced text 2027](../sources/AB%2030%20introduced%20text%202027.md), § 11546.8(b), (c) and (g), as amended). On 2026-12-11 the bill status page lists AB 30 as "Active Bill - Pending Referral". Its last action reads "May be heard in committee January 7." ([AB 30 bill status 2027](../sources/AB%2030%20bill%20status%202027.md)).
+- **Proposition 26 and UC fees (2010).** The UC Office of the General Counsel advised that "Fees assessed by the Regents of the University of California are unaffected by the supermajority vote requirement imposed under Proposition 26". It gave this reason: "The initiative, by its express terms, applies only to the State Legislature and to local governmental entities." ([UC OGC legal advisory Proposition 26 2010-12-17 (web)](../sources/UC%20OGC%20legal%20advisory%20Proposition%2026%202010-12-17%20%28web%29.md)).

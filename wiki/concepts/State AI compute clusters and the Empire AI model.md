@@ -2,8 +2,8 @@
 title: "State AI compute clusters and the Empire AI model"
 type: concept
 created: 2026-10-15
-updated: 2026-12-07
-source_count: 59
+updated: 2026-12-15
+source_count: 64
 tags: [A, B, C]
 elements: [A, B, C]
 ---
@@ -54,3 +54,7 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **Idaho, national laboratory hardware for state universities.** Lemhi "is hosted at the Idaho National Laboratory's Collaborative Computing Center". The University of Idaho "currently oversees day-to-day operations, with leadership set to rotate among the three universities" ([Boise State Lemhi supercomputer 2026-02-24 (web)](../sources/Boise%20State%20Lemhi%20supercomputer%202026-02-24%20%28web%29.md)).
 - **North Carolina, shared GPUs on the state research network.** NCShare plans a "shared environment of 32 H200s, with R1s and others able to buy-in with additional nodes", run as "a shared service from NC's mature network operator (MCNC)" ([NCShare homepage (web)](../sources/NCShare%20homepage%20%28web%29.md)).
 - **Southeast, multistate university consortium.** Fifteen universities in 10 states join "to build and share leadership-class compute infrastructure for scientific research" ([UK Southeast Regional SI Computing Consortium release 2026-10-09 (web)](../sources/UK%20Southeast%20Regional%20SI%20Computing%20Consortium%20release%202026-10-09%20%28web%29.md)).
+- **California, 2024 (SB 893).** SB 893 would have set up a California AI Research Hub in the Government Operations Agency. One duty was to "Support the access to, and development of, AI computing capacity and technology by building out public computing infrastructure, facilitating access to existing commercial computing infrastructure, or finding ways to reduce costs and other economic barriers research institutions may face in accessing computing infrastructure." ([SB 893 Senate GO analysis 2024-04-05 (web)](../sources/SB%20893%20Senate%20GO%20analysis%202024-04-05%20%28web%29.md)). The status page lists the bill as "Inactive Bill - Died" ([SB 893 bill status 2023-24](../sources/SB%20893%20bill%20status%202023-24.md)).
+- **Four state models (Computing Research Association, 2026).** A bulletin on a CRA report that profiles Florida, Pennsylvania, Utah and New York says "expanding AI computing capacity requires more than purchasing advanced hardware". It names common requirements: "a sustained catalyst for collaboration, institutional commitment, reliable funding, and trusted governance" ([CRA bulletin on state AI computing blueprint report (web)](../sources/CRA%20bulletin%20on%20state%20AI%20computing%20blueprint%20report%20%28web%29.md), Beyond Hardware).
+- **Phased clusters and cost recovery (Empire AI, Mount Sinai slides, 2025).** Mount Sinai's slides say Empire AI "deploys large-scale GPU clusters in phases over 10 years funded by over $400 million". Cost recovery starts in December 2025, and "Each member allocation corresponds to 700K SUs per year" ([Mount Sinai Empire AI town hall slides (web)](../sources/Mount%20Sinai%20Empire%20AI%20town%20hall%20slides%20%28web%29.md)).
+- **Utah.** The Utah Legislature approved $15 million in one-time funding in its 2026 session for an AI supercomputer that the University of Utah manages. It is a "public-private partnership with Hewlett-Packard Enterprise, NVIDIA, the Huntsman Family Foundation, and the state". Academic access starts mid-summer 2026, with industry access to follow ([University of Utah state-backed AI supercomputer (web)](../sources/University%20of%20Utah%20state-backed%20AI%20supercomputer%20%28web%29.md)).

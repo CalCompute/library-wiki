@@ -1,0 +1,2517 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <title>Preparing to Run on Cabeus A100 GPU Nodes - HECC Knowledge Base</title>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="keywords"  content="" />
+    <meta name="description"  content="" />
+    <meta name="robots"  content="ALL" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!--[if IE]>
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/common_ie.css?v=bf158b17" />
+    <![endif]-->
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/common.css?v=bf158b17" type="text/css" />
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/common_table.css?v=bf158b17" type="text/css" />
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/view_left/common_view.css?v=bf158b17" type="text/css" />
+    <link rel="stylesheet" type="text/css" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/view_left/default/default.css?v=bf158b17" />
+	<link rel="stylesheet" type="text/css" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/view_left/default/default_no_header.css?v=bf158b17" />
+
+    
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/box.css?v=bf158b17">
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/form.css?v=bf158b17">
+    
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery/tooltipster/tooltipster.bundle.min.css?v=bf158b17">
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery/tooltipster/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-kbp.css?v=bf158b17">
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery/tooltipster/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-kbp_error.css?v=bf158b17">
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery/tooltipster/plugins/tooltipster/sideTip/themes/tooltipster-sideTip-light.min.css?v=bf158b17">
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery/jquery.growl.css?v=bf158b17">
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery-ui/smoothness/jquery-ui.css?v=bf158b17">
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery-ui/smoothness/custom.css?v=bf158b17">
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery/jquery.dropdown.css?v=bf158b17">
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery/ezmodal.css?v=bf158b17">
+    
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/foundation.css?v=bf158b17" />
+    <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/foundation_custom.css?v=bf158b17" />
+        
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/common.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/DialogBox.js?v=bf158b17"></script>
+<!--     <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/jquery.js?v=bf158b17"></script> -->
+<!-- <script src="https://code.jquery.com/jquery-3.5.1.min.js" integrity="sha256-9/aliU8dGd2tb6OSsuzixeV4y/faTqgFtohetphbbj0=" crossorigin="anonymous"></script> -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/jquery-ui.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/jquery.dropdown.min.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/tooltipster.bundle.min.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/jquery.growl.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/ezmodal.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/jquery.serialize-object.min.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/jquery.isonscreen.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/FormCollector.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/ErrorHighlighter.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/ErrorTooltipster.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/what-input.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/foundation.min.js?v=bf158b17"></script>
+    
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/fontfaceobserver.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/ModalManager.js?v=bf158b17"></script>
+    <script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/PopupManager.js?v=bf158b17"></script>
+ 
+ 
+    <!-- Load Local CSS here -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.css" type="text/css" />    
+    <link href="/hecc/styles/hecc_master.css" media="screen" rel="stylesheet" type="text/css" />
+    <link href="/hecc/styles/hecc_kb_override.css" media="screen" rel="stylesheet" type="text/css" />
+    <link href="/hecc/styles/prism.css" media="screen" rel="stylesheet" type="text/css" /> 
+    <link href="/hecc/styles/hecc_kb_print.css" media="print" rel="stylesheet" type="text/css" />
+    
+    <!-- Load Local style JS here -->
+    <script type="text/javascript">
+    document.write('<style>.noscript {display:none !important;}</style>');
+    </script>
+    <script type="text/javascript">
+    $(document).ready(function() {  
+    $("html").removeClass("no-js").addClass("js");
+    });
+    </script>
+        
+<!-- 
+    <script type="text/javascript">
+    // Loads special CSS for myNAS iphone app
+    if (location.search.indexOf('app=true') > -1) {
+    document.write('<link rel="stylesheet" type="text/css" href="/hecc/styles/kb_iphone_app.css" />');
+    }
+    </script>   
+ -->
+  
+    <!-- Google Analytics -->
+    <script async language="javascript" id="_fed_an_ua_tag"  src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=NASA&subagency=ARC"></script>
+    
+  
+    <script>
+        $(document).ready(function() {
+            setDebug(0);
+            
+            // Fira Sans font
+            $('body').addClass('font_not_loaded');
+            var font = new FontFaceObserver('Fira Sans');
+            font.load().then(function () {
+                $('body').removeClass('font_not_loaded');
+            });
+            
+            $(document).foundation();
+            
+            DialogBox.ok_msg = "OK";
+            DialogBox.cancel_msg = "Cancel";
+            
+            showGrowl("", "", "", "", "");
+            
+            $('ul.dropdown-menu').each(function() { // fix to enable a decent tab navigation in dropdowns
+                $(this).find('li > a').last().blur(function() {
+                    $(document).click();
+                });
+            });
+            
+            $(document).ready(function() {
+                $('.round_icon, .icon_title > span').mouseover(function(e) {
+                    if ($(e.target).hasClass('icon')) {
+                        el = $(e.target).parent().prev();
+                        
+                    } else {
+                        var el = $(e.target);
+                    }
+                    
+                    var color = el.attr('data-color');
+                    if (!color) {
+                        color = '#4584C1';
+                    }
+                    
+                    if (color) {
+                        el.css('background-color', color);
+                    }
+                });
+                
+                $('.round_icon, .icon_title > span').mouseout(function(e) {
+                    if ($(e.target).hasClass('icon')) {
+                        el = $(e.target).parent().prev();
+                        
+                    } else {
+                        var el = $(e.target);
+                    }
+                    
+                    $(el).css('background-color', '');
+                });
+            });
+            
+            $('._tooltip:not([title=""])').tooltipster({
+                contentAsHTML: true,
+                theme: ['tooltipster-kbp'],
+                interactive: true,
+                maxWidth: 300
+            });
+            
+            $('._tooltip_left:not([title=""])').tooltipster({
+                contentAsHTML: true,
+                theme: ['tooltipster-kbp'],
+                interactive: true,
+                maxWidth: 300,
+                side: 'left'
+            });
+            
+            $('._tooltip_click').tooltipster({
+                contentAsHTML: true,
+                theme: ['tooltipster-kbp'],
+                interactive: true,
+                maxWidth: 300,
+                trigger: 'click'
+            });
+            
+            $('._tooltip_custom_glossary').tooltipster({
+                contentAsHTML: true,
+                interactive: true,
+                trigger: 'custom',
+                maxWidth: 500,
+                functionReady: function(instance, helper) {
+                    $(helper.tooltip).on('mouseenter', function() {
+                        clearTimeout(tolerance);
+                    });
+                    
+                    $(helper.tooltip).on('mouseleave', function() {
+                        closeTooltip(_tooltip_el);
+                    });
+                }
+            });
+            
+            $('._tooltip_user').not('#body_raw ._tooltip_user').tooltipster({
+                contentAsHTML: true,
+                interactive: true,
+                functionBefore: function(instance){
+                    var content = instance.content();
+                    content = content.replace(/(?:\r\n|\r|\n)/g, '<br />');
+                    instance.content(content);
+                }
+            });
+            
+            // reset text/hide loading, etc in safari 
+            window.onpageshow = function(event) {
+                if (event.persisted) {
+                    $('#search_spinner').hide(); // do not forget remove from search forms!
+                    
+                    if($('button[data-title]').length) {
+                        $('button[data-title]').each(function() {
+                            $(this).text($(this).attr('data-title'));
+                        });
+                    }
+                }
+            };
+            
+            setWidthCookie();
+            $(window).resize(setWidthCookie);
+            
+            // hide empty page design blocks only if take the whole row
+            $('div.small-12.medium-12.columns').each(function () {
+                if ($(this).children('.hidenPadeDesignBlock').length == 1) {
+                    $(this).hide(); 
+                }
+            });
+        
+            // glossary and link behavior 
+            $('a > span.glossaryItem').on("click", function (e) {
+                "use strict"; //satisfy the code inspectors
+                var link = $(this); //preselect the link
+                if (link.hasClass('ghover')) {
+                    return true;
+                } else {
+                    link.addClass("ghover").css('cursor', 'pointer');
+                    $('a > span.glossaryItem').not(this).removeClass("ghover");
+                    e.preventDefault();
+                    return false;
+                }
+            });
+                
+        });
+        
+        function setWidthCookie() {
+            createCookie('kb_window_width_', $(window).width());
+        }
+        
+        function closeTooltip(el) {
+            _tooltip_el = el;
+            tolerance = setTimeout(function() {
+                $(el).tooltipster('hide');
+            }, 500);
+        }
+        
+        
+    </script>
+    
+    <link rel="alternate" type="application/rss+xml" title="HECC User Support" href="https://www.nas.nasa.gov/hecc/support/kb/rss.php" />
+	<link rel="alternate" type="application/rss+xml" title="HECC User Support (News)" href="https://www.nas.nasa.gov/hecc/support/kb/rss.php?t=n" />
+    
+</head>
+<body>
+<body class="kb language-bash">
+<ul id="skiplinks">
+<li><a href="#Main">To Content</a></li>
+<li><a href="#TopNav">To Navigation</a></li>
+<li><a href="#Footer">To Footer</a></li>
+</ul>
+
+<div id="Container">
+<div id="Header">
+
+
+        <div id="logo">
+            <a href="https://www.nasa.gov/"><img src="/hecc/assets/images/template/nasa_meatball_header.png" alt="NASA logo" width="56" height="46" /></a>
+        </div>
+        <div id="toplinks">
+            <a href="https://www.nasa.gov">NASA Home</a> | <a href="http://www.hec.nasa.gov">HEC Program</a> | <a href="https://www.nas.nasa.gov">NAS Division</a>
+        </div>
+
+</div>
+<div id="TopNav">
+        <ul class="level1" id="topmenu">
+        <li><a href="/hecc/" tabindex="1" style="width:60px;">Home</a></li>
+            <li><a class="fly" href="#url" tabindex="1">About HECC</a>
+                <ul class="dropdown d1">
+                    <li><a href="/hecc/about/hecc_portfolio.html">HECC Portfolio</a></li>
+                    <li><a href="/hecc/about/hecc_user_success.html">User Success</a></li>
+                    <li><a href="/hecc/about/hecc_historic.html">HECC Historic Utilization</a></li>
+                    <li><a href="/hecc/about/hecc_reports.html">HECC Reports</a></li>
+                    <li><a href="/hecc/about/hecc_contact.html">Management Contact</a></li>
+                </ul>
+            </li>
+
+            <li><a class="fly" href="#url" tabindex="2">Resources</a>
+                <ul class="dropdown d2">
+                    <li><a href="/hecc/resources/environment.html">Computing Environment</a></li>                   
+                    <li><a href="/hecc/resources/aitken.html">Aitken</a></li>
+                    <li><a href="/hecc/resources/athena.html">Athena</a></li>
+                    <li><a href="/hecc/resources/cabeus.html">Cabeus</a></li>                    
+                    <li><a href="/hecc/resources/electra.html">Electra</a></li>                         
+                    <li><a href="/hecc/resources/endeavour.html">Endeavour</a></li> 
+                    <!-- <li><a href="/hecc/resources/pleiades.html">Pleiades</a></li> -->  
+                    <li><a href="/hecc/resources/storage_systems.html">Data Storage</a></li>
+                    <li><a href="/hecc/resources/networks.html">Networks</a></li>
+                    <li><a href="/hecc/resources/viz_systems.html">hyperwall</a></li>
+                    <li><a href="/hecc/resources/legacy.html">Legacy Systems</a></li>                   
+                </ul>
+            </li>
+
+            <li><a class="fly" href="#url" tabindex="3">Services</a>
+                <ul class="dropdown d3">
+                    <li><a href="/hecc/services/hecc_services.html">Services Overview</a></li>
+                    <li><a href="/hecc/services/supercomputing_systems_service.html">Systems Services</a></li>
+                    <li><a href="/hecc/services/application_optimization.html">Application Optimization</a></li>
+                    <li><a href="/hecc/services/networking_service.html">End-to-End Networking</a></li>
+                    <li><a href="/hecc/services/visualization_service.html">Visualization &amp; Data Analysis</a></li>
+                    <li><a href="/hecc/services/storage_service.html">Custom Storage &amp; Support</a></li>
+                    <li><a href="/hecc/services/data_analytics_service.html">Data Science</a></li>
+                    <li><a href="/hecc/services/data_publication_service.html">Data Publication &amp; Discovery</a></li>
+                    <li><a href="/hecc/services/science_data_pipeline.html">Science Pipeline</a></li>
+                </ul>
+            </li>
+            
+            <li><a class="fly" href="#url" tabindex="4">Data Portal</a>
+                <ul class="dropdown d4">                    
+                    <li><a href="/hecc/services/dataportal.html">Overview</a></li>  
+                    <li><a href="/hecc/services/sharedata.html">Share Data</a></li>     
+                    <li><a href="https://data.nas.nasa.gov/">Data Catalog</a></li>
+                </ul>
+            </li>
+                        
+            <li><a class="fly" href="#url" tabindex="5">Accounts</a>
+                <ul class="dropdown d5">
+                    <li><a href="/hecc/accounts/eligibility.html">Eligibility</a></li>
+                    <li><a href="/hecc/accounts/process.html">Account Process Overview</a></li> 
+                    <li><a href="/hecc/accounts/allocations.html">Request Allocations</a></li>
+                    <li><a href="/hecc/accounts/getaccounts.html">Get Accounts</a></li>
+                </ul>
+            </li>
+
+            <li><a class="fly" href="#url" tabindex="6">Support</a>
+                <ul class="dropdown d6">
+                    <li><a href="/hecc/support/user_support.html">User Support</a></li>
+                    <li><a href="/hecc/support/kb/news/">Announcements</a></li>
+                    <li><a href="/hecc/support/user_outreach.html">User Outreach</a></li>
+                    <li><a href="/hecc/support/system_status.html">System Status</a></li>
+                    <li><a href="/hecc/support/kb/160/">FAQ</a></li>
+                    <li><a href="/hecc/support/kb/161/">New User Orientation</a></li>
+                    <li><a href="/hecc/support/kb/">Knowledge Base</a></li>
+                    <li><a href="/hecc/support/training.html">Training</a></li>
+                    <li><a href="/hecc/support/kb/157/">Policies</a></li>
+                    <li><a href="/hecc/support/kb/files/">Downloads</a></li>
+                    <!-- <li><a href="/hecc/support/kb/contact/">Ask a Question</a></li> -->
+                </ul>
+            </li>
+
+        </ul>
+
+
+</div>
+    <div id="Banner">
+<div id="tagline">
+<h1><a href="/hecc/" title="HECC home page">High-End Computing Capability</a></h1>
+<p class="slogan">Computing power to answer NASA's complex science and engineering questions</p>
+</div>
+    </div>
+
+<div id="Main">
+
+    
+    <script>
+    function toggleMobileMenu() {
+		$('#menu_content').toggleClass('menu_open');
+    }
+</script>
+
+<div id="header_div" class="header show-for-small-only">
+    
+    <div class="in_header container_width_1">
+        <div class="hide-for-medium hamburger" data-toggle="leftMenu">
+            <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" class="login" viewBox="0 0 24 24">
+                    <path d="M24 6h-24v-4h24v4zm0 4h-24v4h24v-4zm0 8h-24v4h24v-4z"/>
+                </svg></a>
+        </div>
+    
+        
+        
+        
+        
+        <span>
+            <a href="https://www.nas.nasa.gov/hecc/support/kb/" class="header">Knowledge Base</a>
+        </span>
+        
+        <div class="show-for-small-only" data-toggle="rightMenu" style="margin-left: auto;">
+            
+            
+            
+            <a href="#" class="login">       
+                <svg xmlns="http://www.w3.org/2000/svg" class="login" fill-rule="evenodd" clip-rule="evenodd"><path d="M24 18v1h-24v-1h24zm0-6v1h-24v-1h24zm0-6v1h-24v-1h24z" fill="#1040e2"/><path d="M24 19h-24v-1h24v1zm0-6h-24v-1h24v1zm0-6h-24v-1h24v1z"/></svg>
+            </a>
+            
+        </div>
+        
+        
+    </div>
+</div>
+
+<div class="off-canvas-wrapper">
+    <div class="off-canvas position-left hide-for-medium" id="leftMenu" data-off-canvas data-transition="push" data-auto-focus="false">
+            <!-- <div style="margin: 0px 0 20px 0; border-bottom: 1px solid #ccc;"></div> -->
+	
+	<ul style="list-style-type: none;margin: 0;padding: 0;">
+        
+	    <li onclick="SearchBar.show();" data-toggle="leftMenu">
+            <a href="#">
+                <span style="float: left;width: 30px;">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="login" viewBox="0 0 24 24" style="width: 15px;height: 15px;">
+                        <path fill="#555555" d="M23.809 21.646l-6.205-6.205c1.167-1.605 1.857-3.579 1.857-5.711 0-5.365-4.365-9.73-9.731-9.73-5.365 0-9.73 4.365-9.73 9.73 0 5.366 4.365 9.73 9.73 9.73 2.034 0 3.923-.627 5.487-1.698l6.238 6.238 2.354-2.354zm-20.955-11.916c0-3.792 3.085-6.877 6.877-6.877s6.877 3.085 6.877 6.877-3.085 6.877-6.877 6.877c-3.793 0-6.877-3.085-6.877-6.877z"/>
+                    </svg>
+                </span>
+                Search
+            </a>
+            
+        </li>
+        
+        <li style="margin: 10px 0;"></li>
+        
+        
+        <li>
+            <a href="https://www.nas.nasa.gov/hecc/support/kb/" target="_self" >
+                Knowledgebase
+            </a>
+        </li>
+        
+        <li>
+            <a href="https://www.nas.nasa.gov/hecc/support/kb/news/" target="_self" >
+                News
+            </a>
+        </li>
+        
+        <li>
+            <a href="https://www.nas.nasa.gov/hecc/support/kb/files/" target="_self" >
+                Downloads
+            </a>
+        </li>
+        
+        <li>
+            <a href="https://www.nas.nasa.gov/hecc/support/kb/glossary/" target="_self" >
+                Glossary
+            </a>
+        </li>
+        
+        
+        
+    </ul>
+<!-- </div> -->
+
+
+    </div>
+    
+    <div class="off-canvas position-right hide-for-medium" id="rightMenu" data-off-canvas data-transition="push" data-auto-focus="false">
+    	<script>
+$(document).ready(function() {
+    $('#notifications2').on('show', function(event, dropdownData) {
+        $('#notifications div div').remove();
+        $('#notifications2').empty();
+        xajax_loadNotificationList();
+    });
+});
+</script>
+
+<ul style="list-style-type: none; margin: 0;padding: 0;">
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</ul>
+    </div>
+    
+    <div class="off-canvas-content" data-off-canvas-content>
+        <div class="content" id="content_div">
+            <div class="in_content container_width_1">
+			
+    			
+    			<div class="login hide-for-small-only" style="margin-bottom: 12px;">
+    			    <span style="margin-right: 20px;">
+    <a href="#" onclick="SearchBar.show();" title="Search">
+        <svg xmlns="http://www.w3.org/2000/svg" class="login" viewBox="0 0 24 24"
+             style="cursor: pointer;display: inline;vertical-align: middle;margin-left: 10px;">
+            <path d="M23.809 21.646l-6.205-6.205c1.167-1.605 1.857-3.579 1.857-5.711 0-5.365-4.365-9.73-9.731-9.73-5.365 0-9.73 4.365-9.73 9.73 0 5.366 4.365 9.73 9.73 9.73 2.034 0 3.923-.627 5.487-1.698l6.238 6.238 2.354-2.354zm-20.955-11.916c0-3.792 3.085-6.877 6.877-6.877s6.877 3.085 6.877 6.877-3.085 6.877-6.877 6.877c-3.793 0-6.877-3.085-6.877-6.877z"/>
+        </svg></a>
+</span>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    			</div>
+    			
+			
+    			<div class="menuBlock hide-for-small-only">
+    <table class="sTable" style="margin: 0; padding: 0;">
+        <tr>
+            <td>
+                
+                <div class="menuItemSelected" style="display: inline-block;">
+                    <a href="https://www.nas.nasa.gov/hecc/support/kb/" target="_self" >
+						<div class="menuItemSpace" style="display: inline-block;">Knowledgebase</div>
+					</a>
+                </div>
+                
+                <div class="menuItem" style="display: inline-block;">
+                    <a href="https://www.nas.nasa.gov/hecc/support/kb/news/" target="_self" >
+						<div class="menuItemSpace" style="display: inline-block;">News</div>
+					</a>
+                </div>
+                
+                <div class="menuItem" style="display: inline-block;">
+                    <a href="https://www.nas.nasa.gov/hecc/support/kb/files/" target="_self" >
+						<div class="menuItemSpace" style="display: inline-block;">Downloads</div>
+					</a>
+                </div>
+                
+                <div class="menuItem" style="display: inline-block;">
+                    <a href="https://www.nas.nasa.gov/hecc/support/kb/glossary/" target="_self" >
+						<div class="menuItemSpace" style="display: inline-block;">Glossary</div>
+					</a>
+                </div>
+                
+
+                
+            </td>
+
+            <td style="padding-right: 5px;text-align: right;">
+                
+            </td>
+        </tr>
+    </table>
+</div>
+			
+    			<table class="sTable">
+			
+    			
+    			<tr>
+    			    <td style="width: 220px;height: 1px;"></td>
+    			    <td style="width: 100%;"></td>
+    			</tr>
+    			
+			
+    			<tr>
+			
+    			    
+    			    <td class="content1" style="vertical-align: top;">
+    			        <div id="menu_content" style="display: block;">
+    			            
+<link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/ajax_tree.css?v=bf158b17" />
+<script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/CategoryMenu.js?v=bf158b17"></script>
+<script>
+    $(document).ready(function() {
+        loading_img = $('<div id="loading_icon"><img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/ajax/circle.gif" />Loading...</div>');
+    });
+
+    function setMenuCategoryCookie(category_id) {
+        if(category_id) {
+            createCookie('kb_category_id_', category_id, 0);
+        }
+    }
+</script>
+<div class="tree_title menuItem3" style="margin-bottom: 10px;">
+    <a href="https://www.nas.nasa.gov/hecc/support/kb/">Knowledgebase</a>
+    
+    
+    
+    <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/x-mark.svg" class="show-for-small-only" 
+        width="10" height="10" title="Close" alt="Close"
+    	style="float: right;cursor: pointer;margin-top: 3px;" onclick="toggleMobileMenu();" />
+    
+    
+</div>
+
+
+
+<div id="menu_item_161" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(161, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/new-user-orientation-161/" class="node " title="New User Orientation" style="" 
+            onclick="setMenuCategoryCookie('')">New User Orientation
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_91" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(91, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/logging-in-91/" class="node " title="Logging In" style="" 
+            onclick="setMenuCategoryCookie('')">Logging In
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_99" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(99, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/filesystems-software-99/" class="node " title="Filesystems &amp; Software" style="" 
+            onclick="setMenuCategoryCookie('')">Filesystems &amp; Software
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_105" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(105, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/portingbuilding-code-105/" class="node " title="Porting/Building Code" style="" 
+            onclick="setMenuCategoryCookie('')">Porting/Building Code
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_114" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(114, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/transferring-files-data-114/" class="node " title="Transferring Files &amp; Data" style="" 
+            onclick="setMenuCategoryCookie('')">Transferring Files &amp; Data
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_121" style="padding-left: 7px;" class="tree_item category_loaded">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_expanded.svg" alt="menu collapse" style="cursor: pointer;" onclick="toggleCategory(121, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/running-jobs-with-pbs-121/" class="node " title="Running Jobs with PBS" style="" 
+            onclick="setMenuCategoryCookie('')">Running Jobs with PBS
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item__more_121" style="padding-left: 16px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_entry.svg" alt="menu item"  />
+    </div>
+    
+    
+    
+    
+    <div style="float: left;cursor: pointer;font-size: 0.9em;" 
+        onclick="xajax_loadEntries(121, 'show');">
+        ...
+    </div>
+    <div style="clear: both;"></div>
+    
+    
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_177" style="padding-left: 16px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(177, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/pbs-on-aitken-177/" class="node " title="PBS on Aitken" style="" 
+            onclick="setMenuCategoryCookie('')">PBS on Aitken
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_192" style="padding-left: 16px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(192, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/pbs-on-athena-192/" class="node " title="PBS on Athena" style="" 
+            onclick="setMenuCategoryCookie('')">PBS on Athena
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_186" style="padding-left: 16px;" class="tree_item category_loaded">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_expanded.svg" alt="menu collapse" style="cursor: pointer;" onclick="toggleCategory(186, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/pbs-on-cabeus-186/" class="node " title="PBS on Cabeus" style="" 
+            onclick="setMenuCategoryCookie('')">PBS on Cabeus
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_entry_702" style="padding-left: 24px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_entry.svg" alt="menu item"  />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/preparing-to-run-on-cabeus-grace-hopper-nodes_702.html" class="node " title="Preparing to Run on Cabeus Grace Hopper Nodes" style="" 
+            onclick="setMenuCategoryCookie('186')">Preparing to Run on Cabeus Grace Hopper Nodes
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_entry_686" style="padding-left: 24px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_entry.svg" alt="menu item"  />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/preparing-to-run-on-cabeus-a100-gpu-nodes_686.html" class="node menu_item_selected" title="Preparing to Run on Cabeus A100 GPU Nodes" style="" 
+            onclick="setMenuCategoryCookie('186')">Preparing to Run on Cabeus A100 GPU Nodes
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_entry_298" style="padding-left: 24px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_entry.svg" alt="menu item"  />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/cabeus-gpu-nodes_298.html" class="node " title="Cabeus GPU Nodes" style="" 
+            onclick="setMenuCategoryCookie('186')">Cabeus GPU Nodes
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_entry_187" style="padding-left: 24px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_entry.svg" alt="menu item"  />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/pbs-job-queue-structure_187.html" class="node " title="PBS Job Queue Structure" style="" 
+            onclick="setMenuCategoryCookie('186')">PBS Job Queue Structure
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_entry_646" style="padding-left: 24px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_entry.svg" alt="menu item"  />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/requesting-cabeus-gpu-resources_646.html" class="node " title="Requesting Cabeus GPU Resources" style="" 
+            onclick="setMenuCategoryCookie('186')">Requesting Cabeus GPU Resources
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_entry_687" style="padding-left: 24px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_entry.svg" alt="menu item"  />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/using-tmpdir-as-a-temporary-filesystem-for-gpu-jobs_687.html" class="node " title="Using TMPDIR As a Temporary Filesystem for GPU Jobs" style="" 
+            onclick="setMenuCategoryCookie('186')">Using TMPDIR As a Temporary Filesystem for GPU Job...
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_166" style="padding-left: 16px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(166, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/pbs-on-electra-166/" class="node " title="PBS on Electra" style="" 
+            onclick="setMenuCategoryCookie('')">PBS on Electra
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_123" style="padding-left: 16px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(123, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/pbs-on-endeavour-123/" class="node " title="PBS on Endeavour" style="" 
+            onclick="setMenuCategoryCookie('')">PBS on Endeavour
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_125" style="padding-left: 16px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(125, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/managing-jobs-125/" class="node " title="Managing Jobs" style="" 
+            onclick="setMenuCategoryCookie('')">Managing Jobs
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_168" style="padding-left: 16px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(168, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/monitoring-with-mynas-168/" class="node " title="Monitoring with myNAS" style="" 
+            onclick="setMenuCategoryCookie('')">Monitoring with myNAS
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_127" style="padding-left: 16px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(127, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/optimizingtroubleshooting-127/" class="node " title="Optimizing/Troubleshooting" style="" 
+            onclick="setMenuCategoryCookie('')">Optimizing/Troubleshooting
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_126" style="padding-left: 16px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(126, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/pbs-reference-126/" class="node " title="PBS Reference" style="" 
+            onclick="setMenuCategoryCookie('')">PBS Reference
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_131" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(131, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/post-processing-data-131/" class="node " title="Post-Processing Data" style="" 
+            onclick="setMenuCategoryCookie('')">Post-Processing Data
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_134" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(134, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/storing-files-data-134/" class="node " title="Storing Files &amp; Data" style="" 
+            onclick="setMenuCategoryCookie('')">Storing Files &amp; Data
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_138" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(138, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/optimizingtroubleshooting-138/" class="node " title="Optimizing/Troubleshooting" style="" 
+            onclick="setMenuCategoryCookie('')">Optimizing/Troubleshooting
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_149" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(149, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/systems-reference-149/" class="node " title="Systems Reference" style="" 
+            onclick="setMenuCategoryCookie('')">Systems Reference
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_156" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(156, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/allocations-job-accounting-156/" class="node " title="Allocations &amp; Job Accounting" style="" 
+            onclick="setMenuCategoryCookie('')">Allocations &amp; Job Accounting
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_157" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(157, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/security-and-policies-157/" class="node " title="Security and Policies" style="" 
+            onclick="setMenuCategoryCookie('')">Security and Policies
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_173" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(173, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/machine-learning-173/" class="node " title="Machine Learning" style="" 
+            onclick="setMenuCategoryCookie('')">Machine Learning
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_188" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(188, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/containers-188/" class="node " title="Containers" style="" 
+            onclick="setMenuCategoryCookie('')">Containers
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_174" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(174, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/nas-data-portal-174/" class="node " title="NAS Data Portal" style="" 
+            onclick="setMenuCategoryCookie('')">NAS Data Portal
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+<div id="menu_item_160" style="padding-left: 7px;" class="tree_item ">
+    <div style="float: left;margin: 0 5px 5px 0;">
+        <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/menu_category_collapsed.svg" alt="menu expand" style="cursor: pointer;" onclick="toggleCategory(160, 'https://www.nas.nasa.gov/hecc/support/kb/');" />
+    </div>
+    
+    
+    
+    
+    
+    
+    <div style="float: left; width: 85%;">
+        <a href="https://www.nas.nasa.gov/hecc/support/kb/faqs-160/" class="node " title="FAQs" style="" 
+            onclick="setMenuCategoryCookie('')">FAQs
+        </a>
+    </div>
+    
+
+    
+    
+    
+    
+    <div style="clear: both;"></div>
+</div>
+
+    			        </div>
+			
+    			    </td>
+    			    
+			
+    			    <td style="vertical-align: top;">
+			
+    			        <div class="navigation view_left">
+    			        	
+    						<div id="mobile_menu_toggle" class="show-for-small-only" onclick="toggleMobileMenu();">
+    							<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"><path fill="#666666" d="M12 2c5.514 0 10 4.486 10 10s-4.486 10-10 10-10-4.486-10-10 4.486-10 10-10zm0-2c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm6 17h-12v-2h12v2zm0-4h-12v-2h12v2zm0-4h-12v-2h12v2z"/></svg>
+    						</div>
+    						
+						
+    						<div style="overflow: hidden;">
+    			            	<span class="navigation"><a href="/hecc/" class="navigation">HECC Home</a></span> / <span class="navigation"><a href="/hecc/support/" class="navigation">Support Home</a></span> / <span class="navigation"><a href="https://www.nas.nasa.gov/hecc/support/kb/" class="navigation">KB Home</a></span> / <span class="navigation"><a href="https://www.nas.nasa.gov/hecc/support/kb/running-jobs-with-pbs-121/" class="navigation">Running Jobs with PBS</a></span> / <span class="navigation"><a href="https://www.nas.nasa.gov/hecc/support/kb/pbs-on-cabeus-186/" class="navigation">PBS on Cabeus</a></span> / <span class="navigation">Preparing to Run on Cabeus A100 GPU Nodes</span>
+    			            </div>
+    			        </div>
+			        
+    			        <div style="clear: both;"></div>
+			
+    			        <div class="contentMain">
+    			            <a id="content"></a>
+    			            
+    			            <div class="articleContainer">
+
+    <div id="top" class="tdArticleTitle" style="overflow: hidden;"
+         >
+        
+        
+
+        <div style="overflow: hidden;position: relative;">
+            <h1 id="title_text" class="articleTitle ">Preparing to Run on Cabeus A100 GPU Nodes</h1>
+            
+            
+        </div>
+
+        <div style="clear: both"></div>
+    </div>
+
+    
+    <div class="smallerText" style="padding: 10px 5px; border-bottom: 1px dotted;">
+        <div style="padding-bottom: 3px;">Article ID: 686</div>
+        <div>Last updated: 14 Sep, 2026</div>
+    </div>
+    
+
+    <div style="position: relative;">
+
+        <script>
+    
+    $(document).ready(function() {
+        PoolManager.stick_msg = "Pin";
+        PoolManager.unstick_msg = "Unpin";
+        
+        $('._tooltip_fp:not([title=""])').tooltipster({
+            contentAsHTML: true,
+            theme: ['tooltipster-kbp'],
+            interactive: true,
+            maxWidth: 300,
+            side: 'left'
+        });
+
+        $('._tooltip_fp2:not([title=""])').tooltipster({
+            contentAsHTML: true,
+            theme: ['tooltipster-kbp'],
+            interactive: true,
+            maxWidth: 300,
+            side: 'left',
+            functionBefore: function(instance) {
+                return ($('#action_menu_panel').is(":hidden")); // for admin dropdown menu
+            }
+        });
+    });
+    
+    
+    function subscribeToEntry(status) {
+        $('#subscribe_panel_item div').css('background-image', 'url("https://www.nas.nasa.gov/hecc/support/kb/client/images/ajax/three-dots.svg")');
+        
+        if(status) {
+            $('#save_panel_item .hasBadgeIcon, #save_panel_item2 .hasBadgeIcon').addClass('badgeIcon');
+            $('#save_panel_item a, #save_panel_item2 a').attr('href', '#remove');
+            $('#save_panel_item a, #save_panel_item2 a').attr('onclick', 'subscribeToEntry(0);');
+            $('#save_panel_item').tooltipster('content', "Remove");
+            $('#save_panel_item2 div.icon_title').html("Remove");
+        } else {
+            $('#save_panel_item .hasBadgeIcon, #save_panel_item2 .hasBadgeIcon').removeClass('badgeIcon');
+            $('#save_panel_item a, #save_panel_item2 a').attr('href', '#save');
+            $('#save_panel_item a, #save_panel_item2 a').attr('onclick', 'subscribeToEntry(1);');
+            $('#save_panel_item').tooltipster('content', "Save & Subscribe");
+            $('#save_panel_item2 div.icon_title').html("Save & Subscribe");
+        }
+        
+        xajax_doSubscribe(status);
+    }
+    
+    function showMorePanel() {
+        ModalManager.show('panel_more', 'middle');
+    }
+    
+    
+    function showCommentPanel() {
+        if($('#panel_more').is(":visible")) {
+            ModalManager.hide('panel_more');
+        }
+        
+        ModalManager.show('panel_comment', 'middle');
+    }
+    
+    
+    function closeCommentPanel() {
+        ModalManager.hide('panel_comment');
+    }
+    
+    
+</script>
+<script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/PoolManager.js?v=bf158b17"></script>
+
+<div id="right_panel">
+    <ul id="social-counters">
+        
+        <li id="pdf_panel_item" title="Export to PDF" class="_tooltip_fp" >
+            <a href="https://www.nas.nasa.gov/hecc/support/kb/preparing-to-run-on-cabeus-a100-gpu-nodes_686.pdf" onclick="showLoading();">
+                <div class="round_icon hasBadgeIcon " 
+                    style="background-image: url('https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/article_panel/pdf.svg');" data-color=""></div>
+            </a>
+        </li>
+        
+        <li id="print_panel_item" title="Print" class="_tooltip_fp" >
+            <a href="https://www.nas.nasa.gov/hecc/support/kb/print/686/" >
+                <div class="round_icon hasBadgeIcon " 
+                    style="background-image: url('https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/article_panel/print.svg');" data-color=""></div>
+            </a>
+        </li>
+        
+        
+        <li title="more" class="_tooltip_fp">
+            <a href="#" onclick="showMorePanel();">
+                <div class="round_icon" data-color=""
+                    style="background-image: url('https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/article_panel/more.svg');background-size: auto;">
+                </div>
+            </a>
+        </li>
+        
+        
+    </ul>
+    
+    <div id="panel_more" style="display: none;">
+        <div style="margin-top: 20px;">
+            <div class="jq-dropdown-panel" style="min-width: 350px;">
+    
+    
+    <div style="margin-bottom: 25px;">
+        <div class="more_title">
+            Share
+        </div>
+        
+        <div class="grid-x align-stretch">
+            
+            <div id="send_panel_item2" class="medium-6" style="padding: 0 5px;" >
+                <a href="mailto:?subject=Useful%20link%20from%20your%20friend&body=Useful%20link%20from%20your%20friend%0Ahttps%3A%2F%2Fwww.nas.nasa.gov%2Fhecc%2Fsupport%2Fkb%2Fentry%2F686%2F" title="Email to friend" style="text-decoration: none;cursor: auto;" >
+                    <div class="more_item">
+                        <div class="round_icon" style="background-image: url('https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/article_panel/email.svg');" data-color=""></div>
+                        <div class="icon_title">
+                            <span class="icon">Email to friend</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+        </div>
+    </div>
+    
+    
+    
+    <div style="margin-bottom: 25px;">
+        <div class="more_title">
+            Actions
+        </div>
+        
+        <div class="grid-x grid-padding-x">
+            
+            <div id="pdf_panel_item2" class="medium-6" style="padding: 0 5px;" >
+                <a href="https://www.nas.nasa.gov/hecc/support/kb/preparing-to-run-on-cabeus-a100-gpu-nodes_686.pdf" title="Export to PDF" style="text-decoration: none;cursor: auto;" onclick="showLoading();">
+                    <div class="more_item">
+                        <div class="round_icon hasBadgeIcon badgeIconPopup "  
+                            style="background-image: url('https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/article_panel/pdf.svg');" data-color=""></div>
+                            
+                        <div class="icon_title">
+                            <span class="icon">Export to PDF</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+            <div id="print_panel_item2" class="medium-6" style="padding: 0 5px;" >
+                <a href="https://www.nas.nasa.gov/hecc/support/kb/print/686/" title="Print" style="text-decoration: none;cursor: auto;" >
+                    <div class="more_item">
+                        <div class="round_icon hasBadgeIcon badgeIconPopup "  
+                            style="background-image: url('https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/article_panel/print.svg');" data-color=""></div>
+                            
+                        <div class="icon_title">
+                            <span class="icon">Print</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+            
+        </div>
+    </div>
+    
+    
+    <div id="permalink_block">
+        <div class="more_title">
+            <div style="float: left;">
+                Permalink
+            </div>
+            <a href="#/" class="copy_block smallerText2" style="float: right; font-weight: normal;"
+                onclick="copyUrl();">Copy</a>
+            <div class="copied_block smallerText" 
+                style="float: right;display: none; font-weight: normal;">Copied</div>
+            <div style="clear: both;"></div>
+        </div>
+        <input type="text" class="share_url" value="https://www.nas.nasa.gov/hecc/support/kb/index.php?View=entry&amp;EntryID=686" style="color: #666;" readonly="readonly" />
+    </div>
+</div>
+        </div>
+    </div>
+        
+    <div id="panel_comment" style="display: none;">
+        <div style="margin-top: 20px;">
+            <link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/search2.css?v=bf158b17" />
+<link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery/magnific-popup.css?v=bf158b17" />
+<script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/jquery.magnific-popup.min.js?v=bf158b17"></script>
+<script>
+<!--
+$(document).ready(function() {
+    $('#bbcode_help_link').magnificPopup({
+        type: 'inline'
+    });
+});
+//-->
+</script>
+
+<style>
+    .table > .grid-x:not(.skip) > div:first-child {
+        text-align: left;
+/*        padding: 12px 12px;*/
+    }
+    
+</style>
+
+
+
+
+ 
+
+<div class="niceForm niceForm100">
+
+<form action="https://www.nas.nasa.gov/hecc/support/kb/comment/686/post/" method="post" id="aContentForm">
+<input type="hidden" name="id" value="">
+<input type="hidden" name="user_id" value="">
+<input type="hidden" name="entry_id" value="">
+<input type="hidden" name="date_posted" value="">
+<!-- <input type="hidden" id="internal" name="internal" value="0"> -->
+<input type="hidden" name="atoken" id="atoken" value="$2y$07$AAFDkAABbcAAVq4AACyPA.HzYxB60TC.nSOuDZlP6dFGQ.wKsFe2." />
+
+<span style="display: none;">
+    <input type="text" name="captcha2" id="captcha2" value="" class="longText" />
+</span>
+
+
+<div class="table">
+
+    
+    <div class="grid-x">
+        <div class="small-12 cell">
+            <input type="text" name="name" id="name" value="" class="longText"
+                 placeholder="Name" />
+        </div>
+    </div>
+    
+    <div class="grid-x">
+        <div class="small-12 cell">
+            <input type="text" name="email" id="email" value="" class="longText" 
+                placeholder="Email" />
+        </div>
+    </div>
+    
+    
+    <div class="grid-x">
+        <div class="small-12 cell">
+            <!--            -->
+            
+            <div style="position:relative">
+                <textarea rows="7" name="comment" id="comment" style="width: 100%;"
+                    placeholder="* Comment"></textarea>
+                
+                <a id="bbcode_help_link" href="#bbcode_help_block"
+                    style="position:absolute; right: 10px; top: 10px;"
+                    class="help_link _tooltip" title="">
+                    <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/help.svg" width="20" height="20" />
+                </a>
+            </div>
+            
+        </div>
+    </div>
+    
+    
+    
+    <div class="grid-x donotshow">
+        <div class="small-12 cell">
+            <input type="text" name="s_company" value="" class="longText" />
+            <input type="checkbox" name="s_company_set" value="" />            
+        </div>
+    </div>
+    
+    
+    
+    <div class="grid-x skip">
+        <div class="small-12 cell" style="text-align:center;">
+            <div><br /></div>
+            <button type="submit" name="submit" id="submit" class="button primary"
+                onClick="validateForm();return false;">
+                Send
+            </button>
+    
+            <input type="button" value="Cancel" 
+                onclick="closeCommentPanel();" class="button" />
+        </div>  
+    </div>
+</div>
+
+</form>
+</div>
+
+<div id="bbcode_help_block" class="help_block mfp-hide">
+    <h2>BBCode tips</h2>
+    <div>
+URLs will be parsed automatically <br />
+<b>http://www.kbpublisher.com</b> - <a href="http://www.kbpublisher.com">http://www.kbpublisher.com</a>
+<br /><br />
+
+<b>[b]</b>text<b>[/b]</b> - <b>Bold</b> text.
+<br /><br />
+
+<b>[u]</b>text<b>[/u]</b> - <u>Underline</u> text.
+<br /><br />
+
+<b>[i]</b>text<b>[/i]</b> - <i>Italic</i> text.
+<br /><br />
+
+<b>[s]</b>text<b>[/s]</b> - <s>Strike-through</s> text.
+<br /><br />
+
+<b>[color=green]</b>text<b>[/color]</b> - <font color='green'>Colored</font> text.
+<br /><br />
+
+<b>[url]</b>kbpublisher.com<b>[/url]</b> - <a href="http://www.kbpublisher.com">kbpublisher.com</a>
+<br /><br />
+
+<b>[url=kbpublisher.com]</b>text<b>[/url]</b> - <a href="http://www.kbpublisher.com">text</a>
+<br /><br />
+
+<b>[email]</b>example@example.com<b>[/email]</b> - <a href="mailto:example@example.com">example@example.com</a>
+<br /><br />
+
+<b>[quote]</b>text<b>[/quote]</b> - <q>Quoted</q> text
+<br /><br />
+
+<b>[h1]</b>text<b>[/h1]</b> - <span style="font-size: 18px;">Caption text.</span>
+<br /><br />
+
+<b>[code]</b>text<b>[/code]</b> - <code>Code view</code> text
+<br /><br />
+
+
+Ordered list:<br /><br />
+<div style="float: left; margin-left: 10px;">
+    <b>[list]</b><br /><b>[*]</b> item1<br /><b>[*]</b> item2<br /><b>[/list]</b>
+</div>
+<div style="float: left;">
+    <ol>
+        <li>item 1</li>
+        <li>item 2</li>
+    </ol>
+</div>
+<div style="clear: both"></div>
+
+<br /><br />
+
+Unordered list:<br /><br />
+<div style="float: left;  margin-left: 10px;">
+    <b>[ulist]</b><br /><b>[*]</b> item1<br /><b>[*]</b> item2<br /><b>[/ulist]</b>
+</div>
+<div style="float: left;">
+    <ul>
+        <li>item 1</li>
+        <li>item 2</li>
+    </ul>
+</div>
+<div style="clear: both"></div></div>
+</div>
+        </div>
+    </div>
+        
+</div>
+        
+        <div id="kbp_article_body" class="textBlock ab_padding_class" style="min-height: 184px;">
+
+            
+
+            
+
+            <p>The Cabeus cluster comprises multiple NVIDIA GPU nodes, including:</p>
+
+<ul>
+	<li>128 nodes with Milan CPU and NVIDIA A100 GPUs (model=mil_a100)</li>
+	<li>350 nodes with NVIDIA GH200 Superchip (model=gh200)</li>
+</ul>
+
+<p>Among them, the gh200 nodes are served by their own front ends (cghfe01 and cghfe02) and PBS server (pbs05a), while the other GPU nodes are served by the front ends cfe01, cfe02 and PBS server pbspl4.</p>
+
+<p>In this article, the term <em>Cabeus A100 GPU nodes</em> refers to the 128 nodes with Milan CPU and NVIDIA A100 GPUs.</p>
+
+<p>To help you prepare for running jobs on the Cabeus A100 GPU nodes, this short user guide includes information on the general configuration of the nodes, compiling your code, and running PBS jobs.&nbsp;</p>
+
+<h2>Overview of Cabeus Nodes with AMD EPYC CPU and NVIDIA A100 GPUs</h2>
+
+<p>The Cabeus cluster includes two Cabeus front-end nodes (cfe01 and cfe02) for the GPU nodes with x86_64-based CPUs (mil_a100). Each of the CFEs includes one 16-core AMD EPYC 7313p processor and 256 GB memory.&nbsp;</p>
+
+<p><span class="notary">Note: </span>The Cabeus compute nodes are not accessible from the PFEs.</p>
+
+<p>Each of the 128 A100 compute nodes, referred to as the <kbd>mil_a100</kbd> nodes, contains:</p>
+
+<ul>
+	<li>One 64-physical-core AMD EPYC 7763 Milan CPU socket (2.45 GHz) with 512&nbsp;GB DDR4 host memory.</li>
+	<li>Four NVIDIA A100 accelerator cards each with 3,456 double precision CUDA cores, 432 Tensor cores&nbsp;(boost clock 1410 MHz), and 80 GB HBM2e device memory</li>
+	<li>Third-generation NVLink with 12 links yielding 600 GB/sec total bandwidth for GPU-to-GPU communication</li>
+	<li>PCIe 4.0 bus connecting the CPU socket and the GPU accelerator cards with a bandwidth of 31.5 GB/s per direction</li>
+</ul>
+
+<p>These 128 compute nodes are partitioned into twelve physical racks. They are connected in a fat-tree topology to the Cabeus InfiniBand network (ib0 and ib1) via four-lane High Data Rate (4X HDR) devices and 4X HDR switches. These HDR devices and switches provide a maximum bandwidth of 200 Gbits/s (i.e., 25 GB/s) for internode communication.</p>
+
+<p>All existing HECC filesystems such as the home, VAST, and Lustre filesystems are mounted on both CFEs and on the Cabeus compute nodes.</p>
+
+<p>PBS jobs for running on Cabeus A100 nodes are managed by the PBS server pbspl4.</p>
+
+<h2>Requesting GPU Allocations</h2>
+
+<p>An <span class="glossaryItem _tooltip_custom_glossary" title="" onClick="$(this).tooltipster('content', glosarry_items[1]).tooltipster('show');" onmouseout="closeTooltip(this);">SBU</span> allocation specifically for the GPUs is required to use the GPU resources. For more information about requesting GPU allocations, see <a href="https://www.nas.nasa.gov/hecc/support/kb/news/705">this article</a>.</p>
+
+<p>The SBU rates for using one GPU node for one hour, for each type of node, are:</p>
+
+<ul>
+	<li><kbd>mil_a100</kbd> with four A100s: 37.86</li>
+	<li><kbd>gh200</kbd> with one GH200 Superchip: 18.34</li>
+</ul>
+
+<p>Depending on how you request the GPU resources, your job may be charged the full rate or a fraction of the SBU rate. See the next section for some examples.</p>
+
+<h2>Accessing the CFEs and the mil_a100 nodes</h2>
+
+<p>You can access the Cabeus front ends (CFEs) either from your local desktop or from the PFEs. If you have set up <a href="https://www.nas.nasa.gov/hecc/support/kb/setting-up-ssh-passthrough_232.html">SSH passthrough</a> for the CFEs, then do:</p>
+
+<pre>
+<code>your_localhost% ssh cfe01   (or ssh cfe02)</code></pre>
+
+<p>If you are connected to a PFE, then do:</p>
+
+<pre>
+<code>pfe% ssh cfe01 (or ssh cfe02)</code></pre>
+
+<p>You can access the Cabeus Milan A100 compute nodes only through PBS jobs submitted from the CFEs or from pbspl4. To request Milan A100 (<kbd>mil_a100)</kbd> resources, specify one of the queue names shown below&nbsp;and the model type&nbsp;<kbd>mil_a100</kbd>.</p>
+
+<p>The following PBS attributes are required when requesting the A100 resources:</p>
+
+<ul>
+	<li><strong>model=mil_a100:</strong> The A100 nodes with the AMD EPYC 7763 CPU are designated with a model name <kbd>mil_a100</kbd>.</li>
+	<li><strong>-q</strong>, followed by one of the queues shown below, to access the <kbd>mil_a100</kbd> nodes.</li>
+</ul>
+
+<p>The PBS queues for the Milan A100 nodes are as follows:</p>
+
+<ul>
+	<li><strong>gpu_normal&nbsp;</strong>
+
+	<ul>
+		<li>Maximum wall time: 24 hrs</li>
+		<li>Maximum node count: 32<br />
+		&nbsp;</li>
+	</ul>
+	</li>
+	<li><strong>gpu_devel</strong>
+	<ul>
+		<li>Maximum wall time: 2 hrs</li>
+		<li>Maximum node count: 2</li>
+		<li>Maximum user jobs (queued or running): 1</li>
+		<li>Priority: 10<br />
+		&nbsp;</li>
+	</ul>
+	</li>
+	<li><strong>np_gpu_wide (non-primetime)</strong>
+	<ul>
+		<li>Maximum wall time: 12 hrs</li>
+		<li>Maximum node count: 64</li>
+		<li>Minimum node count: 24</li>
+		<li>Maximum user jobs (queued or running): 2</li>
+		<li>Priority: 20</li>
+	</ul>
+	</li>
+</ul>
+
+<p><span class="notary">Important: </span>The <strong>np_gpu_wide</strong> queue will run jobs between 7:00 a.m. Thursdays and 7:00 a.m. Saturdays (Pacific Time). You can submit jobs to the <strong>np_gpu_wide</strong> queue at any time during the week, but the jobs will run only during this period.</p>
+
+<p>As shown in the examples below, adding <kbd>@pbspl4</kbd> to the queue name is optional, whether you submit the job from a CFE or from pbspl4.</p>
+
+<pre>
+<code>cfe% qsub -I -q gpu_devel@pbspl4 
+     -lselect=1:ncpus=10:ngpus=1:mem=xxGB:model=mil_a100
+
+or
+
+pbspl4% qsub -I -q gpu_devel 
+     -lselect=1:ncpus=10:ngpus=1:mem=xxGB:model=mil_a100</code></pre>
+
+<p><span class="notary">Note: </span>The <kbd>qsub</kbd> commands are shown on two lines due to a KB formatting issue. They should be on one line.</p>
+
+<p>When not specified, the default value of <kbd>ncpus, ngpus,</kbd> and <kbd>host mem</kbd> for all GPU node types (including <kbd>mil_a100</kbd>) is 1, 1, and 32 GB, respectively. The minimum value of <kbd>ncpus, ngpus,</kbd> and <kbd>host mem</kbd> is 1, 1, and 256 MB, respectively.</p>
+
+<p>From the perspective of PBS, one physical node can be made up of multiple virtual nodes (<em>vnodes</em>). In the case of <kbd>mil_a100</kbd>, one physical node with 4 GPUs is partitioned as 4 vnodes, where each vnode includes 1 GPU, 16 physical cores, and 128 GB of memory.</p>
+
+<p>PBS allocates resources in the vnodes differently depending on the actual selection specified in <kbd>-lselect=…</kbd> and the choice of the PBS <kbd>-lplace</kbd> statement, which includes an arrangement attribute (<kbd>free, pack, scatter, vscatter</kbd>) and a sharing attribute (<kbd>shared, excl,</kbd> and <kbd>exclhost</kbd>). Read <strong>man qsub</strong> for the definition of each value of the arrangement and the sharing attribute.</p>
+
+<p>If you plan to use fewer than 4 GPUs per physical <kbd>mil_a100</kbd> node, you can use the&nbsp;<kbd>shared</kbd>&nbsp;sharing attribute which allows other jobs to use the remaining GPUs in the node. It also allows your job to be charged for only the number of GPUs assigned to your job. For example, the following request will be charged for the use of only 1 GPU in a <kbd>mil_a100</kbd> node:</p>
+
+<pre>
+<code>-lselect=1:ncpus=16:ngpus=1:mem=60GB:model=mil_a100 -lplace=scatter:shared</code></pre>
+
+<p>If you do not want other jobs to share resources in the <kbd>mil_a100</kbd> nodes assigned to your job, it is easier if you simply request the use of all 4 GPUs in each <kbd>mil_a100</kbd> node. For example:</p>
+
+<pre>
+<code>-lselect=1:ncpus=16:ngpus=4:mem=60GB:model=mil_a100 -lplace=scatter:excl</code></pre>
+
+<p>This request will result in being charged for all 4 GPUs in a <kbd>mil_a100</kbd> node.</p>
+
+<h2>Operating System and Software Modules</h2>
+
+<p>The operating system on all A100 compute nodes is TOSS 4 (Red Hat Enterprise Linux-based Tri-Lab Operating System Stack Version 4). Batch jobs use <kbd>:aoe=toss4</kbd> by default, so you do not need to add <kbd>:aoe=toss4</kbd> in your PBS resource request. The default $MODULEPATH includes:</p>
+
+<ul>
+	<li>/usr/share/Modules/modulefiles</li>
+	<li>/nasa/modulefiles/toss4</li>
+	<li>/nasa/modulefiles/spack</li>
+	<li>/nasa/modulefiles/pkgsrc/toss4</li>
+</ul>
+
+<h2>Programming and Compiling For Cabeus A100 Nodes</h2>
+
+<p>Read <a href="https://www.nas.nasa.gov/hecc/support/kb/programming-for-nvidia-gpus_647.html">Programming for NVIDIA GPUs</a> and the references listed there for information on the recommended programming models for developing applications suitable for running on the NVIDIA GPUs.&nbsp;</p>
+
+<p>Depending on the programming model and language chosen, use an appropriate compiler available in the NVIDIA HPC SDK to compile your application:</p>
+
+<ul>
+	<li>NVIDIA HPC Compilers
+	<ul>
+		<li>nvfortran</li>
+		<li>nvc</li>
+		<li>nvc++</li>
+	</ul>
+	</li>
+	<li>NVIDIA CUDA C/C++ Compiler - nvcc</li>
+</ul>
+
+<p>Run the command <kbd>module avail nvhpc</kbd> to find available versions of NVIDIA HPC SDK on the system. The examples shown in this article use nvhpc/23.7. However, you can choose a different version.</p>
+
+<pre>
+<code>% module load nvhpc/23.7
+
+or
+
+% module load nvhpc-nompi/23.7</code></pre>
+
+<p>For building NVIDIA GPU applications with MPI for inter-GPU or inter-node communication, you can use either OpenMPI or HPE MPT:</p>
+
+<h3>OpenMPI from nvhpc</h3>
+
+<h4>Example 1:</h4>
+
+<pre>
+<code>module load nvhpc/23.7
+mpif90 -o your_application.exe -acc=gpu -gpu=cc80 
+     -Minfo=accel your_application.f</code></pre>
+
+<p><span class="notary">Note: </span> The <kbd>mpif90</kbd> line is shown on two lines due to KB formatting issues. It should be a single line.</p>
+
+<h4>Example 2:</h4>
+
+<pre>
+<code>module load nvhpc/23.7
+mpicc -o main.o -c main.c 
+nvcc  -o cuda_code.o -c cuda_code.cu 
+mpicc -o your_program.exe main.o cuda_code.o -lcudart</code></pre>
+
+<p>Note: The default OpenMPI version in nvhpc/23.7 is 3.1.5.</p>
+
+<h3>HPE MPT library</h3>
+
+<p>This is recommended for building/running applications when using NAS GPU nodes supported by HPE.</p>
+
+<h4>Example 1:</h4>
+
+<pre>
+<code>module load nvhpc-nompi/23.7
+module load mpi-hpe/mpt
+nvfortran -o your_application.exe \
+-acc=gpu -gpu=cc80 -Minfo=accel your_application.f -lmpi</code></pre>
+
+<h4>Example 2:</h4>
+
+<pre>
+<code>module load nvhpc-nompi/23.7
+module load mpi-hpe/mpt
+nvc  -o main.o -c main.c -lmpi
+nvcc -o cuda_code.o -c cuda_code.cu
+nvc  -o your_program.exe main.o cuda_code.o -lcudart -lmpi</code></pre>
+
+<p>Instead of explicitly using <kbd>nvfortran/nvc/nvc++ ... -lmpi</kbd> in the command line, you can use the <kbd>mpif90, mpicc,</kbd> and <kbd>mpicxx</kbd> wrappers from HPE MPT. However, it is better to set the following variables before invoking <kbd>mpif90, mpicc,</kbd> and <kbd>mpicxx</kbd> to ensure nvfortran/nvc/nvc++ are used instead of gfortran/gcc/g++:</p>
+
+<pre>
+<code>setenv MPIF90_F90 nvfotran
+mpif90 [options] program.f
+
+setenv MPICC_CC   nvc
+mpicc  [options] program.c
+
+setenv MPICXX_CXX nvc++
+mpicxx [options] program.cc</code></pre>
+
+<div class="kb-box tip"><span>TIP for Advanced Developers: </span>Instead of using MPI, you can develop applications using the NVIDIA Collective Communications Library (NCCL) for multi-GPU and multi-node communication. Read <a href="https://developer.nvidia.com/nccl">this NVIDIA page</a> to learn more.</div>
+
+<h2>Running a CUDA Application</h2>
+
+<p>The following environment variables may be useful during runtime:</p>
+
+<ul>
+	<li>MPI_USE_CUDA: If using HPE MPT library for running a CUDA application across multiple GPUs or across multiple nodes, setting this variable will enable CUDA support so that the buffers on the GPUs can be used with sends, receives, collectives, and MPI RMA calls.</li>
+	<li>CUDA_VISIBLE_DEVICES: Use this variable to control which GPUs your application uses. This is useful when you want to target a specific GPU or a set of GPUs for debugging or testing.</li>
+</ul>
+
+<h2>Sample PBS Script</h2>
+
+<pre>
+<code>#PBS -l select=1:ncpus=16:ngpus=4:mem=240GB:model=mil_a100
+#PBS -l walltime=8:00:00
+## If you request more than 1 chunk (i.e., select=2 or more),
+## with resources which are scattered (i.e., not using the same physical nodes)
+## and you want exclusive access to the vnodes assigned,
+## uncomment the following place statement
+##PBS -l place=scatter:excl
+#PBS -q gpu_devel
+
+module load nvhpc-nompi/23.7
+module load mpi-hpe/mpt
+
+cd $PBS_O_WORKDIR
+
+setenv MPI_USE_CUDA 1
+
+## if you want to run on two specific GPUs, 
+## for example, GPU0 and GPU2
+
+setenv CUDA_VISIBLE_DEVICES 0,2
+mpiexec -np 2 ./your_application.exe
+ 
+## if you want to run on all four GPUs in the node
+
+setenv CUDA_VISIBLE_DEVICES 0,1,2,3
+mpiexec -np 4 ./your_application.exe</code></pre>
+
+<h2>References</h2>
+
+<ul>
+	<li><a href="https://www.nas.nasa.gov/hecc/support/kb/cabeus-gpu-nodes_298.html">Cabeus Configuration Details</a>&nbsp;</li>
+	<li>PBS Job Sharing on GPU Nodes</li>
+	<li><a href="https://www.nas.nasa.gov/hecc/support/kb/requesting-cabeus-gpu-resources_646.html">Requesting GPU Resources</a></li>
+	<li><a href="https://www.nas.nasa.gov/hecc/support/kb/programming-for-nvidia-gpus_647.html">Programming for NVIDIA GPUs</a></li>
+</ul>
+
+                <script>
+                    var glosarry_items = new Array;
+                    glosarry_items[1] = '<span class="glossaryItemTooltip">Standard Billing Unit; a common rate used for allocating and tracking computing time at the NAS facility and the NASA Center for Climate Simulation (NCCS), using the \"Westmere\" nodes of Pleiades as a baseline. A job that occupies one Westmere node for one hour is charged one SBU, regardless of how many cores in the node are actually used. Use of other node types is charged based on how efficiently they are in comparison to the Westmere nodes. See KB article 271.</span>';
+				glosarry_items[2] = '<span class="glossaryItemTooltip">Secure Unattended Proxy; a client that allows users to perform remote operations on specific hosts within the NAS systems without the use of SecurID authentication at the time of operation. Users must obtain \"SUP keys\" using SecurID authentication, after which those keys can be used to perform operations from unattended jobs and/or scripts for one week after the time the key is generated. See KB article 145 for more information on using SUP.</span>';
+                </script>
+
+<link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/admin/tools/ckeditor_custom/plugins/codesnippet/lib/highlight/styles/default.css">
+            <script src="https://www.nas.nasa.gov/hecc/support/kb/admin/tools/ckeditor_custom/plugins/codesnippet/lib/highlight/highlight.pack.js"></script><script>
+            // $(document).ready(function() {
+            //    hljs.initHighlightingOnLoad();
+            // });
+            
+            hljs.initHighlightingOnLoad();
+        </script>
+
+            
+
+        </div>
+    </div>
+
+    <div style="clear: both;"></div>
+
+	<div>
+		
+	</div>
+
+    <div class="abbBlock">
+        
+    </div>
+
+</div>
+
+
+    			        </div>
+			
+    			    </td>
+    			</tr>
+    			</table>
+			
+    			<div class="bottom" style="clear: left;">
+			
+    			    
+    			    <div class="fright">
+    			        <a href="https://www.nas.nasa.gov/hecc/support/kb/rssfeed/">
+                            <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/rss_feed_color.svg" title="RSS"
+                                width="16" height="16" alt="rss" />
+    			        </a>
+    			    </div>
+    			    
+			
+    			    <div class="copyright" style="text-align: left;">
+    			        
+    			    </div>
+                    
+    			</div>
+                                
+            </div> <!--  in_content  -->
+            
+         </div>
+         
+        <div id="custom_footer">
+            
+        </div>
+         
+    	
+         
+    </div>
+</div>
+
+<link rel="stylesheet" href="https://www.nas.nasa.gov/hecc/support/kb/client/skin/jquery/icheck/skins/square/blue.css?v=bf158b17" />
+<style>
+    #search_bar {
+        z-index: 101;
+        text-align: center;
+        display: none;
+        font-size: 14px;
+        background: transparent !important;
+    }
+    
+    #search_bar_container2 {
+        max-width: 600px;
+        margin: 0 auto;
+    }
+    
+    #search_bar_container {
+/*        position: relative;*/
+        padding: 0 5px 0 3px;
+        margin-top: 30px;
+    }
+        
+    #search_bar_container input {
+/*         position: relative;*/
+        width: 90%;
+        margin-top: 0px;
+    }
+    
+    #search_bar_container svg { 
+        float: right;
+/*        position: absolute;*/
+/*        top: 15px;*/
+/*        left: 580px;*/
+    }
+    
+    #search_field {
+        margin-top: 14px;
+/*        padding: 5px 0;*/
+        margin-bottom: 5px;
+        width: 100%;
+        color: black !important;
+        border: 0;
+        color: white;
+        outline: none;
+    }
+    
+    #search_bar input::placeholder {
+        color: #cccccc;
+    }
+    
+    #search_suggestions {
+        z-index: 999999999 !important;
+        width: 750px !important;
+        min-width: 750px;
+        font-family: "Fira Sans", Tahoma, Verdana, Arial, Helvetica, sans-serif !important;
+        border: 0;
+        min-height: 242px;
+    }
+    
+    #search_suggestions h3 {
+        color: #888;
+        padding: 10px 0 10px 79px;
+        font-weight: normal; 
+        opacity: 1;
+    }
+    
+    #search_suggestions li a {
+        margin: 0 81px !important;
+        padding-left: 5px !important;
+    }
+    
+    #search_suggestions li:last-child {
+        padding-bottom: 20px;
+    }
+    
+    #search_menu {
+        background: #fff;
+        border-top: 1px solid #ccc;
+        text-align: left;
+        border-bottom-left-radius: 5px;
+        border-bottom-right-radius: 5px;
+        margin-top: -3px;
+    }
+</style>
+<script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/jquery/icheck.min.js?v=bf158b17"></script>
+<script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/SearchBar.js?v=bf158b17"></script>
+<script>
+    $(document).ready(function() {
+        $('#search_bar2 input[type=radio]').iCheck({
+            radioClass: 'iradio_square-blue'
+        });
+        
+        
+        SearchBar.suggestions_msg = 'Search Suggestions';
+        SearchBar.init('https://www.nas.nasa.gov/hecc/support/kb/endpoint.php?type=suggest', 'search_field', 'left-75 top+5', 'search_menu');
+        
+    });
+    
+    function selectSearchOption(key) {
+        $('#search_bar input[type="checkbox"]').not('#' + key).prop('checked', false);
+        $('#search_bar input[type="checkbox"]').iCheck('update');
+    }
+</script>
+
+<div id="search_bar2" style="display: none;">
+    <div id="search_bar_container2">
+        <form action="https://www.nas.nasa.gov/hecc/support/kb/search/" id="search_form"
+            onsubmit="return validateQuickSearch('Please enter a keyword or ID', 'search_field');">
+            
+            <input type="hidden" name="s" value="1" />
+            
+            <div id="search_bar_container">
+                
+                <svg xmlns="http://www.w3.org/2000/svg" class="login" viewBox="0 0 24 24"
+                    style="cursor: pointer; width: 15px; height: 15px;"
+                    onclick="$('#search_form').submit();">
+                    <path fill="#666" d="M23.809 21.646l-6.205-6.205c1.167-1.605 1.857-3.579 1.857-5.711 0-5.365-4.365-9.73-9.731-9.73-5.365 0-9.73 4.365-9.73 9.73 0 5.366 4.365 9.73 9.73 9.73 2.034 0 3.923-.627 5.487-1.698l6.238 6.238 2.354-2.354zm-20.955-11.916c0-3.792 3.085-6.877 6.877-6.877s6.877 3.085 6.877 6.877-3.085 6.877-6.877 6.877c-3.793 0-6.877-3.085-6.877-6.877z"/>
+                </svg>
+                
+                <input type="text" id="search_field" name="q" placeholder="Search" />
+            </div>
+        
+            <aside id="search_menu">
+                <section style="padding-bottom: 26px;">
+                <h3 style="color: #888;padding: 10px 0 0 7px;font-weight: normal;">Search in</h3>
+                <ul style="list-style: none;">
+                    
+                    <li class="" style="padding-bottom: 7px;">
+                        <input type="radio" id="all" name="in" value="all"  
+                            onclick="selectSearchOption('all');" />
+                        
+                        <label for="all" 
+                            style="display: inline;text-align: left;padding-left: 12px;cursor: pointer;" 
+                            onclick="selectSearchOption('all');">
+                            All Content
+                        </label>
+                    </li>
+                    
+                    <li class="" style="padding-bottom: 7px;">
+                        <input type="radio" id="category" name="in" value="article" data-category="186" 
+                            onclick="selectSearchOption('article');" />
+                        
+                        <label for="category" 
+                            style="display: inline;text-align: left;padding-left: 12px;cursor: pointer;" 
+                            onclick="selectSearchOption('article');">
+                            This category
+                        </label>
+                    </li>
+                    
+                    <li class="selected" style="padding-bottom: 7px;">
+                        <input type="radio" id="article" name="in" value="article"  checked 
+                            onclick="selectSearchOption('article');" />
+                        
+                        <label for="article" 
+                            style="display: inline;text-align: left;padding-left: 12px;cursor: pointer;" 
+                            onclick="selectSearchOption('article');">
+                            Articles
+                        </label>
+                    </li>
+                    
+                    <li class="" style="padding-bottom: 7px;">
+                        <input type="radio" id="file" name="in" value="file"  
+                            onclick="selectSearchOption('file');" />
+                        
+                        <label for="file" 
+                            style="display: inline;text-align: left;padding-left: 12px;cursor: pointer;" 
+                            onclick="selectSearchOption('file');">
+                            Files
+                        </label>
+                    </li>
+                    
+                    <li class="" style="padding-bottom: 7px;">
+                        <input type="radio" id="news" name="in" value="news"  
+                            onclick="selectSearchOption('news');" />
+                        
+                        <label for="news" 
+                            style="display: inline;text-align: left;padding-left: 12px;cursor: pointer;" 
+                            onclick="selectSearchOption('news');">
+                            News
+                        </label>
+                    </li>
+                    
+                </ul>
+                <div id="advanced_link">
+                    <img src="https://www.nas.nasa.gov/hecc/support/kb/client/images/icons/gear.gif" alt="gear" 
+                        style="margin: 0 4px 0 5px; vertical-align: middle;" />
+                    <a href="https://www.nas.nasa.gov/hecc/support/kb/search/">Advanced search</a>
+                </div>
+                <div style="clear: both;"></div>
+                </section>
+            </aside>
+        
+        </form>
+    </div>
+</div>
+
+
+
+<div id="loading_spinner"><div></div></div>
+	<script>
+var xajaxRequestUri="https://www.nas.nasa.gov/hecc/support/kb/entry/686/?ajax=1";
+var xajaxDebug=false;
+var xajaxStatusMessages=false;
+var xajaxWaitCursor=true;
+var xajaxDefinedGet=0;
+var xajaxDefinedPost=1;
+var xajaxLoaded=false;
+function xajax_doSubscribe(){return xajax.call("doSubscribe", arguments, 1);}
+function xajax_validate(){return xajax.call("validate", arguments, 1);}
+function xajax_saveTitle(){return xajax.call("saveTitle", arguments, 1);}
+function xajax_loadNotificationList(){return xajax.call("loadNotificationList", arguments, 1);}
+function xajax_dismissNotification(){return xajax.call("dismissNotification", arguments, 1);}
+function xajax_getCategoryChildren(){return xajax.call("getCategoryChildren", arguments, 1);}
+function xajax_loadEntries(){return xajax.call("loadEntries", arguments, 1);}
+	</script>
+	<script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/xajax_js/xajax.js"></script>
+	<script>
+window.setTimeout(function () { if (!xajaxLoaded) { alert('Error: the xajax Javascript file could not be included. Perhaps the URL is incorrect?\nURL: https://www.nas.nasa.gov/hecc/support/kb/client/jscript/xajax_js/xajax.js'); } }, 6000);
+	</script>
+<script src="https://www.nas.nasa.gov/hecc/support/kb/client/jscript/xajax_js/spiner.js"></script>
+
+    
+</div>
+
+<div id="Subordinate">
+</div>
+<noscript><img style="display:none;" src="/hecc/assets/images/template/noscript.png" alt="" aria-hidden="true"></noscript>
+    <div id="BottomNav">
+        <ul id="bottommenu">
+            <li class="jslink"><a id="contact" data-fancybox data-src="#contactpop" href="javascript:;">Contact Us</a></li>
+            <li class="noscript"><a href="mailto:contact-nas@nas.nasa.gov?Subject=Contact From HECC Website&CC=michelle.c.moyer@nasa.gov">Contact Us</a></li>
+            <li class="jslink"><a id="sitefeedback" data-fancybox data-src="#feedbackpop" href="javascript:;">Site Feedback</a></li>
+            <li class="noscript"><a href="mailto:john.hardman@nasa.gov?Subject=HECC Website User Feedback&CC=michelle.c.moyer@nasa.gov">Site Feedback</a></li>
+            <li><a href="/hecc/sitemap.html">Site Map</a></li>
+        </ul>
+    </div>
+
+
+    
+  <div style="display:none;">
+ <div id="contactpop">
+<h3>Contact Us</h3>
+<h4>General User Assistance</h4>
+<ul>
+    <li class="alert">24x7x365 Help Desk</li>
+    <li><strong>Toll-free</strong>: (800) 331-8737 </li>
+    <li><strong>Local</strong>: (650) 604-4444 </li>
+    <li><strong>E-mail</strong>: <a href="mailto:support@nas.nasa.gov">support@nas.nasa.gov</a></li>
+</ul>
+
+<h4>Security</h4>
+<ul>
+    <li class="alert">Report security issues 24x7x365</li>
+    <li><strong>Toll-free</strong>: 1-877-NASA-SEC (1-877-627-2732) </li>
+    <li><strong>E-mail</strong>: <a href="mailto:soc@nasa.gov">soc@nasa.gov</a></li>
+</ul>
+
+<h4>User Documentation</h4>
+<ul>
+    <li><a href="mailto:robert.t.hood@nasa.gov">Robert Hood</a>, Scientific Consulting Lead</li>
+    
+</ul>
+
+
+<h4>High-End Computing Capability (HECC) Portfolio Office</h4>
+<ul>
+    <li><a href="mailto:william.w.thigpen@nasa.gov">William W. Thigpen</a>, Component Manager</li>
+    
+    <li><a href="mailto:haoqiang.jin@nasa.gov">Haoqiang (Henry) Jin </a>, Deputy Component Manager</li>
+
+
+</ul>
+<h4>NASA High-End Computing Program</h4>
+<ul>
+    
+    <li>For general inquiries:</li>
+    <li><strong>Email</strong>: <a href="mailto:support@hec.nasa.gov">support@hec.nasa.gov</a></li>
+</ul>
+
+
+</div></div>
+
+    
+  <div style="display:none;">
+ <div id="feedbackpop">
+<h3>Tell Us About It</h3>
+<p>Our goal is furnish all the information you need to efficiently and effectively use the HECC resources needed for your NASA computational projects. </p> 
+<p>
+We welcome your input on features and topics that you would like to see included on this website.
+</p>
+<p>Please <a href="mailto:john.hardman@nasa.gov?Subject=HECC Website User Feedback&CC=michelle.c.moyer@nasa.gov">send us email</a> with your wish list and other feedback.</p>
+
+</div></div> 
+
+
+
+
+
+</div>
+
+
+<div id="Footer">
+
+
+<div id="footerwrapper">
+<div id="footernav">
+
+<ul>
+    <li><a href="/hecc/">HECC Home</a></li>
+    <li><a href="/hecc/about/">About</a></li>
+    <li><a href="/hecc/resources/">Resources</a></li>
+    <li><a href="/hecc/services/">Services</a></li>
+    <li><a href="/hecc/services/dataportal.html">Data Portal</a></li>
+    <li><a href="/hecc/accounts/">Accounts</a></li>
+    <li><a href="/hecc/support/">Support</a></li>
+</ul>
+
+</div>
+</div>
+
+<div id="nasablock">
+    <a href="https://www.nasa.gov/"><img src="/hecc/assets/images/template/nasa_meatball_footer.png" alt="NASA logo" width="42" height="35"  /></a>
+    
+
+        <ul>
+            <li><a href="https://www.nas.nasa.gov">NAS Division Website</a></li>
+            <li><a href="https://www.nasa.gov/">NASA Website</a></li>
+            <li class="list-inline-item">NASA <a href="https://www.nasa.gov/privacy/">Privacy</a> and <a href="https://www.nasa.gov/accessibility/">Accessibility</a></li>
+            <li><a href="/hecc/trademark.html">Trademark Notices</a></li>
+        </ul>
+    
+
+</div>
+
+<div id="siteinfo">
+        <ul>
+            <li>Editor: <a href="mailto:katharine.pitta@nasa.gov">Katie Pitta</a></li>
+            <li>Technical Editor: <a href="mailto:sherry.chang@nasa.gov">Sherry Chang</a></li>
+            <li>Webmaster: <a href="mailto:john.hardman@nasa.gov">John Hardman</a></li>
+            <li>NASA Official: <a href="mailto:michelle.c.moyer@nasa.gov">Michelle Moyer</a></li>
+        </ul>
+</div>
+</div>
+<div id="toTop" style="display:none;"> ^ </div>
+
+    <!-- Load some JS here for speed -->
+ <script src="https://cdn.jsdelivr.net/gh/fancyapps/fancybox@3.5.7/dist/jquery.fancybox.min.js"></script>
+<!-- 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.compatibility.min.js" integrity="sha512-sZ2H+EQd+WBqD/p1lsiqdLI6IldPoh0aWEL6gGyXVboGOzfMlUWT57pdGk9iVzO0qIWTTs7yRXQhgAncsjdbWA==" crossorigin="anonymous"></script>
+ -->
+
+<!--    <script src="/hecc/scripts/scriptstarter.js"></script> -->
+    <script src="/hecc/scripts/prism.js"></script>
+  <script>
+/*** trigger fancybox for contact and feedback popups ***/
+
+$(window).on("load", function() {
+
+    $('[data-fancybox]').fancybox({
+    hideScrollbar: false
+//      'width' : '50%',
+//      'height' : '50%',
+//      'autoScale' : true,
+//      'transitionIn' : 'none',
+//      'transitionOut' : 'none',
+//      'type' : 'inline'
+    });
+        
+});
+ 
+/*** end contact and feedback popups ***/
+
+/*** scroll to top  ***/
+
+$(function() {
+    $(window).scroll(function() {
+        if($(this).scrollTop() != 0) {
+            $('#toTop').fadeIn();   
+        } else {
+            $('#toTop').fadeOut();
+        }
+    });
+ 
+    $('#toTop').click(function() {
+        $('body,html').animate({scrollTop:0},800);
+    }); 
+});
+
+
+  </script>
+    
+</body>
+</html>

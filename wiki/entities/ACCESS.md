@@ -2,8 +2,8 @@
 title: "ACCESS"
 type: entity
 created: 2026-10-15
-updated: 2026-11-19
-source_count: 2
+updated: 2026-12-15
+source_count: 3
 tags: [institution]
 kind: institution
 elements: [A, B, D]
@@ -27,3 +27,4 @@ _Logo: ACCESS, [home page](https://access-ci.org/). Fetched 2026-10-29._
 
 - [ACCESS homepage](../sources/ACCESS%20homepage.md)
 - [ACCESS Privacy Policy (web)](../sources/ACCESS%20Privacy%20Policy%20%28web%29.md)
+- [ACCESS announcement CloudBank commercial cloud access (web)](../sources/ACCESS%20announcement%20CloudBank%20commercial%20cloud%20access%20%28web%29.md)

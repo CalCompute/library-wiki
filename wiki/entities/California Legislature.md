@@ -2,8 +2,8 @@
 title: "California Legislature"
 type: entity
 created: 2026-11-14
-updated: 2026-12-11
-source_count: 105
+updated: 2026-12-14
+source_count: 151
 tags: [institution, publisher]
 kind: institution
 elements: [B, C, D, E, F, G]
@@ -41,10 +41,16 @@ mirror: yes
 - The Education Code defines a resident student for public colleges (D, E) ([Educ Code 68017 (web)](../sources/Education%20Code%2068017%20residency.md)).
 - The Legislature's code pages give the California law that the Federal Reserve model would meet: the Constitution on appropriations, initiative statutes and the CPUC; Bagley-Keene and the Public Records Act; the State Auditor; and the Independent System Operator ([California Constitution Article XVI Public Finance (web)](../sources/California%20Constitution%20Article%20XVI%20Public%20Finance.md); [Gov Code 11120-11132 Bagley-Keene Open Meeting Act (web)](../sources/Gov%20Code%2011120-11132%20Bagley-Keene%20Open%20Meeting%20Act.md); [PUC 337 Independent System Operator board (web)](../sources/PUC%20337%20Independent%20System%20Operator%20board.md)). (C, B)
 - The Unfair Practices Act bans sales below cost "for the purpose of injuring competitors or destroying competition". Its "person" includes a "corporation or municipal or other public corporation" (B, C) ([BPC 17043 sales below cost (web)](../sources/BPC%2017043%20sales%20below%20cost.md); [BPC 17020-17031 Unfair Practices Act definitions (web)](../sources/BPC%2017020-17030%20Unfair%20Practices%20Act%20definitions%20article%202.md)). State agencies bid out service contracts, and a contractor "firm" includes a "nonprofit organization" (B, C, F) ([PCC 10340 competitive bidding for state service contracts (web)](../sources/PCC%2010340%20competitive%20bidding%20for%20state%20service%20contracts.md); [Gov Code 19130 state personal services contracts (web)](../sources/Gov%20Code%2019130%20state%20personal%20services%20contracts.md)).
+- CalECPA sets when a California government entity may compel electronic information from a service provider, and lets a provider tell users about a demand (C, D) ([Penal Code 1546-1546.5 CalECPA (web)](../sources/Penal%20Code%201546-1546.4%20CalECPA.md)).
+- SB 813 (Chapter 179, Stats. 2026, approved Sept. 9, 2026) adds Gov. Code 8898 to 8898.4: GovOps designates independent verification organizations. The code view did not show these sections on Dec. 14, 2026 ([SB 813 chaptered bill text 2026 (web)](../sources/SB%20813%20bill%20text.md)).
+- SB 172 (Chapter 84, Stats. 2026) added Public Contract Code 12112.1 (advance payment of software licenses, up to three years) and Ed. Code 99351 (the California Education Learning Laboratory under GovOps) ([Public Contract Code 12112.1 advance payment of software licenses (web)](../sources/Public%20Contract%20Code%2012112.1.md); [Ed Code 99351 California Education Learning Laboratory (web)](../sources/Ed%20Code%2099351.md)).
+- Corporations Code Part 2, Chapters 5, 8, 12, 16 and 17, and Gov. Code § 12586: the voting, amendment, filing, audit and dissolution rules for a California nonprofit public benefit corporation ([Corp Code 5510-5517 meetings and voting general provisions (web)](../sources/Corp%20Code%205510-5517%20meetings%20and%20voting%20general%20provisions.md); [Corp Code 5520-5527 election of directors (web)](../sources/Corp%20Code%205520-5527%20election%20of%20directors.md); [Corp Code 5810-5820 amendment of articles (web)](../sources/Corp%20Code%205810-5820%20amendment%20of%20articles.md); [Corp Code 6210-6216 required filings (web)](../sources/Corp%20Code%206210-6216%20required%20filings.md); [Corp Code 6610-6618 voluntary dissolution (web)](../sources/Corp%20Code%206610-6618%20voluntary%20dissolution.md); [Corp Code 6710-6721 general provisions relating to dissolution (web)](../sources/Corp%20Code%206710-6721%20general%20provisions%20relating%20to%20dissolution.md); [Gov Code 12586 charity audits (web)](../sources/Gov%20Code%2012586%20charity%20audits.md)).
+- Publisher of Gov Code 12581-12583, which sets who is inside the Attorney General's charity supervision article (all entities holding property for charitable purposes) and who is outside it (state agencies and governmental subdivisions, religious, hospital and educational institutions) ([Gov Code 12581-12583 charity supervision scope (web)](../sources/Gov%20Code%2012581%20charity%20supervision.md))
+- AB 1 (2027-2028, ASSURE Act): Bauer-Kahan, with Padilla (principal coauthor) and Rivas (coauthor); sponsored by Encode AI, the Secure AI Project and the Attorney General; introduced Dec. 7, 2026, pending referral ([AB 1 bill status 2027 (web)](../sources/AB%201%20bill%20status%202027.md)).
 
 ## Sources
 
-Publisher of 106 sources in this library.
+Publisher of 151 sources in this library.
 
 - [AB 30 bill status 2027](../sources/AB%2030%20bill%20status%202027.md)
 - [AB 30 bill text 2027](../sources/AB%2030%20introduced%20text%202027.md)
@@ -156,3 +162,48 @@ Publisher of 106 sources in this library.
 - [PUC 345-352.7 Independent System Operator (web)](../sources/PUC%20345-352.7%20Independent%20System%20Operator.md)
 - [SB 53 bill page 2025 (web)](../sources/SB-53%20Gov%20Code%2011546.8.md)
 - [SB 57 bill page 2025 data centers report (web)](../sources/SB%2057%20bill%20page%202025%20data%20centers%20report.md)
+- [Penal Code 1546-1546.5 CalECPA (web)](../sources/Penal%20Code%201546-1546.4%20CalECPA.md)
+- [SB 813 chaptered bill text 2026 (web)](../sources/SB%20813%20bill%20text.md)
+- [Corp Code 5510-5517 meetings and voting general provisions (web)](../sources/Corp%20Code%205510-5517%20meetings%20and%20voting%20general%20provisions.md)
+- [Corp Code 5520-5527 election of directors (web)](../sources/Corp%20Code%205520-5527%20election%20of%20directors.md)
+- [Corp Code 5810-5820 amendment of articles (web)](../sources/Corp%20Code%205810-5820%20amendment%20of%20articles.md)
+- [Corp Code 6210-6216 required filings (web)](../sources/Corp%20Code%206210-6216%20required%20filings.md)
+- [Corp Code 6610-6618 voluntary dissolution (web)](../sources/Corp%20Code%206610-6618%20voluntary%20dissolution.md)
+- [Corp Code 6710-6721 general provisions relating to dissolution (web)](../sources/Corp%20Code%206710-6721%20general%20provisions%20relating%20to%20dissolution.md)
+- [Gov Code 12586 charity audits (web)](../sources/Gov%20Code%2012586%20charity%20audits.md)
+- [SB 893 bill status 2023-24 (web)](../sources/SB%20893%20bill%20status%202023-24.md)
+- [SB 893 Senate GO analysis 2024-04-05 (web)](../sources/SB%20893%20Senate%20GO%20analysis%202024-04-05%20%28web%29.md)
+- [SB 893 Senate floor analysis 2024-05-17 (web)](../sources/SB%20893%20Senate%20floor%20analysis%202024-05-17%20%28web%29.md)
+- [SB 893 Assembly Privacy analysis 2024-06-30 (web)](../sources/SB%20893%20Assembly%20Privacy%20analysis%202024-06-30%20%28web%29.md)
+- [SB 893 Assembly Appropriations analysis 2024-08-05 (web)](../sources/SB%20893%20Assembly%20Appropriations%20analysis%202024-08-05%20%28web%29.md)
+- [AB 1864 Senate floor analysis 2026-08-17 (web)](../sources/AB%201864%20Senate%20floor%20analysis%202026-08-17%20%28web%29.md)
+- [AB 1864 Assembly floor analysis 2026-08-19 (web)](../sources/AB%201864%20Assembly%20floor%20analysis%202026-08-19%20%28web%29.md)
+- [California Constitution Article XIII C Voter Approval for Local Taxes (web)](../sources/California%20Constitution%20Article%20XIII%20C%20Voter%20Approval%20for%20Local%20Taxes.md)
+- [Gov Code 8334 Grant Information Act (web)](../sources/Gov%20Code%208334.md)
+- [Gov Code 16304 availability of appropriations (web)](../sources/Gov%20Code%2016304.md)
+- [PUC 3420 and 3430 Golden State Energy (web)](../sources/PUC%203430.md)
+- [H&S Code 52550-52551 California Housing Partnership (web)](../sources/H%26S%20Code%2052551.md)
+- [Ed Code 81655 delegation of community college contracts (web)](../sources/Ed%20Code%2081655.md)
+- [Public Contract Code 12112.1 advance payment of software licenses (web)](../sources/Public%20Contract%20Code%2012112.1.md)
+- [Ed Code 99351 California Education Learning Laboratory (web)](../sources/Ed%20Code%2099351.md)
+- [SB 887 bill text 2026 data center CEQA (web)](../sources/SB%20887%20chaptered%20bill%20text%202026.md)
+- [AB 2383 bill text 2026 data center electricity tariffs (web)](../sources/AB%202383%20chaptered%20bill%20text%202026.md)
+- [SB 886 bill text 2026 data center ratepayer protection (web)](../sources/SB%20886%20chaptered%20bill%20text%202026.md)
+- [AB 2619 bill text 2026 data center water reporting (web)](../sources/AB%202619%20chaptered%20bill%20text%202026.md)
+- [AB 2469 bill text 2026 data center water use disclosures (web)](../sources/AB%202469%20chaptered%20bill%20text%202026.md)
+- [SB 1168 bill text 2026 data center rate structures (web)](../sources/SB%201168%20chaptered%20bill%20text%202026.md)
+- [AB 1864 bill text 2026 gene synthesis screening (web)](../sources/AB%201864%20bill%20text%202026.md)
+- [AB 1 bill text 2027 ASSURE Act (web)](../sources/AB%201%20bill%20text%202027.md)
+- [Corp Code 5610-5617 voting of memberships (web)](../sources/Corp%20Code%205610-5617%20voting%20of%20memberships.md)
+- [Corp Code 5910-5930 sales of assets (web)](../sources/Corp%20Code%205910-5930%20sales%20of%20assets.md)
+- [Corp Code 6010-6022 mergers (web)](../sources/Corp%20Code%206010-6022%20mergers.md)
+- [Corp Code 6510-6519 involuntary dissolution (web)](../sources/Corp%20Code%206510-6519%20involuntary%20dissolution.md)
+- [AB 1 bill status 2027 (web)](../sources/AB%201%20bill%20status%202027.md)
+- [SB 886 Senate Energy Utilities and Communications analysis 2026-03-17 (web)](../sources/SB%20886%20Senate%20Energy%20Utilities%20and%20Communications%20analysis%202026-03-17%20%28web%29.md)
+- [SB 886 Senate floor analysis 2026-05-18 (web)](../sources/SB%20886%20Senate%20floor%20analysis%202026-05-18%20%28web%29.md)
+- [SB 886 Assembly floor analysis of July 2 version (web)](../sources/SB%20886%20Assembly%20floor%20analysis%20of%20July%202%20version%20%28web%29.md)
+- [Ed Code 81656 delegation of community college purchasing (web)](../sources/Ed%20Code%2081656.md)
+- [Gov Code 16304.1 liquidation of encumbrances (web)](../sources/Gov%20Code%2016304.1.md)
+- [Public Contract Code 12100 state acquisition of information technology (web)](../sources/Public%20Contract%20Code%2012100.md)
+- [Corp Code 5033 5034 5036 definitions (web)](../sources/Corp%20Code%205033.md)
+- [Gov Code 12581-12583 charity supervision scope (web)](../sources/Gov%20Code%2012581%20charity%20supervision.md)

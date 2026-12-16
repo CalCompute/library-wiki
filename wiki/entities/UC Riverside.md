@@ -2,8 +2,8 @@
 title: "UC Riverside"
 type: entity
 created: 2026-11-01
-updated: 2026-12-03
-source_count: 9
+updated: 2026-12-15
+source_count: 14
 tags: [institution, publisher]
 kind: institution
 ---
@@ -17,16 +17,21 @@ kind: institution
 
 ## Sources
 
-Publisher of 8 sources in this library.
+Publisher of 13 sources in this library.
 
+- [CalIT2 at UCR home (web)](../sources/CalIT2%20at%20UCR%20home%20%28web%29.md)
+- [CalIT2 at UCR NEMF policies (web)](../sources/CalIT2%20at%20UCR%20NEMF%20policies%20%28web%29.md)
+- [CalIT2 at UCR NEMF rates (web)](../sources/CalIT2%20at%20UCR%20NEMF%20rates%20%28web%29.md)
 - [Esterling TECD lab homepage](../sources/Esterling%20TECD%20lab%20homepage.md)
 - [RAISE at UCR homepage (web)](../sources/RAISE%20at%20UCR%20homepage%20%28web%29.md)
 - [RAISE at UCR people (web)](../sources/RAISE%20at%20UCR%20people%20%28web%29.md)
 - [Roy-Chowdhury UCR personal page (web)](../sources/Roy-Chowdhury%20UCR%20personal%20page%20%28web%29.md)
+- [UCR CalIT2 launch workshop agenda 2025-02-21 (web)](../sources/UCR%20CalIT2%20launch%20workshop%20agenda%202025-02-21%20%28web%29.md)
 - [UCR DoD Center of Excellence homepage (web)](../sources/UCR%20DoD%20Center%20of%20Excellence%20homepage%20%28web%29.md)
 - [UCR News UC Riverside joins Calit2 2022-01-20 (web)](../sources/UCR%20News%20UC%20Riverside%20joins%20Calit2%202022-01-20%20%28web%29.md)
 - [UCR profile Shane Cybart (web)](../sources/UCR%20profile%20Shane%20Cybart%20%28web%29.md)
 - [UCR receives 8 million federal grants 2026-10-19 (web)](../sources/UCR%20receives%208%20million%20federal%20grants%202026-10-19%20%28web%29.md)
+- [UC Riverside HPCC overview page (web)](../sources/UC%20Riverside%20HPCC%20overview%20page%20%28web%29.md)
 
 Other sources that describe it:
 
