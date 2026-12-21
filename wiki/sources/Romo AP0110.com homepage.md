@@ -6,7 +6,7 @@ updated: 2026-10-26
 tags: [F, people]
 elements: [F]
 origin: shared
-tier: trade
+tier: corporate
 citable: no
 url: https://AP0110.com/
 rehost: no

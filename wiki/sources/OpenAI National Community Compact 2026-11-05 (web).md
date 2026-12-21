@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, C, E, data-centers, energy, ratepayers, community-benefits, workforce, openai]
 elements: [B, C, E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://cdn.openai.com/pdf/community-compact.pdf
 rehost: no
 ---

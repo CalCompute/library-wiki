@@ -8,7 +8,7 @@ tags: [A, E, F, california, nvidia, mou, community-colleges, ai-education, trade
 elements: [A, E, F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.govtech.com/artificial-intelligence/california-nvidia-team-to-harness-artificial-intelligence
 rehost: no
 ---

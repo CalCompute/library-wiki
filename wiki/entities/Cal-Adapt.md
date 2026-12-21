@@ -2,7 +2,7 @@
 title: "Cal-Adapt"
 type: entity
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher]
 kind: institution
@@ -24,7 +24,7 @@ mirror: yes
 
 ## Affiliations
 
-- The Analytics Engine team is "a public-private partnership". It includes Eagle Rock Analytics, Lawrence Berkeley National Lab, UCLA Center for Climate Science, the Geospatial Innovation Facility, Spatial Informatics Group LLC, and Energy and Environmental Economics, Inc. ([Cal-Adapt Analytics Engine project](../sources/Cal-Adapt%20Analytics%20Engine%20project%20page%20%28web%29.md)).
+- The Analytics Engine team is "a public-private partnership". It includes Eagle Rock Analytics, Lawrence Berkeley National Lab and UCLA Center for Climate Science. It also includes the Geospatial Innovation Facility, Spatial Informatics Group LLC, and Energy and Environmental Economics, Inc. ([Cal-Adapt Analytics Engine project](../sources/Cal-Adapt%20Analytics%20Engine%20project%20page%20%28web%29.md)).
 
 ## Sources
 

@@ -2,7 +2,7 @@
 title: SB 886 Senate floor analysis 2026-05-18 (web)
 type: source
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-17
 source_count: 1
 tags: [A, B, bill-analysis, senate-floor-analysis, data-centers, tariffs, interconnection, cpuc, ratepayers, research-facilities-exempt, california]
 elements: [A, B]
@@ -22,7 +22,7 @@ California Legislature, Senate Rules Committee, Office of Senate Floor Analyses.
 ## Bottom line
 
 - This analysis covers the May 14, 2026 version of SB 886. It narrows the bill to data centers with a peak demand of at least 25 MW that connect at transmission level. The CPUC must set the rate structure by July 1, 2027.
-- The bill exempts publicly funded research facilities, public safety facilities, national security facilities, publicly owned facilities and other utility facilities.
+- In this version, item 2 of the bill exempts these facilities: publicly funded research, public safety, national security, publicly owned and other utility. The other utility facilities include assets of facilities-based telecommunications providers.
 - The tariff would assign upgrade costs to the data center and require it to pre-fund a 15-year contract for new zero-carbon resources. It also sets an early termination fee and a 75 percent cap on refunds.
 
 ## Background
@@ -47,6 +47,7 @@ A Senate floor analysis for third reading. It restates existing law and the bill
 ## Limits
 
 - The analysis describes the May 14, 2026 version. The bill changed again before it became law. The chaptered text is [SB 886 chaptered bill text 2026](SB%20886%20chaptered%20bill%20text%202026.md).
+- The analysis says the interconnection terms apply only to data centers of at least 25 MW at transmission level. It also says: "other provisions of this bill may apply to any data center, including existing data centers that are not seeking any upgrades or changes to electrical facilities or services."
 - The analysis says the tariff may not fit every data center. It says a tariff that an investor-owned utility files may not govern generation services that a community choice aggregator arranges.
 - It says the CPUC's Rule 30 proceeding overlaps the bill. See [CPUC Decision 25-07-039 interim Electric Rule 30 (web)](CPUC%20Decision%2025-07-039%20interim%20Electric%20Rule%2030%20%28web%29.md).
 - The analysis does not mention CalCompute. It exempts publicly funded research facilities from the bill, and gives no definition of that term.

@@ -2,7 +2,7 @@
 title: "Stanislaus County"
 type: entity
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher]
 kind: institution
@@ -14,7 +14,7 @@ mirror: yes
 
 ## Bottom line
 
-- Stanislaus County's Sheriff's Office asked the Board of Supervisors on March 17, 2026 to approve a Microsoft licence agreement of $1,734,222 for April 1, 2026 to March 31, 2029 ([Stanislaus County Microsoft agreement 2026-03-17](../sources/Stanislaus%20County%20Microsoft%20licensing%20agreement%20item%20%28web%29.md)).
+- Stanislaus County's Sheriff's Office asked the Board of Supervisors on March 17, 2026 to approve a Microsoft licence agreement. The agreement is $1,734,222 for April 1, 2026 to March 31, 2029 ([Stanislaus County Microsoft agreement 2026-03-17](../sources/Stanislaus%20County%20Microsoft%20licensing%20agreement%20item%20%28web%29.md)).
 
 ## Why they matter
 
@@ -23,7 +23,7 @@ mirror: yes
 
 ## Affiliations
 
-- [California Department of Technology](California%20Department%20of%20Technology.md): the Sheriff's Office bought Microsoft Online Subscription Services through a five-year CDT agreement from 2023 to March 31, 2026 ([Stanislaus County Microsoft agreement 2026-03-17](../sources/Stanislaus%20County%20Microsoft%20licensing%20agreement%20item%20%28web%29.md)).
+- [California Department of Technology](California%20Department%20of%20Technology.md): the Sheriff's Office bought Microsoft Online Subscription Services. It used a five-year CDT agreement from 2023 to March 31, 2026 ([Stanislaus County Microsoft agreement 2026-03-17](../sources/Stanislaus%20County%20Microsoft%20licensing%20agreement%20item%20%28web%29.md)).
 
 ## Sources
 

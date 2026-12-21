@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [B, D, openai, nonprofits, discounts]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://openai.com/index/introducing-openai-for-nonprofits/
 rehost: no
 ---

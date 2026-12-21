@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, microsoft, azure, commercial-cloud, gpu, h100, vendor]
 elements: [A]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ndh100v5-series
 rehost: no
 ---

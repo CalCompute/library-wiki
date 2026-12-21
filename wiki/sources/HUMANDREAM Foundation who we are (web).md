@@ -8,7 +8,7 @@ tags: [F, nonprofit, collective-impact, humandream, sustainable-development]
 elements: [F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://humandream.org/who-we-are/
 rehost: no
 ---

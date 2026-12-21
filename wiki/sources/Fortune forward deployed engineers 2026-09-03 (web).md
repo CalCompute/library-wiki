@@ -8,7 +8,7 @@ tags: [E, workforce, ai-jobs]
 elements: [E]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://fortune.com/2026/09/03/forward-deployed-engineers-fast-growing-six-figure-silicon-valley-job-integrate-ai-with-customers-tech-careers-palantir/
 rehost: no
 ---

@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, F, texas, data-center, sovereign-ai, vendor-release]
 elements: [A, F]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.globenewswire.com/news-release/2026/10/08/3377309/0/en/thisway-global-announces-plans-for-research-and-ai-compute-center-at-texas-a-m-rellis-campus.html
 rehost: no
 ---

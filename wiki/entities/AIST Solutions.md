@@ -2,7 +2,7 @@
 title: "AIST Solutions"
 type: entity
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-20
 source_count: 4
 tags: [institution, publisher, japan]
 kind: institution
@@ -14,7 +14,7 @@ mirror: yes
 
 ## Bottom line
 
-- AIST Solutions Co. (AISol) is a Japanese company. The National Institute of Advanced Industrial Science and Technology (AIST) set it up on April 1, 2023, with 100 percent of its capital ([AIST release AIST Solutions established 2023-04-01 (web)](../sources/AIST%20release%20AIST%20Solutions%20established%202023-04-01%20%28web%29.md)).
+- AIST Solutions Co. (AISol) is a Japanese company. The National Institute of Advanced Industrial Science and Technology (AIST) set it up on April 1, 2023. AIST put in 100 percent of its capital ([AIST release AIST Solutions established 2023-04-01 (web)](../sources/AIST%20release%20AIST%20Solutions%20established%202023-04-01%20%28web%29.md)).
 - It provides the ABCI service on the AI Bridging Cloud Infrastructure, which AIST owns ([ABCI Agreement of Use 2026 (web)](../sources/ABCI%20Agreement%20of%20Use%202026%20Japanese%20%28web%29.md)).
 
 ## Why they matter

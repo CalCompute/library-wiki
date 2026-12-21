@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, D, compute-allocation, pricing, market-mechanism, gpu-scheduling, google]
 elements: [B, D]
 origin: web
-tier: institutional
-citable: yes
+tier: preprint
+citable: yes, attributed
 url: https://arxiv.org/pdf/2607.09802
 rehost: no
 ---

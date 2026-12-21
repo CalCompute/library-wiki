@@ -7,8 +7,8 @@ source_count: 1
 tags: [C, D, privacy, policy-template, data-retention, government-requests]
 elements: [C, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://raw.githubusercontent.com/basecamp/policies/master/privacy/index.md
 rehost: no
 ---

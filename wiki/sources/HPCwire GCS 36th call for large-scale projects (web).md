@@ -8,7 +8,7 @@ tags: [A, D, germany, gauss-centre, national-compute, international, allocation,
 elements: [A, D]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.hpcwire.com/off-the-wire/gcs-opens-36th-call-for-large-scale-hpc-computing-projects/
 rehost: no
 ---

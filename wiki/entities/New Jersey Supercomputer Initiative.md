@@ -2,7 +2,7 @@
 title: "New Jersey Supercomputer Initiative"
 type: entity
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-20
 source_count: 4
 tags: [institution, publisher, new-jersey, state-compute]
 kind: institution
@@ -21,7 +21,7 @@ mirror: yes
 
 - Until NJSCI is an entity, "a partner agreement with the New Jersey Innovation Authority (NJIA)" governs it. Then its Executive Director reports to "the Initiative's governing board" ([NJSCI Executive Director posting (web)](../sources/NJSCI%20Executive%20Director%20posting%20%28web%29.md)).
 - The board is to approve the governance, allocation and cost recovery policies ([NJSCI Executive Director posting (web)](../sources/NJSCI%20Executive%20Director%20posting%20%28web%29.md)).
-- Money: a $75 million gift from Chris and Melody Malachowsky, $25 million from SHI International, and $25 million from the state ([NJSCI homepage (web)](../sources/NJSCI%20homepage%20%28web%29.md)). The state's $25 million goes through the New Jersey Economic Development Authority, as a grant to the host, "an institution of higher education" ([NJ PL 2025 c404 supplemental appropriation (web)](../sources/NJ%20PL%202025%20c404%20supplemental%20appropriation%20%28web%29.md)).
+- Money: a $75 million gift from Chris and Melody Malachowsky, $25 million from SHI International, and $25 million from the state ([NJSCI homepage (web)](../sources/NJSCI%20homepage%20%28web%29.md)). The state's $25 million goes through the New Jersey Economic Development Authority. It is a grant to the host, "an institution of higher education" ([NJ PL 2025 c404 supplemental appropriation (web)](../sources/NJ%20PL%202025%20c404%20supplemental%20appropriation%20%28web%29.md)).
 - Founding partners: eight universities and the New Jersey Council of County Colleges. "Each institution plans to provide annual contributions to the initiative's budget" ([NJSCI homepage (web)](../sources/NJSCI%20homepage%20%28web%29.md)).
 
 ## Affiliations

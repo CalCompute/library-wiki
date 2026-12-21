@@ -2,7 +2,7 @@
 title: "Los Angeles Times"
 type: entity
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher]
 kind: institution

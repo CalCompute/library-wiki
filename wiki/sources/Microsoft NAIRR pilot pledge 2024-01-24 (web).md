@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [A, B, F, microsoft, nairr, cloud-credits, partnerships]
 elements: [A, B, F]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://blogs.microsoft.com/on-the-issues/2024/01/24/national-ai-research-resource-nairr-artificial-intelligence/
 rehost: no
 ---

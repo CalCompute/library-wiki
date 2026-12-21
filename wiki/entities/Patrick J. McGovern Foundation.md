@@ -2,7 +2,7 @@
 title: "Patrick J. McGovern Foundation"
 type: entity
 created: 2026-11-11
-updated: 2026-11-11
+updated: 2026-12-20
 source_count: 2
 tags: [institution, publisher, philanthropy]
 kind: institution
@@ -18,7 +18,7 @@ The Patrick J. McGovern Foundation is a grantmaker. It says that it "has awarded
 ## Why they matter
 
 - Its grants database lists awards from July 2017 to 2026, many of them for AI and data projects. Many grantees are in California (B, F) ([McGovern Foundation Our Grants (web)](../sources/McGovern%20Foundation%20Our%20Grants%20%28web%29.md)).
-- A 2026 grant of $400,000 to Skillup Coalition, San Francisco, is "to build shared AI infrastructure for low-income household stability" (B) ([McGovern Foundation Our Grants (web)](../sources/McGovern%20Foundation%20Our%20Grants%20%28web%29.md)).
+- Skillup Coalition, San Francisco, received a $400,000 grant in 2026. The grant is "to build shared AI infrastructure for low-income household stability" (B) ([McGovern Foundation Our Grants (web)](../sources/McGovern%20Foundation%20Our%20Grants%20%28web%29.md)).
 
 ## Background
 

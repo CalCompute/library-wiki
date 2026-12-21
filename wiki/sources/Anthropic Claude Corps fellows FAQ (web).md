@@ -7,8 +7,8 @@ source_count: 1
 tags: [E, F, anthropic, fellowship, nonprofits, early-career, workforce-training]
 elements: [E, F]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.anthropic.com/claude-corps/fellow
 rehost: no
 ---

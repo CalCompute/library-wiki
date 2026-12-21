@@ -6,8 +6,8 @@ updated: 2026-11-09
 tags: [D, C, anthropic, misuse, security, acceptable-use]
 elements: [D, C]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.anthropic.com/news/detecting-countering-misuse-aug-2025
 rehost: no
 ---

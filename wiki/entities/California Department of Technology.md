@@ -2,8 +2,8 @@
 title: "California Department of Technology"
 type: entity
 created: 2026-10-15
-updated: 2026-12-15
-source_count: 40
+updated: 2026-12-17
+source_count: 44
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F, G]
@@ -47,7 +47,7 @@ _Logo: California Department of Technology, [home page](https://cdt.ca.gov/). Fe
 
 ## Sources
 
-Publisher of 40 sources in this library.
+Publisher of 44 sources in this library.
 
 - [Cal-Secure 2.0 (web)](../sources/Cal-Secure%202.0%20%28web%29.md)
 - [CDT About the Department](../sources/CDT%20About%20the%20Department.md)
@@ -89,3 +89,7 @@ Publisher of 40 sources in this library.
 - [SIMM 5310-C Privacy Threshold and Impact Assessments (web)](../sources/SIMM%205310-C%20Privacy%20Threshold%20and%20Impact%20Assessments%20%28web%29.md)
 - [CDT Poppy statewide release 2026-07-01 (web)](../sources/CDT%20Poppy%20statewide%20release%202026-07-01%20%28web%29.md)
 - [CDT Tech Alert TA 26-10 Poppy dedicated environments (web)](../sources/CDT%20Tech%20Alert%20TA%2026-10%20Poppy%20dedicated%20environments%20%28web%29.md)
+- [CDT VHSS Microsoft 365 service page (web)](../sources/CDT%20VHSS%20Microsoft%20365%20service%20page%20%28web%29.md)
+- [CDT SDC Rate Reassessment Report 2023 (web)](../sources/CDT%20SDC%20Rate%20Reassessment%20Report%202023%20%28web%29.md)
+- [CDT Unmanaged Cloud Services UCS page (web)](../sources/CDT%20Unmanaged%20Cloud%20Services%20UCS%20page%20%28web%29.md)
+- [CDT contracted cloud page (web)](../sources/CDT%20contracted%20cloud%20page%20%28web%29.md)

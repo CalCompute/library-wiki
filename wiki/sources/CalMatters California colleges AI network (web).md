@@ -8,7 +8,7 @@ tags: [A, B, F, uc, csu, community-colleges, open-weight, tritonai, calren, open
 elements: [A, B, F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://calmatters.org/education/higher-education/2026/11/california-colleges-ai/
 rehost: no
 ---

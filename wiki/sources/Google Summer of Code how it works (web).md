@@ -6,8 +6,8 @@ updated: 2026-11-05
 tags: [E, open-source, mentorship, google, program-model]
 elements: [E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://summerofcode.withgoogle.com/how-it-works
 rehost: no
 ---

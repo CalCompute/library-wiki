@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, coreweave, commercial-cloud, regions, california, gpu, vendor]
 elements: [A]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://docs.coreweave.com/platform/regions/us-west
 rehost: no
 ---

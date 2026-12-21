@@ -6,7 +6,7 @@ updated: 2026-10-28
 tags: [B, D, trade, vendor, cloud, free-tier]
 elements: [B, D]
 origin: shared
-tier: trade
+tier: corporate
 citable: no
 url: https://www.oracle.com/cloud/free/
 rehost: no

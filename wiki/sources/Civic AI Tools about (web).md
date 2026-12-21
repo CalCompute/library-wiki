@@ -8,7 +8,7 @@ tags: [A, D, open-data, civic-tech, open-source, model-context-protocol, verific
 elements: [A, D]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://civicaitools.org/about
 rehost: no
 ---

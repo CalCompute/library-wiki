@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [B, D, nebius, compute-grants, gpu, access-process]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://nebius.com/nebius-research-grants
 rehost: no
 ---

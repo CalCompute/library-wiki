@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, B, aws, commercial-cloud, gpu, l40s, inference, vendor]
 elements: [A, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://aws.amazon.com/ec2/instance-types/g6e/
 rehost: no
 ---

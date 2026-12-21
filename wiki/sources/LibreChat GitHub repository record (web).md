@@ -8,7 +8,7 @@ tags: [A, open-source, chat-interface, github]
 elements: [A]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://api.github.com/repositories/600596928
 rehost: no
 ---

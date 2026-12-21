@@ -8,7 +8,7 @@ tags: [B, D, E, nonprofit, ai-adoption, survey, philanthropy, news]
 elements: [B, D, E]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.philanthropy.com/news/nonprofits-are-embracing-ai-but-many-struggle-to-find-funding/
 rehost: no
 ---

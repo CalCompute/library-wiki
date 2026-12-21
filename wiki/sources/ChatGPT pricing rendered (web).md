@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, D, openai, chatgpt, pricing, subscriptions, vendor]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://chatgpt.com/pricing/
 rehost: no
 ---

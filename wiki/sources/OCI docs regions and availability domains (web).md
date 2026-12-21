@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, oracle, oci, commercial-cloud, regions, california, vendor]
 elements: [A]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://docs.oracle.com/en-us/iaas/Content/General/Concepts/regions.htm
 rehost: no
 ---

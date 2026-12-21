@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, B, microsoft, azure, commercial-cloud, gpu, a100, vendor]
 elements: [A, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://learn.microsoft.com/en-us/azure/virtual-machines/sizes/gpu-accelerated/ndma100v4-series
 rehost: no
 ---

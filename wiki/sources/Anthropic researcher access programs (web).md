@@ -6,8 +6,8 @@ updated: 2026-10-15
 tags: [D, B, anthropic, compute-grants, access-process]
 elements: [D, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://support.claude.com/en/articles/9125743-what-is-the-external-researcher-access-program
 rehost: no
 ---

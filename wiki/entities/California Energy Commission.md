@@ -2,8 +2,8 @@
 title: "California Energy Commission"
 type: entity
 created: 2026-11-20
-updated: 2026-12-07
-source_count: 17
+updated: 2026-12-20
+source_count: 22
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -13,8 +13,9 @@ mirror: yes
 
 ## Sources
 
-Publisher of 18 sources in this library.
+Publisher of 22 sources in this library.
 
+- [CEC DAWG known loads presentation 2026-08-12 (web)](../sources/Energy%20Commission%20DAWG%20known%20loads%20presentation%202026-08-12%20%28web%29.md)
 - [Energy Commission power plant listing backup generating systems (web)](../sources/Energy%20Commission%20power%20plant%20listing%20backup%20generating%20systems%20%28web%29.md)
 - [Energy Commission backup generating project AVAIO Pittsburg (web)](../sources/Energy%20Commission%20backup%20generating%20project%20AVAIO%20Pittsburg%20%28web%29.md)
 - [Energy Commission backup generating project Bowers (web)](../sources/Energy%20Commission%20backup%20generating%20project%20Bowers%20%28web%29.md)
@@ -34,3 +35,6 @@ Publisher of 18 sources in this library.
 
 - [Energy Commission Small Power Plant Exemption Program (web)](../sources/Energy%20Commission%20Small%20Power%20Plant%20Exemption%20Program%20%28web%29.md)
 - [California Energy Commission data centers page](../sources/Energy%20Commission%20data%20centers%20topic%20page%20%28web%29.md)
+- [Energy Commission electric load serving entities IOU and POU (web)](../sources/Energy%20Commission%20electric%20load%20serving%20entities%20IOU%20and%20POU%20%28web%29.md)
+- [Energy Commission electric load serving entities other (web)](../sources/Energy%20Commission%20electric%20load%20serving%20entities%20other%20%28web%29.md)
+- [Energy Commission 2024 Power Content Labels sortable table (web)](../sources/Energy%20Commission%202024%20Power%20Content%20Labels%20sortable%20table%20%28web%29.md)

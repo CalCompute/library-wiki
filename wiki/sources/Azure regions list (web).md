@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, microsoft, azure, commercial-cloud, regions, california, vendor]
 elements: [A]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://learn.microsoft.com/en-us/azure/reliability/regions-list
 rehost: no
 ---

@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [B, D, microsoft, nonprofits, cloud-credits, access-process]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://learn.microsoft.com/en-us/industry/nonprofit/microsoft-for-nonprofits/claim-activate-nonprofit-azure-grant
 rehost: no
 ---

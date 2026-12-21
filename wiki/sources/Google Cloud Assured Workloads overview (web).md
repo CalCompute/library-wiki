@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [A, C, D, google, cloud, compliance, fedramp, data-residency]
 elements: [A, C, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://docs.cloud.google.com/assured-workloads/docs/overview
 rehost: no
 ---

@@ -2,7 +2,7 @@
 title: SB 886 Assembly floor analysis of July 2 version (web)
 type: source
 created: 2026-12-14
-updated: 2026-12-14
+updated: 2026-12-17
 source_count: 1
 tags: [A, B, bill-analysis, assembly-floor-analysis, concurrence, data-centers, tariffs, interconnection, cpuc, research-facilities-exempt, california]
 elements: [A, B]
@@ -22,7 +22,7 @@ California Legislature. Floor analysis of SB 886 (Padilla and McNerney), Califor
 ## Bottom line
 
 - This analysis covers the July 2, 2026 version of SB 886. The bill requires the CPUC to set three tariffs by July 1, 2027. They cover the interconnection of data centers, the procurement of generation, and the transmission and distribution services that serve them.
-- The CPUC sets a minimum peak demand for coverage. That minimum may be no more than 25 megawatts. The bill exempts publicly funded research facilities, public safety and national security facilities, publicly owned facilities and utility facilities.
+- The CPUC sets a minimum peak demand for coverage. That minimum may be no more than 25 megawatts. The definition of a data center excludes publicly funded research facilities, public safety and national security facilities, publicly owned facilities and utility facilities. The utility facilities include assets of facilities-based telecommunications providers.
 - Compared with May, the early termination period is 10 years. The generation tariff requires a prefunded contract of at least 10 years with the load-serving entity. The CPUC estimates about $1 million a year to develop the tariffs.
 
 ## Background
@@ -50,5 +50,5 @@ A legislative floor analysis for a majority-vote final reading. It gives the bil
 ## Limits
 
 - The row calls this an Assembly floor analysis. The copy's header reads "SENATE THIRD READING", and the copy has no analysis date.
-- The analysis describes the July 2, 2026 version. The chaptered text differs: it sets a CPUC deadline of Jan. 1, 2028, and an early termination period of 10 years for the interconnection tariff. See [SB 886 chaptered bill text 2026](SB%20886%20chaptered%20bill%20text%202026.md).
+- The analysis describes the July 2, 2026 version. The chaptered text sets a CPUC deadline of Jan. 1, 2028, not July 1, 2027. Its early termination period is 10 years, as in this version. See [SB 886 chaptered bill text 2026](SB%20886%20chaptered%20bill%20text%202026.md).
 - The analysis defines a data center by its computing equipment, including graphics and central processing units. It does not mention CalCompute or computing for research.

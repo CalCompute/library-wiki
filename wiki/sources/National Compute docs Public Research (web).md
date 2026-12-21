@@ -7,8 +7,8 @@ source_count: 1
 tags: [D, B, national-compute, public-research, gpu-access, data-sharing]
 elements: [D, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://docs.nationalcompute.com/public-research/
 rehost: no
 ---

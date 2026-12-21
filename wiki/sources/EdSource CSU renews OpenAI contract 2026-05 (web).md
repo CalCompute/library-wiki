@@ -8,7 +8,7 @@ tags: [B, E, csu, openai, chatgpt-edu, higher-education, procurement, news]
 elements: [B, E]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://edsource.org/2026/california-state-university-renews-controversial-systemwide-contract-with-openai/758919
 rehost: no
 ---

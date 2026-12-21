@@ -4,7 +4,7 @@ A public library of research sources for the CalCompute Framework Report. Califo
 
 The library reports what the sources say. It does not say what the Report will recommend, and it is not a position of the consortium.
 
-This library is a tool to navigate and explore the research. An AI agent keeps its pages and links current. The consortium does not use AI to write the CalCompute Framework Report.
+This library is a tool to navigate and explore the research. An AI agent keeps its pages and links current.
 
 ## Read it
 

@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, F, vendor, integrator, storage, hpc]
 elements: [A, F]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.cambridgecomputer.com/about
 rehost: no
 ---

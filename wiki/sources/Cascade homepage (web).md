@@ -8,7 +8,7 @@ tags: [F, ai-safety, public-communication, creators, nonprofit, fiscal-sponsorsh
 elements: [F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://wearecascade.org/
 rehost: no
 ---

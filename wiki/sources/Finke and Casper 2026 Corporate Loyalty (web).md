@@ -7,8 +7,8 @@ source_count: 1
 tags: [C, frontier-ai, model-evaluation, model-bias, ai-transparency, preprint]
 elements: [C]
 origin: web
-tier: institutional
-citable: yes
+tier: preprint
+citable: yes, attributed
 url: https://arxiv.org/pdf/2609.00373
 rehost: yes
 ---

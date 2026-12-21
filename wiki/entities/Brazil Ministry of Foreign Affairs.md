@@ -2,7 +2,7 @@
 title: "Brazil Ministry of Foreign Affairs"
 type: entity
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher]
 kind: institution
@@ -22,7 +22,7 @@ Brazil Ministry of Foreign Affairs is the publisher of this source in this wiki 
 
 ## Why they matter
 
-- BRICS leaders back UN-centred AI governance, open resource-efficient models, independent bias audits and human supervision, for non-military AI only ([BRICS Leaders Statement on the Global Governance of Artificial Intelligence](../sources/BRICS%20Leaders%20Statement%20on%20the%20Global%20Governance%20of%20Artificial%20Intelligence%20%28web%29.md)).
+- BRICS leaders back UN-centred AI governance, open resource-efficient models, independent bias audits and human supervision. They back this for non-military AI only ([BRICS Leaders Statement on the Global Governance of Artificial Intelligence](../sources/BRICS%20Leaders%20Statement%20on%20the%20Global%20Governance%20of%20Artificial%20Intelligence%20%28web%29.md)).
 
 ## Sources
 

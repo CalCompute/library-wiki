@@ -7,8 +7,8 @@ source_count: 1
 tags: [D, G, govai, local-government, public-sector-ai, training, vendor]
 elements: [D, G]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://govai.com/
 rehost: no
 ---

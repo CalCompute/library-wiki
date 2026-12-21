@@ -1,0 +1,668 @@
+<!DOCTYPE html><html lang="en" class=" svg audio inlinesvg no-fullscreen"><head><style type="text/css">.turbo-progress-bar {
+  position: fixed;
+  display: block;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: #0076ff;
+  z-index: 2147483647;
+  transition:
+    width 300ms ease-out,
+    opacity 150ms 150ms ease-in;
+  transform: translate3d(0, 0, 0);
+}
+</style>
+<meta content="text/html; charset=UTF-8" http-equiv="Content-Type">
+<title>Data Vista</title>
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="HJ_b38ZOubF-PtMWrwXZZlJvTpHAxrnzylKDB5xrOOPnqbUHcNfCKzpRgXttNWEgArLD_28I3g3vZJwjHkqV8Q">
+
+<link rel="stylesheet" href="/assets/application-2a7b74a9ad767a9e200498faef30a835d5b65402d49738bf56560a70793736fc.css" data-turbo-track="reload">
+<link href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" rel="stylesheet">
+<script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-MSPCBNF8"></script><script type="importmap" data-turbo-track="reload">{
+  "imports": {
+    "application": "/assets/application-9ee753cd4c871843634b2eade3367e3a05b9cb41b140c8b0de22b5267203ed03.js",
+    "@rails/activestorage": "/assets/activestorage.esm-3f2e9c040e7870f701a98bbbb1c77c979bbbdab80af967b59174f14d9388a0c1.js",
+    "@hotwired/turbo-rails": "/assets/turbo.min-b86d83036ff04169e5bf3ebbc82e0ad528456259e47091b448f41a3cadabdb40.js",
+    "@hotwired/stimulus": "/assets/@hotwired--stimulus-379f09adbcd004e5b2c2793635d128b6e72c08d1ef5337bf8a5d1e260aaa403e.js",
+    "@hotwired/stimulus-loading": "/assets/stimulus-loading-3576ce92b149ad5d6959438c6f291e2426c86df3b874c525b30faad51b0d96b3.js",
+    "jquery": "https://code.jquery.com/jquery-3.7.1.min.js",
+    "bootstrap": "/assets/bootstrap.min-3f5446dc6e97c9688ec7afa6695204306f885d628cd7bcb2d08295662d0978b4.js",
+    "@popperjs/core": "/assets/popper-003a40d80fd205e1fa00da117d5bdc19720ba330706eaa17f9ba9513fa502304.js",
+    "slim.jquery.min": "/assets/slim.jquery.min-698a745d333bef0fc350c3c5beef98f8083f5be1493975820afbb082bef425e7.js",
+    "@stimulus-components/auto-submit": "/assets/@stimulus-components--auto-submit-8da7c8b6c237ef68a0a616349af3c800718764915cacbe569460348fa10f1c14.js",
+    "slim-select": "/assets/slim-select-a7fadbf01a60702d7cf3ec19aa8a80b124b546728b47e65a35a7f50a214ac9bf.js",
+    "modernizr-custom": "/assets/modernizr-custom-bb0358f79eb23b31afd141fb0dae1613eb6e71f00bdb7a2476e9c284f8208f8e.js",
+    "stimulus-textarea-autogrow": "/assets/stimulus-textarea-autogrow-53ee76a833017f12fa629bfeeb34e97a5d1f713a134a8043e755ca4926d8b634.js",
+    "tableau.js": "https://tableau.cccco.edu/javascripts/api/tableau.embedding.3.latest.js",
+    "@stimulus-components/read-more": "/assets/@stimulus-components--read-more-eee7d7ba6027e07db4404935b1885342d62876239c4a5cca1b51b62cc2a7da9b.js",
+    "sortablejs": "/assets/sortablejs-e2de1e9c2e1c5e97996e98058993739d81c0270041b659b88b9f99594c824d70.js",
+    "diff": "/assets/diff.min-6e9db826e9368a6bbc0b18a55e40232de7511d84e6640df871cadf8dfc218255.js",
+    "@stimulus-components/scroll-to": "/assets/@stimulus-components--scroll-to-f674996091cb0f0c9c918919712b3b1b937848b7a3223d8993b5e8356ebb391d.js",
+    "swiper": "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs",
+    "echarts": "https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.esm.min.js",
+    "controllers/admin_dashboard_controller": "/assets/controllers/admin_dashboard_controller-d03424ee0b0d65c1bba71e7aaf316c7a721e3ec940c570025522bf3ba172b6f6.js",
+    "controllers/admin_metric_blocks_sort_controller": "/assets/controllers/admin_metric_blocks_sort_controller-cd2f3b160c828c1bfd2a64a1c0d9d70197e99c96c873672a187706a3c175a8ce.js",
+    "controllers/analytics_controller": "/assets/controllers/analytics_controller-e0d6e25b38b868f77c56c32c7eacf860fb464a9fb71edbb36a642eaa20144481.js",
+    "controllers/analytics_test_controller": "/assets/controllers/analytics_test_controller-148ddb4db6a8f9cb09ec57ce71d358695e08a439cc5f211f4c50687cf1233135.js",
+    "controllers/application": "/assets/controllers/application-0dd2534d92cc38ae4e3bc05e19e8987c87de657e0cda68d3ae3bd399431e0645.js",
+    "controllers/background_info_tinymce_controller": "/assets/controllers/background_info_tinymce_controller-373846dfacaa951ac3c489175d43c6ffd3a13d5363ad2657066e99ed6c2e2651.js",
+    "controllers/completion_badge_controller": "/assets/controllers/completion_badge_controller-ad8083e75e2acc5632f54254e2d8a897ebc8037c7e55136f09aa36f2e76c980d.js",
+    "controllers/diff_highlight_controller": "/assets/controllers/diff_highlight_controller-162d399c3b556c5fa74c6076191eb3ae9090f187ff994d435efe6cd003d8e437.js",
+    "controllers/direct_upload_controller": "/assets/controllers/direct_upload_controller-df4da8b5b2658e13a62b908c8612535bf34969adbd5dd7d1b49530dc4cf0dcd3.js",
+    "controllers/drag_drop_upload_controller": "/assets/controllers/drag_drop_upload_controller-6995dd123a6b0061e6b893a3790de21a157a3886610907328eb1ca2fb7887f26.js",
+    "controllers/draggable_modal_controller": "/assets/controllers/draggable_modal_controller-56866425f2c2c68a969f5fc6dabc89ef44a8a72d9e822802deea287b23e77070.js",
+    "controllers/echarts_controller": "/assets/controllers/echarts_controller-d8c060aab0bfee28f2c1c4a125889992e4b7b904f22ae9df7170a498feeede5e.js",
+    "controllers/element_type_controller": "/assets/controllers/element_type_controller-6c340c029148fb5e507d7ec6e1afead7f37eaa0e9cbb8afe647eceea6a87a788.js",
+    "controllers/element_type_updater_controller": "/assets/controllers/element_type_updater_controller-36b4fc11941fa9a208f220e8ad16fe5e185006a1f3c9632a843bf2686635d1aa.js",
+    "controllers/exception_request_form_controller": "/assets/controllers/exception_request_form_controller-4681064665539ba211f6f7df1cecbe405d7e772f67897c77ee57fad7ac7872d1.js",
+    "controllers/export_form_controller": "/assets/controllers/export_form_controller-7c437deaf2e852cbec498d20b6fc5d20ad38a76231ea72987ded32bf07dd48b2.js",
+    "controllers/featured_resources_controller": "/assets/controllers/featured_resources_controller-da1e5cbedc348309bbfe415c7f95b11a6fe92ab1ceb7694e104cfb275efbf851.js",
+    "controllers/guide_controller": "/assets/controllers/guide_controller-3a0edc1194ad81da1e9ebd77d5a8e69704e7d95ff2c333a897d22cd328fe42e1.js",
+    "controllers/hello_controller": "/assets/controllers/hello_controller-549135e8e7c683a538c3d6d517339ba470fcfb79d62f738a0a089ba41851a554.js",
+    "controllers/hero_upload_controller": "/assets/controllers/hero_upload_controller-2ff97f5a40fb2c24c459b76220607909ae01837f7285dbe125849cc7273ade21.js",
+    "controllers/hero_video_controller": "/assets/controllers/hero_video_controller-a17dac9f3e02721687909eeb3b76f3a01a1c3d7d837b02eb1408a7287019ada2.js",
+    "controllers": "/assets/controllers/index-04b682d3d714cda1f4934d99fa722cf82edd31acdae7b198aa71c373879bf16a.js",
+    "controllers/job_status_controller": "/assets/controllers/job_status_controller-30dde657ac1ea68dcf5a70b2e03d09a2b94f6927590736f89c703fcd662177b2.js",
+    "controllers/metric_autocomplete_controller": "/assets/controllers/metric_autocomplete_controller-8e99f476d7f023a0e128906455025ce81e602a04887482dea148d7fe064ab92f.js",
+    "controllers/metrics_controller": "/assets/controllers/metrics_controller-5d564c4520448fcb1da0fef7b48bd884adbd43738d8e8b758a04faad6669e2a3.js",
+    "controllers/modaldata_controller": "/assets/controllers/modaldata_controller-8c01cae07625d0dff32528ebc16ffa8f579d5e6a479300b02f7f014c34c5999a.js",
+    "controllers/mou_modal_controller": "/assets/controllers/mou_modal_controller-58ba78a84c8decf875682a53207863853dbde674848a531aa1349839629febfb.js",
+    "controllers/nested_form_controller": "/assets/controllers/nested_form_controller-cf46b84dac1ad2a7017984ba8a2e801462c14be42baa85a31d621fb90be3cdd0.js",
+    "controllers/news_event_controller": "/assets/controllers/news_event_controller-5a0ffbd81a753bb1cc12323c00660280486d48c9e957d21bd8503a14b23ca518.js",
+    "controllers/org_access_preview_controller": "/assets/controllers/org_access_preview_controller-d4b59884d424e9f2bf8e11cf67480a7750833f2f80317b985f576ca1ee60a398.js",
+    "controllers/org_assignments_controller": "/assets/controllers/org_assignments_controller-4c43ccae7b75ff95c33da61c6df752114c4ba6245446f9a99038d1e61afeccc5.js",
+    "controllers/pseudocode_toggle_controller": "/assets/controllers/pseudocode_toggle_controller-2883bbfe8115a0e183b2c2cb868337e04c067dfe431df71598d612e70ecd4a05.js",
+    "controllers/registration_org_search_controller": "/assets/controllers/registration_org_search_controller-b465a05eb74e393e0b1e78d3d5f58703d2ad4fa59e0a6d26d948ec32c0ce7a27.js",
+    "controllers/resource_controller": "/assets/controllers/resource_controller-3ec0e6685f0243ce5b5560c45eb6e31d9fbcd30dc7c75f730240338c9a9f11ee.js",
+    "controllers/resource_filter_controller": "/assets/controllers/resource_filter_controller-753e17fc44fa80b9c6a70bf8a663a7c12f2e8be059bf85d172c69b30b7297217.js",
+    "controllers/school_detail_modal_controller": "/assets/controllers/school_detail_modal_controller-b75ecfeb3aa396f96a54e76463bf4f87992e62b5e61eed1def2d8d0fa7472289.js",
+    "controllers/section_adder_controller": "/assets/controllers/section_adder_controller-c031e57e0f55f77a099deac52f4df641438cea3664dc07fed4befdffe22ad28c.js",
+    "controllers/slim_select_controller": "/assets/controllers/slim_select_controller-38153e9ad49c00f6397ce1ca94059872e0e28c6fe72185d2b1862dde448d7757.js",
+    "controllers/sortable_controller": "/assets/controllers/sortable_controller-faccecaca12f77b1be9a4d6e603afd952949ab767161d9572e578536296f529f.js",
+    "controllers/sortable_form_controller": "/assets/controllers/sortable_form_controller-63c7585abd992510d97083da55d6b8a5bb9c96afc42e5af776237d334f385e79.js",
+    "controllers/tableau_controller": "/assets/controllers/tableau_controller-a95214b74058f632fe85506d54159723c8059ee2f6994f1ea93d53626a8f549d.js",
+    "controllers/tinymce_controller": "/assets/controllers/tinymce_controller-bb94dfb3960bd3cc4dadcb87005402887527f2d2bbae8bd3be79dae5cda94cf2.js",
+    "controllers/toolkit_controller": "/assets/controllers/toolkit_controller-8aea1c0e1e24e4f6c8455c1988b9968bde6487936d5d2e54e87b20825585d56d.js",
+    "controllers/turbo_announcer_controller": "/assets/controllers/turbo_announcer_controller-472312be395a333843337bb200305cdb0ae96cb95acc748c1ceca9efc13fe194.js"
+  }
+}</script>
+<link rel="modulepreload" href="/assets/application-9ee753cd4c871843634b2eade3367e3a05b9cb41b140c8b0de22b5267203ed03.js">
+<link rel="modulepreload" href="/assets/activestorage.esm-3f2e9c040e7870f701a98bbbb1c77c979bbbdab80af967b59174f14d9388a0c1.js">
+<link rel="modulepreload" href="/assets/turbo.min-b86d83036ff04169e5bf3ebbc82e0ad528456259e47091b448f41a3cadabdb40.js">
+<link rel="modulepreload" href="/assets/@hotwired--stimulus-379f09adbcd004e5b2c2793635d128b6e72c08d1ef5337bf8a5d1e260aaa403e.js">
+<link rel="modulepreload" href="/assets/stimulus-loading-3576ce92b149ad5d6959438c6f291e2426c86df3b874c525b30faad51b0d96b3.js">
+<link rel="modulepreload" href="https://code.jquery.com/jquery-3.7.1.min.js">
+<link rel="modulepreload" href="/assets/bootstrap.min-3f5446dc6e97c9688ec7afa6695204306f885d628cd7bcb2d08295662d0978b4.js">
+<link rel="modulepreload" href="/assets/popper-003a40d80fd205e1fa00da117d5bdc19720ba330706eaa17f9ba9513fa502304.js">
+<link rel="modulepreload" href="/assets/slim.jquery.min-698a745d333bef0fc350c3c5beef98f8083f5be1493975820afbb082bef425e7.js">
+<link rel="modulepreload" href="/assets/@stimulus-components--auto-submit-8da7c8b6c237ef68a0a616349af3c800718764915cacbe569460348fa10f1c14.js">
+<link rel="modulepreload" href="/assets/slim-select-a7fadbf01a60702d7cf3ec19aa8a80b124b546728b47e65a35a7f50a214ac9bf.js">
+<link rel="modulepreload" href="/assets/modernizr-custom-bb0358f79eb23b31afd141fb0dae1613eb6e71f00bdb7a2476e9c284f8208f8e.js">
+<link rel="modulepreload" href="/assets/stimulus-textarea-autogrow-53ee76a833017f12fa629bfeeb34e97a5d1f713a134a8043e755ca4926d8b634.js">
+<link rel="modulepreload" href="https://tableau.cccco.edu/javascripts/api/tableau.embedding.3.latest.js">
+<link rel="modulepreload" href="/assets/@stimulus-components--read-more-eee7d7ba6027e07db4404935b1885342d62876239c4a5cca1b51b62cc2a7da9b.js">
+<link rel="modulepreload" href="/assets/sortablejs-e2de1e9c2e1c5e97996e98058993739d81c0270041b659b88b9f99594c824d70.js">
+<link rel="modulepreload" href="/assets/diff.min-6e9db826e9368a6bbc0b18a55e40232de7511d84e6640df871cadf8dfc218255.js">
+<link rel="modulepreload" href="/assets/@stimulus-components--scroll-to-f674996091cb0f0c9c918919712b3b1b937848b7a3223d8993b5e8356ebb391d.js">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.esm.min.js">
+<link rel="modulepreload" href="/assets/controllers/admin_dashboard_controller-d03424ee0b0d65c1bba71e7aaf316c7a721e3ec940c570025522bf3ba172b6f6.js">
+<link rel="modulepreload" href="/assets/controllers/admin_metric_blocks_sort_controller-cd2f3b160c828c1bfd2a64a1c0d9d70197e99c96c873672a187706a3c175a8ce.js">
+<link rel="modulepreload" href="/assets/controllers/analytics_controller-e0d6e25b38b868f77c56c32c7eacf860fb464a9fb71edbb36a642eaa20144481.js">
+<link rel="modulepreload" href="/assets/controllers/analytics_test_controller-148ddb4db6a8f9cb09ec57ce71d358695e08a439cc5f211f4c50687cf1233135.js">
+<link rel="modulepreload" href="/assets/controllers/application-0dd2534d92cc38ae4e3bc05e19e8987c87de657e0cda68d3ae3bd399431e0645.js">
+<link rel="modulepreload" href="/assets/controllers/background_info_tinymce_controller-373846dfacaa951ac3c489175d43c6ffd3a13d5363ad2657066e99ed6c2e2651.js">
+<link rel="modulepreload" href="/assets/controllers/completion_badge_controller-ad8083e75e2acc5632f54254e2d8a897ebc8037c7e55136f09aa36f2e76c980d.js">
+<link rel="modulepreload" href="/assets/controllers/diff_highlight_controller-162d399c3b556c5fa74c6076191eb3ae9090f187ff994d435efe6cd003d8e437.js">
+<link rel="modulepreload" href="/assets/controllers/direct_upload_controller-df4da8b5b2658e13a62b908c8612535bf34969adbd5dd7d1b49530dc4cf0dcd3.js">
+<link rel="modulepreload" href="/assets/controllers/drag_drop_upload_controller-6995dd123a6b0061e6b893a3790de21a157a3886610907328eb1ca2fb7887f26.js">
+<link rel="modulepreload" href="/assets/controllers/draggable_modal_controller-56866425f2c2c68a969f5fc6dabc89ef44a8a72d9e822802deea287b23e77070.js">
+<link rel="modulepreload" href="/assets/controllers/echarts_controller-d8c060aab0bfee28f2c1c4a125889992e4b7b904f22ae9df7170a498feeede5e.js">
+<link rel="modulepreload" href="/assets/controllers/element_type_controller-6c340c029148fb5e507d7ec6e1afead7f37eaa0e9cbb8afe647eceea6a87a788.js">
+<link rel="modulepreload" href="/assets/controllers/element_type_updater_controller-36b4fc11941fa9a208f220e8ad16fe5e185006a1f3c9632a843bf2686635d1aa.js">
+<link rel="modulepreload" href="/assets/controllers/exception_request_form_controller-4681064665539ba211f6f7df1cecbe405d7e772f67897c77ee57fad7ac7872d1.js">
+<link rel="modulepreload" href="/assets/controllers/export_form_controller-7c437deaf2e852cbec498d20b6fc5d20ad38a76231ea72987ded32bf07dd48b2.js">
+<link rel="modulepreload" href="/assets/controllers/featured_resources_controller-da1e5cbedc348309bbfe415c7f95b11a6fe92ab1ceb7694e104cfb275efbf851.js">
+<link rel="modulepreload" href="/assets/controllers/guide_controller-3a0edc1194ad81da1e9ebd77d5a8e69704e7d95ff2c333a897d22cd328fe42e1.js">
+<link rel="modulepreload" href="/assets/controllers/hello_controller-549135e8e7c683a538c3d6d517339ba470fcfb79d62f738a0a089ba41851a554.js">
+<link rel="modulepreload" href="/assets/controllers/hero_upload_controller-2ff97f5a40fb2c24c459b76220607909ae01837f7285dbe125849cc7273ade21.js">
+<link rel="modulepreload" href="/assets/controllers/hero_video_controller-a17dac9f3e02721687909eeb3b76f3a01a1c3d7d837b02eb1408a7287019ada2.js">
+<link rel="modulepreload" href="/assets/controllers/index-04b682d3d714cda1f4934d99fa722cf82edd31acdae7b198aa71c373879bf16a.js">
+<link rel="modulepreload" href="/assets/controllers/job_status_controller-30dde657ac1ea68dcf5a70b2e03d09a2b94f6927590736f89c703fcd662177b2.js">
+<link rel="modulepreload" href="/assets/controllers/metric_autocomplete_controller-8e99f476d7f023a0e128906455025ce81e602a04887482dea148d7fe064ab92f.js">
+<link rel="modulepreload" href="/assets/controllers/metrics_controller-5d564c4520448fcb1da0fef7b48bd884adbd43738d8e8b758a04faad6669e2a3.js">
+<link rel="modulepreload" href="/assets/controllers/modaldata_controller-8c01cae07625d0dff32528ebc16ffa8f579d5e6a479300b02f7f014c34c5999a.js">
+<link rel="modulepreload" href="/assets/controllers/mou_modal_controller-58ba78a84c8decf875682a53207863853dbde674848a531aa1349839629febfb.js">
+<link rel="modulepreload" href="/assets/controllers/nested_form_controller-cf46b84dac1ad2a7017984ba8a2e801462c14be42baa85a31d621fb90be3cdd0.js">
+<link rel="modulepreload" href="/assets/controllers/news_event_controller-5a0ffbd81a753bb1cc12323c00660280486d48c9e957d21bd8503a14b23ca518.js">
+<link rel="modulepreload" href="/assets/controllers/org_access_preview_controller-d4b59884d424e9f2bf8e11cf67480a7750833f2f80317b985f576ca1ee60a398.js">
+<link rel="modulepreload" href="/assets/controllers/org_assignments_controller-4c43ccae7b75ff95c33da61c6df752114c4ba6245446f9a99038d1e61afeccc5.js">
+<link rel="modulepreload" href="/assets/controllers/pseudocode_toggle_controller-2883bbfe8115a0e183b2c2cb868337e04c067dfe431df71598d612e70ecd4a05.js">
+<link rel="modulepreload" href="/assets/controllers/registration_org_search_controller-b465a05eb74e393e0b1e78d3d5f58703d2ad4fa59e0a6d26d948ec32c0ce7a27.js">
+<link rel="modulepreload" href="/assets/controllers/resource_controller-3ec0e6685f0243ce5b5560c45eb6e31d9fbcd30dc7c75f730240338c9a9f11ee.js">
+<link rel="modulepreload" href="/assets/controllers/resource_filter_controller-753e17fc44fa80b9c6a70bf8a663a7c12f2e8be059bf85d172c69b30b7297217.js">
+<link rel="modulepreload" href="/assets/controllers/school_detail_modal_controller-b75ecfeb3aa396f96a54e76463bf4f87992e62b5e61eed1def2d8d0fa7472289.js">
+<link rel="modulepreload" href="/assets/controllers/section_adder_controller-c031e57e0f55f77a099deac52f4df641438cea3664dc07fed4befdffe22ad28c.js">
+<link rel="modulepreload" href="/assets/controllers/slim_select_controller-38153e9ad49c00f6397ce1ca94059872e0e28c6fe72185d2b1862dde448d7757.js">
+<link rel="modulepreload" href="/assets/controllers/sortable_controller-faccecaca12f77b1be9a4d6e603afd952949ab767161d9572e578536296f529f.js">
+<link rel="modulepreload" href="/assets/controllers/sortable_form_controller-63c7585abd992510d97083da55d6b8a5bb9c96afc42e5af776237d334f385e79.js">
+<link rel="modulepreload" href="/assets/controllers/tableau_controller-a95214b74058f632fe85506d54159723c8059ee2f6994f1ea93d53626a8f549d.js">
+<link rel="modulepreload" href="/assets/controllers/tinymce_controller-bb94dfb3960bd3cc4dadcb87005402887527f2d2bbae8bd3be79dae5cda94cf2.js">
+<link rel="modulepreload" href="/assets/controllers/toolkit_controller-8aea1c0e1e24e4f6c8455c1988b9968bde6487936d5d2e54e87b20825585d56d.js">
+<link rel="modulepreload" href="/assets/controllers/turbo_announcer_controller-472312be395a333843337bb200305cdb0ae96cb95acc748c1ceca9efc13fe194.js">
+<script type="module">import "application"</script>
+<script src="/assets/tinymce-95a215bb6f2f0c0136687470ac4862b3da06f2d91c1c96c895f58b61379f9024.js" data-turbolinks-track="reload"></script>
+<link rel="icon" type="image/x-icon" href="/assets/favicon-6067ab7ec0427188e6e71eb9c642d1672962b2249ce444f925f8dc955e97e866.ico">
+<!-- Google tag (gtag.js) -->
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-ZNBY74TS85"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  
+  gtag('config', 'G-ZNBY74TS85');
+</script>
+
+<script></script>
+<script>
+  (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-MSPCBNF8');
+</script>
+
+<!-- Contentsquare tracking -->
+<script async="" src="https://t.contentsquare.net/uxa/3548bbae00f90.js"></script>
+
+<script src="https://t.contentsquare.net/releases/15.288.1/es2019/1300104-2758f6be.js" async="" fetchpriority="high" crossorigin="anonymous"></script></head>
+<body class="metrics show " data-controller="turbo-announcer" data-job-status-poll-url-value="/exports/poll_status" id="metrics-controller">
+<div aria-atomic="true" aria-live="polite" class="visually-hidden" data-turbo-permanent="" id="turbo-live-region" role="status"></div>
+<noscript>
+<iframe height="0" src="https://www.googletagmanager.com/ns.html?id=GTM-MSPCBNF8" style="display:none;visibility:hidden" width="0"></iframe>
+</noscript>
+
+<div aria-hidden="true" aria-labelledby="tour" class="modal fade" data-controller="modaldata" id="tour" tabindex="-1">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body"></div>
+</div>
+</div>
+</div>
+
+<div aria-hidden="true" aria-labelledby="heroCaptionModalLabel" class="modal fade" id="heroCaptionModal" role="dialog" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content hero-caption-modal">
+<div class="modal-header">
+<button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body">
+<h2 id="heroCaptionModalLabel">Spotlight on our schools</h2>
+<p>You can spot the following schools in our homepage video (in order of appearance):</p>
+<ul aria-label="Colleges featured in video">
+<li>Butte College</li>
+<li>Laney College</li>
+<li>Cypress College</li>
+<li>Moorpark College</li>
+<li>Solano Community College</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<div class="position-fixed bottom-0 end-0 p-3 job-status-indicator" data-job-status-target="indicator" style="display: none; z-index: 1050;">
+<div class="card shadow" style="background-color: #F4FAFF; border: none;">
+<div class="card-body d-flex align-items-center p-3">
+<div class="bee-spinner me-3"></div>
+<div>
+<small class="text-muted">Export in progress...</small>
+<br>
+<small class="text-muted">We'll notify you when ready</small>
+</div>
+</div>
+</div>
+</div>
+
+<div class="modal fade download-modal" data-controller="draggable-modal" data-draggable-modal-target="modal" data-job-status-target="modal" style="display: none; position: fixed; z-index: 1000;">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h2 class="modal-title">Export Complete</h2>
+<button type="button" class="modal-move-btn" aria-label="Move video player. Use arrow keys to reposition, Escape to stop." role="application">Move</button><button aria-label="Close" class="btn-close" data-action="click-&gt;job-status#closeModal click-&gt;draggable-modal#close" type="button"></button>
+</div>
+<div class="modal-body">
+<template id="download-success-template">
+<div class="complete mb-3">
+<div class="d-flex justify-content-between align-items-center">
+<span>Your export is complete!</span>
+<a class="btn btn-primary" href="#" id="export-link">Get Files</a>
+</div>
+</div>
+</template>
+<template id="download-error-template">
+<div class="alert alert-danger">
+<div id="error-message"></div>
+</div>
+</template>
+</div>
+</div>
+</div>
+</div>
+
+<div id="skiptocontent">
+<a href="#main">Skip to main content</a>
+</div>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+<div class="container">
+<a class="navbar-brand" href="https://datavista.cccco.edu/">Data Vista</a>
+<button aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#navbarSupportedContent" data-bs-toggle="collapse" type="button">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarSupportedContent">
+<ul class="navbar-nav me-auto mb-2 mb-lg-0">
+<li class="nav-item dropdown" data-controller="analytics">
+<a aria-expanded="false" class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button">
+Data Views
+</a>
+<ul class="dropdown-menu">
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/data_views/reports">Reports</a>
+</li>
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/data_views/insights">Insights</a>
+</li>
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/data_views/metric_themes">Metric Themes</a>
+</li>
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/data_views/single_metric">Single Metric</a>
+</li>
+<li>
+<hr class="dropdown-divider">
+</li>
+<li>
+<a class="dropdown-item" data-action="click-&gt;analytics#menuNavigation" href="/exports/new">Download Data</a>
+</li>
+<hr class="dropdown-divider">
+<li>
+<a class="dropdown-item" href="/data-exchange">Upload Data</a>
+</li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/resources">Resources</a>
+</li>
+<li class="nav-item">
+<a class="nav-link active" href="/metrics">Dictionary</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/news">News &amp; Events</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/about">About</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="/contact">Contact</a>
+</li>
+<li class="nav-item">
+<a class="nav-link btn" data-bs-target="#tour" data-bs-toggle="modal" data-modaldata-body="#tour_body" data-modaldata-title="#tour_title" tabindex="0">Take a tour</a>
+<template id="tour_title">
+Tour: DataVista Platform
+</template>
+<template id="tour_body">
+<div class="embed-container">
+<iframe allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen="" frameborder="0" height="315" src="https://www.youtube.com/embed/god1h3V3aL8?enablejsapi=1&amp;origin=https%3A%2F%2Fdatavista.cccco.edu" width="560"></iframe>
+</div>
+<p class="transcript">
+<a target="_blank" href="/resources/81/transcript">View the transcript</a>
+</p>
+</template>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+<main class="container" id="main">
+<section class="hero">
+<div class="container">
+<h1>Metric Definition Dictionary</h1>
+</div>
+</section>
+<div class="container">
+<div class="row gx-5">
+<div class="col-md-9 metrics-main">
+<div class="mb-4">
+<h2>
+802S (T,U,W,Y,Z): Proportion of Students After Exit Who Attained the Living Wage
+</h2>
+</div>
+<p></p><p>Among students in selected student journey who exited the community college system and who did not transfer to any postsecondary institution, the proportion who attained the district county living wage for a single adult measured immediately following the academic year of exit</p><p></p>
+<div class="row">
+<div class="col-md-3">
+<p>
+<strong>Value Type</strong>
+</p>
+</div>
+<div class="col-md-6">
+<p>Percentage and number of students included in the equation</p>
+</div>
+</div>
+<div class="row">
+<div class="col-md-3">
+<p>
+<strong>Data Source(s)</strong>
+</p>
+</div>
+<div class="col-md-6">
+Chancellor's Office Management Information System 
+<br>
+Employment Development Department Unemployment Insurance Dataset
+<br>
+National Student Clearinghouse
+<br>
+CSU/UC Cohort Match
+<br>
+Insight Center for Community Economic Development
+<br>
+</div>
+</div>
+<div class="accordion" id="accordionMetric">
+<div class="accordion-item" data-controller="pseudocode-toggle">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#section-10" data-bs-toggle="collapse" type="button">
+Notes
+</button>
+</h3>
+<div class="accordion-collapse collapse" id="section-10">
+<div class="accordion-body">
+<div class="metric-element metric-element-text">
+<div class="element_text">
+Also called: Attained Living Wage
+</div>
+</div>
+
+<div class="metric-element metric-element-text">
+<div class="element_text">
+For the 2023-24 build, 2024 single adult living wages will be used.
+</div>
+</div>
+
+<div class="metric-element metric-element-text">
+<div class="element_text">
+This metric is adjusted for inflation. The SCFF does not adjust for inflation for this metric. Therefore, this metric will not align with the SCFF.
+</div>
+</div>
+
+<div class="metric-element metric-element-text">
+<div class="element_text">
+Unemployment Insurance data contain wages only for those employed in an occupation or industry covered by Unemployment Insurance in California. This excludes individuals employed by the military or federal government, and those who are self-employed, employed out of state, unemployed, or not in the workforce after completion of an award.
+</div>
+</div>
+
+<div class="metric-element metric-element-text">
+<div class="element_text">
+A student's academic year of exit is the end of the academic year in which they were last enrolled in the community college system
+</div>
+</div>
+
+<div class="metric-element metric-element-text">
+<div class="element_text">
+Quarterly wages will always be calculated using Q4 of the year of exit (i.e., if a student was last enrolled in 2017-18, earnings will be calculated using wages in October-December 2018)
+</div>
+</div>
+
+<div class="metric-element metric-element-text">
+<div class="element_text">
+Living wages are based on the county where the college district is located (if located in more than one county than county with the greatest overlap was chosen - Gavilan in San Bento and Yosemite in El Dorado).
+</div>
+</div>
+
+<div class="metric-element metric-element-link">
+<div class="element_link">
+<a target="_blank" href="https://datavista.cccco.edu/resources/47">COLA Table for 2024-25</a>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+<div class="accordion-item" data-controller="pseudocode-toggle">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#section-17" data-bs-toggle="collapse" type="button">
+Data Elements
+</button>
+</h3>
+<div class="accordion-collapse collapse" id="section-17">
+<div class="accordion-body">
+<div class="metric-element metric-element-bold">
+<div class="element_bold">
+<b>COMIS:</b>
+</div>
+</div>
+
+<div class="metric-element metric-element-link">
+<div class="element_link">
+<a target="_blank" href="https://webdata.cccco.edu/ded/gi/gi03.pdf">GI03 Term-Identifier</a>
+</div>
+</div>
+
+<div class="metric-element metric-element-link">
+<div class="element_link">
+<a target="_blank" href="https://webdata.cccco.edu/ded/sx/sx_domain.pdf">SX Domain and Format</a>
+</div>
+</div>
+
+<div class="metric-element metric-element-text">
+<div class="element_text">
+Transfer Bucket
+</div>
+</div>
+
+</div>
+</div>
+</div>
+<div class="accordion-item" data-controller="pseudocode-toggle">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#section-12" data-bs-toggle="collapse" type="button">
+Calculations
+</button>
+</h3>
+<div class="accordion-collapse collapse" id="section-12">
+<div class="accordion-body">
+<div class="d-flex justify-content-end switch">
+<a class="" data-action="click-&gt;pseudocode-toggle#toggle" href="#">Pseudocode</a>
+&nbsp;
+<a class="active pcode_status" data-pseudocode-toggle-target="showLink" data-action="click-&gt;pseudocode-toggle#toggle" href="#">Show</a>
+</div>
+<div class="metric-element metric-element-header">
+<div class="element_header">
+<h4>
+Calculate median annual earnings and compare to living wage for a single adult for <a href="/metrics/273">505S</a> Students Who Exited Higher Education and Who Were Employed in the Second Fiscal Quarter After Exit:
+</h4>
+</div>
+</div>
+
+<div class="metric-element metric-element-pseudocode_header">
+<div class="element_bold">
+<b>Were matched in the UI wage file</b>
+</div>
+</div>
+
+<div class="metric-element metric-element-pseudocode">
+<div class="element_pseudocode d-none" data-pseudocode-toggle-target="pseudocode">
+<code>Wage record found in the second fiscal quarter following the selected year</code>
+</div>
+</div>
+
+<div class="metric-element metric-element-pseudocode_header">
+<div class="element_bold">
+<b>AND annualize earnings in the second fiscal quarter after the academic year of exit</b>
+</div>
+</div>
+
+<div class="metric-element metric-element-pseudocode">
+<div class="element_pseudocode d-none" data-pseudocode-toggle-target="pseudocode">
+<code>AND multiply quarterly fiscal wages by four, using the quarterly wages in the second fiscal quarter immediately following the selected year</code>
+</div>
+</div>
+
+<div class="metric-element metric-element-pseudocode_header">
+<div class="element_bold">
+<b>AND adjust for inflation</b>
+</div>
+</div>
+
+<div class="metric-element metric-element-pseudocode">
+<div class="element_pseudocode d-none" data-pseudocode-toggle-target="pseudocode">
+<code>AND use the COLA table in the notes to adjust for inflation</code>
+</div>
+</div>
+
+<div class="metric-element metric-element-pseudocode_header">
+<div class="element_bold">
+<b>AND determine whether total earnings for each student equaled or exceeded the 2024 living wage</b>
+</div>
+</div>
+
+<div class="metric-element metric-element-pseudocode">
+<div class="element_pseudocode d-none" data-pseudocode-toggle-target="pseudocode">
+<code>AND compare annual wages for each student to living wage for single adult for the county in which the district is located</code>
+</div>
+</div>
+
+<div class="metric-element metric-element-pseudocode_header">
+<div class="element_bold">
+<b>AND count students at the selected college where enrolled as a <a href="/metrics/250">122SX</a>, <a href="/metrics/251">122SY</a>, <a href="/metrics/252">122SZ</a>, <a href="/metrics/253">122SU</a>, <a href="/metrics/249">122SW</a> in the selected year</b>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+<div class="accordion-item" data-controller="pseudocode-toggle">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#section-44" data-bs-toggle="collapse" type="button">
+Programs
+</button>
+</h3>
+<div class="accordion-collapse collapse" id="section-44">
+<div class="accordion-body">
+<div class="metric-element metric-element-dropdown">
+<div class="element_text">
+MIS: Course Enrollments
+</div>
+</div>
+
+</div>
+</div>
+</div>
+<div class="accordion-item mb-3">
+<h3 class="accordion-header">
+<button class="accordion-button collapsed" data-bs-target="#section-7" data-bs-toggle="collapse" type="button">
+Denominator
+</button>
+</h3>
+<div class="accordion-collapse collapse" id="section-7">
+<div class="accordion-body">
+<div class="metric-element metric-element-text">
+<div class="element_text">
+<a href="/metrics/273">505S</a> All Students Who Exited Higher Education and Who Were Employed in the Second Fiscal Quarter After Exit for <a href="/metrics/338">802SW</a>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-3 metrics-sidebar">
+<form action="/metrics" accept-charset="UTF-8" method="get"><div class="input-group">
+<label class="visually-hidden" for="search-metrics">Search Metrics</label>
+<input type="text" name="q[text_search]" id="search-metrics" class="form-control" placeholder="SEARCH">
+<button aria-label="&lt;span class=&quot;translation_missing&quot; title=&quot;translation missing: en.helpers.submit.search&quot;&gt;Search&lt;/span&gt;" class="btn btn-primary" type="submit">
+<i aria-hidden="true" class="fas fa-search"></i>
+</button>
+</div>
+<p>
+<a class="btn btn-secondary w-100 mb-4" target="_blank" href="/metrics/338.pdf">Download PDF
+</a></p>
+<section class="meta">
+<h3>Last Updated</h3>
+<p class="date">
+08/17/2026
+</p>
+<h3>Student Group</h3>
+<p class="topic">
+<span>
+Comprehensive Snapshot
+</span>
+</p>
+<h3>Report</h3>
+<p class="topic">
+<span><a href="/data_views/labor_market_outcomes">Labor Market and Outcomes</a><br><a href="/data_views/swp_report">Strong Workforce Program</a><br><a href="/data_views/vision_2030_report">Vision 2030</a></span>
+</p>
+<h3>Metric Type</h3>
+<p class="topic">
+<span>Employment and Earnings</span>
+</p>
+<h3>Subjourney</h3>
+<p class="topic">
+<span>T,U,W,Y,Z</span>
+</p>
+<p class="topic">
+<a target="_blank" class="text-decoration-none small" href="/background-info/S">View Background Info
+</a></p>
+</section>
+</form></div>
+</div>
+</div>
+
+</main>
+<footer>
+<div class="container">
+<a class="backtop" href="#skiptocontent" title="back to top">
+<span class="visually-hidden">
+back to top
+</span>
+</a>
+<div class="row">
+<div class="col-lg-4">
+<a class="logo-ccc" href="https://www.cccco.edu">
+<img alt="Powered by California Community Colleges" src="/assets/logo-ccc-8d09c740e0634de978270b2c38e67cec3a42145c447488773ecbcb4bd7d7754f.svg">
+</a>
+</div>
+<div class="col-lg-8">
+<p>
+<strong>
+Built in partnership with
+<a href="https://www.wested.org">WestEd</a>
+</strong>
+</p>
+<p>
+Copyright ©2024-2026 California Community Colleges Chancellor's Office
+</p>
+<p>
+<a href="/contact">Contact Us</a>
+|
+<a href="https://www.cccco.edu/Privacy-Statement">Privacy Statement</a>
+|
+<a href="https://www.cccco.edu/Terms-of-Use">Terms of Use</a>
+|
+<a href="https://www.cccco.edu/Accessibility">Accessibility</a>
+|
+<a href="/users/sign_in">Admin Login</a>
+</p>
+</div>
+</div>
+</div>
+</footer>
+
+
+<div id="draggable-modal-live" aria-live="polite" aria-atomic="true" class="visually-hidden"></div></body><cs-native-frame-holder hidden=""><template shadowrootmode="closed"><iframe id="cs-native-frame" title="Intentionally blank" hidden="" sandbox="allow-same-origin"></iframe></template></cs-native-frame-holder></html>

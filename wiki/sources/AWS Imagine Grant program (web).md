@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [B, D, aws, compute-grants, nonprofits, cloud-credits]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://aws.amazon.com/government-education/nonprofits/aws-imagine-grant-program/
 rehost: no
 ---

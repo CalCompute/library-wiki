@@ -18,7 +18,8 @@ to overwrite.
 --file takes the source from .cache/handoff/ instead of the web: the file that the
 consortium's wiki fetched, named in the row's `file:` note. URL is still the row's URL:
 it decides rehost and goes in the frontmatter. The date at the start of the file name is
-the fetched date. Refuses a handed file whose Markdown copy has fewer than 50 words.
+the fetched date. A handed file's text is the research wiki's copy beside it ("<name>.md") when there is one, so
+nothing is converted twice. Refuses a handed file whose Markdown copy has fewer than 50 words.
 
 --original-only saves the original file and no Markdown copy, for a rehosted original
 whose excerpt page already exists; --as names it exactly (no date prefix), so it pairs
@@ -91,7 +92,8 @@ def main():
 
     if o.file:  # fetched once, by the consortium's wiki: never download it again
         ext = os.path.splitext(src)[1].lstrip(".").lower()
-        if not o.original_only and len(markdown(src).split()) < 50:
+        handed = open(src + ".md").read() if os.path.isfile(src + ".md") else None  # the research wiki's text copy
+        if not o.original_only and len((handed or markdown(src)).split()) < 50:
             sys.exit("thin: %s gives fewer than 50 words; do not download it, leave the row approved" % o.file)
         with open(src, "rb") as fh:
             body = fh.read()
@@ -108,14 +110,16 @@ def main():
         print("%s.%s  %d bytes  original only" % (os.path.relpath(stem, ROOT), ext, len(body)))
         return
 
-    md = markdown(stem + "." + ext)
+    md = handed if o.file and handed else markdown(stem + "." + ext)
     if len(md.split()) < 50:
         print("WARNING: Markdown copy has only %d words; check it" % len(md.split()))
     fm = ["---", "url: %s" % o.url, "fetched: %s" % fetched, 'publisher: "%s"' % o.publisher,
           "published: %s" % o.published, "original: %s" % os.path.basename(stem + "." + ext)]
     fm += ['license: "%s"' % o.license] if o.license else []
-    fm += ["rehost: %s" % ("yes" if rehost else "no"), "---", "",
-           "_Markdown copy of %s, made %s. The original is the authority._" % (os.path.basename(stem + "." + ext), today), ""]
+    fm += ["rehost: %s" % ("yes" if rehost else "no"), "---", ""]
+    if not (o.file and handed):  # a handed text copy carries its own note
+        fm += ["_Markdown copy of %s, made %s. The original is the authority._" % (os.path.basename(stem + "." + ext), today)]
+    fm += [""]
     with open(stem + ".md", "w") as fh:
         fh.write("\n".join(fm) + md)
     print("%s.%s  %d words  rehost: %s" % (os.path.relpath(stem, ROOT), ext, len(md.split()), "yes" if rehost else "no"))

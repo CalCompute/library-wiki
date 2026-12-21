@@ -8,7 +8,7 @@ tags: [A, B, F, uc, openai, chatgpt-edu, procurement, uc-regents, news]
 elements: [A, B, F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.yahoo.com/news/politics/articles/uc-jumps-ai-systemwide-openai-110000058.html
 rehost: no
 ---

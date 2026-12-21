@@ -2,7 +2,7 @@
 title: "Gladstone Institutes"
 type: entity
 created: 2026-12-02
-updated: 2026-12-11
+updated: 2026-12-20
 source_count: 3
 tags: [institution, publisher, target, A, F]
 kind: institution

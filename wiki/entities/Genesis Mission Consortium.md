@@ -2,7 +2,7 @@
 title: "Genesis Mission Consortium"
 type: entity
 created: 2026-11-18
-updated: 2026-11-18
+updated: 2026-12-20
 source_count: 6
 tags: [institution, publisher, federal, genesis-mission]
 kind: institution
@@ -29,7 +29,12 @@ mirror: yes
 
 ## Background
 
-- It has five working groups: model development and validation, data integration and standards, high-performance computing and cloud infrastructure, robotics and automation, and workforce development and training ([DOE Genesis Mission Collaboration page (web)](../sources/DOE%20Genesis%20Mission%20Collaboration%20page%20%28web%29.md)).
+- It has five working groups ([DOE Genesis Mission Collaboration page (web)](../sources/DOE%20Genesis%20Mission%20Collaboration%20page%20%28web%29.md)):
+  - model development and validation
+  - data integration and standards
+  - high-performance computing and cloud infrastructure
+  - robotics and automation
+  - workforce development and training
 - Contact: info@genesismissionconsortium.org ([Genesis Mission Consortium homepage (web)](../sources/Genesis%20Mission%20Consortium%20homepage%20%28web%29.md)).
 
 ## Sources

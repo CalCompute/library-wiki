@@ -2,7 +2,7 @@
 title: California research institutions
 type: directory
 created: 2026-11-10
-updated: 2026-11-11
+updated: 2026-12-19
 source_count: 13
 tags: [A, directory, institution]
 mirror: yes
@@ -12,7 +12,7 @@ mirror: yes
 
 _This page reports what the sources say. It is not a position of the consortium._
 
-Each row is one California college or university with a 2025 Research Activity Designation of the Carnegie Classification of Institutions of Higher Education. The last three rows are the three U.S. Department of Energy (DOE) national laboratories in California. Each institution has an entity page. A row states only what its sources say. A blank cell means that no cited source states the fact.
+Each row is one California college or university with a 2025 Research Activity Designation of the Carnegie Classification of Institutions of Higher Education. The last four rows are the U.S. Department of Energy (DOE) national laboratories with a site in California. Each institution has an entity page. A row states only what its sources say. A blank cell means that no cited source states the fact.
 
 - Designation: the 2025 Research Activity Designation as the [Carnegie 2025 Public Data File (web)](../sources/Carnegie%202025%20Public%20Data%20File%20%28web%29.md) prints it, or `National laboratory`.
 - Control: `Public` or `Private` from the Carnegie file. `Private` stands for Carnegie's "Private not-for-profit". `Federal` is for a DOE laboratory.
@@ -21,7 +21,7 @@ Each row is one California college or university with a 2025 Research Activity D
 - Latitude and Longitude: decimal degrees, as the source prints them. A college or university gets its county, latitude and longitude from the [IPEDS HD2025 Directory information (web)](../sources/IPEDS%20HD2025%20Directory%20information%20%28web%29.md) file. The match uses the IPEDS unit ID in the Carnegie file. For a laboratory, they come from its record in the U.S. Environmental Protection Agency (EPA) Facility Registry Service (FRS).
 - Link: the institution's own address, when a cited source carries it. The Carnegie file gives no addresses.
 
-The rows are in four groups, in this order: Research 1 (14), Research 2 (16), Research Colleges and Universities (24) and the national laboratories (3). The rows in each group are in alphabetical order.
+The rows are in four groups, in this order: Research 1 (14), Research 2 (16), Research Colleges and Universities (24) and the national laboratories (4). The rows in each group are in alphabetical order.
 
 | Name | Designation | Control | City | California region | Latitude | Longitude | Link | Sources | Checked |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -82,14 +82,16 @@ The rows are in four groups, in this order: Research 1 (14), Research 2 (16), Re
 | [Lawrence Berkeley National Laboratory](../entities/Lawrence%20Berkeley%20National%20Laboratory.md) | National laboratory | Federal | Berkeley | Bay Area | 37.877117 | -122.249379 |  | [LBNL 2024 US Data Center Energy Usage Report](../sources/LBNL%202024%20US%20Data%20Center%20Energy%20Usage%20Report.md); [EPA FRS facility record LBNL (web)](../sources/EPA%20FRS%20facility%20record%20LBNL%20%28web%29.md); [CJF Investment Playbook 2025 (web)](../sources/CJF%20Investment%20Playbook%202025%20%28web%29.md) | 2026-11-10 |
 | [Lawrence Livermore National Laboratory](../entities/Lawrence%20Livermore%20National%20Laboratory.md) | National laboratory | Federal | Livermore | Bay Area | 37.6798 | -121.71734 |  | [LLNL Tuolumne (web)](../sources/LLNL%20Tuolumne%20%28web%29.md); [EPA FRS facility record LLNL (web)](../sources/EPA%20FRS%20facility%20record%20LLNL%20%28web%29.md); [CJF Investment Playbook 2025 (web)](../sources/CJF%20Investment%20Playbook%202025%20%28web%29.md) | 2026-11-10 |
 | [SLAC National Accelerator Laboratory](../entities/SLAC%20National%20Accelerator%20Laboratory.md) | National laboratory | Federal | Menlo Park | Bay Area | 37.42125 | -122.20422 | https://www6.slac.stanford.edu/ | [SLAC Genesis Mission phase II projects (web)](../sources/SLAC%20Genesis%20Mission%20phase%20II%20projects%20%28web%29.md); [EPA FRS facility record SLAC (web)](../sources/EPA%20FRS%20facility%20record%20SLAC%20%28web%29.md); [CJF Investment Playbook 2025 (web)](../sources/CJF%20Investment%20Playbook%202025%20%28web%29.md) | 2026-11-10 |
+| [Sandia National Laboratories](../entities/Sandia%20National%20Laboratories.md) | National laboratory | Federal | Livermore | Bay Area | 37.67978 | -121.71074 |  | [Sandia agreement types](../sources/Sandia%20technology%20partnership%20agreement%20types%20%28web%29.md); [Sandia Livermore Valley Open Campus](../sources/Sandia%20Livermore%20Valley%20Open%20Campus%20page%20%28web%29.md); [EPA FRS facility record Sandia Livermore (web)](../sources/EPA%20FRS%20facility%20record%20Sandia%20Livermore%20%28web%29.md); [CJF Investment Playbook 2025 (web)](../sources/CJF%20Investment%20Playbook%202025%20%28web%29.md) | 2026-12-19 |
 
 ## Notes
 
 - The Carnegie file lists 424 California institutions. 370 of them have no research designation ([Carnegie 2025 Public Data File (web)](../sources/Carnegie%202025%20Public%20Data%20File%20%28web%29.md)).
 - The Carnegie file gives the Naval Postgraduate School the control value "Public" ([Carnegie 2025 Public Data File (web)](../sources/Carnegie%202025%20Public%20Data%20File%20%28web%29.md)).
-- The three laboratories are not in the Carnegie file. Each laboratory row cites the laboratory's own source page in this library and its EPA FRS record.
+- The four laboratories are not in the Carnegie file. Each laboratory row cites the laboratory's own source page in this library and its EPA FRS record.
 - All 54 Carnegie unit IDs are in the IPEDS HD2025 file, with the same name and city ([IPEDS HD2025 Directory information (web)](../sources/IPEDS%20HD2025%20Directory%20information%20%28web%29.md)).
 - The FRS record for Lawrence Livermore National Laboratory gives 7000 East Avenue, Livermore, in Alameda County. Other FRS records are for its Site 300 near Tracy, in San Joaquin County ([EPA FRS facility record LLNL (web)](../sources/EPA%20FRS%20facility%20record%20LLNL%20%28web%29.md)).
 - Lawrence Livermore National Security, LLC operates Lawrence Livermore National Laboratory "for the Department of Energy's National Nuclear Security Administration" ([LLNL Tuolumne (web)](../sources/LLNL%20Tuolumne%20%28web%29.md)). The DOE Office of Science supports Lawrence Berkeley National Laboratory ([LBNL 2024 US Data Center Energy Usage Report](../sources/LBNL%202024%20US%20Data%20Center%20Energy%20Usage%20Report.md)). Stanford University operates SLAC "for the U.S. Department of Energy Office of Science" ([SLAC Genesis Mission phase II projects (web)](../sources/SLAC%20Genesis%20Mission%20phase%20II%20projects%20%28web%29.md)).
+- Sandia National Laboratories' row is its California site. Sandia is "managed and operated by National Technology and Engineering Solutions of Sandia, LLC., a wholly owned subsidiary of Honeywell International, Inc., for the U.S. Department of Energy’s National Nuclear Security Administration" ([Sandia agreement types](../sources/Sandia%20technology%20partnership%20agreement%20types%20%28web%29.md)). The FRS record "SANDIA LAB" gives 7011 East Avenue, Livermore, in Alameda County ([EPA FRS facility record Sandia Livermore (web)](../sources/EPA%20FRS%20facility%20record%20Sandia%20Livermore%20%28web%29.md)).
 
 > 🔍 Gap: the Carnegie file gives no web addresses, so Link is blank in the 54 Carnegie rows. The LBNL report gives no laboratory address. The LLNL page gives only an `http://` address.

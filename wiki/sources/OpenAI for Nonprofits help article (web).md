@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, D, openai, nonprofits, discounts, chatgpt-business, vendor]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://help.openai.com/en/articles/9359041-openai-for-nonprofits
 rehost: no
 ---

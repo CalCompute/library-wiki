@@ -8,7 +8,7 @@ tags: [E, law-firm, employment-law, ai-legislation, automated-decisions, workfor
 elements: [E]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.littler.com/news-analysis/asap/californias-2026-ai-legislation-wave-new-laws-target-ai-throughout-employment
 rehost: no
 ---

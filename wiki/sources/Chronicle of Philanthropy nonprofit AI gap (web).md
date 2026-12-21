@@ -8,7 +8,7 @@ tags: [B, D, E, nonprofit, ai-adoption, survey, news]
 elements: [B, D, E]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.philanthropy.com/news/the-nonprofit-ai-gap-bosses-are-bullish-staffs-are-wary/
 rehost: no
 ---

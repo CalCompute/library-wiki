@@ -7,7 +7,7 @@ source_count: 1
 tags: [E, F, ai-in-education, higher-education, ventura-county, nsf-sbir, vendor]
 elements: [E, F]
 origin: web
-tier: trade
+tier: corporate
 citable: no
 url: https://www.heurisight.com/about
 rehost: no

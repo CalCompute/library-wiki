@@ -2,7 +2,7 @@
 title: "Schmidt Sciences"
 type: entity
 created: 2026-11-30
-updated: 2026-12-07
+updated: 2026-12-20
 source_count: 7
 tags: [institution, publisher, philanthropy]
 kind: institution
@@ -20,11 +20,11 @@ _This page reports what the sources say. It is not a position of the consortium.
 
 ## Bottom line
 
-- Schmidt Sciences funds the Schmidt Science Computing Network (SSCN). It pays for computing systems by grant, and each institution owns and runs its own system and gives capacity to the network ([Schmidt Science Computing Network page (web)](../sources/Schmidt%20Science%20Computing%20Network%20page%20%28web%29.md)).
+- Schmidt Sciences funds the Schmidt Science Computing Network (SSCN). It pays for computing systems by grant. Each institution owns and runs its own system and gives capacity to the network ([Schmidt Science Computing Network page (web)](../sources/Schmidt%20Science%20Computing%20Network%20page%20%28web%29.md)).
 
 ## Why they matter
 
-- Element F: at Berkeley Lab, "A major grant" sets up the Berkeley Science AI Platform on NERSC's Doudna system, for Schmidt Sciences awardees and UC Berkeley researchers ([Berkeley Lab SSCN Berkeley Science AI Platform release 2026-11-16 (web)](../sources/Berkeley%20Lab%20SSCN%20Berkeley%20Science%20AI%20Platform%20release%202026-11-16%20%28web%29.md)).
+- Element F: at Berkeley Lab, "A major grant" sets up the Berkeley Science AI Platform on NERSC's Doudna system. It is for Schmidt Sciences awardees and UC Berkeley researchers ([Berkeley Lab SSCN Berkeley Science AI Platform release 2026-11-16 (web)](../sources/Berkeley%20Lab%20SSCN%20Berkeley%20Science%20AI%20Platform%20release%202026-11-16%20%28web%29.md)).
 - Access will come through "defined allocation processes managed by participating institutions and selected Schmidt Sciences programs" ([Schmidt Science Computing Network page (web)](../sources/Schmidt%20Science%20Computing%20Network%20page%20%28web%29.md)).
 
 ## Affiliations

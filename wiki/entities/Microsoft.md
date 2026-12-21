@@ -2,7 +2,7 @@
 title: "Microsoft"
 type: entity
 created: 2026-11-01
-updated: 2026-11-20
+updated: 2026-12-19
 source_count: 12
 tags: [institution, publisher]
 kind: institution
@@ -13,7 +13,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 12 sources in this library.
+Publisher of 13 sources in this library.
 
 - [Azure Government overview (web)](../sources/Azure%20Government%20overview%20%28web%29.md)
 - [Microsoft AFMR (web)](../sources/Microsoft%20AFMR%20%28web%29.md)
@@ -27,3 +27,4 @@ Publisher of 12 sources in this library.
 - [Azure retail prices ND A100 v4 (web)](../sources/Azure%20retail%20prices%20ND%20A100%20v4%20%28web%29.md)
 - [Azure ND A100 v4 series sizes (web)](../sources/Azure%20ND%20A100%20v4%20series%20sizes%20%28web%29.md)
 - [Azure NDm A100 v4 series sizes (web)](../sources/Azure%20NDm%20A100%20v4%20series%20sizes%20%28web%29.md)
+- [CPUC Resolution E-5439 PG&E Microsoft SJC02 90 MW transmission energization (web)](../sources/CPUC%20Resolution%20E-5439%20PG%26E%20Microsoft%20SJC02%2090%20MW%20transmission%20energization%20%28web%29.md) (subject: the 90 MW SJC02 customer; not published by Microsoft)

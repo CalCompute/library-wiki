@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, C, D, managed-service, commercial-cloud, federal-research, coreweave, gpu-compute]
 elements: [A, C, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://coreweave.com/news/parallel-works-and-coreweave-to-accelerate-darpa-biological-research-with-fully-managed-ai-cloud-environment
 rehost: no
 ---

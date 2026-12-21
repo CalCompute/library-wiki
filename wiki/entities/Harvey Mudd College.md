@@ -2,7 +2,7 @@
 title: "Harvey Mudd College"
 type: entity
 created: 2026-11-10
-updated: 2026-11-20
+updated: 2026-12-20
 source_count: 2
 tags: [institution]
 kind: institution
@@ -18,7 +18,7 @@ mirror: yes
 
 ## Why they matter
 
-- NSF award 2408259 (2024), $918,485, lets Claremont McKenna College and Harvey Mudd College "acquire a high-performance computing (HPC) cluster" ([NSF campus computing awards California 2019-2026 (web)](../sources/NSF%20computing%20awards%20to%20California%20campuses%202019-2026%20API%20record%20%28web%29.md)).
+- NSF award 2408259 (2024), $918,485, lets it and Claremont McKenna College "acquire a high-performance computing (HPC) cluster" ([NSF campus computing awards California 2019-2026 (web)](../sources/NSF%20computing%20awards%20to%20California%20campuses%202019-2026%20API%20record%20%28web%29.md)).
 
 ## Sources
 

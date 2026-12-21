@@ -7,8 +7,8 @@ source_count: 1
 tags: [C, apollo-research, loss-of-control, ai-safety, sb-53, preprint]
 elements: [C]
 origin: web
-tier: institutional
-citable: yes
+tier: preprint
+citable: yes, attributed
 url: https://arxiv.org/pdf/2511.15846v5
 rehost: no
 ---

@@ -8,7 +8,7 @@ tags: [A, D, verification, provenance, open-standard, civic-tech, open-source, c
 elements: [A, D]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://typedstandards.org
 rehost: no
 ---

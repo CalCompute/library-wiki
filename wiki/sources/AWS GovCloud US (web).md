@@ -6,8 +6,8 @@ updated: 2026-11-09
 tags: [A, C, D, cloud, compliance, aws, fedramp]
 elements: [A, C, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://aws.amazon.com/govcloud-us/
 rehost: no
 ---

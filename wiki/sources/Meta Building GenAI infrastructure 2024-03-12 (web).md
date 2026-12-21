@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, meta, gpu-clusters, private-compute, data-center]
 elements: [A]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://engineering.fb.com/2024/03/12/data-center-engineering/building-metas-genai-infrastructure/
 rehost: no
 ---

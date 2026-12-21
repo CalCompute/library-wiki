@@ -11,7 +11,7 @@ Ingest a row of `wiki/analyses/Suggestions.md` with status `approved` whose Note
 
 The consortium's wiki fetches each source from the web once (Nov. 20, 2026). A row whose Notes end with `file: <filename>` enters from that file in `.cache/handoff/`. Only a row with no `file:` note enters from its public URL.
 
-1. If the row has a `file:` note, read that file in `.cache/handoff/` first. It is the publisher's document as served at the row's URL. Its fetch date is the date at the start of its file name.
+1. If the row has a `file:` note, read that file in `.cache/handoff/` first. It is the publisher's document as served at the row's URL. Its fetch date is the date at the start of its file name. Its text may sit beside it as `<filename>.md`, the consortium wiki's copy (an image's OCR text included). `bin/grab.py --file` uses that text, so never convert or transcribe the file again.
    - If it is thin (a redirect page, an empty page shell, or not the document the row names), stop. Do not download the source again. Leave the row approved, record why in the log entry, and tell the person.
    - Do not change or delete the file.
 2. Run `python3 bin/grab.py <URL> "<short title>" --publisher "<publisher>" --published <date>`, with the row's URL. Add `--file "<filename>"` for a row with a `file:` note: the script then copies that file and does not download. Add `--folder legislative` for a legislative record, `--license "<license>"` for an open-licensed file. A consortium row's Notes give these values. The rehost rule does not change: the row's URL and licence decide `raw/` or `.cache/`. If the library already has the document under another address, set the row's status to `duplicate` and stop.
@@ -22,4 +22,4 @@ The consortium's wiki fetches each source from the web once (Nov. 20, 2026). A r
 7. If a concept page covers the topic, add what the source says there.
    Never edit a page with `mirror: yes`: the directory pages and their institution pages come from the consortium's wiki.
 8. Update `wiki/index.md`, set the suggestion's status to `ingested`, and add a log entry: `## [YYYY-MM-DD] ingest | <title>`.
-9. Run `python3 bin/drive_push.py --check`. Do not run the push itself: the maintainer runs it with the GitHub push (user, Nov. 20, 2026). Then it uploads each rehosted PDF or office file and adds every new source to the guide's table of contents.
+9. Run `python3 bin/drive_push.py --local`, the offline word check. If it refuses a page, fix the page. Do not run `--check` or the push itself: the maintainer runs it with the GitHub push (user, Nov. 20, 2026). Then it uploads each rehosted PDF or office file and adds every new source to the guide's table of contents.

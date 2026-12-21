@@ -8,7 +8,7 @@ tags: [A, D, texas, state-compute, university-compute, secure-research, vendor-r
 elements: [A, D]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://news.engineering.tamu.edu/news/2026/07/24/texas-am-engineering-experiment-station-selects-dell-technologies-to-build-a-secure-ai-platform-for-national-research/
 rehost: no
 ---

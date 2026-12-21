@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, water, energy, atmospheric-water, vendor, compute]
 elements: [A]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://atmosphere.ventures/
 rehost: no
 ---

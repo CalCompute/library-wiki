@@ -7,8 +7,8 @@ source_count: 1
 tags: [E, D, open-source, mentorship, google, program-rules, eligibility, stipends]
 elements: [E, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://summerofcode.withgoogle.com/rules
 rehost: no
 ---

@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, D, google, gemini, pricing, subscriptions, vendor]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://gemini.google/subscriptions/
 rehost: no
 ---

@@ -7,8 +7,8 @@ source_count: 1
 tags: [E, anthropic, pearson-vue, certification, workforce-training, vendor]
 elements: [E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.pearsonvue.com/us/en/anthropic.html
 rehost: no
 ---

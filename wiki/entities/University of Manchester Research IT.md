@@ -2,7 +2,7 @@
 title: University of Manchester Research IT
 type: entity
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher]
 kind: institution
@@ -14,7 +14,7 @@ mirror: yes
 
 ## Bottom line
 
-- Research IT at the University of Manchester runs research software engineering (RSE) services. Its Head of RSE, Adrian Harwood, wrote the article of July 22, 2026 on AI-coding agents and the RSE role ([Harwood 2026 Can an AI-coding agent replace an RSE](../sources/Manchester%20Research%20IT%20AI%20coding%20agents%20and%20RSEs%20%28web%29.md)).
+- Research IT at the University of Manchester runs research software engineering (RSE) services. Its Head of RSE, Adrian Harwood, wrote the article of July 22, 2026. It covers AI-coding agents and the RSE role ([Harwood 2026 Can an AI-coding agent replace an RSE](../sources/Manchester%20Research%20IT%20AI%20coding%20agents%20and%20RSEs%20%28web%29.md)).
 
 ## Why they matter
 

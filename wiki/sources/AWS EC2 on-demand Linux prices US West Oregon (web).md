@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, B, aws, commercial-cloud, pricing, gpu, h100, h200, b200, vendor]
 elements: [A, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://b0.p.awsstatic.com/pricing/2.0/meteredUnitMaps/ec2/USD/current/ec2-ondemand-without-sec-sel/US%20West%20%28Oregon%29/Linux/index.json
 rehost: no
 ---

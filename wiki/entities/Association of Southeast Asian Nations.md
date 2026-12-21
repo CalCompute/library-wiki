@@ -2,7 +2,7 @@
 title: "Association of Southeast Asian Nations"
 type: entity
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher]
 kind: institution

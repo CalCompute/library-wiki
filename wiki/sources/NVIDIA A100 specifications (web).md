@@ -6,8 +6,8 @@ updated: 2026-11-09
 tags: [A, B, gpu, hardware, nvidia, specifications]
 elements: [A, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.nvidia.com/en-us/data-center/a100/
 rehost: no
 ---

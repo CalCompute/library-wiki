@@ -2,7 +2,7 @@
 title: "U.S. Department of Education, Office of Postsecondary Education"
 type: entity
 created: 2026-11-12
-updated: 2026-11-28
+updated: 2026-12-20
 source_count: 2
 tags: [institution, publisher]
 kind: institution
@@ -13,7 +13,7 @@ mirror: yes
 
 ## Bottom line
 
-- The Office of Postsecondary Education of the U.S. Department of Education issues the *Federal Register* notice on eligibility for Title III and V grant programs of the Higher Education Act of 1965 (HEA) ([ED Title III and V eligibility notice FY2025 (web)](../sources/ED%20Title%20III%20and%20V%20eligibility%20notice%20FY2025%20%28web%29.md)).
+- The Office of Postsecondary Education of the U.S. Department of Education issues the *Federal Register* notice on eligibility for Title III and V grant programs. The programs are under the Higher Education Act of 1965 (HEA) ([ED Title III and V eligibility notice FY2025 (web)](../sources/ED%20Title%20III%20and%20V%20eligibility%20notice%20FY2025%20%28web%29.md)).
 
 ## Why they matter
 

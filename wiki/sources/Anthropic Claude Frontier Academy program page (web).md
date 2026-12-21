@@ -7,8 +7,8 @@ source_count: 1
 tags: [E, anthropic, workforce-training, certification, residency, vendor]
 elements: [E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://claude.com/programs/frontier-academy
 rehost: no
 ---

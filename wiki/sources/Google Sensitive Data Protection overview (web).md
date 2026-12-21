@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [C, D, google, cloud, data-protection, privacy]
 elements: [C, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://docs.cloud.google.com/sensitive-data-protection/docs/sensitive-data-protection-overview
 rehost: no
 ---

@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, D, anthropic, claude, pricing, subscriptions, api, vendor]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://claude.com/pricing
 rehost: no
 ---

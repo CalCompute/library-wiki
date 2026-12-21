@@ -7,8 +7,8 @@ source_count: 1
 tags: [C, frontier-ai, third-party-evaluation, independent-verification, openai]
 elements: [C]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://openai.com/index/our-first-phase-of-embedded-assessments/
 rehost: no
 ---

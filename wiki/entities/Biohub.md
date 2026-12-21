@@ -2,7 +2,7 @@
 title: "Biohub"
 type: entity
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher, philanthropy]
 kind: institution
@@ -20,7 +20,7 @@ Biohub is a 501(c)(3) nonprofit research institute, in Redwood City, California,
 
 - Element B: on Oct. 7, 2026, Biohub, the U.S. Department of Energy, the National Institutes of Health and company partners announced "$1.8 billion in funding, data, computation, and new measurement technology". Biohub's own commitment is $500 million ([Biohub Virtual Biology Initiative expansion 2026-10-07](../sources/Biohub%20Virtual%20Biology%20Initiative%20expansion%20release%20%28web%29.md)).
 - Element A: Biohub names its own "compute capacity". NVIDIA supports the initiative with "accelerated computing infrastructure" ([Biohub Virtual Biology Initiative expansion 2026-10-07](../sources/Biohub%20Virtual%20Biology%20Initiative%20expansion%20release%20%28web%29.md)).
-- Element F: Google DeepMind, Isomorphic Labs and Meta put in $300 million together. Partners include the Allen Institute, Broad Institute, Gladstone Institutes, the Human Cell Atlas, the Human Protein Atlas and the Wellcome Sanger Institute ([Biohub Virtual Biology Initiative expansion 2026-10-07](../sources/Biohub%20Virtual%20Biology%20Initiative%20expansion%20release%20%28web%29.md)).
+- Element F: Google DeepMind, Isomorphic Labs and Meta put in $300 million together. Partners include the Allen Institute, Broad Institute, Gladstone Institutes and the Human Cell Atlas. Other partners are the Human Protein Atlas and the Wellcome Sanger Institute ([Biohub Virtual Biology Initiative expansion 2026-10-07](../sources/Biohub%20Virtual%20Biology%20Initiative%20expansion%20release%20%28web%29.md)).
 
 ## Affiliations
 

@@ -7,8 +7,8 @@ source_count: 3
 tags: [E, F, ets, california-state-university, career-navigation, vendor, press-release]
 elements: [E, F]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.ets.org/newsroom/futurenav-compass.html
 rehost: no
 ---

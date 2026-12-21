@@ -2,8 +2,8 @@
 title: "National Research Platform"
 type: entity
 created: 2026-11-01
-updated: 2026-12-15
-source_count: 9
+updated: 2026-12-20
+source_count: 10
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F]
@@ -28,10 +28,11 @@ mirror: yes
 - Elements B, C and D: an NRP operator reported on Oct. 20, 2026 that 129 sites own the hardware and "NRP runs it". A team of about 1.25 full-time staff runs the cluster. "70% of GPU-hours ran on hardware not bought by the NSF grant". Owners get first use of their own nodes ([NRP HEPiX 2026 presentation](../sources/NRP%20HEPiX%202026%20Kubernetes%20platform%20talk%20%28web%29.md), slides 2-3).
 - Element D: the open LLM service handled "15× more tokens a day than in February" 2026. NRP plans fair share between batch and chat use ([NRP HEPiX 2026 presentation](../sources/NRP%20HEPiX%202026%20Kubernetes%20platform%20talk%20%28web%29.md), slides 18-19).
 - Element E: UC Berkeley's Data Discovery program runs a DataHub instance "on NRP Nautilus". Each enrolled student has a GPU. NRP policy limits interactive sessions to 16 CPU cores, 32 GB RAM and 6 hours ([Berkeley Data Discovery Using DataHub](../sources/Berkeley%20Data%20Discovery%20DataHub%20guide%20%28web%29.md)).
+- Element D: a UC San Diego preprint on the power cost of serving language models ran on it: "Experiments are conducted on the National Research Platform (NRP)" ([Sada et al 2025 Serving LLMs in HPC clusters NRP energy (web)](../sources/Sada%20et%20al%202025%20Serving%20LLMs%20in%20HPC%20clusters%20arXiv%20preprint%20%28web%29.md)).
 
 ## Sources
 
-Publisher of 14 sources in this library.
+Publisher of 15 sources in this library.
 
 - [NRP about (web)](../sources/NRP%20about%20%28web%29.md)
 - [NRP Acceptable Use Policy (web)](../sources/NRP%20Acceptable%20Use%20Policy%20%28web%29.md)
@@ -52,3 +53,5 @@ Other sources that describe it:
 - [Berkeley Data Discovery Using DataHub](../sources/Berkeley%20Data%20Discovery%20DataHub%20guide%20%28web%29.md)
 
 Other sources:
+
+- [Sada et al 2025 Serving LLMs in HPC clusters NRP energy (web)](../sources/Sada%20et%20al%202025%20Serving%20LLMs%20in%20HPC%20clusters%20arXiv%20preprint%20%28web%29.md)

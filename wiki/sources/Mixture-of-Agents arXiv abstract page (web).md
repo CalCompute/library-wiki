@@ -7,8 +7,8 @@ source_count: 1
 tags: [llm, multi-agent, open-weight-models, preprint, arxiv]
 elements: []
 origin: web
-tier: institutional
-citable: yes
+tier: preprint
+citable: yes, attributed
 url: https://arxiv.org/abs/2406.04692
 rehost: yes
 ---

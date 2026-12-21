@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, energy, power-delivery, interconnection, transformers, data-centers, vendor, ai-agents]
 elements: [A]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.velaenergy.ai
 rehost: no
 ---

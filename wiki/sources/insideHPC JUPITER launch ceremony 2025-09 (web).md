@@ -8,7 +8,7 @@ tags: [A, B, F, germany, europe, eurohpc, jupiter, exascale, national-compute, i
 elements: [A, B, F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://web.archive.org/web/20260219011521id_/https://insidehpc.com/2025/09/ceremony-marks-launch-of-the-exascale-supercomputer-jupiter/
 rehost: no
 ---

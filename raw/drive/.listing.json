@@ -6,10 +6,34 @@
   "folder": false,
   "id": "1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-12-16T17:15:57.283Z",
+  "modified": "2026-12-21T14:23:52.203Z",
   "name": "0 - LIBRARY GUIDE",
   "path": "CalCompute Library",
   "url": "https://docs.google.com/document/d/1TS7qPrs_0D_XHt93cevJvo-GeeTKB8AetZkV9ZTW0xk/edit?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 44 CFR 59.1 National Flood Insurance Program definitions.md",
+  "folder": false,
+  "id": "1DLsjGLP0lBy61xF1reNcC6oQquRiQQRn",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:06.136Z",
+  "name": "44 CFR 59.1 National Flood Insurance Program definitions (Office of the Federal Register, 2025-10-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1DLsjGLP0lBy61xF1reNcC6oQquRiQQRn/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 44 CFR 64.3 Flood insurance maps zone designations.md",
+  "folder": false,
+  "id": "1QcEnOkSnfGDkj_mwRU2XdtvMWI29DTC4",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:08.246Z",
+  "name": "44 CFR 64.3 Flood insurance maps zone designations (Office of the Federal Register, 2025-10-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1QcEnOkSnfGDkj_mwRU2XdtvMWI29DTC4/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -62,6 +86,282 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI AI LA Responsible Reading Group.md",
+  "folder": false,
+  "id": "1RtO-WpBR-M6z1H_dhfJm_-_vI5aGo_h3",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:32.779Z",
+  "name": "AI Action Plan RFI AI LA Responsible Reading Group (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1RtO-WpBR-M6z1H_dhfJm_-_vI5aGo_h3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI AI Objectives Institute.md",
+  "folder": false,
+  "id": "1imbGO98BDLYN4PK3R-VWuPtvHB8cWZza",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:34.912Z",
+  "name": "AI Action Plan RFI AI Objectives Institute (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1imbGO98BDLYN4PK3R-VWuPtvHB8cWZza/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI ARC Prize Foundation.md",
+  "folder": false,
+  "id": "1mU5090gZDF8lIggxTOxId_1BUpgwczu9",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:36.843Z",
+  "name": "AI Action Plan RFI ARC Prize Foundation (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1mU5090gZDF8lIggxTOxId_1BUpgwczu9/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI C2PA.md",
+  "folder": false,
+  "id": "1Ksnqo4m9C1JGWBIOEdk2uzfDir8JRcHa",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:39.861Z",
+  "name": "AI Action Plan RFI C2PA (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Ksnqo4m9C1JGWBIOEdk2uzfDir8JRcHa/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI City of Hope.md",
+  "folder": false,
+  "id": "1y8khlHI30FMNgsOYH9DjvfMbS-kJQtt2",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:41.836Z",
+  "name": "AI Action Plan RFI City of Hope (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1y8khlHI30FMNgsOYH9DjvfMbS-kJQtt2/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI Common Sense Media.md",
+  "folder": false,
+  "id": "1Wy_r5Iu-9a3wpowKcQ5XbuEwqE0pofsL",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:43.947Z",
+  "name": "AI Action Plan RFI Common Sense Media (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Wy_r5Iu-9a3wpowKcQ5XbuEwqE0pofsL/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI EFF.md",
+  "folder": false,
+  "id": "1hGFpDqsx0zZPKTjhwxFFSS00_th-jW02",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:46.027Z",
+  "name": "AI Action Plan RFI EFF (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1hGFpDqsx0zZPKTjhwxFFSS00_th-jW02/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI Engineering Biology Research Consortium.md",
+  "folder": false,
+  "id": "1RfmqoYOVS2y82kTr86kCWb530Ct_hZLW",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:47.752Z",
+  "name": "AI Action Plan RFI Engineering Biology Research Consortium (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1RfmqoYOVS2y82kTr86kCWb530Ct_hZLW/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI IAPS.md",
+  "folder": false,
+  "id": "16RF-UFqq3v9ozNtGgjyx6NIlsrDouZRj",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:49.478Z",
+  "name": "AI Action Plan RFI IAPS (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/16RF-UFqq3v9ozNtGgjyx6NIlsrDouZRj/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI Institute for Security and Technology.md",
+  "folder": false,
+  "id": "18WGMY6iONDP3unIr3yX50cVB4KMuZD22",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:51.501Z",
+  "name": "AI Action Plan RFI Institute for Security and Technology (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/18WGMY6iONDP3unIr3yX50cVB4KMuZD22/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI LA County Business Federation.md",
+  "folder": false,
+  "id": "1G3FiLY6NKJd46METD8P4GKyLaKSOxwJd",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:53.549Z",
+  "name": "AI Action Plan RFI LA County Business Federation (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1G3FiLY6NKJd46METD8P4GKyLaKSOxwJd/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI LA County Chief Sustainability Office.md",
+  "folder": false,
+  "id": "1ihXjT7YJieiuZUdrZTAZwoKQOit7oDoA",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:55.414Z",
+  "name": "AI Action Plan RFI LA County Chief Sustainability Office (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1ihXjT7YJieiuZUdrZTAZwoKQOit7oDoA/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI M3AAWG.md",
+  "folder": false,
+  "id": "1uHIQs7luzTJM8V_vjzW9TBgLuDaOPfmo",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:57.160Z",
+  "name": "AI Action Plan RFI M3AAWG (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1uHIQs7luzTJM8V_vjzW9TBgLuDaOPfmo/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI METR.md",
+  "folder": false,
+  "id": "14IyTFMNXbZBdAqvHpZMvSO3A9h8NWl4W",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:53:59.073Z",
+  "name": "AI Action Plan RFI METR (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/14IyTFMNXbZBdAqvHpZMvSO3A9h8NWl4W/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI MIRI.md",
+  "folder": false,
+  "id": "1yxxWbR4KjLGiOl7MPGS3N28NRk0N8hlZ",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:01.361Z",
+  "name": "AI Action Plan RFI MIRI (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1yxxWbR4KjLGiOl7MPGS3N28NRk0N8hlZ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI Open Source Initiative.md",
+  "folder": false,
+  "id": "1rDAl7rK0pMtTbObDPTmPaQCG3s5mMwoj",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:03.073Z",
+  "name": "AI Action Plan RFI Open Source Initiative (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1rDAl7rK0pMtTbObDPTmPaQCG3s5mMwoj/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI Prototype NRP.md",
+  "folder": false,
+  "id": "14XTarQA9xCjeR4DCUC7CvJT0ZeUwkFh-",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:04.945Z",
+  "name": "AI Action Plan RFI Prototype NRP (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/14XTarQA9xCjeR4DCUC7CvJT0ZeUwkFh-/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI SDSC UC San Diego.md",
+  "folder": false,
+  "id": "1cJxjd4HXwHJsoVi-7oYSXYFEPeA7kEVA",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:06.946Z",
+  "name": "AI Action Plan RFI SDSC UC San Diego (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1cJxjd4HXwHJsoVi-7oYSXYFEPeA7kEVA/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI Silicon Valley Leadership Group.md",
+  "folder": false,
+  "id": "1XR7SpBR23eTGqx7Ma2Ix93k2oD1ZrN1V",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:08.805Z",
+  "name": "AI Action Plan RFI Silicon Valley Leadership Group (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1XR7SpBR23eTGqx7Ma2Ix93k2oD1ZrN1V/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI Stanford CRFM.md",
+  "folder": false,
+  "id": "17DxhdWHP1iaugUZFACIm6VDqTQAlRJNa",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:10.669Z",
+  "name": "AI Action Plan RFI Stanford CRFM (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/17DxhdWHP1iaugUZFACIm6VDqTQAlRJNa/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI UC Irvine.md",
+  "folder": false,
+  "id": "1kZaOaFloyv__NVTlSurvN-Nicr6QEoZx",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:14.013Z",
+  "name": "AI Action Plan RFI UC Irvine (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1kZaOaFloyv__NVTlSurvN-Nicr6QEoZx/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI UC Irvine School of Engineering.md",
+  "folder": false,
+  "id": "1975EWGWz8rUo19cIvwaE9dT5dAkpyGVN",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:12.378Z",
+  "name": "AI Action Plan RFI UC Irvine School of Engineering (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1975EWGWz8rUo19cIvwaE9dT5dAkpyGVN/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 AI Action Plan RFI UCSD Health UCSF Health.md",
+  "folder": false,
+  "id": "1q6UCckJVJG4MWMxa5yDmxQ1Ng-V-HRJg",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:15.780Z",
+  "name": "AI Action Plan RFI UCSD Health UCSF Health (NITRD National Coordination Office, 2025-03-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1q6UCckJVJG4MWMxa5yDmxQ1Ng-V-HRJg/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-07 Alameda County GenAI policy.md",
   "folder": false,
   "id": "1ZkNmp_ljV4KdU9N1bmithkwdgjZZJau1",
@@ -70,6 +370,18 @@
   "name": "Alameda County GenAI policy (Alameda County Information Technology Department)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1ZkNmp_ljV4KdU9N1bmithkwdgjZZJau1/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Albany resolution 2026-13 CDT Microsoft 365 GCC G5 ELA.md",
+  "folder": false,
+  "id": "17CSVYTcRdF9szx9ZudMYLrL-Bw-YTSOC",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:17.704Z",
+  "name": "Albany resolution 2026-13 CDT Microsoft 365 GCC G5 ELA (City of Albany, 2026-04-06)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/17CSVYTcRdF9szx9ZudMYLrL-Bw-YTSOC/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -130,6 +442,18 @@
   "name": "Attorney General Bagley-Keene Open Meeting Act Guide 2026 (California Attorney General)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1ZNoGts3nCgs-Zr7rwAll_T5gZkP6rsO3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 BCP 2024-25 Air Resources Board PM2.5 standard modeling and HPC.md",
+  "folder": false,
+  "id": "1ROwCACgxyhepCiLZanbNK2LHhxcTev-6",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:19.552Z",
+  "name": "BCP 2024-25 Air Resources Board PM2.5 standard modeling and HPC (California Department of Finance, 2024-01-04)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1ROwCACgxyhepCiLZanbNK2LHhxcTev-6/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -266,6 +590,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-17 BCP 2026-27 May Revision Corrections electronic health record clinical AI agent.md",
+  "folder": false,
+  "id": "1665z7oqNQx94yohsinWvLdOrKDxcP8QJ",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:22.357Z",
+  "name": "BCP 2026-27 May Revision Corrections electronic health record clinical AI agent (California Department of Finance, 2026-05-14)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1665z7oqNQx94yohsinWvLdOrKDxcP8QJ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 BCP 2026-27 May Revision Department of Technology Poppy digital assistant.md",
+  "folder": false,
+  "id": "1k1eEL86xQMHzJPXJ2YiCwWZD07qknT6k",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:24.208Z",
+  "name": "BCP 2026-27 May Revision Department of Technology Poppy digital assistant (California Department of Finance, 2026-05-14)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1k1eEL86xQMHzJPXJ2YiCwWZD07qknT6k/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-04 Banking Act of 1935 49 Stat 684.md",
   "folder": false,
   "id": "1Ii0m7Vw9wIbQQabyrSW-SXn94xUOEFxz",
@@ -274,6 +622,18 @@
   "name": "Banking Act of 1935 49 Stat 684 (U.S. Government Publishing Office (govinfo), United States Statutes at Large, 1935-08-23)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1Ii0m7Vw9wIbQQabyrSW-SXn94xUOEFxz/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 Beacon Economics UC systemwide economic fiscal and social impact analysis 2021.md",
+  "folder": false,
+  "id": "1TIOEl8VSlmHpS_SnYs2mGQy10UQ0s4mg",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:34.531Z",
+  "name": "Beacon Economics UC systemwide economic fiscal and social impact analysis 2021 (Beacon Economics for the University of California, 2021-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1TIOEl8VSlmHpS_SnYs2mGQy10UQ0s4mg/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -310,6 +670,18 @@
   "name": "CARB FY26-27 research solicitation slides (California Air Resources Board, 2026-06-23)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1WhQd8Sd8KUCCntoEQlYebSFrZ77tJUa-/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 CARB light-duty emission control timeline.md",
+  "folder": false,
+  "id": "1ADHQu9y26rEWZtSCFKgs920kMrg7IQr6",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:38.600Z",
+  "name": "CARB light-duty emission control timeline (California Air Resources Board, 2026-07)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1ADHQu9y26rEWZtSCFKgs920kMrg7IQr6/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -578,6 +950,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-08 CCCCO SCTP Task Force April 2024 presentation.md",
+  "folder": false,
+  "id": "1wVY0xlhaBW-g46l3fmxNmdAk0zWTEAKp",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:54:52.483Z",
+  "name": "CCCCO SCTP Task Force April 2024 presentation (California Community Colleges Chancellor's Office, 2024-04-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1wVY0xlhaBW-g46l3fmxNmdAk0zWTEAKp/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-07 CCCCO SCTP Task Force February 2024 kick-off presentation.md",
   "folder": false,
   "id": "1oVy4mUUtA_R__5IjFqKAJFpOvFIDUykR",
@@ -586,6 +970,66 @@
   "name": "CCCCO SCTP Task Force February 2024 kick-off presentation (California Community Colleges Chancellor's Office, 2024-02-21)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1oVy4mUUtA_R__5IjFqKAJFpOvFIDUykR/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-08 CCCCO SCTP Task Force March 2024 presentation.md",
+  "folder": false,
+  "id": "1oDQsE0gdL6gmVeWVUJbGOjc5E9S6Awlx",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:54:54.334Z",
+  "name": "CCCCO SCTP Task Force March 2024 presentation (California Community Colleges Chancellor's Office, 2024-03-14)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1oDQsE0gdL6gmVeWVUJbGOjc5E9S6Awlx/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-08 CCCCO SCTP Task Force May 2024 presentation.md",
+  "folder": false,
+  "id": "1UuHrnYqlfSVTA91d5eMxdD1xPLBmlCPy",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:54:56.711Z",
+  "name": "CCCCO SCTP Task Force May 2024 presentation (California Community Colleges Chancellor's Office, 2024-05-09)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1UuHrnYqlfSVTA91d5eMxdD1xPLBmlCPy/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-08 CCCCO SCTP Task Force meeting recap August 2024.md",
+  "folder": false,
+  "id": "1VPM6glFRhMv1sWA0m76mWZksESWNGfit",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:54:58.633Z",
+  "name": "CCCCO SCTP Task Force meeting recap August 2024 (California Community Colleges Chancellor's Office, 2024-08-07)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1VPM6glFRhMv1sWA0m76mWZksESWNGfit/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-08 CCCCO SCTP Task Force meeting recap September 2024.md",
+  "folder": false,
+  "id": "1hzSJlmzeEDY0UlKTcwMjAgg5ajJqebci",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:00.403Z",
+  "name": "CCCCO SCTP Task Force meeting recap September 2024 (California Community Colleges Chancellor's Office, 2024-09-11)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1hzSJlmzeEDY0UlKTcwMjAgg5ajJqebci/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-08 CCCCO SCTP final memo task force outcomes and next steps September 2024.md",
+  "folder": false,
+  "id": "12oR87EWni5mnAyYg4EFCR6m99I8xa1P3",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:02.342Z",
+  "name": "CCCCO SCTP final memo task force outcomes and next steps September 2024 (California Community Colleges Chancellor's Office)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/12oR87EWni5mnAyYg4EFCR6m99I8xa1P3/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -662,6 +1106,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-17 CDT SDC Rate Reassessment Report 2023.md",
+  "folder": false,
+  "id": "1T5EFDaWrckBr8lr1iQDs5-OtlDqwM91Y",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:26.018Z",
+  "name": "CDT SDC Rate Reassessment Report 2023 (California Department of Technology, 2023-01-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1T5EFDaWrckBr8lr1iQDs5-OtlDqwM91Y/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-19 CDT State IT class career path salary ranges 2023-07-01.md",
   "folder": false,
   "id": "19RaXwlvXNw_kqzA22H4gz3PTupVqtFW6",
@@ -694,6 +1150,18 @@
   "name": "CDT TFAIA definitions review 2027 (California Department of Technology, 2026-11-17)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1KYT-epZ18EaGPkgJHd0bAa1xMIMjPj5Q/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 CEC DAWG known loads presentation 2026-08-12.md",
+  "folder": false,
+  "id": "1Qj0xQUXqh_fGHJIqUFiDAhR8HuQV3Gv8",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:40.427Z",
+  "name": "CEC DAWG known loads presentation 2026-08-12 (California Energy Commission, 2026-08-12)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Qj0xQUXqh_fGHJIqUFiDAhR8HuQV3Gv8/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -758,6 +1226,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-19 CPUC ALJ ruling A.24-11-007 seeking comments on proceeding status 2026-08-07.md",
+  "folder": false,
+  "id": "1CVqk8k_7xUGgLudnL-GNDJQ5TfAnal3J",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:10.113Z",
+  "name": "CPUC ALJ ruling A.24-11-007 seeking comments on proceeding status 2026-08-07 (California Public Utilities Commission, 2026-08-07)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1CVqk8k_7xUGgLudnL-GNDJQ5TfAnal3J/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-14 CPUC Decision 05-11-028 SBC AT&T merger CETF.md",
   "folder": false,
   "id": "11UDIcAd4JGfDLnY-YvD8vvN1BIdgY7MQ",
@@ -778,6 +1258,18 @@
   "name": "CPUC Decision 05-11-029 Verizon MCI CETF (California Public Utilities Commission, 2005-11-18)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1lleqpjOukb0fpbVSQAcS-Mbq_W2ZoQDZ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC Decision 24-09-020 energization timelines.md",
+  "folder": false,
+  "id": "1F73EFQoGaonihHk2YY1zMBsSywO-LWCu",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:12.455Z",
+  "name": "CPUC Decision 24-09-020 energization timelines (California Public Utilities Commission, 2024-09-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1F73EFQoGaonihHk2YY1zMBsSywO-LWCu/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -826,6 +1318,162 @@
   "name": "CPUC Decision 26-08-033 Charter Cox merger (California Public Utilities Commission, 2026-08-13)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1TtPh4AGsImFe_VqEvV_Bo_YaAIRK0Itr/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC Decision 26-09-016 extending A.24-11-007 deadline.md",
+  "folder": false,
+  "id": "10W6uf6OyoyJsKA9OL1i0NyEs0gcfQtLZ",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:14.292Z",
+  "name": "CPUC Decision 26-09-016 extending A.24-11-007 deadline (California Public Utilities Commission, 2026-09-03)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/10W6uf6OyoyJsKA9OL1i0NyEs0gcfQtLZ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC Draft Resolution E-5455 PG&E Google 250 MW transmission energization 2026-10-08.md",
+  "folder": false,
+  "id": "1CIjsnDf1LShxxRgDPhZcRw4hMdvzxky_",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:16.200Z",
+  "name": "CPUC Draft Resolution E-5455 PG&E Google 250 MW transmission energization 2026-10-08 (California Public Utilities Commission, 2026-10-08)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1CIjsnDf1LShxxRgDPhZcRw4hMdvzxky_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC Resolution E-5420 PG&E STACK Infrastructure 90 MW transmission energization.md",
+  "folder": false,
+  "id": "15SGnH3Br7ar2X1UI2WYSnrLZXrIFZpqd",
+  "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "modified": "2026-12-21T11:55:18.052Z",
+  "name": "CPUC Resolution E-5420 PG&E STACK Infrastructure 90 MW transmission energization (California Public Utilities Commission, 2025-10-30)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/document/d/15SGnH3Br7ar2X1UI2WYSnrLZXrIFZpqd/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC Resolution E-5433 PG&E Menlo Equities 49 MW transmission energization.md",
+  "folder": false,
+  "id": "1vRWMkJTBvR462xT0s99kcpUIaWj-E4SA",
+  "mime": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+  "modified": "2026-12-21T11:55:20.285Z",
+  "name": "CPUC Resolution E-5433 PG&E Menlo Equities 49 MW transmission energization (California Public Utilities Commission, 2026-03-19)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/document/d/1vRWMkJTBvR462xT0s99kcpUIaWj-E4SA/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC Resolution E-5439 PG&E Microsoft SJC02 90 MW transmission energization.md",
+  "folder": false,
+  "id": "1kdS-wPYvNlP35Fu5qb3o1QrWUtW8aY_n",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:22.039Z",
+  "name": "CPUC Resolution E-5439 PG&E Microsoft SJC02 90 MW transmission energization (California Public Utilities Commission, 2026-01-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1kdS-wPYvNlP35Fu5qb3o1QrWUtW8aY_n/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC data center workshop presentations R.26-04-009 2026-11-05.md",
+  "folder": false,
+  "id": "1j80OxW7YoaTFxeuSRKtu92c8z1n6ezVq",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:26.942Z",
+  "name": "CPUC data center workshop presentations R.26-04-009 2026-11-05 (California Public Utilities Commission, 2026-11-10)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1j80OxW7YoaTFxeuSRKtu92c8z1n6ezVq/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC proposed Order Instituting Rulemaking SB 886 data center interconnection R.26-12-012.md",
+  "folder": false,
+  "id": "1FXEaZO-04wUmaQ4XCaRMo7rcqbOfQFOv",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:28.812Z",
+  "name": "CPUC proposed Order Instituting Rulemaking SB 886 data center interconnection R.26-12-012 (California Public Utilities Commission, 2026-11-30)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1FXEaZO-04wUmaQ4XCaRMo7rcqbOfQFOv/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC proposed decision Rev 1 SB 254 energization auditor and remedial actions R.24-01-018.md",
+  "folder": false,
+  "id": "1L78ZfiWYiFuPJJZPI064BP9eD8qOJd_X",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:30.660Z",
+  "name": "CPUC proposed decision Rev 1 SB 254 energization auditor and remedial actions R.24-01-018 (California Public Utilities Commission, 2026-12-15)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1L78ZfiWYiFuPJJZPI064BP9eD8qOJd_X/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC staff Energization and Data Centers Little Hoover Commission 2025-12.md",
+  "folder": false,
+  "id": "1HYGHVUIBl79HZeMW1rte9VXyPx2_vSUm",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:32.497Z",
+  "name": "CPUC staff Energization and Data Centers Little Hoover Commission 2025-12 (California Public Utilities Commission (Internet Archive capture 2026-02-03), 2025-12-10)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1HYGHVUIBl79HZeMW1rte9VXyPx2_vSUm/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC voting meeting results 2026-07-16 Agenda 3584.md",
+  "folder": false,
+  "id": "14VAmAJMHxVp_LiFACNeaDa9OJzJfM2N9",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:34.289Z",
+  "name": "CPUC voting meeting results 2026-07-16 Agenda 3584 (California Public Utilities Commission, 2026-07-16)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/14VAmAJMHxVp_LiFACNeaDa9OJzJfM2N9/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC voting meeting results 2026-11-19 Agenda 3590.md",
+  "folder": false,
+  "id": "1QumdKJS5Jqu4-wHI6hCyEsK7n819r-y3",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:35.929Z",
+  "name": "CPUC voting meeting results 2026-11-19 Agenda 3590 (California Public Utilities Commission, 2026-11-19)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1QumdKJS5Jqu4-wHI6hCyEsK7n819r-y3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 CPUC voting meeting results 2026-12-17 Agenda 3592.md",
+  "folder": false,
+  "id": "1mod6UbBm05iuiUpwISnAtTXNr0KwMkg3",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:37.672Z",
+  "name": "CPUC voting meeting results 2026-12-17 Agenda 3592 (California Public Utilities Commission, 2026-12-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1mod6UbBm05iuiUpwISnAtTXNr0KwMkg3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 Cal Advocates response opposing abeyance A.24-11-007 2026-10-20.md",
+  "folder": false,
+  "id": "1_gM-vWpKtFSopmIWqwXVAG4Gh-be5jnb",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:39.777Z",
+  "name": "Cal Advocates response opposing abeyance A.24-11-007 2026-10-20 (Public Advocates Office at the CPUC, 2026-10-20)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1_gM-vWpKtFSopmIWqwXVAG4Gh-be5jnb/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -933,7 +1581,7 @@
   "modified": "2026-11-12T19:41:12.863Z",
   "name": "CalHR 5102 Statewide Report 2026-06-30 (California Department of Human Resources, 2026-06-30)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1L9vIsTexUeg9G4oCbnoiLkFoGY3fifLD/edit?usp=drivesdk&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1L9vIsTexUeg9G4oCbnoiLkFoGY3fifLD/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -994,6 +1642,18 @@
   "name": "California Chamber of Commerce v State Air Resources Bd 2017 (California Court of Appeal, Third District, 2017)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1WMHp9u5tB3_Gd4ZCMMD8iD3MoXwIj8ne/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 California Community Colleges 2027-28 Budget and Legislative Request (Wayback 2026-11-08).md",
+  "folder": false,
+  "id": "1WJaWZedETdF55FthbNHJYBj9cX3T5HUo",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:41.541Z",
+  "name": "California Community Colleges 2027-28 Budget and Legislative Request (Wayback 2026-11-08) (California Community Colleges Chancellor's Office (Internet Archive capture 2026-11-08))",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1WJaWZedETdF55FthbNHJYBj9cX3T5HUo/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1077,7 +1737,7 @@
   "modified": "2026-12-12T00:53:47.880Z",
   "name": "Census BTOS AI Core Questions original 2023-2025 (U.S. Census Bureau)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1K0oJcTbjq7A574IAMVhin3ymfzyNVrww/edit?usp=drivesdk&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1K0oJcTbjq7A574IAMVhin3ymfzyNVrww/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -1113,7 +1773,7 @@
   "modified": "2026-12-12T00:53:51.618Z",
   "name": "Census BTOS Employment Size Class file 2026-12-03 (U.S. Census Bureau, 2026-12-03)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/19MVkwRatgqEhwJ1oC6SsedXSvOigduso/edit?usp=drivesdk&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/19MVkwRatgqEhwJ1oC6SsedXSvOigduso/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -1125,7 +1785,7 @@
   "modified": "2026-12-12T00:53:53.483Z",
   "name": "Census BTOS National file 2026-12-03 (U.S. Census Bureau, 2026-12-03)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1muKffZ8yAUAozbpJwW_-NH6nyYKZ0qIO/edit?usp=drivesdk&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1muKffZ8yAUAozbpJwW_-NH6nyYKZ0qIO/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -1137,7 +1797,7 @@
   "modified": "2026-12-12T00:53:57.320Z",
   "name": "Census BTOS State file 2026-12-03 (U.S. Census Bureau, 2026-12-03)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1RN9BqjV2uLVU3Sh5tTO_2Q907ZwB6Kpw/edit?usp=drivesdk&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1RN9BqjV2uLVU3Sh5tTO_2Q907ZwB6Kpw/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -1190,6 +1850,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-17 CoreWeave S-1 2025.md",
+  "folder": false,
+  "id": "17oRTfH3sY0W-ZCGs00JS5qMKnGkFjfAC",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:27.916Z",
+  "name": "CoreWeave S-1 2025 (CoreWeave, Inc. (filed with the SEC))",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/17oRTfH3sY0W-ZCGs00JS5qMKnGkFjfAC/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-15 County of Orange Legislative Bulletin September 2026.md",
   "folder": false,
   "id": "1W8n4j6TDAnhdfQWjI-yg6IFwUf6BiArJ",
@@ -1222,6 +1894,18 @@
   "name": "DGS IT General Provisions Cloud 402ITGP 2025-02-20 (California Department of General Services, 2025-02-20)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1fP3o0_NxIDgr5g03Pvwcx0ReaONQfvfn/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 DOE Generative AI Reference Guide v2 2024-06-14.md",
+  "folder": false,
+  "id": "1eQE_I6YVO5FySNMFQWFK8igbqvGzarr_",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:42.179Z",
+  "name": "DOE Generative AI Reference Guide v2 2024-06-14 (U.S. Department of Energy, Office of the Chief Information Officer, 2024-06-14)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1eQE_I6YVO5FySNMFQWFK8igbqvGzarr_/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1262,6 +1946,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-19 DOE P 203.1 Use of Generative AI.md",
+  "folder": false,
+  "id": "15bJCLKpFWN2bow4H8R8ahsMiGCkOt71z",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:43.496Z",
+  "name": "DOE P 203.1 Use of Generative AI (U.S. Department of Energy, 2025-12-29)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/15bJCLKpFWN2bow4H8R8ahsMiGCkOt71z/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-19 DOL TEN 07-25 AI Literacy Framework.md",
   "folder": false,
   "id": "10e2pn4GjaV9yrZoApSy3KnSmstucKh2b",
@@ -1270,6 +1966,18 @@
   "name": "DOL TEN 07-25 AI Literacy Framework (U.S. Department of Labor, Employment and Training Administration, 2026-02-13)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/10e2pn4GjaV9yrZoApSy3KnSmstucKh2b/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 Data Exchange Framework SB 660 fact sheet (Wayback 2026-09-05).md",
+  "folder": false,
+  "id": "1gVpsdCHMtRTTd7S_JMGVYCKZ-30bL9x4",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:45.183Z",
+  "name": "Data Exchange Framework SB 660 fact sheet (Wayback 2026-09-05) (California Health and Human Services Agency (Internet Archive capture 2026-09-05))",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1gVpsdCHMtRTTd7S_JMGVYCKZ-30bL9x4/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1310,6 +2018,66 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 19-SPPE-04 Adoption Order 22-0713-6 San Jose Data Center.md",
+  "folder": false,
+  "id": "1BtiaZBWD9VXyxVA8MqRECMYEECuq_r9J",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:30.370Z",
+  "name": "Energy Commission 19-SPPE-04 Adoption Order 22-0713-6 San Jose Data Center (California Energy Commission, 2022-07-14)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1BtiaZBWD9VXyxVA8MqRECMYEECuq_r9J/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 19-SPPE-04 Final EIR Part 1 San Jose Data Center.md",
+  "folder": false,
+  "id": "1mZ_IwqL1vp4bT1kRLLyTtP4fF6St4_G_",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:40.174Z",
+  "name": "Energy Commission 19-SPPE-04 Final EIR Part 1 San Jose Data Center (California Energy Commission, 2022-02-28)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1mZ_IwqL1vp4bT1kRLLyTtP4fF6St4_G_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 20-SPPE-02 Final EIR Part 1 Lafayette.md",
+  "folder": false,
+  "id": "1mozGq_1S-SpCmo3769TY8RbwpjzqsCpm",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:50.877Z",
+  "name": "Energy Commission 20-SPPE-02 Final EIR Part 1 Lafayette (California Energy Commission, 2023-10-13)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1mozGq_1S-SpCmo3769TY8RbwpjzqsCpm/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 20-SPPE-02 Order Lafayette.md",
+  "folder": false,
+  "id": "1qiJ6spjrmBtTn3NNgKygsdj-0xDP98UO",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:54:52.833Z",
+  "name": "Energy Commission 20-SPPE-02 Order Lafayette (California Energy Commission, 2023-11-09)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1qiJ6spjrmBtTn3NNgKygsdj-0xDP98UO/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 Energy Commission 2024 Power Content Labels sortable table.md",
+  "folder": false,
+  "id": "1HAeCcZuw4TxtKnG3WtQ_eP5HNxcwc5Zt",
+  "mime": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "modified": "2026-12-21T11:55:46.940Z",
+  "name": "Energy Commission 2024 Power Content Labels sortable table (California Energy Commission, 2026-01-05)",
+  "path": "CalCompute Library",
+  "url": "https://docs.google.com/spreadsheets/d/1HAeCcZuw4TxtKnG3WtQ_eP5HNxcwc5Zt/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-07 Energy Commission 2025 IEPR preliminary data center forecast.md",
   "folder": false,
   "id": "16PVaqcZ1uI1o3ojE7wTQUQfhhD7tIwhu",
@@ -1330,6 +2098,186 @@
   "name": "Energy Commission 2026 IEPR data center forecast presentation (California Energy Commission)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1SqUnyMRfeDAqhYk5vChj3pN3LQMuw9qe/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 22-SPPE-01 Final EIR Part 1 Bowers.md",
+  "folder": false,
+  "id": "1P1F5Syh2KZDZBu_Ie29M14Ss70dfSldn",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:01.439Z",
+  "name": "Energy Commission 22-SPPE-01 Final EIR Part 1 Bowers (California Energy Commission, 2023-10-20)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1P1F5Syh2KZDZBu_Ie29M14Ss70dfSldn/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 22-SPPE-01 Order Bowers.md",
+  "folder": false,
+  "id": "1dftc8FYvzwWbbjpa7r9-yYNC5JXm0YM5",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:03.359Z",
+  "name": "Energy Commission 22-SPPE-01 Order Bowers (California Energy Commission, 2023-11-09)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1dftc8FYvzwWbbjpa7r9-yYNC5JXm0YM5/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 22-SPPE-02 Fourth Revised Project Description San Jose Data Center 04.md",
+  "folder": false,
+  "id": "1w6uxVnVUnXKNE5_8YAu5aB8v35n03VkV",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:05.101Z",
+  "name": "Energy Commission 22-SPPE-02 Fourth Revised Project Description San Jose Data Center 04 (California Energy Commission, 2025-07-14)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1w6uxVnVUnXKNE5_8YAu5aB8v35n03VkV/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 22-SPPE-03 Final EIR Martin.md",
+  "folder": false,
+  "id": "1znzEbdRn1Ke0ybtHR7MYhJKwT4uIe9mG",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:09.364Z",
+  "name": "Energy Commission 22-SPPE-03 Final EIR Martin (California Energy Commission, 2024-05-29)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1znzEbdRn1Ke0ybtHR7MYhJKwT4uIe9mG/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 22-SPPE-03 Order Martin.md",
+  "folder": false,
+  "id": "13EKfPYGLkKGWt4O_wnAK3FpTSfb99CwI",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:11.812Z",
+  "name": "Energy Commission 22-SPPE-03 Order Martin (California Energy Commission, 2024-06-13)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/13EKfPYGLkKGWt4O_wnAK3FpTSfb99CwI/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 23-SPPE-01 Adoption Order STACK SVY03A.md",
+  "folder": false,
+  "id": "13OjoCRsGAYIxRuawnd0sr9kSJ4seq8bE",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:13.678Z",
+  "name": "Energy Commission 23-SPPE-01 Adoption Order STACK SVY03A (California Energy Commission, 2025-05-13)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/13OjoCRsGAYIxRuawnd0sr9kSJ4seq8bE/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 23-SPPE-01 Final IS-MND STACK SVY03A.md",
+  "folder": false,
+  "id": "1RZJfLwl8QFAbT0t6EY0Ws9tIseAhwNMj",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:18.111Z",
+  "name": "Energy Commission 23-SPPE-01 Final IS-MND STACK SVY03A (California Energy Commission, 2025-04-25)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1RZJfLwl8QFAbT0t6EY0Ws9tIseAhwNMj/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 24-SPPE-01 Draft IS-MND AVAIO Pittsburg.md",
+  "folder": false,
+  "id": "1p_-NOVsy6ROwCmaGiD4-lriVUAuxG4zu",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:23.536Z",
+  "name": "Energy Commission 24-SPPE-01 Draft IS-MND AVAIO Pittsburg (California Energy Commission, 2025-10-14)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1p_-NOVsy6ROwCmaGiD4-lriVUAuxG4zu/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 24-SPPE-01 Final IS-MND AVAIO Pittsburg.md",
+  "folder": false,
+  "id": "1weL231y_y2g6x1U6JS6nj2VKkGdtbA8L",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:26.244Z",
+  "name": "Energy Commission 24-SPPE-01 Final IS-MND AVAIO Pittsburg (California Energy Commission, 2025-11-21)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1weL231y_y2g6x1U6JS6nj2VKkGdtbA8L/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 24-SPPE-01 Order AVAIO Pittsburg.md",
+  "folder": false,
+  "id": "1HbbF-NfmWYM1sxE7T1piFeEeHcKt34w4",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:28.109Z",
+  "name": "Energy Commission 24-SPPE-01 Order AVAIO Pittsburg (California Energy Commission, 2026-06-17)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1HbbF-NfmWYM1sxE7T1piFeEeHcKt34w4/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 25-SPPE-01 Main Application Vernon.md",
+  "folder": false,
+  "id": "1GEalTqzauSnqmzODdT3aKPozqiI9dJLl",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:30.598Z",
+  "name": "Energy Commission 25-SPPE-01 Main Application Vernon (California Energy Commission, 2025-02-28)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1GEalTqzauSnqmzODdT3aKPozqiI9dJLl/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 25-SPPE-02 SPPE Application Main NorthTown.md",
+  "folder": false,
+  "id": "1Wp9eDQZM0aiP66CDFNaxG5E-tWKltbMt",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:34.478Z",
+  "name": "Energy Commission 25-SPPE-02 SPPE Application Main NorthTown (California Energy Commission, 2025-06-30)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Wp9eDQZM0aiP66CDFNaxG5E-tWKltbMt/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 26-SPPE-01 SPPE Application RB Inyokern.md",
+  "folder": false,
+  "id": "1A525tjWrrGoOzXnkP5P8aNtRIAc7O0vF",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:38.252Z",
+  "name": "Energy Commission 26-SPPE-01 SPPE Application RB Inyokern (California Energy Commission, 2026-05-08)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1A525tjWrrGoOzXnkP5P8aNtRIAc7O0vF/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 26-SPPE-02 Supplemental Revised SPPE Application Silver Creek.md",
+  "folder": false,
+  "id": "16UbdhdShwCBi61f0ERdPT1ii3Bv3fIz-",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:40.767Z",
+  "name": "Energy Commission 26-SPPE-02 Supplemental Revised SPPE Application Silver Creek (California Energy Commission, 2026-11-16)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/16UbdhdShwCBi61f0ERdPT1ii3Bv3fIz-/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Energy Commission 26-SPPE-03 SPPE Application Main and Appendix A Charcot Avenue.md",
+  "folder": false,
+  "id": "1PCl8ZKQDfyXr3aRCgGIItxsTBMwe_qrv",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:46.689Z",
+  "name": "Energy Commission 26-SPPE-03 SPPE Application Main and Appendix A Charcot Avenue (California Energy Commission, 2026-10-26)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1PCl8ZKQDfyXr3aRCgGIItxsTBMwe_qrv/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1598,6 +2546,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-19 JPL 2025 Environment Infrastructure Risk and Resilience Report.md",
+  "folder": false,
+  "id": "10ewoiXKUs5MaxGDBhVYnrScmJyM5a5nH",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:53.184Z",
+  "name": "JPL 2025 Environment Infrastructure Risk and Resilience Report (NASA Jet Propulsion Laboratory, 2025-01-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/10ewoiXKUs5MaxGDBhVYnrScmJyM5a5nH/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 Kwon et al 2023 SOSP PagedAttention vLLM.md",
+  "folder": false,
+  "id": "18_ieYsW_ARzQG-7yQIjB0D1d4Xj156zU",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:55.026Z",
+  "name": "Kwon et al 2023 SOSP PagedAttention vLLM (ACM SOSP 2023 (Internet Archive capture 2025-07-10), 2023-10-23)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/18_ieYsW_ARzQG-7yQIjB0D1d4Xj156zU/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-15 LA County AI policy framework report 2024-09-12.md",
   "folder": false,
   "id": "1hPlxZMKtTVTA9gsGcM_VdMoCpxZOcS-j",
@@ -1670,6 +2642,42 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-19 LAO 1985-86 Analysis higher education.md",
+  "folder": false,
+  "id": "1mcGzUsm3pWT5yXogk49iw1n6A46d-Ahs",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:59.874Z",
+  "name": "LAO 1985-86 Analysis higher education (Legislative Analyst's Office, 1985-02)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1mcGzUsm3pWT5yXogk49iw1n6A46d-Ahs/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 LAO 1986-87 Analysis higher education.md",
+  "folder": false,
+  "id": "1A_hd1SS4ifUJHhmtLKF_woQL91s-VX4G",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:04.210Z",
+  "name": "LAO 1986-87 Analysis higher education (Legislative Analyst's Office, 1986-02)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1A_hd1SS4ifUJHhmtLKF_woQL91s-VX4G/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 LAO 1990-91 Analysis business transportation and housing.md",
+  "folder": false,
+  "id": "1dwjcGZqrzWEuMKBoZAKzNXtdPHXx_92h",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:07.597Z",
+  "name": "LAO 1990-91 Analysis business transportation and housing (Legislative Analyst's Office, 1990-02)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1dwjcGZqrzWEuMKBoZAKzNXtdPHXx_92h/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-18 LAO 2021-22 Cal Institutes for Science and Innovation.md",
   "folder": false,
   "id": "1BjnoZMSNOwUWDO-VqgeNzRDmuf7kvmP-",
@@ -1690,6 +2698,78 @@
   "name": "LBNL 2024 US Data Center Energy Usage Report (Lawrence Berkeley National Laboratory, 2024-12-19)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1jxVi8Yl3vMwKScfZiNshzI3VDslA6YQo/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 LLNL CGC21 RFP.md",
+  "folder": false,
+  "id": "1NweK5h0VtPop_TBM6RUfD66TD19hm-jQ",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:48.503Z",
+  "name": "LLNL CGC21 RFP (Lawrence Livermore National Laboratory, Multiprogrammatic and Institutional Computing)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1NweK5h0VtPop_TBM6RUfD66TD19hm-jQ/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 LLNL El Capitan fact sheet.md",
+  "folder": false,
+  "id": "1AlAYehka4iB0WYIxjkyh8m5Q-P5Uc4HT",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:50.545Z",
+  "name": "LLNL El Capitan fact sheet (Lawrence Livermore National Laboratory)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1AlAYehka4iB0WYIxjkyh8m5Q-P5Uc4HT/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 LLNL FY2023 Site Sustainability Plan.md",
+  "folder": false,
+  "id": "1vlDS5KPO1OApk0bGCLyr5kdzi1uVEv0q",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:09.842Z",
+  "name": "LLNL FY2023 Site Sustainability Plan (Lawrence Livermore National Laboratory, 2023-09-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1vlDS5KPO1OApk0bGCLyr5kdzi1uVEv0q/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 LLNL FY2026 Energy and Water Management Narrative.md",
+  "folder": false,
+  "id": "1y9P6NPgNessOuOAMlit7KyVC9Pnfz01X",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:44.401Z",
+  "name": "LLNL FY2026 Energy and Water Management Narrative (Lawrence Livermore National Laboratory, 2026-09-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1y9P6NPgNessOuOAMlit7KyVC9Pnfz01X/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 LLNL LC facilities resources.md",
+  "folder": false,
+  "id": "1HF9aV-ynVv_nAJfJJLeOWhFpe_FlV9qX",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:52.864Z",
+  "name": "LLNL LC facilities resources (Lawrence Livermore National Laboratory, Livermore Computing)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1HF9aV-ynVv_nAJfJJLeOWhFpe_FlV9qX/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 LLNL UC Berkeley Safety in AI 2024.md",
+  "folder": false,
+  "id": "1YpRO6RnHcatDlDzRu2OyzbW3z4awWv-G",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:12.221Z",
+  "name": "LLNL UC Berkeley Safety in AI 2024 (Lawrence Livermore National Laboratory; UC Berkeley (DOE OSTI))",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1YpRO6RnHcatDlDzRu2OyzbW3z4awWv-G/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -1910,6 +2990,66 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-19 NASA Ames 5-Year Sustainability Plan FY2022-2026.md",
+  "folder": false,
+  "id": "1lKUjraJ4x-j_bqfl4IthBKodxeegI2OE",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:18.172Z",
+  "name": "NASA Ames 5-Year Sustainability Plan FY2022-2026 (NASA Ames Research Center)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1lKUjraJ4x-j_bqfl4IthBKodxeegI2OE/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 NASA JPL Master Plan draft programmatic environmental assessment 2011.md",
+  "folder": false,
+  "id": "1J_7qAaJCBcR6kKsrRP209Mgs-SZuIFOO",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:51.729Z",
+  "name": "NASA JPL Master Plan draft programmatic environmental assessment 2011 (National Aeronautics and Space Administration, 2011-10-24)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1J_7qAaJCBcR6kKsrRP209Mgs-SZuIFOO/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 NCSES NSF 26-302 Table 3 state government R&D expenditures FY 2006-24.md",
+  "folder": false,
+  "id": "1H0gew79czSZS5M6ejkV5oBlhe6EPlbi7",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:53.328Z",
+  "name": "NCSES NSF 26-302 Table 3 state government R&D expenditures FY 2006-24 (National Center for Science and Engineering Statistics, NSF)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1H0gew79czSZS5M6ejkV5oBlhe6EPlbi7/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 NCSES NSF 26-316 Table 60 federal R&D obligations by state FY 2024.md",
+  "folder": false,
+  "id": "11bijUOo3--w7T8B02zwHA4iDJTBVPYlm",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:55.068Z",
+  "name": "NCSES NSF 26-316 Table 60 federal R&D obligations by state FY 2024 (National Center for Science and Engineering Statistics, NSF)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/11bijUOo3--w7T8B02zwHA4iDJTBVPYlm/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 NCSES NSF 27-308 Table 5 higher education R&D by state FY 2025.md",
+  "folder": false,
+  "id": "1k9TICFZ5Mtd8BONRfVR6N9Pj9VovT-kD",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:56.851Z",
+  "name": "NCSES NSF 27-308 Table 5 higher education R&D by state FY 2025 (National Center for Science and Engineering Statistics, NSF)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1k9TICFZ5Mtd8BONRfVR6N9Pj9VovT-kD/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-15 NERSC AI software usage NAIRR workshop talk.md",
   "folder": false,
   "id": "1MAtgPF2kfYQBa_fWS5syy9UHUnEu9evb",
@@ -1958,6 +3098,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-11-05 NIST AI RMF 1.0.md",
+  "folder": false,
+  "id": "1MxW1Gl11txbzSJwM9pdNZ4QJOoOdY3N_",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:54:50.012Z",
+  "name": "NIST AI RMF 1.0 (National Institute of Standards and Technology, 2023-01-26)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1MxW1Gl11txbzSJwM9pdNZ4QJOoOdY3N_/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-07 NM LFC supercomputer and NMCAC evaluation 2009-05-12.md",
   "folder": false,
   "id": "192MPG9TM9ItIDRLPzGURs7btGacDamIi",
@@ -1978,6 +3130,18 @@
   "name": "NMCAC Bowles STTC presentation 2011-07-21 (New Mexico Computing Applications Center, 2011-07-21)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1EBDPDG8XiAFswSK0V9NGbubtLnbRYs3v/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 NOAA OCM sea level rise inundation mapping methods.md",
+  "folder": false,
+  "id": "1VQRpc-G2BFCE6H7E-XE-botRHUcUzuBb",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:19.927Z",
+  "name": "NOAA OCM sea level rise inundation mapping methods (NOAA Office for Coastal Management)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1VQRpc-G2BFCE6H7E-XE-botRHUcUzuBb/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -2042,6 +3206,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-19 Newkirk et al 2025 H100 node power models Environmental Research Energy.md",
+  "folder": false,
+  "id": "1J874LNaflACsXNtemHcFvKFt1z8owPNc",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:21.839Z",
+  "name": "Newkirk et al 2025 H100 node power models Environmental Research Energy (Environmental Research: Energy (OSTI copy), 2025)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1J874LNaflACsXNtemHcFvKFt1z8owPNc/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-06 Newsom SB 1047 veto message 2024-09-29 (web).md",
   "folder": false,
   "id": "1P_QtASHBF3lROeWa0o_HISv9e7jMf1xe",
@@ -2062,6 +3238,18 @@
   "name": "OMB M-25-21 Accelerating federal use of AI (Office of Management and Budget)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1onn_dC4zVl4ZwDxUZuao-KsdQp_szEHU/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 ORI generative AI guidance 2026-08.md",
+  "folder": false,
+  "id": "1Mtq7mh8kXaMKCnv-OKRtGOIzuSkhWuAP",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:23.687Z",
+  "name": "ORI generative AI guidance 2026-08 (U.S. Department of Health and Human Services, Office of Research Integrity, 2026-08)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Mtq7mh8kXaMKCnv-OKRtGOIzuSkhWuAP/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -2150,6 +3338,66 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-19 PG&E A.24-11-007 Electric Rule 30 prepared testimony 2024-11-21.md",
+  "folder": false,
+  "id": "17sl2c17zgSZZzGSFsrn0jrwCdKmFEhJA",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:25.494Z",
+  "name": "PG&E A.24-11-007 Electric Rule 30 prepared testimony 2024-11-21 (Pacific Gas and Electric Company, 2024-11-21)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/17sl2c17zgSZZzGSFsrn0jrwCdKmFEhJA/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 PG&E A.24-11-007 supplemental testimony Rule 30 updates 2026.md",
+  "folder": false,
+  "id": "1JK8Pql5Wve-75CUd_BI5Ub2EH9sVL-7T",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:58.568Z",
+  "name": "PG&E A.24-11-007 supplemental testimony Rule 30 updates 2026 (Pacific Gas and Electric Company, 2026)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1JK8Pql5Wve-75CUd_BI5Ub2EH9sVL-7T/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 PG&E Biannual Energization Report R.24-01-018 2026-09-30.md",
+  "folder": false,
+  "id": "1NIvYW8lFJusCU0e2Kr5j-ZEIlJYCKC1R",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:57:00.492Z",
+  "name": "PG&E Biannual Energization Report R.24-01-018 2026-09-30 (Pacific Gas and Electric Company, 2026-09-30)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1NIvYW8lFJusCU0e2Kr5j-ZEIlJYCKC1R/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-19 PG&E motion to hold A.24-11-007 in abeyance 2026-10-05.md",
+  "folder": false,
+  "id": "1ZE2LlM4Qm8RDk8sRRxP9zUq5du9AjCIA",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:27.210Z",
+  "name": "PG&E motion to hold A.24-11-007 in abeyance 2026-10-05 (Pacific Gas and Electric Company, 2026-10-05)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1ZE2LlM4Qm8RDk8sRRxP9zUq5du9AjCIA/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 PG&E response to Cal Advocates data request 015-Q004 A.24-11-007 2026-01-13.md",
+  "folder": false,
+  "id": "1LoXUUrZaYDyMRTDbrnW9VJljNxWMUhYB",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:57:02.311Z",
+  "name": "PG&E response to Cal Advocates data request 015-Q004 A.24-11-007 2026-01-13 (Pacific Gas and Electric Company, 2026-01-13)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1LoXUUrZaYDyMRTDbrnW9VJljNxWMUhYB/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-15 Placer County Microsoft licensing agreement memo.md",
   "folder": false,
   "id": "1B3BEzrnYcZK544MC00fehuqm7u2NK_ue",
@@ -2181,7 +3429,7 @@
   "modified": "2026-12-12T00:52:57.039Z",
   "name": "RAND SL3 controls Appendix B (RAND Corporation, 2026-06-16)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1dsFWwBDDolJAx8VPGRJLd5u-OeLiJRhJ/edit?usp=drivesdk&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1dsFWwBDDolJAx8VPGRJLd5u-OeLiJRhJ/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -2193,7 +3441,7 @@
   "modified": "2026-12-12T00:52:58.907Z",
   "name": "RAND SL3 threat model Appendix A (RAND Corporation, 2026-06-16)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/spreadsheets/d/1rqUps1JTeflW8WfJaIeyPpftMBbvdGcB/edit?usp=drivesdk&rtpof=true&sd=true"
+  "url": "https://docs.google.com/spreadsheets/d/1rqUps1JTeflW8WfJaIeyPpftMBbvdGcB/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -2206,6 +3454,42 @@
   "name": "Rivas Assembly Daily Journal 2023-06-30 (web) (California State Assembly, Office of the Chief Clerk, 2023-06-30)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1bdEJtq7Y2CBsGGXvLujgB-JHZ-i4zkyz/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Riverside Public Utilities Schedule A.md",
+  "folder": false,
+  "id": "13IrIBk10eEC5IgYAD5sKrZg2BzJBGn9m",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:54.625Z",
+  "name": "Riverside Public Utilities Schedule A (City of Riverside, Riverside Public Utilities, 2024-01-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/13IrIBk10eEC5IgYAD5sKrZg2BzJBGn9m/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Riverside Public Utilities Schedule D.md",
+  "folder": false,
+  "id": "1jE9UXZsN9rdmhcJC5KlsFXEvum7FiPra",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:56.569Z",
+  "name": "Riverside Public Utilities Schedule D (City of Riverside, Riverside Public Utilities, 2024-01-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1jE9UXZsN9rdmhcJC5KlsFXEvum7FiPra/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 Riverside Public Utilities Schedule TOU.md",
+  "folder": false,
+  "id": "1Iy8fTCviOs-_OVS53kmdBhbChfyW_OLB",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:55:58.221Z",
+  "name": "Riverside Public Utilities Schedule TOU (City of Riverside, Riverside Public Utilities, 2024-01-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Iy8fTCviOs-_OVS53kmdBhbChfyW_OLB/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -2390,6 +3674,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-19 SCE data center tracking and forecasting CEC DAWG 2025-07-16.md",
+  "folder": false,
+  "id": "1biKNDWVzTzK90XtDKGpAzf_MotP9KqVG",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:28.860Z",
+  "name": "SCE data center tracking and forecasting CEC DAWG 2025-07-16 (Southern California Edison, 2025-07-18)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1biKNDWVzTzK90XtDKGpAzf_MotP9KqVG/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 SDG&E Biannual Energization Report R.24-01-018 2026-09-30.md",
+  "folder": false,
+  "id": "1HA2hg_JU9SM5x8yrRYDhKHqviVLMutYG",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:57:03.964Z",
+  "name": "SDG&E Biannual Energization Report R.24-01-018 2026-09-30 (San Diego Gas & Electric, 2026-09-30)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1HA2hg_JU9SM5x8yrRYDhKHqviVLMutYG/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-29 SIMM 140 Cloud Security Guide 2026-08.md",
   "folder": false,
   "id": "1wNBPI0YnQ7L8GhT1N7UUjBpy8pjFbszl",
@@ -2433,7 +3741,7 @@
   "modified": "2026-11-30T08:48:55.479Z",
   "name": "SIMM 5310-C Privacy Threshold and Impact Assessments (California Department of Technology)",
   "path": "CalCompute Library",
-  "url": "https://docs.google.com/document/d/18eM2V1j9XSPcUiZluJb8EGXnVMQ5H8Fd/edit?usp=drivesdk&rtpof=true&sd=true"
+  "url": "https://docs.google.com/document/d/18eM2V1j9XSPcUiZluJb8EGXnVMQ5H8Fd/edit?usp=drivesdk&ouid=107463650130268862173&rtpof=true&sd=true"
  },
  {
   "bot": "writes",
@@ -2446,6 +3754,18 @@
   "name": "San Francisco COIT technology proposals March 2026 (City and County of San Francisco, 2026-03-06)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1AxQCfZ7dDOyjtNRL6UpYr1I1OIriMIxl/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 Sandia 2024 Annual Site Environmental Report SNL-CA.md",
+  "folder": false,
+  "id": "1Fdwg30tSZhdYYKzvASqImC4vSz1TLHj4",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:57:08.375Z",
+  "name": "Sandia 2024 Annual Site Environmental Report SNL-CA (Sandia National Laboratories, 2025-09-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1Fdwg30tSZhdYYKzvASqImC4vSz1TLHj4/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -2606,6 +3926,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-19 UC Academic Senate AI Workgroup report 2026-01-05.md",
+  "folder": false,
+  "id": "1fDyobAh9HcxLhb2WX09rfMsBZEMtPpJE",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:56:30.496Z",
+  "name": "UC Academic Senate AI Workgroup report 2026-01-05 (University of California Academic Senate, 2026-01-05)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1fDyobAh9HcxLhb2WX09rfMsBZEMtPpJE/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-20 UC CNA NX nurse contract 2025-2030.md",
   "folder": false,
   "id": "1Bc_bUHvAXuWX9YG2jC_rEGscmbZ0DlB7",
@@ -2750,6 +4082,42 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-17 UC UPTE TX contract Article 1 Access.md",
+  "folder": false,
+  "id": "1AE_v1E5qmE8I8ZAuZ-EdIQorfsDEOPK3",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:56:00.025Z",
+  "name": "UC UPTE TX contract Article 1 Access (University of California)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1AE_v1E5qmE8I8ZAuZ-EdIQorfsDEOPK3/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 UC UPTE TX contract Article 15 Labor-Management Meetings.md",
+  "folder": false,
+  "id": "1rC2yThT-fpm-AsKTdjp-UALp8QXlM5Q1",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:56:01.956Z",
+  "name": "UC UPTE TX contract Article 15 Labor-Management Meetings (University of California)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1rC2yThT-fpm-AsKTdjp-UALp8QXlM5Q1/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 UC UPTE TX contract Article 16 Layoff and Reduction in Time.md",
+  "folder": false,
+  "id": "1QgwBtPCgXccj9nJ6ib_WOdfFgoZj5yx-",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:56:03.626Z",
+  "name": "UC UPTE TX contract Article 16 Layoff and Reduction in Time (University of California)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1QgwBtPCgXccj9nJ6ib_WOdfFgoZj5yx-/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-20 UC UPTE TX contract Article 19 Management Rights.md",
   "folder": false,
   "id": "1cWHGkbDeMF7G5y28QFkmCO1k8wK77A4U",
@@ -2762,6 +4130,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-17 UC UPTE TX contract Article 2 Agreement.md",
+  "folder": false,
+  "id": "1WMnOIjKCPfFZsm7JTkeDjtSjZgQYLdk9",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:56:05.252Z",
+  "name": "UC UPTE TX contract Article 2 Agreement (University of California)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1WMnOIjKCPfFZsm7JTkeDjtSjZgQYLdk9/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 UC UPTE TX contract Article 31 Positions and Appointments.md",
+  "folder": false,
+  "id": "1irHTqhi2kdkaX-YGtI3RKZ2db_xPvHDn",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:56:06.993Z",
+  "name": "UC UPTE TX contract Article 31 Positions and Appointments (University of California)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1irHTqhi2kdkaX-YGtI3RKZ2db_xPvHDn/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-20 UC UPTE TX contract Article 40 Subcontracting.md",
   "folder": false,
   "id": "1FbPznX_yIg-w-CMYRNTQL85zkGcfz4pk",
@@ -2770,6 +4162,30 @@
   "name": "UC UPTE TX contract Article 40 Subcontracting (University of California)",
   "path": "CalCompute Library",
   "url": "https://drive.google.com/file/d/1FbPznX_yIg-w-CMYRNTQL85zkGcfz4pk/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 UC UPTE TX contract Article 41 Transfer, Promotion and Reclassification.md",
+  "folder": false,
+  "id": "1F3tPeubmOsd-9ySEPVM6jwA7ojeB7PiN",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:56:08.825Z",
+  "name": "UC UPTE TX contract Article 41 Transfer, Promotion and Reclassification (University of California)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1F3tPeubmOsd-9ySEPVM6jwA7ojeB7PiN/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-17 UC UPTE TX contract Article 8 Development and Training.md",
+  "folder": false,
+  "id": "1AyrdISOwKKaEScuRLM3COWgoJf0cnwo1",
+  "mime": "application/pdf",
+  "modified": "2026-12-18T16:56:11.037Z",
+  "name": "UC UPTE TX contract Article 8 Development and Training (University of California)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1AyrdISOwKKaEScuRLM3COWgoJf0cnwo1/view?usp=drivesdk"
  },
  {
   "bot": "writes",
@@ -2822,6 +4238,18 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-08 Vision 2030 Demonstration Projects Progress and Accomplishments Report Spring 2026.md",
+  "folder": false,
+  "id": "1EX0vgnfo_19knQ5i1EzAAAcTahSK5z1E",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:55:04.258Z",
+  "name": "Vision 2030 Demonstration Projects Progress and Accomplishments Report Spring 2026 (California Community Colleges Chancellor's Office)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1EX0vgnfo_19knQ5i1EzAAAcTahSK5z1E/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-12-07 Vision 2030 Goals and Metrics October 2026.md",
   "folder": false,
   "id": "1kDQpKoseRNQS3XXI_HAEcZ51cSgLoL5K",
@@ -2870,6 +4298,30 @@
  {
   "bot": "writes",
   "by": "",
+  "copy": "raw/web/2026-12-20 WAPA DOE Small Customer Plan integrated resource plan.md",
+  "folder": false,
+  "id": "1YPxVqE5d7b6MfSibRYeu-z3-G8YeB8CA",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:57:10.146Z",
+  "name": "WAPA DOE Small Customer Plan integrated resource plan (Department of Energy (filed with Western Area Power Administration))",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1YPxVqE5d7b6MfSibRYeu-z3-G8YeB8CA/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
+  "copy": "raw/web/2026-12-20 WAPA Sierra Nevada current rates FY2027 October.md",
+  "folder": false,
+  "id": "1sawpAUWfRddqdAVQYm6AIUNNW9qadzP5",
+  "mime": "application/pdf",
+  "modified": "2026-12-21T11:57:12.101Z",
+  "name": "WAPA Sierra Nevada current rates FY2027 October (Western Area Power Administration, 2026-10-01)",
+  "path": "CalCompute Library",
+  "url": "https://drive.google.com/file/d/1sawpAUWfRddqdAVQYm6AIUNNW9qadzP5/view?usp=drivesdk"
+ },
+ {
+  "bot": "writes",
+  "by": "",
   "copy": "raw/web/2026-11-11 Washington OFM GenAI impact on state workforce.md",
   "folder": false,
   "id": "1tVwrllgj7qDHKuz4XlmjoNfuKK3rA-GV",
@@ -2910,7 +4362,7 @@
   "folder": false,
   "id": "1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ",
   "mime": "application/vnd.google-apps.document",
-  "modified": "2026-12-16T16:54:01.767Z",
+  "modified": "2026-12-21T13:45:02.481Z",
   "name": "0 - LEGISLATIVE CONTENTS",
   "path": "CalCompute Library/Legislative Sources",
   "url": "https://docs.google.com/document/d/1OkhXriCZg9QwSQ6KU4IlMOvT7XZ5qXtfLrFfzchoNnQ/edit?usp=drivesdk"

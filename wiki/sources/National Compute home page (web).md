@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, D, national-compute, public-sector-access, homepage]
 elements: [A, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://nationalcompute.com/
 rehost: no
 ---

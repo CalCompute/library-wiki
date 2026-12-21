@@ -2,8 +2,8 @@
 title: "University of Southern California"
 type: entity
 created: 2026-11-10
-updated: 2026-11-11
-source_count: 3
+updated: 2026-12-19
+source_count: 7
 tags: [institution, publisher]
 kind: institution
 ---
@@ -22,10 +22,14 @@ kind: institution
 
 ## Sources
 
-Publisher of 2 sources in this library, through USC Today.
+Publisher of 6 sources in this library, through USC Today and CARC.
 
 - [USC Today Marc and Lynne Benioff (web)](../sources/USC%20Today%20Marc%20and%20Lynne%20Benioff%20%28web%29.md)
 - [USC Today Mark Stevens returns to Board of Trustees (web)](../sources/USC%20Today%20Mark%20Stevens%20returns%20to%20Board%20of%20Trustees%20%28web%29.md)
+- [USC CARC Discovery resource overview (Wayback 2026-03-16) (web)](../sources/USC%20CARC%20Discovery%20resource%20overview%20%28Wayback%202026-03-16%29%20%28web%29.md)
+- [USC CARC Endeavour resource overview (web)](../sources/USC%20CARC%20Endeavour%20resource%20overview%20%28web%29.md)
+- [USC CARC services (web)](../sources/USC%20CARC%20services%20%28web%29.md)
+- [USC artificial intelligence general policy (web)](../sources/USC%20artificial%20intelligence%20general%20policy%20%28web%29.md)
 
 Other sources that describe it:
 

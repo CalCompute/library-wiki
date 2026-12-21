@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [B, D, E, google, nonprofits, compute-grants, cloud-credits, training]
 elements: [B, D, E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://blog.google/company-news/outreach-and-initiatives/google-org/google-org-generative-ai-accelerator-2025/
 rehost: no
 ---

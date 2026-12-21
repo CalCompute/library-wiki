@@ -7,8 +7,8 @@ source_count: 1
 tags: [D, F, G, openai, government, public-sector, chatgpt-gov, vendor]
 elements: [D, F, G]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://openai.com/global-affairs/introducing-openai-for-government/
 rehost: no
 ---

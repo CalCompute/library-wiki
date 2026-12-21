@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, G, govai, local-government, public-sector-ai, pricing, vendor]
 elements: [B, G]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://govai.com/pricing
 rehost: no
 ---

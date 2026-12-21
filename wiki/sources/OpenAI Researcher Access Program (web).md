@@ -6,8 +6,8 @@ updated: 2026-10-15
 tags: [D, B, openai, compute-grants, access-process]
 elements: [D, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://grants.openai.com/prog/openai_researcher_access_program/
 rehost: no
 ---

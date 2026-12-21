@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, F, vendor, data-center, military, federal-land, energy, press-release]
 elements: [A, F]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.ameresco.com/ameresco-and-u-s-navy-partner-to-build-ai-optimized-data-center-and-energy-infrastructure-at-nas-lemoore/
 rehost: no
 ---

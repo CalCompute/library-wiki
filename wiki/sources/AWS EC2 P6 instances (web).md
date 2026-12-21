@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, B, aws, commercial-cloud, gpu, blackwell, b200, gb200, vendor]
 elements: [A, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://aws.amazon.com/ec2/instance-types/p6/
 rehost: no
 ---

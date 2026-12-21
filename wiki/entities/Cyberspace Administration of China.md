@@ -2,7 +2,7 @@
 title: "Cyberspace Administration of China"
 type: entity
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher]
 kind: institution
@@ -22,7 +22,7 @@ Cyberspace Administration of China is the publisher of this source in this wiki 
 
 ## Why they matter
 
-- China's 2023 rules for public generative AI services: non-public research exempt, shared computing power and public training data promoted, provider duties ([China Interim Measures for the Management of Generative AI Services](../sources/China%20Interim%20Measures%20for%20the%20Management%20of%20Generative%20AI%20Services%20Chinese%20%28web%29.md)).
+- China's 2023 rules for public generative AI services exempt non-public research. They promote shared computing power and public training data. They also set provider duties ([China Interim Measures for the Management of Generative AI Services](../sources/China%20Interim%20Measures%20for%20the%20Management%20of%20Generative%20AI%20Services%20Chinese%20%28web%29.md)).
 
 ## Sources
 

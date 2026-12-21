@@ -7,7 +7,7 @@ source_count: 1
 tags: [C, D, csu, genai, data-security, privacy, procurement, openai, acceptable-use]
 elements: [C, D]
 origin: web
-tier: institutional
+tier: primary
 citable: yes
 url: https://genai.calstate.edu/guidelines-safe-and-responsible-use-generative-ai-tools
 rehost: no

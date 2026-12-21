@@ -2,8 +2,8 @@
 title: "UC Riverside"
 type: entity
 created: 2026-11-01
-updated: 2026-12-15
-source_count: 14
+updated: 2026-12-21
+source_count: 16
 tags: [institution, publisher]
 kind: institution
 ---
@@ -17,7 +17,7 @@ kind: institution
 
 ## Sources
 
-Publisher of 13 sources in this library.
+Publisher of 15 sources in this library.
 
 - [CalIT2 at UCR home (web)](../sources/CalIT2%20at%20UCR%20home%20%28web%29.md)
 - [CalIT2 at UCR NEMF policies (web)](../sources/CalIT2%20at%20UCR%20NEMF%20policies%20%28web%29.md)
@@ -32,6 +32,8 @@ Publisher of 13 sources in this library.
 - [UCR profile Shane Cybart (web)](../sources/UCR%20profile%20Shane%20Cybart%20%28web%29.md)
 - [UCR receives 8 million federal grants 2026-10-19 (web)](../sources/UCR%20receives%208%20million%20federal%20grants%202026-10-19%20%28web%29.md)
 - [UC Riverside HPCC overview page (web)](../sources/UC%20Riverside%20HPCC%20overview%20page%20%28web%29.md)
+- [UCR HPCC rates (web)](../sources/UCR%20HPCC%20rates%20%28web%29.md)
+- [UC Riverside Campus decarbonization study 2024 (web)](../sources/UC%20Riverside%20Campus%20decarbonization%20study%202024%20%28web%29.md)
 
 Other sources that describe it:
 

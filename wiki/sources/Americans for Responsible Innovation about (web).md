@@ -8,7 +8,7 @@ tags: [C, F, ai-policy, advocacy, nonprofit, 501c4]
 elements: [C, F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://ari.us/about/
 rehost: no
 ---

@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, C, data-centers, energy, ratepayers, community-benefits, policy-proposals, openai]
 elements: [B, C]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://openai.com/index/setting-new-standard-responsible-ai-infrastructure/
 rehost: no
 ---

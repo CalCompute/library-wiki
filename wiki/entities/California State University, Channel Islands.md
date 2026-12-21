@@ -2,7 +2,7 @@
 title: "California State University, Channel Islands"
 type: entity
 created: 2026-11-10
-updated: 2026-11-28
+updated: 2026-12-21
 source_count: 8
 tags: [institution]
 kind: institution

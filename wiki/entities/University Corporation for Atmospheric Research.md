@@ -2,7 +2,7 @@
 title: "University Corporation for Atmospheric Research"
 type: entity
 created: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher]
 kind: institution
@@ -14,7 +14,7 @@ mirror: yes
 
 ## Bottom line
 
-- The University Corporation for Atmospheric Research (UCAR) says its "129 member colleges and universities set UCAR's overall direction" and elect its Board of Trustees ([UCAR membership and governance page](../sources/UCAR%20membership%20and%20governance%20page%20%28web%29.md)).
+- The University Corporation for Atmospheric Research (UCAR) says its "129 member colleges and universities set UCAR's overall direction". It says they also elect its Board of Trustees ([UCAR membership and governance page](../sources/UCAR%20membership%20and%20governance%20page%20%28web%29.md)).
 
 ## Why they matter
 

@@ -6,8 +6,8 @@ updated: 2026-10-15
 tags: [D, B, nvidia, compute-grants, access-process, closed-program]
 elements: [D, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.nvidia.com/en-us/industries/higher-education-research/academic-grant-program/
 rehost: no
 ---

@@ -2,8 +2,8 @@
 title: "UCLA"
 type: entity
 created: 2026-11-09
-updated: 2026-12-15
-source_count: 12
+updated: 2026-12-20
+source_count: 13
 tags: [institution, publisher]
 kind: institution
 ---
@@ -23,10 +23,11 @@ kind: institution
 - Its Teaching and Learning Center says that UCLA licenses Microsoft Copilot and Google Gemini campuswide, approved for P1 and P2 data only. UCLA tools cost students nothing, and only students 18 and older can use them ([UCLA campus AI teaching guidance (web)](../sources/UCLA%20campus%20AI%20teaching%20guidance%20%28web%29.md)).
 - Its Library keeps a research guide on AI tools. Its first page links introductions to AI chatbots and a library tutorial ([UCLA Library AI Tools guide June 2025 archived (web)](../sources/UCLA%20Library%20AI%20Tools%20guide%20June%202025%20archived%20%28web%29.md)). Its pages for students and instructors link guidance on citing AI, assignment design and fact-checking ([UCLA Library AI Tools guide Resources for Students June 2025 archived (web)](../sources/UCLA%20Library%20AI%20Tools%20guide%20Resources%20for%20Students%20June%202025%20archived%20%28web%29.md); [UCLA Library AI Tools guide Resources for Instructors June 2025 archived (web)](../sources/UCLA%20Library%20AI%20Tools%20guide%20Resources%20for%20Instructors%20June%202025%20archived%20%28web%29.md)).
 - Its Teaching and Learning Center has an Advisory Committee on AI in Teaching and Learning, set up in spring 2025 ([UCLA TLC Advisory Committee on AI in Teaching and Learning (web)](../sources/UCLA%20TLC%20Advisory%20Committee%20on%20AI%20in%20Teaching%20and%20Learning%20%28web%29.md)). Its teaching guide cites a 2024 survey. In it, 67 percent of students reported the use of generative AI tools ([UCLA TLC Using generative AI reflectively and responsibly (web)](../sources/UCLA%20TLC%20Using%20generative%20AI%20reflectively%20and%20responsibly%20%28web%29.md)).
+- Elements A and B: its Facilities Management page says an 86,000-square-foot cogeneration plant produces 85 percent of the campus's electricity. The plant generated 245,046,407 kWh in 2023 ([UCLA Facilities Cogeneration Utility Distribution (web)](../sources/UCLA%20Facilities%20Cogeneration%20Utility%20Distribution%20%28web%29.md)).
 
 ## Sources
 
-Publisher of 11 sources in this library.
+Publisher of 12 sources in this library.
 
 - [UCLA ChatGPT Enterprise campus (web)](../sources/UCLA%20ChatGPT%20Enterprise%20campus%20%28web%29.md)
 - [UCLA Samueli School Henry Samueli profile (web)](../sources/UCLA%20Samueli%20School%20Henry%20Samueli%20profile%20%28web%29.md) (profile page, by the UCLA Samueli School of Engineering)
@@ -39,6 +40,7 @@ Publisher of 11 sources in this library.
 - [UCLA TLC Advisory Committee on AI in Teaching and Learning (web)](../sources/UCLA%20TLC%20Advisory%20Committee%20on%20AI%20in%20Teaching%20and%20Learning%20%28web%29.md) (by the UCLA Teaching and Learning Center)
 - [UCLA TLC Using generative AI reflectively and responsibly (web)](../sources/UCLA%20TLC%20Using%20generative%20AI%20reflectively%20and%20responsibly%20%28web%29.md) (by the UCLA Teaching and Learning Center)
 - [UCLA Hoffman2 system overview (web)](../sources/UCLA%20Hoffman2%20system%20overview%20%28web%29.md)
+- [UCLA Facilities Cogeneration Utility Distribution (web)](../sources/UCLA%20Facilities%20Cogeneration%20Utility%20Distribution%20%28web%29.md) (by UCLA Facilities Management)
 
 Other sources that describe it:
 

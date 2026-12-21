@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, D, aws, compute-grants, startups, cloud-credits]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://aws.amazon.com/startups/credits/
 rehost: no
 ---

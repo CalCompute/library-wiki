@@ -7,8 +7,8 @@ source_count: 1
 tags: [C, D, compute-governance, compute-providers, know-your-customer, frontier-ai, cloud]
 elements: [C, D]
 origin: web
-tier: institutional
-citable: yes
+tier: preprint
+citable: yes, attributed
 url: https://arxiv.org/pdf/2403.08501
 rehost: yes
 ---

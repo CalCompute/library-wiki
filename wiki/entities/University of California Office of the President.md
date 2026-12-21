@@ -2,8 +2,8 @@
 title: "University of California Office of the President"
 type: entity
 created: 2026-10-15
-updated: 2026-12-15
-source_count: 34
+updated: 2026-12-21
+source_count: 39
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, E]
@@ -33,11 +33,14 @@ _Logo: University of California Office of the President, [home page](https://www
 - UCOP announced the UC AI Steering Committee on May 26, 2026. President Milliken is its executive sponsor. The committee "will provide periodic reports on its progress to the Board of Regents" ([UC AI Steering Committee release (web)](../sources/UC%20AI%20Steering%20Committee%20release%20%28web%29.md)).
 - UC research expenditures "exceeded $9.5 billion" in 2024, "including $5 billion in federally funded expenditures" ([UC Accountability Report 2026 research chapter (web)](../sources/UC%20Accountability%20Report%202026%20research%20chapter%20%28web%29.md), 9.1.1).
 - The Presidential Working Group on AI set eight UC Responsible AI Principles in October 2021. It recommended campus AI councils, risk assessment and public databases of higher-risk AI tools ([UC Presidential Working Group on AI final report 2021 (web)](../sources/UC%20Presidential%20Working%20Group%20on%20AI%20final%20report%202021%20%28web%29.md), pp. 8, 64-66). President Drake adopted the recommendations ([UC adopts recommendations for the responsible use of artificial intelligence (web)](../sources/UC%20adopts%20recommendations%20for%20the%20responsible%20use%20of%20artificial%20intelligence%20%28web%29.md)).
+- Its October 1998 budget request for 1999-00 asks $15 million for Internet2 and CalREN2 access and records $2 million for the California Supercomputer Center in 1997-98 ([UC 1999-2000 Budget for Current Operations (web)](../sources/UC%201999-2000%20Budget%20for%20Current%20Operations%20%28web%29.md)).
+- Elements A and B: a 2008 UCOP energy plan for UC San Francisco puts UCSF's electricity and natural gas cost at $20,149,000 in FY 2006-07. It names a UCOP bond, repaid from savings, as a funding route ([UC Office of the President Strategic Energy Plan UCSF 2008 (web)](../sources/UC%20Office%20of%20the%20President%20Strategic%20Energy%20Plan%20UCSF%202008%20%28web%29.md)).
 
 ## Sources
 
-Publisher of 34 sources in this library.
+Publisher of 39 sources in this library.
 
+- [UC Office of the President press release 2021 economic impact 82B (web)](../sources/UC%20Office%20of%20the%20President%20press%20release%202021%20economic%20impact%2082B%20%28web%29.md)
 - [Chadalapaka UC Tech award 2023](../sources/Chadalapaka%20UC%20Tech%20award%202023.md)
 - [SB-53 Assembly Privacy analysis 2025-07-08](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-07-08.md)
 - [SB-53 Assembly Privacy analysis 2025-09-05](../sources/SB-53%20Assembly%20Privacy%20analysis%202025-09-05.md)
@@ -72,3 +75,7 @@ Publisher of 34 sources in this library.
 - [UC adopts recommendations for the responsible use of artificial intelligence (web)](../sources/UC%20adopts%20recommendations%20for%20the%20responsible%20use%20of%20artificial%20intelligence%20%28web%29.md)
 - [UC Health CDI2 page (web)](../sources/UC%20Health%20CDI2%20page%20%28web%29.md)
 - [UCSC Hummingbird cluster UC Tech News (web)](../sources/UCSC%20Hummingbird%20cluster%20UC%20Tech%20News%20%28web%29.md)
+- [UC Clean Power Program 2026 IRP narrative (web)](../sources/UC%20Clean%20Power%20Program%202026%20IRP%20narrative%20%28web%29.md)
+- [UC 2025 Annual Report on Sustainable Practices (web)](../sources/UC%202025%20Annual%20Report%20on%20Sustainable%20Practices%20%28web%29.md)
+- [UC 1999-2000 Budget for Current Operations (web)](../sources/UC%201999-2000%20Budget%20for%20Current%20Operations%20%28web%29.md)
+- [UC Office of the President Strategic Energy Plan UCSF 2008 (web)](../sources/UC%20Office%20of%20the%20President%20Strategic%20Energy%20Plan%20UCSF%202008%20%28web%29.md)

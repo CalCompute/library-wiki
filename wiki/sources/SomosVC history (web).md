@@ -8,7 +8,7 @@ tags: [E, F, venture-capital, nonprofit, workforce-diversity]
 elements: [E, F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.somos.vc/about/history
 rehost: no
 ---

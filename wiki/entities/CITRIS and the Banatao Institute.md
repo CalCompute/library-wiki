@@ -2,7 +2,7 @@
 title: "CITRIS and the Banatao Institute"
 type: entity
 created: 2026-11-05
-updated: 2026-12-15
+updated: 2026-12-20
 source_count: 9
 tags: [institution, publisher]
 kind: institution
@@ -23,8 +23,8 @@ mirror: yes
 - The LAO says the state "eliminated this earmark and folded the associated funds into UC's main appropriation". UC "continues to allocate this amount of General Fund to the institutes" ([LAO 2021-22 Cal Institutes for Science and Innovation (web)](../sources/LAO%202021-22%20Cal%20Institutes%20for%20Science%20and%20Innovation%20%28web%29.md)).
 - Director Alexandre Bayen; Executive Director Camille Crittenden; Campus Directors at UC Davis, UC Merced and UC Santa Cruz ([CITRIS leadership (web)](../sources/CITRIS%20leadership%20%28web%29.md)).
 - A 16-member advisory board, mostly from companies and investment firms, with the State CIO and former Governor Gray Davis ([CITRIS advisory board (web)](../sources/CITRIS%20advisory%20board%20%28web%29.md)).
-- Its Tech Policy Initiative held a public program on "Governing AI Safety, Catastrophic Risk, and Public Harms" on Dec. 8, 2026, at UC Berkeley, with the State Chief Information Officer and a panel on SB 53 (C, D, G) ([CITRIS Tech Policy Conversation governing AI safety 2026-12-08](../sources/CITRIS%20Tech%20Policy%20Conversation%20governing%20AI%20safety%202026-12-08%20%28web%29.md)).
-- On Nov. 4, 2026, it held a forum on the legislative session with the chair of the Assembly Privacy and Consumer Protection Committee (C, D) ([CITRIS Tech Policy Conversation year in review Bauer-Kahan 2026-11-04](../sources/CITRIS%20Tech%20Policy%20Conversation%20year%20in%20review%20Bauer-Kahan%202026-11-04%20%28web%29.md)).
+- Its Tech Policy Initiative held a public program on "Governing AI Safety, Catastrophic Risk, and Public Harms" on Dec. 8, 2026, at UC Berkeley. It had the State Chief Information Officer and a panel on SB 53 (C, D, G) ([CITRIS Tech Policy Conversation governing AI safety 2026-12-08](../sources/CITRIS%20Tech%20Policy%20Conversation%20governing%20AI%20safety%202026-12-08%20%28web%29.md)).
+- On Nov. 4, 2026, it held a forum on the legislative session. The chair of the Assembly Privacy and Consumer Protection Committee joined it (C, D) ([CITRIS Tech Policy Conversation year in review Bauer-Kahan 2026-11-04](../sources/CITRIS%20Tech%20Policy%20Conversation%20year%20in%20review%20Bauer-Kahan%202026-11-04%20%28web%29.md)).
 
 ## Sources
 

@@ -8,7 +8,7 @@ tags: [C, governor-2026, becerra, newsom, ai-regulation, executive-order, legisl
 elements: [C]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.politico.com/news/2026/12/03/becerra-newsom-tougher-ai-rules-01190808
 rehost: no
 ---

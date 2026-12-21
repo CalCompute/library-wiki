@@ -8,7 +8,7 @@ tags: [A, B, D, F, texas, data-center, sovereign-ai, news]
 elements: [A, B, D, F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://communityimpact.com/bryan-college-station/education/reveille-ai-compute-center-to-serve-texas-a-m-rellis-by-the-end-of-2027/
 rehost: no
 ---

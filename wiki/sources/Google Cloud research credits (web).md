@@ -6,8 +6,8 @@ updated: 2026-10-15
 tags: [D, B, google, compute-grants, access-process]
 elements: [D, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://edu.google.com/programs/credits/research/
 rehost: no
 ---

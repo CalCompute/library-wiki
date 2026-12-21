@@ -8,7 +8,7 @@ tags: [A, C, D, norc, cradle-to-career, data-enclave, restricted-data, secure-re
 elements: [A, C, D]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.norc.org/research/projects/california-cradle-to-career-data-enclave.html
 rehost: no
 ---

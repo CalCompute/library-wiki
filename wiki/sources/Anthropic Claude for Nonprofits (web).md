@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [B, D, E, anthropic, nonprofits, discounts, training]
 elements: [B, D, E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.anthropic.com/news/claude-for-nonprofits
 rehost: no
 ---

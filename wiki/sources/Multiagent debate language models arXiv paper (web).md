@@ -7,8 +7,8 @@ source_count: 1
 tags: [language-models, multiagent-debate, factuality, reasoning, preprint]
 elements: []
 origin: web
-tier: institutional
-citable: yes
+tier: preprint
+citable: yes, attributed
 url: https://arxiv.org/abs/2305.14325
 rehost: yes
 ---

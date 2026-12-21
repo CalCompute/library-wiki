@@ -2,8 +2,8 @@
 title: "San Diego Supercomputer Center"
 type: entity
 created: 2026-10-15
-updated: 2026-12-15
-source_count: 21
+updated: 2026-12-19
+source_count: 22
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F]
@@ -29,7 +29,7 @@ elements: [A, B, C, D, F]
 
 ## Sources
 
-Publisher of 21 sources in this library.
+Publisher of 22 sources in this library.
 
 - [SDSC colocation services (web)](../sources/SDSC%20colocation%20services%20%28web%29.md)
 - [SDSC colocation terms of service 2022 (web)](../sources/SDSC%20colocation%20terms%20of%20service%202022%20%28web%29.md)
@@ -52,3 +52,4 @@ Publisher of 21 sources in this library.
 - [SDSC Cosmos user guide (web)](../sources/SDSC%20Cosmos%20user%20guide%20%28web%29.md)
 - [SDSC high-performance computing services page (web)](../sources/SDSC%20high-performance%20computing%20services%20page%20%28web%29.md)
 - [SDSC Comet atmospheric river ensemble news (web)](../sources/SDSC%20Comet%20atmospheric%20river%20ensemble%20news%20%28web%29.md)
+- [SDSC Wildfire Science and Technology Commons release 2025-07-29 (web)](../sources/SDSC%20Wildfire%20Science%20and%20Technology%20Commons%20release%202025-07-29%20%28web%29.md)

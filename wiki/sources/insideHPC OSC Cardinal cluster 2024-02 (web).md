@@ -8,7 +8,7 @@ tags: [A, ohio, osc, state-compute, hardware, gpu, newswire]
 elements: [A]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://web.archive.org/web/20260123104248id_/https://insidehpc.com/2024/02/ohio-supercomputer-center-announces-cardinal-hpc-cluster-doubles-ai-processing/
 rehost: no
 ---

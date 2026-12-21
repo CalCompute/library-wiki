@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, E, data-centers, energy, ratepayers, community-benefits, openai, georgia]
 elements: [B, E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://openai.com/index/building-ai-infrastructure-with-the-effingham-county-community/
 rehost: no
 ---

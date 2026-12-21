@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, B, aws, commercial-cloud, gpu, h100, h200, vendor]
 elements: [A, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://aws.amazon.com/ec2/instance-types/p5/
 rehost: no
 ---

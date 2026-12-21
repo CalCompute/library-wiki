@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, oracle, oci, commercial-cloud, service-limits, gpu, vendor]
 elements: [A]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://docs.oracle.com/iaas/Content/General/service-limits/default.htm
 rehost: no
 ---

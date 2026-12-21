@@ -7,8 +7,8 @@ source_count: 1
 tags: [D, resource-allocation, fairness, credits, scheduling, preprint]
 elements: [D]
 origin: web
-tier: institutional
-citable: yes
+tier: preprint
+citable: yes, attributed
 url: https://ar5iv.labs.arxiv.org/html/2305.17222
 rehost: no
 ---

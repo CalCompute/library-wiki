@@ -2,7 +2,7 @@
 title: "Office of the Governor of New York"
 type: entity
 created: 2026-11-11
-updated: 2026-12-15
+updated: 2026-12-20
 source_count: 6
 tags: [institution, publisher]
 kind: institution
@@ -14,7 +14,7 @@ mirror: yes
 
 ## Bottom line
 
-- The Office of the Governor of New York publishes the Governor's press releases. Its release of May 9, 2025 reports "$90 million in capital funding" for Empire AI in the FY 2026 budget ([Hochul Empire AI expansion 2025-05-09 (web)](../sources/Hochul%20Empire%20AI%20expansion%202025-05-09%20%28web%29.md)).
+- The Office of the Governor of New York publishes the Governor's press releases. Its May 9, 2025 release reports "$90 million in capital funding" for Empire AI in the FY 2026 budget ([Hochul Empire AI expansion 2025-05-09 (web)](../sources/Hochul%20Empire%20AI%20expansion%202025-05-09%20%28web%29.md)).
 
 ## Why they matter
 

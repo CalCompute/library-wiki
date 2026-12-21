@@ -7,8 +7,8 @@ source_count: 1
 tags: [E, anthropic, certification, workforce-training, vendor]
 elements: [E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://anthropic-partners.skilljar.com/claude-certified-architect-foundations-certification
 rehost: no
 ---

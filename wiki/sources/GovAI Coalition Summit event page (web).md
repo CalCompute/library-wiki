@@ -8,7 +8,7 @@ tags: [B, F, G, govai-coalition, public-sector-ai, procurement, event, data-cent
 elements: [B, F, G]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://events.govtech.com/GovAI-Coalition-Summit
 rehost: no
 ---

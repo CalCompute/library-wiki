@@ -6,7 +6,7 @@ updated: 2026-11-09
 tags: [D, security, zero-trust, compliance, vendor]
 elements: [D]
 origin: web
-tier: trade
+tier: corporate
 citable: no
 url: https://quantzero.io
 rehost: no

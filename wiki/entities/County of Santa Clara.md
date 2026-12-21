@@ -2,7 +2,7 @@
 title: "County of Santa Clara"
 type: entity
 created: 2026-12-08
-updated: 2026-12-08
+updated: 2026-12-20
 source_count: 6
 tags: [institution, publisher]
 kind: institution

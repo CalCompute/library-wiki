@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [A, B, F, nvidia, nairr, in-kind, partnerships]
 elements: [A, B, F]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://blogs.nvidia.com/blog/2024/01/24/national-ai-research-resource-pilot/
 rehost: no
 ---

@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, B, microsoft, azure, commercial-cloud, pricing, gpu, h100, california, vendor]
 elements: [A, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://prices.azure.com/api/retail/prices?$filter=armSkuName%20eq%20%27Standard_ND96isr_H100_v5%27%20and%20priceType%20eq%20%27Consumption%27
 rehost: no
 ---

@@ -7,8 +7,8 @@ source_count: 1
 tags: [E, openai, workforce-training, certification, csu, teachers, vendor]
 elements: [E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://openai.com/index/openai-certificate-courses/
 rehost: no
 ---

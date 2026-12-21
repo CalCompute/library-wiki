@@ -8,7 +8,7 @@ tags: [E, F, community-colleges, csu, google, microsoft, adobe, ibm, nvidia, ai-
 elements: [E, F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://calmatters.org/education/2025/08/ai-schools-universities-save-jobs/
 rehost: no
 ---

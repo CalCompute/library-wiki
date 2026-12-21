@@ -2,7 +2,7 @@
 title: "EuroHPC Joint Undertaking"
 type: entity
 created: 2026-11-11
-updated: 2026-12-15
+updated: 2026-12-20
 source_count: 4
 tags: [institution, publisher, europe]
 kind: institution
@@ -26,6 +26,7 @@ mirror: yes
 - It owns the LUMI supercomputer in Kajaani, Finland, which hosts the LUMI AI Factory ([LUMI AI Factory first services 2025-10-06](../sources/LUMI%20AI%20Factory%20first%20services%20release%202025-10-06%20%28web%29.md)).
 
 - Element E: the JU funds EuroCC 3 and CASTIEL 3 for three years from 1 April 2026. They coordinate 36 National Competence Centres, "a one-stop shop for HPC-related expertise, services, and training" ([EuroHPC JU EuroCC 3 and CASTIEL 3 release 2026-08-31](../sources/EuroHPC%20JU%20EuroCC%203%20and%20CASTIEL%203%20release%202026-08-31%20%28web%29.md)).
+- Elements A and D: the Commission says access to the AI Factories prioritises "AI startups and SMEs". It also says the Joint Undertaking "provides access to the computing time and support services" ([European Commission AI Factories policy page (web)](../sources/EU%20AI%20Factories%20%28web%29.md)).
 
 ## Sources
 

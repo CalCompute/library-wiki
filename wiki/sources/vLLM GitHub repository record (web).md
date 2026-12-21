@@ -8,7 +8,7 @@ tags: [A, open-source, inference, vllm, github]
 elements: [A]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://api.github.com/repos/vllm-project/vllm
 rehost: no
 ---

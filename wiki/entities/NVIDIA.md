@@ -2,7 +2,7 @@
 title: "NVIDIA"
 type: entity
 created: 2026-10-15
-updated: 2026-12-02
+updated: 2026-12-20
 source_count: 10
 tags: [institution, publisher]
 kind: institution

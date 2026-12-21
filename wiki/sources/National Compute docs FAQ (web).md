@@ -7,8 +7,8 @@ source_count: 1
 tags: [B, D, national-compute, compute-market, pricing, access]
 elements: [B, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://docs.nationalcompute.com/faq/
 rehost: no
 ---

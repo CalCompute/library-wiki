@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, B, D, inference, open-weight, usage, pricing]
 elements: [A, B, D]
 origin: web
-tier: trade
-citable: yes
+tier: preprint
+citable: yes, attributed
 url: https://arxiv.org/pdf/2601.10088
 rehost: no
 ---

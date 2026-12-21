@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, E, F, nvidia, nps, gpu, military, higher-education, vendor]
 elements: [A, E, F]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://blogs.nvidia.com/blog/naval-postgraduate-school-dgx-ai-supercomputer/
 rehost: no
 ---

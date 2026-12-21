@@ -8,7 +8,7 @@ tags: [A, open-source, coding-agent, github]
 elements: [A]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://api.github.com/repositories/975734319
 rehost: no
 ---

@@ -6,7 +6,7 @@ updated: 2026-11-05
 tags: [E, G, definitions, training, development, vendor-blog]
 elements: [E, G]
 origin: web
-tier: trade
+tier: corporate
 citable: no
 url: https://www.skillscaravan.com/post/10-differences-between-training-and-development
 rehost: no

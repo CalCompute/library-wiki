@@ -2,7 +2,7 @@
 title: "Regents of the University of California"
 type: entity
 created: 2026-11-05
-updated: 2026-12-07
+updated: 2026-12-20
 source_count: 4
 tags: [institution, publisher]
 kind: institution
@@ -18,8 +18,8 @@ mirror: yes
 
 ## Why they matter
 
-- Regents Policy 5203 sets the rules for support groups, campus foundations and affiliated organizations. They need Chancellor recognition and dedicated assets, and may not conduct research or pay UC staff outside UC policy ([UC Regents Policy 5203 campus foundations (web)](../sources/UC%20Regents%20Policy%205203%20campus%20foundations%20%28web%29.md)).
-- The Regents ask the state for $200 million to start an AI institute that gives state agencies, colleges and universities high-performance computing ([LA Times UC systemwide OpenAI deal 2026-11-21](../sources/Yahoo%20UC%20jumps%20into%20AI%20systemwide%20OpenAI%20%28web%29.md)). Members and advisors: [UC Regents members and advisors](../sources/UC%20Regents%20members%20and%20advisors%20%28web%29.md).
+- Regents Policy 5203 sets the rules for support groups, campus foundations and affiliated organizations. They need Chancellor recognition and dedicated assets. They may not conduct research or pay UC staff outside UC policy ([UC Regents Policy 5203 campus foundations (web)](../sources/UC%20Regents%20Policy%205203%20campus%20foundations%20%28web%29.md)).
+- The Regents ask the state for $200 million to start an AI institute. The institute gives state agencies, colleges and universities high-performance computing ([LA Times UC systemwide OpenAI deal 2026-11-21](../sources/Yahoo%20UC%20jumps%20into%20AI%20systemwide%20OpenAI%20%28web%29.md)). Members and advisors: [UC Regents members and advisors](../sources/UC%20Regents%20members%20and%20advisors%20%28web%29.md).
 
 ## Sources
 

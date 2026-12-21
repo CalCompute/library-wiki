@@ -6,8 +6,8 @@ updated: 2026-11-11
 tags: [A, C, D, microsoft, cloud, compliance, government-cloud]
 elements: [A, C, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://learn.microsoft.com/en-us/azure/azure-government/documentation-government-welcome
 rehost: no
 ---

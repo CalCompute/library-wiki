@@ -2,7 +2,7 @@
 title: "Campus Research Computing Consortium"
 type: entity
 created: 2026-11-12
-updated: 2026-11-28
+updated: 2026-12-20
 source_count: 5
 tags: [institution, publisher, research-computing]
 kind: institution
@@ -13,7 +13,7 @@ mirror: yes
 
 ## Bottom line
 
-The Campus Research Computing Consortium (CaRCC) has a working group that "provides ongoing development and community support for the Capabilities Model" ([CaRCC RCD Capabilities Model (web)](../sources/CaRCC%20RCD%20Capabilities%20Model%20%28web%29.md)). It developed the Research Computing and Data (RCD) Capabilities Model with Internet2 and EDUCAUSE ([CaRCC RCD Capabilities Model one-page overview (web)](../sources/CaRCC%20RCD%20Capabilities%20Model%20one-page%20overview%20%28web%29.md)).
+The Campus Research Computing Consortium (CaRCC) has a working group. It "provides ongoing development and community support for the Capabilities Model" ([CaRCC RCD Capabilities Model (web)](../sources/CaRCC%20RCD%20Capabilities%20Model%20%28web%29.md)). It developed the Research Computing and Data (RCD) Capabilities Model with Internet2 and EDUCAUSE ([CaRCC RCD Capabilities Model one-page overview (web)](../sources/CaRCC%20RCD%20Capabilities%20Model%20one-page%20overview%20%28web%29.md)).
 
 ## Why they matter
 
@@ -22,7 +22,7 @@ The Campus Research Computing Consortium (CaRCC) has a working group that "provi
 
 - Element B: CaRCC published an interview on UC Merced's move to a "chargeback or recharge model" ([CaRCC UC Merced research computing journey 2025-03-31 (web)](../sources/CaRCC%20UC%20Merced%20research%20computing%20journey%202025-03-31%20%28web%29.md)).
 - Elements A and D: with Internet2, CaRCC published a webinar on requesting "no-charge access to technology resources via the NAIRR Pilot program". The webinar "has already been attended by more than 800 people" ([CaRCC NAIRR Pilot video, report and meeting materials 2025-04-25](../sources/CaRCC%20NAIRR%20Pilot%20materials%202025-04%20%28web%29.md)).
-- Element E: a paper in CaRCC's PEARC26 listing reports a survey of 818 RCD professionals, with a median pay of "$86,000 USD" for mid-career staff ([CaRCC events at PEARC26 2026-06-25](../sources/CaRCC%20events%20at%20PEARC26%20%28web%29.md)).
+- Element E: a paper in CaRCC's PEARC26 listing reports a survey of 818 RCD professionals. The median pay for mid-career staff is "$86,000 USD" ([CaRCC events at PEARC26 2026-06-25](../sources/CaRCC%20events%20at%20PEARC26%20%28web%29.md)).
 
 ## Background
 

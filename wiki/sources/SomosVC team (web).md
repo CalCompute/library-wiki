@@ -8,7 +8,7 @@ tags: [E, F, venture-capital, nonprofit, governance]
 elements: [E, F]
 origin: web
 tier: trade
-citable: yes
+citable: yes, attributed
 url: https://www.somos.vc/about/team
 rehost: no
 ---

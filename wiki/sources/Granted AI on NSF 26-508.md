@@ -6,7 +6,7 @@ updated: 2026-10-15
 tags: [B, E, F, trade, nsf]
 elements: [B, E, F]
 origin: shared
-tier: trade
+tier: corporate
 citable: no
 url: https://grantedai.com/blog/nsf-26-508-techaccess-ai-ready-america-coordination-hubs-224-million-56-states-july-16-deadline-strategy-2026
 rehost: no

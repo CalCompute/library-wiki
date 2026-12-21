@@ -7,7 +7,7 @@ source_count: 1
 tags: [A, F, data-centers, gpu-cloud, vernon, los-angeles-county, california, press-release, vendor]
 elements: [A, F]
 origin: web
-tier: trade
+tier: corporate
 citable: no
 url: https://www.prnewswire.com/news-releases/prime-data-centers-and-lambda-partner-to-power-the-next-era-of-superintelligence-with-ai-optimized-infrastructure-in-southern-california-302613971.html
 rehost: no

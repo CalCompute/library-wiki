@@ -6,8 +6,8 @@ updated: 2026-10-15
 tags: [D, B, microsoft, compute-grants, access-process, closed-program]
 elements: [D, B]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://www.microsoft.com/en-us/research/collaboration/accelerating-foundation-models-research/
 rehost: no
 ---

@@ -7,8 +7,8 @@ source_count: 1
 tags: [E, openai, workforce-training, online-courses, ai-literacy, vendor]
 elements: [E]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://academy.openai.com/pages/courses
 rehost: no
 ---

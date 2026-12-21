@@ -2,7 +2,7 @@
 title: "Loyola Marymount University"
 type: entity
 created: 2026-11-10
-updated: 2026-11-20
+updated: 2026-12-20
 source_count: 2
 tags: [institution]
 kind: institution
@@ -18,7 +18,7 @@ mirror: yes
 
 ## Why they matter
 
-- It is one of the campuses on the SoCal Science DMZ network of the Los Nettos Regional Network, NSF award 2126319 (2021) ([NSF campus computing awards California 2019-2026 (web)](../sources/NSF%20computing%20awards%20to%20California%20campuses%202019-2026%20API%20record%20%28web%29.md)).
+- It is one of the campuses on the SoCal Science DMZ network of the Los Nettos Regional Network. The NSF award is 2126319 (2021) ([NSF campus computing awards California 2019-2026 (web)](../sources/NSF%20computing%20awards%20to%20California%20campuses%202019-2026%20API%20record%20%28web%29.md)).
 
 ## Sources
 

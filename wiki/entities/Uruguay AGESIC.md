@@ -2,7 +2,7 @@
 title: "Uruguay AGESIC"
 type: entity
 created: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-20
 source_count: 1
 tags: [institution, publisher]
 kind: institution
@@ -22,7 +22,7 @@ Uruguay AGESIC is the publisher of this source in this wiki ([Montevideo Declara
 
 ## Why they matter
 
-- Second Latin American and Caribbean ministerial summit approves a Roadmap with five priorities, including infrastructure, and a permanent working group ([Montevideo Declaration on the ethics of artificial intelligence](../sources/Montevideo%20Declaration%20on%20the%20ethics%20of%20artificial%20intelligence%20%28web%29.md)).
+- Second Latin American and Caribbean ministerial summit approves a Roadmap with five priorities, including infrastructure. It also approves a permanent working group ([Montevideo Declaration on the ethics of artificial intelligence](../sources/Montevideo%20Declaration%20on%20the%20ethics%20of%20artificial%20intelligence%20%28web%29.md)).
 
 ## Sources
 

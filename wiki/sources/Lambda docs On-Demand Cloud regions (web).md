@@ -7,8 +7,8 @@ source_count: 1
 tags: [A, D, lambda, commercial-cloud, regions, california, gpu, vendor]
 elements: [A, D]
 origin: web
-tier: trade
-citable: yes
+tier: corporate
+citable: yes, attributed
 url: https://docs.lambda.com/public-cloud/on-demand/
 rehost: no
 ---

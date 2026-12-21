@@ -2,8 +2,8 @@
 title: "CENIC"
 type: entity
 created: 2026-11-01
-updated: 2026-12-15
-source_count: 15
+updated: 2026-12-20
+source_count: 19
 tags: [institution, publisher]
 kind: institution
 ---
@@ -16,7 +16,7 @@ _Logo: CENIC, [home page](https://cenic.org/). Fetched 2026-10-29._
 
 ## Sources
 
-Publisher of 15 sources in this library.
+Publisher of 19 sources in this library.
 
 - [CENIC About (web)](../sources/CENIC%20About%20%28web%29.md)
 - [CENIC AIR initiative (web)](../sources/CENIC%20AIR%20initiative%20%28web%29.md)
@@ -33,3 +33,7 @@ Publisher of 15 sources in this library.
 - [CENIC blog community colleges AI 2025-04 (web)](../sources/CENIC%20blog%20community%20colleges%20AI%202025-04%20%28web%29.md)
 - [CENIC blog AIR disciplines 2026-08 (web)](../sources/CENIC%20blog%20AIR%20disciplines%202026-08%20%28web%29.md)
 - [CENIC blog AIR campus connection 2024-10 (web)](../sources/CENIC%20blog%20AIR%20campus%20connection%202024-10%20%28web%29.md)
+- [CENIC National Research Platform (web)](../sources/CENIC%20National%20Research%20Platform%20%28web%29.md)
+- [CENIC honors SDSU SDSC TIDE (web)](../sources/CENIC%20honors%20SDSU%20SDSC%20TIDE%20%28web%29.md)
+- [CENIC AIR interactive map (web)](../sources/CENIC%20AIR%20interactive%20map%20%28web%29.md)
+- [CENIC node sites map (web)](../sources/CENIC%20node%20sites%20map%20%28web%29.md)
