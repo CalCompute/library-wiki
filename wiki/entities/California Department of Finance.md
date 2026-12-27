@@ -22,7 +22,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 14 sources in this library.
+Publisher of 15 sources in this library.
 
 - [BCP 2025-26 May Revision Public Health generative AI (web)](../sources/BCP%202025-26%20May%20Revision%20Public%20Health%20generative%20AI%20%28web%29.md)
 - [BCP 2025-26 Public Health AI in health care services AB 3030 (web)](../sources/BCP%202025-26%20Public%20Health%20AI%20in%20health%20care%20services%20AB%203030%20%28web%29.md)
@@ -39,3 +39,4 @@ Publisher of 14 sources in this library.
 - [Governor's Budget May Revision 2026-27 summary (web)](../sources/Governor%27s%20Budget%20May%20Revision%202026-27%20summary%20%28web%29.md)
 - [California 2026-27 enacted budget Government Operations detail](../sources/California%202026-27%20enacted%20budget%20Government%20Operations%20chapter%20%28web%29.md)
 - [California State Budget 2026-27 enacted summary](../sources/California%20State%20Budget%202026-27%20summary%20%28web%29.md)
+- [eBudget California Budget home 2026-12 (web)](../sources/eBudget%20California%20Budget%20home%202026-12%20%28web%29.md)

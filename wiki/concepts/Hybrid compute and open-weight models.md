@@ -2,8 +2,8 @@
 title: "Hybrid compute and open-weight models"
 type: concept
 created: 2026-10-15
-updated: 2026-12-15
-source_count: 17
+updated: 2026-12-25
+source_count: 20
 tags: [A, B, C, D, E]
 elements: [A, B, C, D, E]
 ---
@@ -31,3 +31,6 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **Open-weight benefits and risks.** The International AI Safety Report 2026 says that open-weight models "offer significant research and commercial benefits, particularly for lesser-resourced actors". It adds: "they cannot be recalled once released, their safeguards are easier to remove, and actors can use them outside of monitored environments" ([International AI Safety Report 2026 (web), p. 13](../sources/International%20AI%20Safety%20Report%202026%20%28web%29.md)).
 - **A model licence limits commercial use on a campus cluster (UCSF CoreHPC, 2026).** "The Google AlphaFold 3 model parameters license does not allow commercial use of predictions. For commercial applications CoreHPC can run predictions with OpenFold 3 or Boltz 2." ([UCSF RBVI AlphaFold 3 on CoreHPC (web)](../sources/UCSF%20RBVI%20AlphaFold%203%20on%20CoreHPC%20%28web%29.md)).
 - **Open models in a large class (UC Berkeley, undated).** A UC Berkeley course of 122 students uses open large language models and models hosted on the National Research Platform. The slides conclude "Open models mitigate some risks (energy, privacy)" ([Boettiger Jupyter-AI and open LLMs NAIRR workshop slides (web)](../sources/Boettiger%20Jupyter-AI%20and%20open%20LLMs%20NAIRR%20workshop%20slides%20%28web%29.md), p. 10).
+- **U.S. government evaluation of an open-weight model (CAISI, 2026).** The National Institute of Standards and Technology's Center for AI Standards and Innovation evaluates DeepSeek V4 Pro, served from cloud H200 and B200 GPUs. On 7 benchmarks its cost ranged from 53% less to 41% more than GPT-5.4 mini, at developer-reported prices ([CAISI evaluation of DeepSeek V4 Pro (web)](../sources/CAISI%20evaluation%20of%20DeepSeek%20V4%20Pro%20%28web%29.md)).
+- **Local open-weight models against API models on text classification (preprint, 2026).** A single-author preprint tests five local open-weight models and four API models on 34 tasks. "In a task-specific oracle comparison, local models match or exceed API performance on 9 tasks; on average, the best API model exceeds the best local model by 0.015 F1." It adds: "Local models avoid API charges, but the relevant cost becomes runtime, hardware availability, and energy use." ([Open-weight LLMs against commercial APIs for political science text classification, arXiv 2605.19275v1 (web), Abstract and §3.6](../sources/Open-weight%20LLMs%20against%20commercial%20APIs%20for%20political%20science%20text%20classification%2C%20arXiv%202605.19275v1%20%28web%29.md))
+- **Open-weight model for incident forensics (Hugging Face, July 2026).** Hugging Face says hosted frontier models blocked its analysis of attack logs because their guardrails "cannot distinguish an incident responder from an attacker". It ran the analysis on "zai-org/GLM-5.2, an open-weight model, on our own infrastructure". It says no attacker data, and none of the credentials in it, left its environment ([Hugging Face security incident disclosure 2026-07 (web)](../sources/Hugging%20Face%20security%20incident%20disclosure%202026-07%20%28web%29.md)).

@@ -15,16 +15,18 @@ import json
 import os
 import ssl
 import sys
+import time
+import urllib.error
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from drive_push import DOCS_API, MONTHS, TLS, docs_batch, req, u16  # noqa: E402
+from drive_push import DOCS_API, MONTHS, TLS, bearer, docs_batch, u16  # noqa: E402
 
 BRAND = {"blue": "#1295d8", "navy": "#005581", "dark": "#002033", "wash": "#bde3f6", "off": "#f4f7fb",
          "gold": "#ffb511", "warm": "#dbd5cd", "gray": "#4c4c4c"}  # CaliforniaCompute.org site/src/styles/tokens.css
 LOGO = "https://research.californiacompute.org/images/brand/calcompute-wordmark-sticker.png"  # white on blue, as the website header
 MARK = "CalCompute Research Library"  # the header when the wordmark image cannot be fetched
-TABLE_MARK = "⁣T%d⁣"  # an invisible marker paragraph where a table goes
+TABLE_MARK = "\u2063T%d\u2063"  # an invisible marker paragraph where a table goes
 
 
 def color(h):
@@ -146,8 +148,19 @@ def logo_ok():
     return _logo
 
 
-def get(tok, fid):
-    return req(tok, "GET", DOCS_API + fid + "?includeTabsContent=true")
+def get(tok, fid, query="?includeTabsContent=true"):
+    """Read the Doc. Every tab's content makes Docs load the whole Doc: the library guide takes up to three
+    minutes, and Docs answers 503 when it runs out of time, so a 503 or 500 is tried again, four times in all."""
+    for n in range(4):
+        r = urllib.request.Request(DOCS_API + fid + query, headers={"Authorization": "Bearer " + bearer(tok)})
+        try:
+            with urllib.request.urlopen(r, context=TLS, timeout=300) as resp:
+                return json.loads(resp.read() or b"{}")
+        except urllib.error.HTTPError as e:
+            if e.code not in (500, 503) or n == 3:
+                sys.exit("Docs said %d to GET %s: %s" % (e.code, DOCS_API + fid, e.read().decode(errors="replace")[:300]))
+            print("   Docs said %d to GET %s; trying again" % (e.code, fid))
+            time.sleep(30 * (n + 1))
 
 
 def batch(tok, fid, reqs, size=400):
@@ -165,13 +178,17 @@ def body(tab):
 
 def setup_tabs(tok, fid, specs):
     """The Doc's tabs, in order, with these titles and icons; their bodies empty. Returns the tab ids."""
-    doc = get(tok, fid)
-    first = doc["tabs"][0]
-    tid = first["tabProperties"]["tabId"]
-    reqs = [{"deleteTab": {"tabId": t["tabProperties"]["tabId"]}} for t in doc["tabs"][1:]]
-    end = body(first)[-1]["endIndex"]
+    tabs = get(tok, fid, "?includeTabsContent=true&fields=tabs(tabProperties(tabId))")["tabs"]
+    tid = tabs[0]["tabProperties"]["tabId"]
+    # One old tab for each request, then the first tab's text: in one request, deleting the library guide's
+    # thousands of entries makes Docs answer 503 every time (Dec. 23 and 26, 2026). A rerun after a failure
+    # starts from the tabs that are left.
+    for t in tabs[1:]:
+        docs_batch(tok, fid, [{"deleteTab": {"tabId": t["tabProperties"]["tabId"]}}])
+    end = get(tok, fid, "?includeTabsContent=false&fields=body(content(endIndex))")["body"]["content"][-1]["endIndex"]  # the first tab, fast
     if end > 2:
-        reqs.append({"deleteContentRange": {"range": {"tabId": tid, "startIndex": 1, "endIndex": end - 1}}})
+        docs_batch(tok, fid, [{"deleteContentRange": {"range": {"tabId": tid, "startIndex": 1, "endIndex": end - 1}}}])
+    reqs = []
     props = {"tabId": tid, "title": specs[0][0]}
     if specs[0][1]:
         props["iconEmoji"] = specs[0][1]
@@ -254,7 +271,7 @@ def write_tables(tok, fid, tab, tables):
         return
     marks = []
     for e in body(tab_of(get(tok, fid), tab)):
-        if "paragraph" in e and para_text(e).strip().startswith("⁣T"):
+        if "paragraph" in e and para_text(e).strip().startswith("\u2063T"):
             marks.append((int(para_text(e).strip()[2:-1]), e["startIndex"], e["endIndex"]))
     reqs = []
     for i, s, e in sorted(marks, key=lambda m: -m[1]):
@@ -271,7 +288,7 @@ def write_tables(tok, fid, tab, tables):
                 text = "".join(t for t, _ in grid[r][c]).replace("\n", " ")
                 if text:
                     fills.append((cell["content"][0]["startIndex"], text))
-    batch(tok, fid, [{"insertText": {"location": {"tabId": tab, "index": i}, "text": t}} for i, t in sorted(fills, key=lambda f: -f[0])])
+    batch(tok, fid, [{"insertText": {"location": {"tabId": tab, "index": i}, "text": t}} for i, t in sorted(fills, key=lambda f: -f[0])], size=100)
     found = [e for e in body(tab_of(get(tok, fid), tab)) if "table" in e]
     reqs = []
     line = {"color": color(BRAND["warm"]), "width": pt(0.5), "dashStyle": "SOLID"}
@@ -311,7 +328,7 @@ def write_tables(tok, fid, tab, tables):
                         reqs.append({"updateTextStyle": {"range": {"tabId": tab, "startIndex": off, "endIndex": off + k},
                                                          "textStyle": ts, "fields": ",".join(f)}})
                     off += k
-    batch(tok, fid, reqs)
+    batch(tok, fid, reqs, size=100)  # 400 at a time made Docs answer 503 on a Doc of 25,000 cells (Dec. 26, 2026)
 
 
 def links_and_chips(tok, fid, tab, heads):
@@ -394,7 +411,8 @@ def brand(tok, fid, tab):
 def render(tok, fid, tabs):
     """Write tabs [(title, emoji or None, blocks)] into the Doc fid, replacing what is there."""
     ids = setup_tabs(tok, fid, [(t, e) for t, e, _ in tabs])
-    for tid, (_, _, blocks) in zip(ids, tabs):
+    # The smallest tabs first, while the large ones are still empty: each read loads every tab's content.
+    for tid, (_, _, blocks) in sorted(zip(ids, tabs), key=lambda x: len(x[1][2])):
         tables, heads = write_text(tok, fid, tid, blocks)
         write_tables(tok, fid, tid, tables)
         links_and_chips(tok, fid, tid, heads)

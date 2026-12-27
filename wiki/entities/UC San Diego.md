@@ -2,8 +2,8 @@
 title: "UC San Diego"
 type: entity
 created: 2026-11-09
-updated: 2026-12-20
-source_count: 15
+updated: 2026-12-25
+source_count: 16
 tags: [institution, publisher]
 kind: institution
 ---
@@ -42,3 +42,4 @@ Other sources that describe it:
 
 - [CalMatters California colleges AI network (web)](../sources/CalMatters%20California%20colleges%20AI%20network%20%28web%29.md)
 - [Carnegie 2025 Public Data File (web)](../sources/Carnegie%202025%20Public%20Data%20File%20%28web%29.md)
+- [UC San Diego Facilities Management 2025 featured projects (web)](../sources/UC%20San%20Diego%20Facilities%20Management%202025%20featured%20projects%20%28web%29.md)

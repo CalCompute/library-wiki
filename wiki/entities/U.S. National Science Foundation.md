@@ -2,8 +2,8 @@
 title: "U.S. National Science Foundation"
 type: entity
 created: 2026-11-01
-updated: 2026-12-20
-source_count: 58
+updated: 2026-12-25
+source_count: 60
 tags: [institution, publisher]
 kind: institution
 ---
@@ -101,3 +101,5 @@ Publisher of 58 sources in this library.
 - [NSF award 2402689 SDSU TILOS AI capacity partnership API record (web)](../sources/NSF%20award%202402689%20SDSU%20TILOS%20AI%20capacity%20partnership%20API%20record%20%28web%29.md)
 - [NSF award 2451457 SDSU neural network robustness and efficiency CAREER API record (web)](../sources/NSF%20award%202451457%20SDSU%20neural%20network%20robustness%20and%20efficiency%20CAREER%20API%20record%20%28web%29.md)
 - [NSF award 2523639 CSULB trustworthy multi-agent AI API record (web)](../sources/NSF%20award%202523639%20CSULB%20trustworthy%20multi-agent%20AI%20API%20record%20%28web%29.md)
+- [NSF award 2005632 Anvil API record (web)](../sources/NSF%20award%202005632%20Anvil%20API%20record%20%28web%29.md)
+- [NSF award 2201538 CSU Alpine API record (web)](../sources/NSF%20award%202201538%20CSU%20Alpine%20API%20record%20%28web%29.md)

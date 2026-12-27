@@ -41,7 +41,7 @@ README.md            what the library is, for people
 activity.json        the five counts on the home page, a dated marker for each of the consortium's calls, email threads and chat topics, and the meeting calendar; the consortium's team publishes it
 setup.sh             per-machine setup: .venv with markitdown and google-auth
 bin/grab.py          takes a source into raw/ (rehosted) or .cache/ (not rehosted): from .cache/handoff/ with --file, else by download
-bin/drive_push.py    uploads rehosted originals to the public Drive, rewrites its two navigation Docs, and lists the Drive for the site
+bin/drive_push.py    uploads rehosted originals to the public Drive, rewrites its navigation Docs, and lists the Drive for the site
 bin/gdoc.py          writes those Docs with CalCompute's brand (bin/drive_push.py calls it)
 bin/ste.py           writing-standard check
 .agents/skills/      one folder per operation (suggestions, ingest, query, lint, drive-push), each with a SKILL.md
@@ -86,7 +86,7 @@ The `README.md` files in `raw/` folders explain the folder. They are not sources
   - Download from the public URL only for a row with no `file:` note.
   - Do not change or delete a file in `.cache/handoff/`.
 - **Pages with `mirror: yes` come from the consortium's wiki.** The directory pages, the publisher and listed institution pages, and the concept page "Federal and state AI compute programs" are written there and sent here whole (Nov. 14, 2026). Never edit one. A correction to one is a suggestion like any other: record it on the Suggestions page for a consortium member, and do not make it by hand.
-- **The Drive stands alone.** Its two Docs (`0 - LIBRARY GUIDE`, whose tabs are the table of contents, and `0 - LEGISLATIVE CONTENTS`) are rewritten from `wiki/sources/` and `raw/legislative/` on every `bin/drive_push.py` run. They never name the agent that writes them or the consortium's communications; the push refuses a Doc that does. The check looks only for self-references (Dec. 20, 2026), the words that `OFF_LIMITS` in `bin/drive_push.py` lists, such as "wiki", "the agent", "by Claude" and "zulip". Subject matter, such as the name of a historical robot, "a mobile robot" or "Claude Corps", passes. Text in quotation marks passes.
+- **The Drive stands alone.** Its Docs (`0 - LIBRARY GUIDE`, whose tabs are the table of contents, one Doc for each element in the folder `0 - SOURCES BY ELEMENT`, and `0 - LEGISLATIVE CONTENTS`) are rewritten from `wiki/sources/` and `raw/legislative/` on every `bin/drive_push.py` run. They never name the agent that writes them or the consortium's communications; the push refuses a Doc that does. The check looks only for self-references (Dec. 20, 2026), the words that `OFF_LIMITS` in `bin/drive_push.py` lists, such as "wiki", "the agent" and "zulip". Subject matter, such as the name of a historical robot or "a mobile robot", passes. Text in quotation marks passes.
 - **Never ingest the consortium's own website.** https://californiacompute.org is not research. `bin/grab.py` refuses it.
 - **Do not edit, rename, move or delete a file in `raw/`.** Only `bin/grab.py` and `bin/drive_push.py` write there, and the consortium wiki's export writes `raw/assets/`.
 - **Keep the original format.** If a source is `.docx`, `.pdf`, `.pptx`, `.xlsx` or `.html`, `bin/grab.py` makes a Markdown copy beside it with the same name. The copy starts with `_Markdown copy of <file>, made YYYY-MM-DD. The original is the authority._` Read the copy. Cite the original.

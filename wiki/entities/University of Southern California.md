@@ -2,8 +2,8 @@
 title: "University of Southern California"
 type: entity
 created: 2026-11-10
-updated: 2026-12-19
-source_count: 7
+updated: 2026-12-26
+source_count: 11
 tags: [institution, publisher]
 kind: institution
 ---
@@ -36,3 +36,7 @@ Other sources that describe it:
 - [Carnegie 2025 Public Data File (web)](../sources/Carnegie%202025%20Public%20Data%20File%20%28web%29.md)
 
 > 🔍 Gap: no source in this library yet describes this institution's research computing.
+- [LACI About one-pager 2023 (web)](../sources/LACI%20About%20one-pager%202023%20%28web%29.md)
+- [USC Avenues Consulting Group page (web)](../sources/USC%20Avenues%20Consulting%20Group%20page%20%28web%29.md)
+- [USC Marshall Consulting Program page 2015 archive (web)](../sources/USC%20Marshall%20Consulting%20Program%20page%202015%20archive%20%28web%29.md)
+- [USC Professional Clinics and Consulting page (web)](../sources/USC%20Professional%20Clinics%20and%20Consulting%20page%20%28web%29.md)

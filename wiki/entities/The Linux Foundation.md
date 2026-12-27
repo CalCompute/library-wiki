@@ -2,8 +2,8 @@
 title: "The Linux Foundation"
 type: entity
 created: 2026-11-11
-updated: 2026-11-29
-source_count: 3
+updated: 2026-12-23
+source_count: 5
 tags: [institution, publisher]
 kind: institution
 elements: [B, C, F]
@@ -24,6 +24,8 @@ mirror: yes
 
 ## Affiliations
 
+- The Confidential Computing Consortium "is an umbrella project of the Linux Foundation". Its Governing Board makes funding decisions, and Premier members appoint to it ([Confidential Computing Consortium overview](../sources/Confidential%20Computing%20Consortium%20overview%202023%20%28web%29.md), slides 8 and 10).
+- The OpenSearch Software Foundation "is a project of The Linux Foundation". Its Governing Board "administers its budget", and Premier members have the "right to appoint a member" ([OpenSearch Software Foundation page](../sources/OpenSearch%20Software%20Foundation%20page%20%28web%29.md)).
 - The Jupyter Foundation is "a directed fund of the Linux Foundation 501(c)(6)" ([Jupyter governance overview page (web)](../sources/Jupyter%20governance%20overview%20page%20%28web%29.md)).
 - The Linux Foundation "holds assets in custody for Project Jupyter" ([Jupyter Executive Council page (web)](../sources/Jupyter%20Executive%20Council%20page%20%28web%29.md)).
 

@@ -2,8 +2,8 @@
 title: "UC Riverside"
 type: entity
 created: 2026-11-01
-updated: 2026-12-21
-source_count: 16
+updated: 2026-12-24
+source_count: 18
 tags: [institution, publisher]
 kind: institution
 ---
@@ -15,9 +15,13 @@ kind: institution
 - Carnegie lists it as University of California-Riverside in Riverside, California. Its 2025 Institutional Classification is "Mixed Undergraduate/Graduate-Doctorate Large" ([Carnegie 2025 Public Data File (web)](../sources/Carnegie%202025%20Public%20Data%20File%20%28web%29.md)).
 - Its 2025 Research Activity Designation is "Research 1: Very High Spending and Doctorate Production". Its control is "Public" ([Carnegie 2025 Public Data File (web)](../sources/Carnegie%202025%20Public%20Data%20File%20%28web%29.md)).
 
+## Why they matter
+
+- Elements B and D: Research Computing lists ITS fees of $135 one time and $407 a year for a lab cloud account under the UC agreements ([UCR Research Computing Cloud accounts (web)](../sources/UCR%20Research%20Computing%20Cloud%20accounts%20%28web%29.md)). Information Technology Solutions describes a research partnership with Google Cloud that names no credits and no dollar amounts ([UCR ITS UC Riverside Research Program (web)](../sources/UCR%20ITS%20UC%20Riverside%20Research%20Program%20%28web%29.md)).
+
 ## Sources
 
-Publisher of 15 sources in this library.
+Publisher of 17 sources in this library.
 
 - [CalIT2 at UCR home (web)](../sources/CalIT2%20at%20UCR%20home%20%28web%29.md)
 - [CalIT2 at UCR NEMF policies (web)](../sources/CalIT2%20at%20UCR%20NEMF%20policies%20%28web%29.md)
@@ -34,6 +38,8 @@ Publisher of 15 sources in this library.
 - [UC Riverside HPCC overview page (web)](../sources/UC%20Riverside%20HPCC%20overview%20page%20%28web%29.md)
 - [UCR HPCC rates (web)](../sources/UCR%20HPCC%20rates%20%28web%29.md)
 - [UC Riverside Campus decarbonization study 2024 (web)](../sources/UC%20Riverside%20Campus%20decarbonization%20study%202024%20%28web%29.md)
+- [UCR ITS UC Riverside Research Program (web)](../sources/UCR%20ITS%20UC%20Riverside%20Research%20Program%20%28web%29.md)
+- [UCR Research Computing Cloud accounts (web)](../sources/UCR%20Research%20Computing%20Cloud%20accounts%20%28web%29.md)
 
 Other sources that describe it:
 

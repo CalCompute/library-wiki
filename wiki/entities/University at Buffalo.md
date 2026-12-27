@@ -23,6 +23,8 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 3 sources in this library.
 
 - [UB Empire AI Beta fully online 2026-08-10](../sources/University%20at%20Buffalo%20Empire%20AI%20Beta%20online%20%28web%29.md)
+- [UB CCR Empire AI cluster information (web)](../sources/UB%20CCR%20Empire%20AI%20cluster%20information%20%28web%29.md)
+- [UB Clean Energy Master Plan 2026-02 (web)](../sources/UB%20Clean%20Energy%20Master%20Plan%202026-02%20%28web%29.md)

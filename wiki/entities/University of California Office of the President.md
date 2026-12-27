@@ -2,11 +2,11 @@
 title: "University of California Office of the President"
 type: entity
 created: 2026-10-15
-updated: 2026-12-21
-source_count: 39
+updated: 2026-12-26
+source_count: 60
 tags: [institution, publisher]
 kind: institution
-elements: [A, B, C, D, E]
+elements: [A, B, C, D, E, F]
 ---
 
 # University of California Office of the President
@@ -35,10 +35,16 @@ _Logo: University of California Office of the President, [home page](https://www
 - The Presidential Working Group on AI set eight UC Responsible AI Principles in October 2021. It recommended campus AI councils, risk assessment and public databases of higher-risk AI tools ([UC Presidential Working Group on AI final report 2021 (web)](../sources/UC%20Presidential%20Working%20Group%20on%20AI%20final%20report%202021%20%28web%29.md), pp. 8, 64-66). President Drake adopted the recommendations ([UC adopts recommendations for the responsible use of artificial intelligence (web)](../sources/UC%20adopts%20recommendations%20for%20the%20responsible%20use%20of%20artificial%20intelligence%20%28web%29.md)).
 - Its October 1998 budget request for 1999-00 asks $15 million for Internet2 and CalREN2 access and records $2 million for the California Supercomputer Center in 1997-98 ([UC 1999-2000 Budget for Current Operations (web)](../sources/UC%201999-2000%20Budget%20for%20Current%20Operations%20%28web%29.md)).
 - Elements A and B: a 2008 UCOP energy plan for UC San Francisco puts UCSF's electricity and natural gas cost at $20,149,000 in FY 2006-07. It names a UCOP bond, repaid from savings, as a funding route ([UC Office of the President Strategic Energy Plan UCSF 2008 (web)](../sources/UC%20Office%20of%20the%20President%20Strategic%20Energy%20Plan%20UCSF%202008%20%28web%29.md)).
+- Elements B, C and F: UC accepts equity in companies through licensing and as payment for access to UC facilities and services. DA 2650 of Aug. 9, 2022 lets a campus manage its own innovation equity once it certifies its program ([UC Delegation of Authority 2650 innovation equity (web)](../sources/UC%20Delegation%20of%20Authority%202650%20innovation%20equity%20%28web%29.md); [UCOP Accepting Equity (web)](../sources/UCOP%20Accepting%20Equity%20%28web%29.md)). (B, C, F)
+- UC Systemwide Procurement lists 75 systemwide IT agreements. Cloud and AI entries include Amazon Web Services (expires 12/20/2027), Google Cloud Platform (4/3/2029), the 2023 Microsoft Campus and School Agreement (6/30/2028) and OpenAI ChatGPT (6/12/2027) ([UC Procurement Information Technology Strategic Sourcing agreement list (web)](../sources/UC%20Procurement%20Information%20Technology%20Strategic%20Sourcing%20agreement%20list%20%28web%29.md)).
+- It has a private pricing addendum with AWS, effective Jan. 1, 2023, and a Google Cloud amendment announced Dec. 20, 2024. Both give higher discounts to every UC location ([UC Tech News UC-wide AWS Private Pricing Addendum 2023-03-16 (web)](../sources/UC%20Tech%20News%20UC-wide%20AWS%20Private%20Pricing%20Addendum%202023-03-16%20%28web%29.md); [UC Google Cloud systemwide agreement amendment 2024-12-20 (web)](../sources/UC%20Google%20Cloud%20systemwide%20agreement%20amendment%202024-12-20%20%28web%29.md)). The Google Cloud posts differ on egress fees ([UC Google Cloud systemwide agreement amendment 2024-12-20 (web)](../sources/UC%20Google%20Cloud%20systemwide%20agreement%20amendment%202024-12-20%20%28web%29.md); [UC Procurement Google Cloud renegotiation news (web)](../sources/UC%20Procurement%20Google%20Cloud%20renegotiation%20news%20%28web%29.md)).
+- The IT Sourcing Committee page lists six UC-wide cloud contracts: Amazon Web Services, Box, Google Apps for Education, Microsoft Azure, Microsoft Office 365 and Salesforce. It marks five with a HIPAA Business Associate Agreement ([UCOP IT Sourcing Committee cloud contracts and guidance (web)](../sources/UCOP%20IT%20Sourcing%20Committee%20cloud%20contracts%20and%20guidance%20%28web%29.md)).
+- Elements B and F: UC Tech News reports an extra Azure discount from July 1, 2020, for three years, with a projected benefit of "At least $335,000/year" systemwide ([UC Tech News UC gets discount for Microsoft Azure 2020-11-18 (web)](../sources/UC%20Tech%20News%20UC%20gets%20discount%20for%20Microsoft%20Azure%202020-11-18%20%28web%29.md)). It reports a systemwide Google Cloud Platform agreement in May 2019 with a "Data egress fee waiver" ([UC Tech News UC gets systemwide agreement and BAA for Google Cloud Platform 2019-05-22 (web)](../sources/UC%20Tech%20News%20UC%20gets%20systemwide%20agreement%20and%20BAA%20for%20Google%20Cloud%20Platform%202019-05-22%20%28web%29.md)). The IT Sourcing Committee's AWS guidance says "Costs are standard AWS rates", and its Azure guidance requires an annual prepaid commitment ([UCOP cloud contracts aws deployment guidance (web)](../sources/UCOP%20cloud%20contracts%20aws%20deployment%20guidance%20%28web%29.md); [UCOP cloud contracts azure deployment guidance (web)](../sources/UCOP%20cloud%20contracts%20azure%20deployment%20guidance%20%28web%29.md)).
+- Element F: UC says investigators at its campuses and national laboratories lead 40 of the 278 first-round Genesis Mission projects of the U.S. Department of Energy ([UC Genesis Mission partnership release 2026-07 (web)](../sources/UC%20Genesis%20Mission%20partnership%20release%202026-07%20%28web%29.md)). UCOP funds three multicampus AI science teams and two fusion energy teams.
 
 ## Sources
 
-Publisher of 39 sources in this library.
+Publisher of 56 sources in this library.
 
 - [UC Office of the President press release 2021 economic impact 82B (web)](../sources/UC%20Office%20of%20the%20President%20press%20release%202021%20economic%20impact%2082B%20%28web%29.md)
 - [Chadalapaka UC Tech award 2023](../sources/Chadalapaka%20UC%20Tech%20award%202023.md)
@@ -79,3 +85,24 @@ Publisher of 39 sources in this library.
 - [UC 2025 Annual Report on Sustainable Practices (web)](../sources/UC%202025%20Annual%20Report%20on%20Sustainable%20Practices%20%28web%29.md)
 - [UC 1999-2000 Budget for Current Operations (web)](../sources/UC%201999-2000%20Budget%20for%20Current%20Operations%20%28web%29.md)
 - [UC Office of the President Strategic Energy Plan UCSF 2008 (web)](../sources/UC%20Office%20of%20the%20President%20Strategic%20Energy%20Plan%20UCSF%202008%20%28web%29.md)
+- [UCOP Accepting Equity (web)](../sources/UCOP%20Accepting%20Equity%20%28web%29.md)
+- [UC guidelines on accepting equity for access to facilities and services (web)](../sources/UC%20guidelines%20on%20accepting%20equity%20for%20access%20to%20facilities%20and%20services%20%28web%29.md)
+- [UC accepting equity for services FAQs (web)](../sources/UC%20accepting%20equity%20for%20services%20FAQs%20%28web%29.md)
+- [UC policy on accepting equity when licensing university technology (web)](../sources/UC%20policy%20on%20accepting%20equity%20when%20licensing%20university%20technology%20%28web%29.md)
+- [UC Delegation of Authority 2650 innovation equity (web)](../sources/UC%20Delegation%20of%20Authority%202650%20innovation%20equity%20%28web%29.md)
+- [UC Google Cloud systemwide agreement amendment 2024-12-20 (web)](../sources/UC%20Google%20Cloud%20systemwide%20agreement%20amendment%202024-12-20%20%28web%29.md)
+- [UC Procurement Google Cloud renegotiation news (web)](../sources/UC%20Procurement%20Google%20Cloud%20renegotiation%20news%20%28web%29.md)
+- [UC Procurement Information Technology Strategic Sourcing agreement list (web)](../sources/UC%20Procurement%20Information%20Technology%20Strategic%20Sourcing%20agreement%20list%20%28web%29.md)
+- [UC Tech News UC-wide AWS Private Pricing Addendum 2023-03-16 (web)](../sources/UC%20Tech%20News%20UC-wide%20AWS%20Private%20Pricing%20Addendum%202023-03-16%20%28web%29.md)
+- [UCOP IT Sourcing Committee cloud contracts and guidance (web)](../sources/UCOP%20IT%20Sourcing%20Committee%20cloud%20contracts%20and%20guidance%20%28web%29.md)
+- [UC Tech News UC gets discount for Microsoft Azure 2020-11-18 (web)](../sources/UC%20Tech%20News%20UC%20gets%20discount%20for%20Microsoft%20Azure%202020-11-18%20%28web%29.md)
+- [UC Tech News UC gets systemwide agreement and BAA for Google Cloud Platform 2019-05-22 (web)](../sources/UC%20Tech%20News%20UC%20gets%20systemwide%20agreement%20and%20BAA%20for%20Google%20Cloud%20Platform%202019-05-22%20%28web%29.md)
+- [UCOP ITS Amazon Web Services IT staff services page (web)](../sources/UCOP%20ITS%20Amazon%20Web%20Services%20IT%20staff%20services%20page%20%28web%29.md)
+- [UCOP cloud contracts aws deployment guidance (web)](../sources/UCOP%20cloud%20contracts%20aws%20deployment%20guidance%20%28web%29.md)
+- [UCOP cloud contracts azure deployment guidance (web)](../sources/UCOP%20cloud%20contracts%20azure%20deployment%20guidance%20%28web%29.md)
+- [UC Procurement Systemwide Contract Listings page (web)](../sources/UC%20Procurement%20Systemwide%20Contract%20Listings%20page%20%28web%29.md)
+- [UC Genesis Mission partnership release 2026-07 (web)](../sources/UC%20Genesis%20Mission%20partnership%20release%202026-07%20%28web%29.md)
+- [MESA home page (web)](../sources/MESA%20home%20page%20%28web%29.md)
+- [UC 2026-27 Budget for Current Operations budget detail (web)](../sources/UC%202026-27%20Budget%20for%20Current%20Operations%20budget%20detail%20%28web%29.md)
+- [UC campus foundations FAQ 2025 (web)](../sources/UC%20campus%20foundations%20FAQ%202025%20%28web%29.md)
+- [UCOP K-16 Programs (web)](../sources/UCOP%20K-16%20Programs%20%28web%29.md)

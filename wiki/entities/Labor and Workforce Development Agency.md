@@ -2,8 +2,8 @@
 title: "Labor and Workforce Development Agency"
 type: entity
 created: 2026-10-15
-updated: 2026-11-19
-source_count: 2
+updated: 2026-12-26
+source_count: 3
 tags: [institution]
 kind: institution
 elements: [E, G]
@@ -27,3 +27,4 @@ _Logo: Labor and Workforce Development Agency, [home page](https://www.labor.ca.
 
 - [California Executive Branch org chart 2025-11-04](../sources/California%20Executive%20Branch%20org%20chart%202025-11-04.md)
 - [Executive Order N-6-26](../sources/Executive%20Order%20N-6-26.md)
+- [LWDA About (web)](../sources/LWDA%20About%20%28web%29.md)

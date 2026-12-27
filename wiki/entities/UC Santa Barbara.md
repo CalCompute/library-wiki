@@ -26,6 +26,7 @@ mirror: yes
 
 ## Sources
 
+- [Central Coast Data Science collaborative projects (web)](../sources/Central%20Coast%20Data%20Science%20collaborative%20projects%20%28web%29.md): its data science capstones for outside sponsors, with Cal Poly.
 - [Carnegie 2025 Public Data File (web)](../sources/Carnegie%202025%20Public%20Data%20File%20%28web%29.md)
 - [NSF campus computing awards California 2019-2026 (web)](../sources/NSF%20computing%20awards%20to%20California%20campuses%202019-2026%20API%20record%20%28web%29.md)
 - [UCSB Center for Scientific Computing HPC workshop slides 2025-11](../sources/UCSB%20CSC%20Introduction%20to%20HPC%20workshop%20slides%20%28web%29.md)

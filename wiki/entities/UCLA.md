@@ -2,8 +2,8 @@
 title: "UCLA"
 type: entity
 created: 2026-11-09
-updated: 2026-12-20
-source_count: 13
+updated: 2026-12-26
+source_count: 16
 tags: [institution, publisher]
 kind: institution
 ---
@@ -45,3 +45,6 @@ Publisher of 12 sources in this library.
 Other sources that describe it:
 
 - [Carnegie 2025 Public Data File (web)](../sources/Carnegie%202025%20Public%20Data%20File%20%28web%29.md)
+- [LARC 2026-2027 UCLA student research programs (web)](../sources/LARC%202026-2027%20UCLA%20student%20research%20programs%20%28web%29.md)
+- [UCLA Anderson Engage a Student Team AIR capstone (web)](../sources/UCLA%20Anderson%20Engage%20a%20Student%20Team%20AIR%20capstone%20%28web%29.md)
+- [UCLA CS Break Through Tech AI at UCLA 2023 (web)](../sources/UCLA%20CS%20Break%20Through%20Tech%20AI%20at%20UCLA%202023%20%28web%29.md)

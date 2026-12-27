@@ -16,10 +16,14 @@ mirror: yes
 - Element B: on Dec. 17, 2026 the CPUC opened rulemaking R.26-12-012 ([CPUC voting meeting results 2026-12-17 Agenda 3592 (web)](../sources/CPUC%20voting%20meeting%20results%202026-12-17%20Agenda%203592%20%28web%29.md)). The rulemaking sets the SB 886 data center tariffs for all its electric utilities. The proposed schedule has a proposed decision in November 2027 ([CPUC proposed Order Instituting Rulemaking SB 886 data center interconnection R.26-12-012 (web)](../sources/CPUC%20proposed%20Order%20Instituting%20Rulemaking%20SB%20886%20data%20center%20interconnection%20R.26-12-012%20%28web%29.md)).
 - Element B: the CPUC caps the large utilities' distribution capacity work at 684 calendar days for a circuit. The cap is 3,242 calendar days for a new substation ([CPUC Decision 24-09-020 energization timelines (web)](../sources/CPUC%20Decision%2024-09-020%20energization%20timelines%20%28web%29.md)). Since Dec. 17, 2026, missed targets need a remedial plan. This does not apply to that upstream work ([CPUC proposed decision Rev 1 SB 254 energization auditor and remedial actions R.24-01-018 (web)](../sources/CPUC%20proposed%20decision%20Rev%201%20SB%20254%20energization%20auditor%20and%20remedial%20actions%20R.24-01-018%20%28web%29.md)).
 
+- Elements B and D: the CPUC runs the California Teleconnect Fund, a ratepayer-funded 50 percent broadband discount for qualifying schools, libraries, health clinics and community-based organizations ([CPUC California Teleconnect Fund page (web)](../sources/CPUC%20California%20Teleconnect%20Fund%20page%20%28web%29.md); [CPUC California Teleconnect Fund one-sheet for CBOs (web)](../sources/CPUC%20California%20Teleconnect%20Fund%20one-sheet%20for%20CBOs%20%28web%29.md)).
+
 ## Sources
 
-Publisher of 24 sources in this library.
+Publisher of 26 sources in this library.
 
+- [CPUC California Teleconnect Fund page (web)](../sources/CPUC%20California%20Teleconnect%20Fund%20page%20%28web%29.md)
+- [CPUC California Teleconnect Fund one-sheet for CBOs (web)](../sources/CPUC%20California%20Teleconnect%20Fund%20one-sheet%20for%20CBOs%20%28web%29.md)
 - [CPUC Decision 25-07-039 interim Electric Rule 30 (web)](../sources/CPUC%20Decision%2025-07-039%20interim%20Electric%20Rule%2030%20%28web%29.md)
 - [CPUC release interim Electric Rule 30 2025-07-24 (web)](../sources/CPUC%20release%20interim%20Electric%20Rule%2030%202025-07-24%20%28web%29.md)
 - [CPUC commissioners (web)](../sources/CPUC%20commissioners%20%28web%29.md)

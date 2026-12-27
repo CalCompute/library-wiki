@@ -2,8 +2,8 @@
 title: "California Legislature"
 type: entity
 created: 2026-11-14
-updated: 2026-12-20
-source_count: 154
+updated: 2026-12-26
+source_count: 160
 tags: [institution, publisher]
 kind: institution
 elements: [B, C, D, E, F, G]
@@ -18,6 +18,7 @@ mirror: yes
 
 ## Why they matter
 
+- Welf. & Inst. Code § 11400 requires private foster family agencies, group homes, transitional housing placement providers and short-term residential therapeutic programs to be nonprofits (D, G) ([Welfare and Institutions Code 11400 (web)](../sources/Welfare%20and%20Institutions%20Code%2011400.md)).
 - AB 30 (2027-28), introduced Dec. 7, 2026, would let the University of California establish CalCompute. It would fund CalCompute with an annual charge on large frontier developers and strike the consortium and its report from Gov. Code § 11546.8. It is an urgency bill, pending referral, and may be heard in committee from Jan. 7, 2027 (B, C, F) ([AB 30 bill text 2027](../sources/AB%2030%20introduced%20text%202027.md); [AB 30 bill status 2027](../sources/AB%2030%20bill%20status%202027.md)).
 - AB 1405 (2026) makes the Government Operations Agency set up an AI Auditor Registry by Jan. 1, 2029 (C) ([AB 1405 bill text](../sources/AB%201405%20bill%20text.md)).
 - SB 813 (2026) makes the same agency set criteria for independent verification organizations that assess AI risks by Jan. 1, 2028 (C) ([SB 813 bill text](../sources/SB%20813%20bill%20text.md)).
@@ -37,6 +38,8 @@ mirror: yes
 - SB 896 (2024) sets rules for state use of generative AI. State GenAI messages to the public must say so (C, D, G) ([SB 896 Generative AI Accountability Act bill text](../sources/SB%20896%20Generative%20AI%20Accountability%20Act%20bill%20text.md)).
 - The Constitution forbids gifts of public money and state stock ownership (B, C) ([California Constitution art XVI sec 6](../sources/California%20Constitution%20art%20XVI%20sec%206.md)). One statute defines small businesses for state contracts (B, F) ([Gov Code 14837](../sources/Gov%20Code%2014837.md)). Another makes public agencies file with the Registry of Public Agencies (C) ([Gov Code 53051](../sources/Gov%20Code%2053051.md)).
 - Gov. Code § 9795 sets how a report goes to the Legislature. It asks for an electronic copy to three offices and a summary of one page or less (C, F) ([Gov Code 9795 (web)](../sources/Gov%20Code%209795%20reports%20to%20the%20Legislature.md)).
+- Gov. Code § 7405 (added by SB 1442, effective Jan. 1, 2017) makes state governmental entities comply with the accessibility rules of Section 508 of the federal Rehabilitation Act when they develop, procure, maintain or use electronic or information technology. A company that sells such technology or related services to an entity under § 11135 must agree to respond to and resolve accessibility complaints (C, D) ([Gov Code 7405 (web)](../sources/Gov%20Code%207405.md)).
+- Gov. Code § 11135 bars unlawful denial of full and equal access in any program or activity that the state runs, funds directly or helps fund. Mental disability and physical disability are among the listed grounds. It applies to the California State University. For disability it requires the protections of Section 202 of the Americans with Disabilities Act (C, D) ([Gov Code 11135 (web)](../sources/Gov%20Code%2011135.md)).
 - Two sections of the Corporations Code govern public benefit corporations: their purposes, and who may inspect their bylaws (C, D) ([Corp Code 5111 (web)](../sources/Corporations%20Code%205111.md); [Corp Code 5160](../sources/Corporations%20Code%205160.md)).
 - The Education Code defines a resident student for public colleges (D, E) ([Educ Code 68017 (web)](../sources/Education%20Code%2068017%20residency.md)).
 - The Legislature's code pages give the California law that the Federal Reserve model would meet. They cover the Constitution on appropriations, initiative statutes and the CPUC ([California Constitution Article XVI Public Finance (web)](../sources/California%20Constitution%20Article%20XVI%20Public%20Finance.md)). They cover Bagley-Keene and the Public Records Act ([Gov Code 11120-11132 Bagley-Keene Open Meeting Act (web)](../sources/Gov%20Code%2011120-11132%20Bagley-Keene%20Open%20Meeting%20Act.md)). They also cover the State Auditor. They cover the Independent System Operator ([PUC 337 Independent System Operator board (web)](../sources/PUC%20337%20Independent%20System%20Operator%20board.md)). (C, B)
@@ -45,18 +48,20 @@ mirror: yes
 - SB 813 (Chapter 179, Stats. 2026, approved Sept. 9, 2026) adds Gov. Code 8898 to 8898.4: GovOps designates independent verification organizations. The code view did not show these sections on Dec. 14, 2026 ([SB 813 chaptered bill text 2026 (web)](../sources/SB%20813%20bill%20text.md)).
 - SB 172 (Chapter 84, Stats. 2026) added Public Contract Code 12112.1 (advance payment of software licenses, up to three years) and Ed. Code 99351 (the California Education Learning Laboratory under GovOps) ([Public Contract Code 12112.1 advance payment of software licenses (web)](../sources/Public%20Contract%20Code%2012112.1.md); [Ed Code 99351 California Education Learning Laboratory (web)](../sources/Ed%20Code%2099351.md)).
 - Corporations Code Part 2, Chapters 5, 8, 12, 16 and 17, and Government Code § 12586 govern a California nonprofit public benefit corporation. The voting rules are in [Corp Code 5510-5517 meetings and voting general provisions (web)](../sources/Corp%20Code%205510-5517%20meetings%20and%20voting%20general%20provisions.md) and [Corp Code 5520-5527 election of directors (web)](../sources/Corp%20Code%205520-5527%20election%20of%20directors.md). The amendment rules are in [Corp Code 5810-5820 amendment of articles (web)](../sources/Corp%20Code%205810-5820%20amendment%20of%20articles.md). The filing rules are in [Corp Code 6210-6216 required filings (web)](../sources/Corp%20Code%206210-6216%20required%20filings.md). The dissolution rules are in [Corp Code 6610-6618 voluntary dissolution (web)](../sources/Corp%20Code%206610-6618%20voluntary%20dissolution.md) and [Corp Code 6710-6721 general provisions relating to dissolution (web)](../sources/Corp%20Code%206710-6721%20general%20provisions%20relating%20to%20dissolution.md). The audit rules are in [Gov Code 12586 charity audits (web)](../sources/Gov%20Code%2012586%20charity%20audits.md).
-- SB 893 (2024), held on the Assembly Appropriations suspense file ([SB 893 bill status 2023-24 (web)](../sources/SB%20893%20bill%20status%202023-24.md)).
+- SB 893 (2024), held on the Assembly Appropriations suspense file ([SB 893 bill status 2023-24 (web)](../sources/SB%20893%20bill%20analyses%202023-24.md)).
 - AB 1864 (Ch. 852, 2026), gene synthesis screening ([AB 1864 bill text 2026 gene synthesis screening (web)](../sources/AB%201864%20bill%20text%202026.md)).
 - AB 1 (2027-28), the ASSURE Act, which recasts SB 53 ([AB 1 bill text 2027 ASSURE Act (web)](../sources/AB%201%20bill%20text%202027.md)).
 - Publisher of Gov Code 12581-12583. It sets who is inside the Attorney General's charity supervision article (all entities holding property for charitable purposes). It sets who is outside it (state agencies and governmental subdivisions, religious, hospital and educational institutions) ([Gov Code 12581-12583 charity supervision scope (web)](../sources/Gov%20Code%2012581%20charity%20supervision.md))
 - AB 1 (2027-2028, ASSURE Act): Bauer-Kahan, with Padilla (principal coauthor) and Rivas (coauthor). Encode AI, the Secure AI Project and the Attorney General sponsor it. Introduced Dec. 7, 2026, it is pending referral ([AB 1 bill status 2027 (web)](../sources/AB%201%20bill%20status%202027.md)).
 - The Budget Act of 2011 (SB 87) gives SDSC its own line of $3,240,000. The line is in the University of California item (B) ([SB 87 Budget Act of 2011 (web)](../sources/SB%2087%20Budget%20Act%20of%202011.md)).
 - SB 290 (1995) appropriates $2,000,000 to UC for SDSC equipment. State agencies get a 50 percent cost reduction and 10 terabytes of storage (B, D, F) ([SB 290 Killea 1995 San Diego Supercomputer Center (web)](../sources/SB%20290%20Killea%201995%20San%20Diego%20Supercomputer%20Center.md)). AB 203 (1995) names SDSC "the State of California Supercomputer Center" (A, B, C, F) ([AB 203 Alpert 1995 State of California Supercomputer Center (web)](../sources/AB%20203%20Alpert%201995%20State%20of%20California%20Supercomputer%20Center.md)).
+- Publisher of Gov Code 13000 to 13031. The Director of Finance serves at the Governor's pleasure, and a Finance approval counts only in writing ([Gov Code 13000-13010 Department of Finance organization (web)](../sources/Gov%20Code%2013000-13010%20Department%20of%20Finance%20organization.md))
 
 ## Sources
 
-Publisher of 154 sources in this library.
+Publisher of 162 sources in this library.
 
+- [SB 122 Taxation chaptered text 2026 (web)](../sources/SB%20122%20Taxation%20chaptered%20text%202026.md)
 - [AB 30 bill status 2027](../sources/AB%2030%20bill%20status%202027.md)
 - [AB 30 bill text 2027](../sources/AB%2030%20introduced%20text%202027.md)
 - [AB 1331 bill text (web)](../sources/AB%201331%20chaptered%20text%20Chapter%20851%20of%202026.md)
@@ -176,7 +181,7 @@ Publisher of 154 sources in this library.
 - [Corp Code 6610-6618 voluntary dissolution (web)](../sources/Corp%20Code%206610-6618%20voluntary%20dissolution.md)
 - [Corp Code 6710-6721 general provisions relating to dissolution (web)](../sources/Corp%20Code%206710-6721%20general%20provisions%20relating%20to%20dissolution.md)
 - [Gov Code 12586 charity audits (web)](../sources/Gov%20Code%2012586%20charity%20audits.md)
-- [SB 893 bill status 2023-24 (web)](../sources/SB%20893%20bill%20status%202023-24.md)
+- [SB 893 bill status 2023-24 (web)](../sources/SB%20893%20bill%20analyses%202023-24.md)
 - [SB 893 Senate GO analysis 2024-04-05 (web)](../sources/SB%20893%20Senate%20GO%20analysis%202024-04-05%20%28web%29.md)
 - [SB 893 Senate floor analysis 2024-05-17 (web)](../sources/SB%20893%20Senate%20floor%20analysis%202024-05-17%20%28web%29.md)
 - [SB 893 Assembly Privacy analysis 2024-06-30 (web)](../sources/SB%20893%20Assembly%20Privacy%20analysis%202024-06-30%20%28web%29.md)
@@ -186,8 +191,8 @@ Publisher of 154 sources in this library.
 - [California Constitution Article XIII C Voter Approval for Local Taxes (web)](../sources/California%20Constitution%20Article%20XIII%20C%20Voter%20Approval%20for%20Local%20Taxes.md)
 - [Gov Code 8334 Grant Information Act (web)](../sources/Gov%20Code%208334.md)
 - [Gov Code 16304 availability of appropriations (web)](../sources/Gov%20Code%2016304.md)
-- [PUC 3420 and 3430 Golden State Energy (web)](../sources/PUC%203430.md)
-- [H&S Code 52550-52551 California Housing Partnership (web)](../sources/H%26S%20Code%2052551.md)
+- [PUC 3420 and 3430 Golden State Energy (web)](../sources/PUC%203420.md)
+- [H&S Code 52550-52551 California Housing Partnership (web)](../sources/H%26S%20Code%2052550.md)
 - [Ed Code 81655 delegation of community college contracts (web)](../sources/Ed%20Code%2081655.md)
 - [Public Contract Code 12112.1 advance payment of software licenses (web)](../sources/Public%20Contract%20Code%2012112.1.md)
 - [Ed Code 99351 California Education Learning Laboratory (web)](../sources/Ed%20Code%2099351.md)
@@ -210,8 +215,15 @@ Publisher of 154 sources in this library.
 - [Ed Code 81656 delegation of community college purchasing (web)](../sources/Ed%20Code%2081656.md)
 - [Gov Code 16304.1 liquidation of encumbrances (web)](../sources/Gov%20Code%2016304.1.md)
 - [Public Contract Code 12100 state acquisition of information technology (web)](../sources/Public%20Contract%20Code%2012100.md)
+- [Ed Code 66010 independent institutions of higher education (web)](../sources/Ed%20Code%2066010%20version%20from%202030.md)
 - [Corp Code 5033 5034 5036 definitions (web)](../sources/Corp%20Code%205033.md)
 - [Gov Code 12581-12583 charity supervision scope (web)](../sources/Gov%20Code%2012581%20charity%20supervision.md)
 - [SB 87 Budget Act of 2011 (web)](../sources/SB%2087%20Budget%20Act%20of%202011.md)
 - [AB 203 Alpert 1995 State of California Supercomputer Center (web)](../sources/AB%20203%20Alpert%201995%20State%20of%20California%20Supercomputer%20Center.md)
 - [SB 290 Killea 1995 San Diego Supercomputer Center (web)](../sources/SB%20290%20Killea%201995%20San%20Diego%20Supercomputer%20Center.md)
+- [Gov Code 7405 (web)](../sources/Gov%20Code%207405.md)
+- [Gov Code 11135 (web)](../sources/Gov%20Code%2011135.md)
+- [Welfare and Institutions Code 11400 (web)](../sources/Welfare%20and%20Institutions%20Code%2011400.md)
+- [Gov Code 13000-13010 Department of Finance organization (web)](../sources/Gov%20Code%2013000-13010%20Department%20of%20Finance%20organization.md)
+- [SB 893 2023-24 California Artificial Intelligence Research Hub bill text (web)](../sources/SB%20893%20bill%20text%202023-24.md)
+- [California Welfare and Institutions Code sections 827 and 10850 (web)](../sources/Welfare%20and%20Institutions%20Code%20section%2010850.md)

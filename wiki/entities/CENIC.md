@@ -2,8 +2,8 @@
 title: "CENIC"
 type: entity
 created: 2026-11-01
-updated: 2026-12-20
-source_count: 19
+updated: 2026-12-26
+source_count: 20
 tags: [institution, publisher]
 kind: institution
 ---
@@ -37,3 +37,4 @@ Publisher of 19 sources in this library.
 - [CENIC honors SDSU SDSC TIDE (web)](../sources/CENIC%20honors%20SDSU%20SDSC%20TIDE%20%28web%29.md)
 - [CENIC AIR interactive map (web)](../sources/CENIC%20AIR%20interactive%20map%20%28web%29.md)
 - [CENIC node sites map (web)](../sources/CENIC%20node%20sites%20map%20%28web%29.md)
+- [CENIC Form 990 FY2025 Schedule R (web)](../sources/CENIC%20Form%20990%20FY2025%20Schedule%20R%20%28web%29.md)

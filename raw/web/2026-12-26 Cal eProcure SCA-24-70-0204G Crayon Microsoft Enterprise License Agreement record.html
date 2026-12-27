@@ -1,0 +1,1254 @@
+<!DOCTYPE html>
+<html lang="en"><head runat="server">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta charset="utf-8">
+  <script type="text/javascript" async="" src="https://www.google-analytics.com/analytics.js"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=UA-3419582-2&amp;cx=c&amp;gtm=4e6cg1"></script><script type="text/javascript" async="" src="https://www.googletagmanager.com/gtag/js?id=G-K963M0PKTT&amp;cx=c&amp;gtm=4e6cg1"></script><script async="" src="https://www.googletagmanager.com/gtm.js?id=GTM-WTBNSTN"></script><script src="/config/InFlight.NLX.Customer.config.js?rev=acc20f021e"></script>
+
+  
+  <meta name="google-site-verification" content="h79ijDsYoMKM_C0YPqjnLz4ijsgBZvtGAsHdu7bkOSo">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LPA Contract Details</title>
+  <meta name="description" content="Cal eProcure.">
+  <meta name="keywords" content="information, system, finance, department">
+  <meta name="author" content="Cal eProcure">
+  <meta name="web_author" content="InFlight Corporation">
+
+  <!-- Bootstrap -->
+  <link href="/assets/css/vendor.min.css?rev=5ea72739fb" rel="stylesheet">
+  <link href="/assets/css/app.min.css?rev=3a72ffdb76" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Lato:300,400,700" rel="stylesheet" type="text/css">
+
+  <link rel="apple-touch-icon" sizes="57x57" href="/images/apple-touch-icon-57x57.png">
+  <link rel="apple-touch-icon" sizes="60x60" href="/images/apple-touch-icon-60x60.png">
+  <link rel="apple-touch-icon" sizes="72x72" href="/images/apple-touch-icon-72x72.png">
+  <link rel="apple-touch-icon" sizes="76x76" href="/images/apple-touch-icon-76x76.png">
+  <link rel="apple-touch-icon" sizes="114x114" href="/images/apple-touch-icon-114x114.png">
+  <link rel="apple-touch-icon" sizes="120x120" href="/images/apple-touch-icon-120x120.png">
+  <link rel="apple-touch-icon" sizes="144x144" href="/images/apple-touch-icon-144x144.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="/images/apple-touch-icon-152x152.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-180x180.png">
+  <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20transform%3D%22translate(-.5%20-.5)%22%20fill%3D%22%23C6613F%22%20d%3D%22M2%201.5%2014.2%206.6a.7.7%200%200%201-.06%201.32L9.2%209.4a.7.7%200%200%200-.46.46l-1.5%204.9a.7.7%200%200%201-1.32.05z%22%2F%3E%3C%2Fsvg%3E" sizes="32x32">
+  <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20transform%3D%22translate(-.5%20-.5)%22%20fill%3D%22%23C6613F%22%20d%3D%22M2%201.5%2014.2%206.6a.7.7%200%200%201-.06%201.32L9.2%209.4a.7.7%200%200%200-.46.46l-1.5%204.9a.7.7%200%200%201-1.32.05z%22%2F%3E%3C%2Fsvg%3E" sizes="194x194">
+  <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20transform%3D%22translate(-.5%20-.5)%22%20fill%3D%22%23C6613F%22%20d%3D%22M2%201.5%2014.2%206.6a.7.7%200%200%201-.06%201.32L9.2%209.4a.7.7%200%200%200-.46.46l-1.5%204.9a.7.7%200%200%201-1.32.05z%22%2F%3E%3C%2Fsvg%3E" sizes="96x96">
+  <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20transform%3D%22translate(-.5%20-.5)%22%20fill%3D%22%23C6613F%22%20d%3D%22M2%201.5%2014.2%206.6a.7.7%200%200%201-.06%201.32L9.2%209.4a.7.7%200%200%200-.46.46l-1.5%204.9a.7.7%200%200%201-1.32.05z%22%2F%3E%3C%2Fsvg%3E" sizes="192x192">
+  <link rel="icon" type="image/png" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2016%2016%22%3E%3Cpath%20transform%3D%22translate(-.5%20-.5)%22%20fill%3D%22%23C6613F%22%20d%3D%22M2%201.5%2014.2%206.6a.7.7%200%200%201-.06%201.32L9.2%209.4a.7.7%200%200%200-.46.46l-1.5%204.9a.7.7%200%200%201-1.32.05z%22%2F%3E%3C%2Fsvg%3E" sizes="16x16">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#5bbad5">
+  <meta name="apple-mobile-web-app-title" content="California eProcurement Portal">
+  <meta name="application-name" content="California eProcurement Portal">
+  <meta name="msapplication-TileColor" content="#da532c">
+  <meta name="msapplication-TileImage" content="/images/mstile-144x144.png">
+  <meta name="theme-color" content="#ffffff">
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-WTBNSTN');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Google Tag Manager - Statewide Analytics -->
+  <script async="" src="https://www.googletagmanager.com/gtag/js?id=GA_MEASUREMENT_ID"></script>
+  <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      //statewide GA property
+          gtag('config', 'UA-3419582-2');
+      //please update state department UA code in line below before deployment
+          gtag('config', InFlight.NLX.Cfg.Customer.getGTMUACode());
+
+      var getOutboundLink = function(url) {
+      gtag('event', 'click', {
+          'event_category': 'navigation',
+          'event_label': 'outbound link: ' + url,
+          'transport_type': 'beacon',
+          'event_callback': function(){document.location = url;}
+      });
+      }
+
+      var trackDownload = function(filename) {
+      gtag('event', 'click', {
+          'event_category': 'download',
+          'event_label': 'file: ' + filename,
+          'transport_type': 'beacon',
+          'event_callback': function(){document.location = url;}
+      });
+      }
+  </script>
+  <!-- End Google Tag Manager - Statewide Analytics -->
+
+  <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+  <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+  <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+
+  <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
+  <script src="//ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script> 
+  <script src="/assets/js/vendor.min.js?rev=ba9459d675"></script>
+
+  <style>
+    .if-hide {
+      display: none !important;
+    }
+
+    .psaccesshidden {
+      display: none !important;
+    }
+
+    .form-horizontal .has-feedback .form-control-feedback {
+      top: 10px;
+    }
+
+    .fv-form-bootstrap .fv-icon-no-label {
+      top: 10px;
+      right: 15px;
+    }
+
+    .bs-callout {
+      padding: 20px;
+      margin: 20px 0;
+      border: 1px solid #a94442;
+      border-left-width: 5px;
+      border-radius: 3px;
+    }
+
+      .bs-callout h4 {
+        margin-top: 0;
+        margin-bottom: 5px;
+      }
+
+      .bs-callout p:last-child {
+        margin-bottom: 0;
+      }
+
+      .bs-callout code {
+        border-radius: 3px;
+      }
+
+      .bs-callout + .bs-callout {
+        margin-top: -5px;
+      }
+
+    .bs-callout-default {
+      border-left-color: #777;
+    }
+
+      .bs-callout-default h4 {
+        color: #777;
+      }
+
+    .bs-callout-primary {
+      border-left-color: #428bca;
+    }
+
+      .bs-callout-primary h4 {
+        color: #428bca;
+      }
+
+    .bs-callout-success {
+      border-left-color: #5cb85c;
+    }
+
+      .bs-callout-success h4 {
+        color: #5cb85c;
+      }
+
+    .bs-callout-danger {
+      border-left-color: #a94442;
+    }
+
+      .bs-callout-danger h4 {
+        color: #d9534f;
+      }
+
+    .bs-callout-warning {
+      border-left-color: #f0ad4e;
+    }
+
+      .bs-callout-warning h4 {
+        color: #f0ad4e;
+      }
+
+    .bs-callout-info {
+      border-left-color: #5bc0de;
+    }
+
+      .bs-callout-info h4 {
+        color: #5bc0de;
+      }
+
+    .btn-danger {
+      position: relative;
+    }
+  </style>
+
+</head>
+
+<body id="home">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WTBNSTN"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <!-- Powered by InFlight NLX.  http://www.inflightintegration.com    Copyright (c) 2013-2017 InFlight Corporation.  All Rights Reserved -->
+
+
+  <div id="global_header">
+    <header>
+    <div class="alert alert-warning alert-dismissible mb-0" id="maintenanceHeader" role="alert" style="border-radius:0; ">
+        <div class="container">
+            <button type="button" id="maintenanceHeaderDismissBtn" class="close" aria-label="Close"><span aria-hidden="true">x</span></button>
+            <p id="customAlertHeaderMsg" class="bold"><p> All businesses are encouraged to provide voluntary diversity data information in their CaleProcure profiles. The data will help us shape policies and develop strategies to improve opportunities for all businesses to contract with the state.</p><p>Click&nbsp;<a href="https://fiscal.cdn.prismic.io/fiscal/394445b2-9d0e-40a3-b940-9315c3783793_Diversity+Data+Procedures+%28Registered%29+%281%29.pdf">HERE</a> for instructions. More information is available on the&nbsp;<a target="_blank" rel="noopener" href="https://www.dgs.ca.gov/PD/About/Page-Content/PD-Branch-Intro-Accordion-List/Statewide-Supplier-Diversity-Program/Statewide-Supplier-Diversity-Program">Statewide Supplier Diversity Program</a> page.</p><p>=========================================================================================================================================</p><p>        We are currently experiencing technical issues with our primary contact center phone number (<strong>855-421-6355</strong>). Customers requiring assistance should temporarily contact the Cal eProcure Contact Center at <strong>916-520-1183</strong> while our technical teams work to restore service. We apologize for any inconvenience and appreciate your patience.</p><p>=========================================================================================================================================</p><p></p><p></p><p></p><p></p></p>
+        </div>
+    </div>
+    <nav class="navbar">
+        <div class="container">
+            <div class="grid-logo">
+                <div class="logo">
+                    <h1 class="m-0 p-0">
+                        <a href="/pages/index.aspx">
+                            <img src="/images/cal-eprocure_header.png" alt="Cal eProcure" class="img-responsive">
+                        </a>
+                    </h1>
+                </div>
+            </div>
+            <div class="grid-nav">
+                <button id="btn-nav-user" type="button" class="navbar-toggle user collapsed" data-toggle="collapse" data-target="#user-nav" aria-expanded="false">
+                    <span class="sr-only">Toggle User Menu</span>
+                    <i class="user-icon ifc-icon ifc-circle-10 2x x2" aria-hidden="true"></i>
+                </button>
+                <button id="btn-nav-main" type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-nav" aria-expanded="false">
+                    <div class="center-icon">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </div>
+                </button>
+                <div class="collapse navbar-collapse pull-left" id="main-nav">
+                    <ul class="nav navbar-nav">
+                        <li id="navhome">
+                            <a id="navhome_default" style="" href="/pages/index.aspx" data-i18n="header_home">Home</a>
+                            <a id="navhome_loggedin" style="display:none;" href="/pages/index.aspx" data-i18n="header_home_logged_in">My WorkCenter</a>
+                        </li>
+
+                        <li id="navresources" class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span data-i18n="header_resources">Resources</span>
+                                <span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/pages/bidder-vendor.aspx" data-i18n="header_selling_to_the_state">Selling to the State</a>
+                                </li>
+                                <li>
+                                    <a href="/pages/sbdvbe-index.aspx" data-i18n="header_certification_program">Certification Program (SB/DVBE)</a>
+                                </li>
+                                <li>
+                                    <a href="/pages/public-search.aspx" data-i18n="header_public_procurement">Public Procurement Information</a>
+                                </li>
+                                <li>
+                                    <a href="/pages/events.aspx" data-i18n="header_outreach_calendar">Training and Resources</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li id="navsearch" class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span data-i18n="header_search">Quick Links</span>
+                                <span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/pages/Events-BS3/event-search.aspx" data-i18n="header_bid_opportunities">Find Bid Opportunities (CSCR)</a>
+                                </li>
+                                <li>
+                                    <a href="/pages/PublicSearch/supplier-search.aspx?psNewWin=true" data-i18n="header_certified_firms">Find Certified Firms (SB/DVBE)</a>
+                                </li>
+                                <li>
+                                    <a href="/pages/LPASearch/lpa-search.aspx" data-i18n="header_state_contracts">Find State Contracts (LPA)</a>
+                                </li>
+                                <li>
+                                    <a id="scprsSearchLink" href="https://suppliers.fiscal.ca.gov/psc/psfpd1/SUPPLIER/ERP/c/ZZ_PO.ZZ_SCPRS1_CMP.GBL?FolderPath=PORTAL_ROOT_OBJECT.ZZ_FISCAL_SCPRS.ZZ_SCPRS1_CMP_GBL&amp;IsFolder=false&amp;IgnoreParamTempl=FolderPath%2cIsFolder" data-i18n="header_past_purchases" target="_blank">Find Past Purchases (SCPRS)</a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <li id="navhelp" class="dropdown">
+                            <a href="#" class="dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <span data-i18n="_help">Help</span>
+                                <span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a href="/pages/contact.aspx" data-i18n="header_contact_us">Contact Us</a>
+                                </li>
+                                <li>
+                                    <a href="/pages/faq.aspx" data-i18n="header_faq">FAQ</a>
+                                </li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+                <div class="collapse navbar-collapse sign-in" id="user-nav">
+                    <ul id="login_tpl" style="" class="nav navbar-nav navbar-right">
+                        <li id="navlogin">
+                            <a href="/pages/BS3/login.aspx" id="sign-in-link">
+                                <i class="sign-in ifc-icon ifc-log-in"></i>
+                                <span data-i18n="header_sign_in">Login/Register</span>
+                            </a>
+                        </li>
+                    </ul>
+                    <ul id="logout_tpl" style="display:none;" class="nav navbar-nav navbar-right">
+                        <li class="dropdown">
+                            <a href="#" id="user-block" class="dropdown-toggle hidden-xs" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">
+                                <i class="sign-in fa fa-user"></i>
+                                <span id="user-name">[username]</span>
+                                <span class="caret"></span>
+                            </a>
+                            <ul class="dropdown-menu" style="min-width:210px">
+                                <li id="myWorkCenterItem"><a href="/pages/index.aspx" data-i18n="header_home_logged_in">My WorkCenter</a></li>
+                                <li id="editAccountHeaderItem" style="display:none"><a href="/pages/EditAccount-BS3/edit-account-main.aspx" data-i18n="header_edit_bidder_account">Edit Bidder Account</a></li>
+                                <li id="updateNotificationsHeaderItem"><a href="/pages/EditAccount-BS3/edit-account-notifications.aspx" data-i18n="header_manage_notifications">Manage Notification Profile</a></li>
+                                <li id="viewProfileHeaderItem" style="display:none"><a href="/pages/SupplierProfile/supplier-profile.aspx" data-i18n="header_view_certification_profile">View Certification Profile</a></li>
+                                <li id="changePasswordHeaderItem" style="display:none"><a href="/pages/BS3/change-password.aspx" data-i18n="header_account_change_password">Change Password</a></li>
+                                <li><a href="javascript:InFlight.User.doLogout()" id="logout" data-i18n="header_sign_out">Logout</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<script type="text/javascript">
+
+    $(function () {
+        InFlight.i18n.localize();
+        var isError = commonCleanup();
+        $('#scprsSearchLink').attr('href', InFlight.NLX.Cfg.Customer.classicPastPurchasesUrl);
+        $('#scprsSearchLink').attr('target', '_blank');
+
+        $("#maintenanceHeaderDismissBtn").on("click", function () {
+            sessionStorage.hasDismissedMaintenanceHeader = "true";
+            $("#maintenanceHeader").hide();
+        });
+
+        var $userNav = $('#user-nav');
+        var $mainNav = $('#main-nav');
+        var $gridLogo = $('.grid-logo');
+
+        $('#btn-nav-main').off().on('click', function () {
+            setupMenus($mainNav, $userNav);
+        });
+
+        $('#btn-nav-user').off().on('click', function (e) {
+            if (InFlight.User.isLoggedIn()) {
+                setupMenus($userNav, $mainNav);
+            } else {
+                window.location.href = $('#sign-in-link').attr("href");
+                e.stopPropagation();
+            }
+        });
+
+        function setupMenus($selfNav, $otherNav) {
+            $otherNav.collapse('hide');
+            setTimeout(function () {
+                $selfNav.find('li.dropdown').addClass('open');
+                var count = $('nav .navbar-toggle:not(.collapsed)').length;
+                if (count) {
+                    $gridLogo.addClass('menu-open');
+                } else {
+                    $gridLogo.removeClass('menu-open');
+                }
+            }, 150);
+        }
+
+        // If the user's trying to preview the site banner, then always show the maintenance header
+        if (window.location.href.indexOf('index.aspx?preview=') !== -1 || sessionStorage.hasDismissedMaintenanceHeader !== "true") {
+            InFlight.CMS.getSiteBanner().then(function (resp) {
+                if (!(resp && resp.banner_text)) {
+                    return;
+                }
+
+                var newStyle = $("#maintenanceHeader").attr("style").replace("display: none;", "");
+                $("#maintenanceHeader").attr("style", newStyle);
+                $('#customAlertHeaderMsg').html(resp.banner_text);
+            });
+        }
+    });
+
+    window.addEventListener("hashchange", function (event) {
+
+        var element = document.getElementById(location.hash.substring(1));
+
+        if (element) {
+
+            if (!/^(?:a|select|input|button|textarea)$/i.test(element.tagName)) {
+                element.tabIndex = -1;
+            }
+
+            element.focus();
+        }
+
+    }, false);
+
+
+</script>
+  </div>
+
+  <!-- Page loader -->
+  <div id="loadingContainer" style="display: none;">
+    <div class="overlay">
+    </div>
+    <div id="loading">
+        <div class="spinner">
+            <div class="center">
+                <i class="fa fa-spinner fa-spin fa-5x "></i>
+                <br>
+                <h3 id="nlxLoadingMsg">Loading...</h3>
+            </div>
+        </div>
+    </div>
+  </div>
+
+  <!-- this is a button for downloading attachments -->
+  <div data-if-context-wrapper="UNIVERSAL">
+    <div class="modal fade" id="attachmentWrapperModal" tabindex="-1" role="dialog" aria-labelledby="downloadModalAriaLabel" aria-zhidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-body">
+            <div class="px-15 if-hide" data-if-label="attachmentWrapper" data-if-source="div.InFlightAttachment:first" data-if-content="null" data-if-hide-when-absent=".">
+              <div class="row " id="attchmentMessage">
+                <span>
+                  Your file is ready.
+                </span>
+              </div>
+              <div class="row" id="attachmentBox">
+                <div class="pull-right">
+                  <a id="downloadButton" target="_blank" href="#" onclick="clearAttachmentWrapper();" class="btn btn-primary" data-if-container-label="attachmentWrapper" data-if-label="attachmentLink" data-if-source="." data-if-content="text:href">
+                    Download Attachment
+                  </a>
+                  <button type="button" class="btn btn-outline-primary" data-dismiss="modal">
+                      Close
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <span id="downloadModalAriaLabel" style="display:none">Download Attachment Dialog</span>
+  </div>
+
+<script type="text/javascript">
+
+if(localStorage.outageBannerDismissed!="true"){
+    $("#outageBanner").show();
+}
+
+function getInternetExplorerVersion() {
+  var rv = -1; // Return value assumes failure.
+  if (navigator.appName == 'Microsoft Internet Explorer')
+  {
+    var ua = navigator.userAgent;
+    var re  = new RegExp("MSIE ([0-9]{1,}[\.0-9]{0,})");
+    if (re.exec(ua) != null)
+      rv = parseFloat( RegExp.$1 );
+  } else if (navigator.appName == 'Netscape') {
+    var ua = navigator.userAgent;
+    var re  = new RegExp("Trident/.*rv:([0-9]{1,}[\.0-9]{0,})");
+    if (re.exec(ua) != null)
+      rv = parseFloat( RegExp.$1 );
+  }
+  return rv;
+}
+
+var ver = getInternetExplorerVersion();
+if (ver == 10 || ver == 9 || ver == 8 || ver == 7 || ver == 6 || ver == 5) {
+  window.location.href="/pages/upgrade_browser.html";
+}
+
+function fixSBVDETabs()
+{
+  var tabLinks = document.querySelectorAll("a[data-if-sbvde-special=yes]");
+  if (tabLinks != null)
+  {
+    //console.log("found tab links that need fixing...");
+    for (var i = 0; i < tabLinks.length; i++)
+    {
+      try
+      {
+        var rawJavascript = tabLinks[i].getAttribute("data-if-sbvde-panel-js");
+        var cutStart = rawJavascript.indexOf(",'")+2;
+        var cutEnd = rawJavascript.indexOf("'", cutStart);
+        var panelName = rawJavascript.substring(cutStart, cutEnd);
+        tabLinks[i].setAttribute("name", panelName);
+      }
+      catch(e)
+      {
+        console.log("Error in fixing SBVDE tab links: " + e);
+      }
+    }
+  }
+}
+
+</script>
+
+  <!-- form action -->
+  <div class="hidden" id="formAction" data-if-label="formAction" data-if-source="form" data-if-content="action:ifaction" data-if-hide-when-absent="." ifaction="https://caleprocure.ca.gov/psc/psfpd1/SUPPLIER/ERP/c/ZZ_PO.ZZ_CTR_SUP_CMP.GBL"></div>
+
+  <!-- Error Modal -->
+  <div data-if-context-wrapper="UNIVERSAL">
+    <div class="modal fade" id="popupMessageModal" tabindex="-1" role="dialog" aria-labelledby="popupMessageTitle" aria-zhidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4 class="modal-title" id="popupMessageTitle">Notice</h4>
+          </div>
+          <div class="modal-body">
+            <p id="popupMessageContent" data-if-source="span.InFlightPopup" data-if-content="html" data-if-label="popupMessageContent"></p>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-default" data-dismiss="modal"><i class="fa fa-times" aria-hidden="true"></i>Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaving Site Modal -->
+  <div class="modal fade" id="leaveSiteModal" tabindex="-1" role="dialog" aria-labelledby="popupMessageTitleSite" aria-zhidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">
+            <span aria-hidden="true">×</span>
+            <span class="sr-only">Close</span>
+          </button>
+          <h4 class="modal-title" id="popupMessageTitleSite"><span>Notice - Leaving Site</span></h4>
+        </div>
+        <div class="modal-body">
+          <p>This link will open in a new browser tab and is best viewed in a desktop browser. Close the tab when finished to return to Cal eProcure. <br><br> Do you want to proceed?</p>
+          <br><small style="display:none" id="leaveSiteModal_location"></small>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-default" data-dismiss="modal" onclick="clearLeaveSiteModal();">No</button>
+          <button type="button" class="btn btn-primary" data-dismiss="modal" onclick="openNewTab();">Yes</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Timeout Warning Modal -->
+  <div class="modal fade" id="timeoutWarningModal" tabindex="-1" role="dialog" aria-labelledby="timeoutWarningTitle" aria-zhidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="close" data-dismiss="modal">
+            <span aria-hidden="true">×</span>
+            <span class="sr-only">Close</span>
+          </button>
+          <h4 class="modal-title" id="timeoutWarningTitle"><span>Timeout Warning</span></h4>
+        </div>
+        <div class="modal-body">
+          <p>Your session is about to expire. Click OK to extend your session.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-primary" data-dismiss="modal" onclick="reInitSessionExtension();">OK</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="nlxContainerMaster">
+    
+  <div class="nlxContainer" style="height: 100%;">
+            
+
+
+
+	<div id="hero-image" class="full"></div>
+	<form id="lpaForm" data-if-label="lpaForm" data-if-source="form[id='ZZ_CTR_SUP_CMP']" data-if-content="action:ifaction" ifaction="https://caleprocure.ca.gov/psc/psfpd1/SUPPLIER/ERP/c/ZZ_PO.ZZ_CTR_SUP_CMP.GBL">
+		<div id="main" class="large-overlap-with-title">
+			<div class="container">
+				<h2 id="page-title">LPA Contract Details</h2>
+			</div>		
+			<div class="container">
+				<div class="block pt-30">
+					<div class="row">
+						<div class="col-xs-12 mb-15 vcenter">
+								<span class="btn-group pull-right">
+									<!-- share url text -->
+									<div style="position:absolute; left:-25000px">
+										<input type="text" id="shareEventText" class="form-control" data-if-label="shareEventText" data-if-source="[id=ZZ_CTR_SUP_WRK_DESCR2000]" data-if-content="text:value" originaltext="https://caleprocure.ca.gov/PSRelay/ZZ_PO.ZZ_CTR_SUP_CMP.GBL?Page=ZZ_CTR_SUP_PG&amp;Action=U&amp;SETID=STATE&amp;CNTRCT_ID=SCA-24-70-0204G" linkpath="https://caleprocure.ca.gov/PSRelay/ZZ_PO.ZZ_CTR_SUP_CMP.GBL?Page=ZZ_CTR_SUP_PG&amp;Action=U&amp;SETID=STATE&amp;CNTRCT_ID=SCA-24-70-0204G">
+									</div>						
+									<a href="javascript:void(0);" data-toggle="Print" title="Printer Friendly View" class="btn btn-sm btn-default" id="printbtn" data-if-ps-clickable="true"><i class="fa fa-print"></i> <span class="hidden-xs">Printer Friendly View</span></a>
+									<a href="javascript:void(0);" data-toggle="tooltip" title="Copy Details URL" id="shareEventCopyButton" class="btn btn-sm btn-default" data-clipboard-target="#shareEventText"><i class="fa fa-pencil"></i></a>
+									<a role="button" href="mailto:?subject=Sharing Cal eProcure Contract Contract%20IDSCA-24-70-0204G&amp;body=I'm sharing a Cal eProcure Contract with you, you can view it here:  https%3A%2F%2Fcaleprocure.ca.gov%2FPSRelay%2FZZ_PO.ZZ_CTR_SUP_CMP.GBL%3FPage%3DZZ_CTR_SUP_PG%26Action%3DU%26SETID%3DSTATE%26CNTRCT_ID%3DSCA-24-70-0204G" class="btn btn-sm btn-default" id="shareEventMailButton" data-toggle="tooltip" title="Email Details"><i class="fa fa-envelope"></i></a>
+									<a href="javascript:void(0);" class="btn btn-sm btn-default if-hide" data-if-label="acceptInvite" data-if-source="#RESP_INQ_DL0_WK_BID_INV_ACCPT_BTN" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent="."><i class="fa fa-thumbs-o-up" aria-hidden="true"></i> Accept Invitation</a>						
+								</span>
+						</div>
+					</div>
+
+					<div class="row">
+						<div class="col-lg-6" id="firstGrouping">
+							<div class="panel panel-default">
+								<div class="panel-heading">
+									<h3 class="panel-title">
+										<span class="bold" data-if-label="contractidlbl" data-if-source="[id$='divZZ_CTR_SRC_VW_CNTRCT_IDlbl']" data-if-content="text">Contract ID</span>
+										<span data-if-label="contractid" data-if-source="[id='ZZ_CTR_SRC_VW_CNTRCT_ID']" data-if-content="text">SCA-24-70-0204G</span>
+									</h3>
+								</div>
+								<div class="panel-body">
+									<div class="row hidden-xs">
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="contracttypelbl" data-if-source="[id$='divZZ_CTR_SRC_VW_ZZ_CNTRCT_TYPElbl']" data-if-content="text">Contract Type</small><br>
+												<span data-if-label="contracttype" data-if-source="[id='ZZ_CTR_SRC_VW_ZZ_CNTRCT_TYPE']" data-if-content="text">Software License Program</span>
+											</div>
+										</div>
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="acquisitiontypelbl" data-if-source="[id$='divZZ_CTR_SRC_VW_ZZ_ACQ_TYPElbl']" data-if-content="text">Acquisition Type</small><br>
+												<span data-if-label="acquisitiontype" data-if-source="[id='ZZ_CTR_SRC_VW_ZZ_ACQ_TYPE']" data-if-content="text">IT Goods</span>
+											</div>
+										</div>
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="statuslbl" data-if-source="[id$='divZZ_CTR_SUP_WRK_DESCR15lbl']" data-if-content="text">Status</small><br>
+												<span data-if-label="status" data-if-source="[id='ZZ_CTR_SUP_WRK_DESCR15']" data-if-content="text">Active</span>
+											</div>
+										</div>
+										<div class="col-sm-12">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="desclbl" data-if-source="[id$='divZZ_CTR_SRC_VW_DESCR254_1lbl']" data-if-content="text">Description</small><br>
+												<span data-if-label="desc" data-if-source="[id='ZZ_CTR_SRC_VW_DESCR254_1']" data-if-content="text">Microsoft Enterprise License Agreement</span>
+											</div>
+										</div>
+										<div class="col-sm-8">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="suppliernamelbl" data-if-source="[id$='div$ICField93']" data-if-content="text">Supplier Name
+</small><br>
+												<span data-if-label="suppliername" data-if-source="[id='ZZ_CTR_SRC_VW_NAME1']" data-if-content="text">CRAYON SOFTWARE EXPERTS LLC</span>
+											</div>												
+										</div>
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="suppliernumlbl" data-if-source="[id$='divZZ_CTR_SRC_VW_VENDOR_IDlbl']" data-if-content="text">Supplier ID</small><br>
+												<span data-if-label="suppliernum" data-if-source="[id='ZZ_CTR_SRC_VW_VENDOR_ID']" data-if-content="text">0000063951</span><br>
+											</div>												
+										</div>
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="begindatelbl" data-if-source="[id$='divZZ_CTR_SRC_VW_CNTRCT_BEGIN_DTlbl']" data-if-content="text">Begin Date</small><br>
+												<span data-if-label="begindate" data-if-source="[id='ZZ_CTR_SRC_VW_CNTRCT_BEGIN_DT']" data-if-content="text">11/21/2024</span>
+											</div>
+										</div>
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="enddatelbl" data-if-source="[id$='divZZ_CTR_SRC_VW_CNTRCT_EXPIRE_DTlbl']" data-if-content="text">Expire Date</small><br>
+												<span data-if-label="enddate" data-if-source="[id='ZZ_CTR_SRC_VW_CNTRCT_EXPIRE_DT']" data-if-content="text">10/31/2027</span>
+											</div>
+										</div>
+									</div>
+
+
+									<div class="row visible-xs">
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="contracttypelbl" data-if-source="" data-if-content="text">Contract Type</small><br>
+												<span data-if-label="contracttype" data-if-source="" data-if-content="text">Software License Program</span>
+											</div>
+										</div>
+										<div class="col-sm-12">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="desclbl" data-if-source="" data-if-content="text">Description</small><br>
+												<span data-if-label="desc" data-if-source="[id='ZZ_CTR_SRC_VW_DESCR254_1']" data-if-content="text">Microsoft Enterprise License Agreement</span>
+											</div>
+										</div>											
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="statuslbl" data-if-source="" data-if-content="text">Status</small><br>
+												<span data-if-label="status" data-if-source="" data-if-content="text">Active</span>
+											</div>
+										</div>
+										<div class="col-sm-8">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="suppliernamelbl" data-if-source="" data-if-content="text">Supplier Name
+</small><br>
+												<span data-if-label="suppliername" data-if-source="" data-if-content="text">CRAYON SOFTWARE EXPERTS LLC</span>
+											</div>												
+										</div>
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="suppliernumlbl" data-if-source="" data-if-content="text">Supplier ID</small><br>
+												<span data-if-label="suppliernum" data-if-source="" data-if-content="text">0000063951</span><br>
+											</div>												
+										</div>
+										<div class="col-sm-6">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="begindatelbl" data-if-source="" data-if-content="text">Begin Date</small><br>
+												<span data-if-label="begindate" data-if-source="" data-if-content="text">11/21/2024</span>
+											</div>
+										</div>
+										<div class="col-sm-6">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="enddatelbl" data-if-source="" data-if-content="text">Expire Date</small><br>
+												<span data-if-label="enddate" data-if-source="" data-if-content="text">10/31/2027</span>
+											</div>
+										</div>
+										<div class="col-sm-4">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="acquisitiontypelbl" data-if-source="" data-if-content="text">Acquisition Type</small><br>
+												<span data-if-label="acquisitiontype" data-if-source="" data-if-content="text">IT Goods</span>
+											</div>
+										</div>											
+									</div>										
+
+								</div>
+								<!--panel-body close-->
+							</div>
+							<!--panel close-->
+
+							<div class="panel panel-default" id="categories">
+								<div class="panel-heading">
+									<div class="row">
+										<div class="col-xs-10">
+											<h3 class="panel-title">Categories</h3>
+										</div>
+										<div class="col-xs-2 text-right"><button class="btn btn-default btn-sm" type="button" data-toggle="collapse" data-target="#collapse1" aria-expanded="false" aria-controls="collapse1"><i class="fa fa-chevron-up" aria-hidden="true" id="collapse1icon"><span class="sr-only">Collapse Categories</span></i></button></div>
+									</div>
+								</div>
+								<div class="panel-body collapse in" id="collapse1">
+									
+									
+									  <div class="pager text-center" data-if-label="pagercatPager">
+									   <div class="pager-label"> <span data-if-label="pagePoscatPager" data-if-source="div[id*='ZZ_CTR_LN1_VWGP'] span[class=PSGRIDCOUNTER]" data-if-content="text" data-if-hide-when-absent=".">1-2 of 2</span></div>
+									    <div class="btn-group btn-group-sm d-inline-block" role="group" aria-label="Navigate Pages">
+									
+									      <button type="button" class="btn btn-default close-lettering if-hide" aria-label="First" data-if-label="firstPagecatPager" data-if-source="a[id='ZZ_CTR_LN1_VW$htop$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+									        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+									      </button>          
+									
+									      <button type="button" class="btn btn-default if-hide" aria-label="Previous" data-if-label="prevPagecatPager" data-if-source="a[id='ZZ_CTR_LN1_VW$hup$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+									      </button>
+									
+									     
+									
+									      <button type="button" class="btn btn-default if-hide" aria-label="" data-if-label="viewAllcatPager" data-if-source="[id='ZZ_CTR_LN1_VW$hviewall$0']" data-if-content="id name text" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									      </button>
+									
+									      <button type="button" class="btn btn-default if-hide" aria-label="Download" data-if-label="downloadSearchcatPager" data-if-source="[id='']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-download" aria-hidden="true"></i> Download
+									      </button>
+									
+									      <button type="button" class="btn btn-default if-hide" aria-label="Next" data-if-label="nextPagecatPager" data-if-source="a[id='ZZ_CTR_LN1_VW$hdown$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+									      </button>
+									
+									      <button type="button" class="btn btn-default close-lettering if-hide" aria-label="Last" data-if-label="lastPagecatPager" data-if-source="a[id='ZZ_CTR_LN1_VW$hend$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+									        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+									      </button>       
+									
+									    </div>
+									
+									
+									
+									  </div>									<table class="table table-condensed">
+										<thead>
+											<tr>
+												<th scope="col">UNSPSC </th>
+												<th scope="col">UNSPSC Description</th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr data-if-label="unspscRow" data-if-source="tr[id^='trZZ_CTR_LN1_VW$0_row']" data-if-content="null" class="if-hide">
+												<td data-if-container-label="unspscRow" data-if-label="category" data-if-source="[id^='ZZ_CTR_LN1_VW_CATEGORY_CD$']" data-if-content="text"></td>
+												<td data-if-container-label="unspscRow" data-if-label="categoryDescription" data-if-source="[id^='ZZ_CTR_LN1_VW_DESCR254$']" data-if-content="text"></td>
+											</tr>
+										<tr data-if-label="unspscRow-0" data-if-source="" data-if-content="null" data-if-cloned-from="unspscRow">
+												<td data-if-container-label="unspscRow" data-if-label="category" data-if-source="[id^='ZZ_CTR_LN1_VW_CATEGORY_CD$']" data-if-content="text" data-if-cloned-from="unspscRow">43231500</td>
+												<td data-if-container-label="unspscRow" data-if-label="categoryDescription" data-if-source="[id^='ZZ_CTR_LN1_VW_DESCR254$']" data-if-content="text" data-if-cloned-from="unspscRow">Business function specific software</td>
+											</tr><tr data-if-label="unspscRow-1" data-if-source="" data-if-content="null" data-if-cloned-from="unspscRow">
+												<td data-if-container-label="unspscRow" data-if-label="category" data-if-source="[id^='ZZ_CTR_LN1_VW_CATEGORY_CD$']" data-if-content="text" data-if-cloned-from="unspscRow">81112200</td>
+												<td data-if-container-label="unspscRow" data-if-label="categoryDescription" data-if-source="[id^='ZZ_CTR_LN1_VW_DESCR254$']" data-if-content="text" data-if-cloned-from="unspscRow">Computer services - Software maintenance &amp; support</td>
+											</tr></tbody>
+									</table>
+								</div>
+							</div>
+						</div>
+						<div class="col-lg-6" id="secondGrouping">
+
+							<div class="panel panel-default">
+								<div class="panel-heading">
+									<div class="row">
+										<div class="col-xs-10">
+											<h3 class="panel-title">Contract Administrator</h3>
+										</div>
+										<div class="col-xs-2 text-right"><button class="btn btn-default btn-sm" type="button" data-toggle="collapse" data-target="#collapse3" aria-expanded="false" aria-controls="collapse3"><i class="fa fa-chevron-up" aria-hidden="true" id="collapse3icon"><span class="sr-only">Collapse Buyer Info</span></i></button></div>
+									</div>
+								</div>
+								<div class="panel-body collapse in" id="collapse3">
+									<div class="row">
+										<div class="col-sm-6">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="buyerlbl" data-if-source="[id$='divZZ_CNT_BUYER_VW_NAMElbl']" data-if-content="text">Buyer</small><br>
+												<span data-if-label="buyer" data-if-source="[id='ZZ_CNT_BUYER_VW_NAME']" data-if-content="text">SLP</span>
+											</div>
+											<div class="form-group">
+												<small class="text-muted" data-if-label="departmentlbl" data-if-source="[id$='divBUS_UNIT_TBL_FS_DESCRlbl']" data-if-content="text">Department</small><br>
+												<span data-if-label="department" data-if-source="[id='BUS_UNIT_TBL_FS_DESCR']" data-if-content="text">DGS - Statewide Procurement</span>
+											</div>
+										</div>
+										<div class="col-sm-6">
+											<div class="form-group">
+												<small class="text-muted" data-if-label="emaillbl" data-if-source="[id$='divZZ_CNT_BUYER_VW_EMAILIDlbl']" data-if-content="text">Email</small><br>
+												<span data-if-label="email" data-if-source="[id='ZZ_CNT_BUYER_VW_EMAILID']" data-if-content="text">SLP@dgs.ca.gov</span>
+											</div>
+											<div class="form-group">
+												<small class="text-muted" data-if-label="phonelbl" data-if-source="[id$='divZZ_CNT_BUYER_VW_PHONElbl']" data-if-content="text">Phone</small><br>
+												<span data-if-label="phone" data-if-source="[id='ZZ_CNT_BUYER_VW_PHONE']" data-if-content="text">&nbsp;</span>
+											</div>
+										</div>
+									</div>
+								</div>
+							</div>
+
+							<div class="panel panel-default">
+								<div class="panel-heading">
+									<div class="row">
+										<div class="col-xs-10">
+											<h3 class="panel-title">Attachments</h3>
+										</div>
+										<div class="col-xs-2 text-right"><button class="btn btn-default btn-sm" type="button" data-toggle="collapse" data-target="#collapse2" aria-expanded="false" aria-controls="collapse2"><i class="fa fa-chevron-up" aria-hidden="true" id="collapse2icon"><span class="sr-only">Collapse Attachments</span></i></button></div>
+									</div>
+								</div>
+								<div class="panel-body collapse in" id="collapse2">
+									
+									
+									  <div class="pager text-center" data-if-label="pagerattPager">
+									   <div class="pager-label"> <span data-if-label="pagePosattPager" data-if-source="div[id*='ZZ_CTR_ATCH_VWGP'] span[class=PSGRIDCOUNTER]" data-if-content="text" data-if-hide-when-absent=".">1-4 of 4</span></div>
+									    <div class="btn-group btn-group-sm d-inline-block" role="group" aria-label="Navigate Pages">
+									
+									      <button type="button" class="btn btn-default close-lettering if-hide" aria-label="First" data-if-label="firstPageattPager" data-if-source="a[id='ZZ_CTR_ATCH_VW$htop$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+									        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+									      </button>          
+									
+									      <button type="button" class="btn btn-default if-hide" aria-label="Previous" data-if-label="prevPageattPager" data-if-source="a[id='ZZ_CTR_ATCH_VW$hup$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+									      </button>
+									
+									     
+									
+									      <button type="button" class="btn btn-default if-hide" aria-label="" data-if-label="viewAllattPager" data-if-source="[id='ZZ_CTR_ATCH_VW$hviewall$0']" data-if-content="id name text" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									      </button>
+									
+									      <button type="button" class="btn btn-default if-hide" aria-label="Download" data-if-label="downloadSearchattPager" data-if-source="[id='']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-download" aria-hidden="true"></i> Download
+									      </button>
+									
+									      <button type="button" class="btn btn-default if-hide" aria-label="Next" data-if-label="nextPageattPager" data-if-source="a[id='ZZ_CTR_ATCH_VW$hdown$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+									      </button>
+									
+									      <button type="button" class="btn btn-default close-lettering if-hide" aria-label="Last" data-if-label="lastPageattPager" data-if-source="a[id='ZZ_CTR_ATCH_VW$hend$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+									        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+									        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+									      </button>       
+									
+									    </div>
+									
+									
+									
+									  </div>									<table class="table table-condensed">
+										<thead>
+											<tr>
+												<th scope="col">Attachment File </th>
+												<th scope="col"></th>
+											</tr>
+										</thead>
+										<tbody>
+											<tr data-if-label="attachRow" data-if-source="tr[id^='trZZ_CTR_ATCH_VW$0_row']" data-if-content="null" class="if-hide">
+												<td class="break-word"><span class="break-word" data-if-container-label="attachRow" data-if-label="name" data-if-source="[id^='ZZ_CTR_ATCH_VW_ATTACHUSERFILE$']" data-if-content="text"></span></td>
+												<td>
+													<button class="btn btn-outline-primary btn-sm" data-if-hide-when-absent="." data-if-container-label="attachRow" data-if-ps-clickable="true" data-if-label="view" data-if-source="[id^='ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$']:not(.PSPUSHBUTTONDISABLED)" data-if-content="id name">
+														<i class="fa fa-download" aria-hidden="true"></i> View
+													</button>
+												</td>
+											</tr>
+										<tr data-if-label="attachRow-0" data-if-source="" data-if-content="null" data-if-cloned-from="attachRow">
+												<td class="break-word"><span class="break-word" data-if-container-label="attachRow" data-if-label="name" data-if-source="[id^='ZZ_CTR_ATCH_VW_ATTACHUSERFILE$']" data-if-content="text" data-if-cloned-from="attachRow">SCA-24-70-0204G_MELA_CRAYON.docx</span></td>
+												<td>
+													<button class="btn btn-outline-primary btn-sm" data-if-hide-when-absent="." data-if-container-label="attachRow" data-if-ps-clickable="true" data-if-label="view" data-if-source="[id^='ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$']:not(.PSPUSHBUTTONDISABLED)" data-if-content="id name" data-if-cloned-from="attachRow" id="ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$0" name="ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$0">
+														<i class="fa fa-download" aria-hidden="true"></i> View
+													</button>
+												</td>
+											</tr><tr data-if-label="attachRow-1" data-if-source="" data-if-content="null" data-if-cloned-from="attachRow">
+												<td class="break-word"><span class="break-word" data-if-container-label="attachRow" data-if-label="name" data-if-source="[id^='ZZ_CTR_ATCH_VW_ATTACHUSERFILE$']" data-if-content="text" data-if-cloned-from="attachRow">SCA_MELA_User_Instructions_10.30.2024.docx</span></td>
+												<td>
+													<button class="btn btn-outline-primary btn-sm" data-if-hide-when-absent="." data-if-container-label="attachRow" data-if-ps-clickable="true" data-if-label="view" data-if-source="[id^='ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$']:not(.PSPUSHBUTTONDISABLED)" data-if-content="id name" data-if-cloned-from="attachRow" id="ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$1" name="ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$1">
+														<i class="fa fa-download" aria-hidden="true"></i> View
+													</button>
+												</td>
+											</tr><tr data-if-label="attachRow-2" data-if-source="" data-if-content="null" data-if-cloned-from="attachRow">
+												<td class="break-word"><span class="break-word" data-if-container-label="attachRow" data-if-label="name" data-if-source="[id^='ZZ_CTR_ATCH_VW_ATTACHUSERFILE$']" data-if-content="text" data-if-cloned-from="attachRow">MELA_Crayon_SLP_Price_List_(07.06.2026).xlsx</span></td>
+												<td>
+													<button class="btn btn-outline-primary btn-sm" data-if-hide-when-absent="." data-if-container-label="attachRow" data-if-ps-clickable="true" data-if-label="view" data-if-source="[id^='ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$']:not(.PSPUSHBUTTONDISABLED)" data-if-content="id name" data-if-cloned-from="attachRow" id="ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$2" name="ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$2">
+														<i class="fa fa-download" aria-hidden="true"></i> View
+													</button>
+												</td>
+											</tr><tr data-if-label="attachRow-3" data-if-source="" data-if-content="null" data-if-cloned-from="attachRow">
+												<td class="break-word"><span class="break-word" data-if-container-label="attachRow" data-if-label="name" data-if-source="[id^='ZZ_CTR_ATCH_VW_ATTACHUSERFILE$']" data-if-content="text" data-if-cloned-from="attachRow">SCA-24-70-0204G_MELA_Crayon_AM1.pdf</span></td>
+												<td>
+													<button class="btn btn-outline-primary btn-sm" data-if-hide-when-absent="." data-if-container-label="attachRow" data-if-ps-clickable="true" data-if-label="view" data-if-source="[id^='ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$']:not(.PSPUSHBUTTONDISABLED)" data-if-content="id name" data-if-cloned-from="attachRow" id="ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$3" name="ZZ_CTR_SUP_WRK_SCM_DOWNLOAD$3">
+														<i class="fa fa-download" aria-hidden="true"></i> View
+													</button>
+												</td>
+											</tr></tbody>
+									</table>
+								</div>
+							</div>
+						</div>
+						<div class="col-sm-6" id="thirdGrouping"></div>
+					</div>
+
+					<div class="panel panel-default">
+						<div class="panel-heading">
+							<div class="row">
+								<div class="col-xs-10">
+									<h3 class="panel-title">Contract Line Items</h3>
+								</div>
+								<div class="col-xs-2 text-right"><button class="btn btn-default btn-sm collapsed" type="button" data-toggle="collapse" data-target="#collapse4" aria-expanded="false" aria-controls="collapse4"><i class="fa fa-chevron-down" aria-hidden="true" id="collapse4icon"><span class="sr-only">Collapse Contract Line Items</span></i></button></div>
+							</div>
+						</div>
+						<div class="panel-body collapse" id="collapse4" aria-expanded="false" style="height: 0px;">
+							
+							
+							  <div class="pager text-center" data-if-label="pagercliPager" style="display: none;">
+							   <div class="pager-label"> <span data-if-label="pagePoscliPager" data-if-source="div[id*='ZZ_CTR_LN_VWGP'] span[class=PSGRIDCOUNTER]" data-if-content="text" data-if-hide-when-absent="." class="if-hide">0 of 0</span></div>
+							    <div class="btn-group btn-group-sm d-inline-block" role="group" aria-label="Navigate Pages">
+							
+							      <button type="button" class="btn btn-default close-lettering if-hide" aria-label="First" data-if-label="firstPagecliPager" data-if-source="a[id='ZZ_CTR_LN_VW$htop$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+							        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+							        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+							      </button>          
+							
+							      <button type="button" class="btn btn-default if-hide" aria-label="Previous" data-if-label="prevPagecliPager" data-if-source="a[id='ZZ_CTR_LN_VW$hup$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+							        <i class="fa fa-chevron-left" aria-hidden="true"></i>
+							      </button>
+							
+							     
+							
+							      <button type="button" class="btn btn-default if-hide" aria-label="" data-if-label="viewAllcliPager" data-if-source="[id='ZZ_CTR_LN_VW$hviewall$0']" data-if-content="id name text" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+							      </button>
+							
+							      <button type="button" class="btn btn-default" aria-label="Download" data-if-label="downloadSearchcliPager" data-if-source="[id='ZZ_CTR_SUP_WRK_LINK']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent="." id="ZZ_CTR_SUP_WRK_LINK" name="ZZ_CTR_SUP_WRK_LINK">
+							        <i class="fa fa-download" aria-hidden="true"></i> Download
+							      </button>
+							
+							      <button type="button" class="btn btn-default if-hide" aria-label="Next" data-if-label="nextPagecliPager" data-if-source="a[id='ZZ_CTR_LN_VW$hdown$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+							        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+							      </button>
+							
+							      <button type="button" class="btn btn-default close-lettering if-hide" aria-label="Last" data-if-label="lastPagecliPager" data-if-source="a[id='ZZ_CTR_LN_VW$hend$0']" data-if-content="id name" data-if-ps-clickable="true" data-if-hide-when-absent=".">
+							        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+							        <i class="fa fa-chevron-right" aria-hidden="true"></i>
+							      </button>       
+							
+							    </div>
+							
+							
+							
+							  </div>							<div class="table-responsive">
+								<table tabindex="0" role="application" id="lineTable" class="table table-striped table-condensed table-no-bordered table-hovergit c if-hide" data-if-source="[id='ZZ_CTR_LN_VW$scroll$0'] table.PSLEVEL1GRID" data-if-content="null" data-if-label="lineTbl" data-if-hide-when-absent="." width="100%">
+									<thead>
+										<tr data-if-source="tr:first" data-if-content="null" data-if-label="lineHeadTr" data-if-container-label="lineTbl">
+											<th scope="col" data-if-source="th.PSLEVEL1GRIDCOLUMNHDR:gt(0)" data-if-content="null" data-if-label="lineTh" data-if-container-label="lineHeadTr">
+												<a data-if-source="a" data-if-content="text id name" data-if-ps-clickable="true" data-if-label="lineA" data-if-container-label="lineTh">[heading]</a>
+											</th>
+										</tr>
+									</thead>
+									<tbody>
+										<tr data-if-source="tr[id^='trZZ_CTR_LN_VW$0_row']" data-if-content="null" data-if-label="lineTr" data-if-container-label="lineTbl">
+											<td data-if-label="lineTd" data-if-container-label="lineTr" data-if-source="td:gt(0)">
+												<span data-if-container-label="lineTd" data-if-label="lineText" data-if-source="span:not(.PSHYPERLINK)" data-if-content="text"></span>
+												<a href="javascript:void(0);" data-if-container-label="lineTd" data-if-label="lineTextA" data-if-source="span.PSHYPERLINK a" data-if-content="text id name" data-if-ps-clickable="true"></a>
+											</td>
+										</tr>
+									</tbody>
+								</table>
+								<table tabindex="0" role="application" id="lineTableShowWhenHidden" class="table table-striped table-condensed table-no-bordered table-hovergit c" data-if-source="[id='ZZ_CTR_LN_VW$scroll$0'] table.PSLEVEL1GRID" data-if-content="null" data-if-label="lineTblShowWhenHidden" data-if-hide-when-present="[id='ZZ_CTR_LN_VW$scroll$0'] table.PSLEVEL1GRID" width="100%">
+									<thead>
+										<tr>
+											<th scope="col"><a href="#">Item ID</a></th>
+											<th scope="col"><a href="#">Description</a></th>
+											<th scope="col"><a href="#">UOM</a></th>
+											<th scope="col"><a href="#">Unit Price</a></th>
+											<th scope="col"><a href="#">UNSPSC Description</a></th>
+											<th scope="col"><a href="#">MFG Name</a></th>
+											<th scope="col"><a href="#">MFG Item ID</a></th>
+											<th scope="col"><a href="#">EPP/SABRC</a></th>
+											<th scope="col"><a href="#">Status</a></th>
+										</tr>
+									</thead>
+								</table>
+							</div>
+						</div>
+					</div>
+
+					<div class="hidden" data-if-content="name:text" data-if-source="form[name^='win']" data-if-label="windowNum" data-if-find="win" data-if-replace="">0</div>
+
+				</div>
+			</div>
+			<!-- /.container -->
+		</div>
+		<!-- /#main -->
+	</form>
+	<script>
+		var dataTable;
+		var lastWindowSize = 1920; //initially set at lg breakpoint
+		$(function () {
+			var clipboard = new Clipboard("#shareEventCopyButton");
+			clipboard.on("success", function (e) {
+				var tooltipElement = $("#shareEventCopyButton");
+				tooltipElement.attr("title", "Copied!").tooltip("fixTitle").tooltip("show");
+				e.clearSelection();
+			});
+
+			var referringTarget = null;
+			var containerContent = Handlebars.compile($("#containerContentTemplate").html());
+			$("#main").html(containerContent());
+
+			var targetUrl = getTargetUrl();
+
+			var myPSConfig = {
+				targetUrl: targetUrl,
+				currentState: "LPAContractDetails",
+				followProposedTemplate: true,
+				beforeClick: function (clickedObj, config) {
+					//update targetUrl with the current window value
+					var winNum = $("[data-if-label=windowNum]").text()
+					winNum = (winNum) ? winNum.replace("win", "") : "1";
+					config.targetUrl = config.targetUrl.replace("newwin", winNum);
+
+					if (clickedObj.attr("id") === "printbtn") {
+						var main = $("#main").html();
+						sessionStorage.setItem("lpaDetailsPrint", main);
+						window.open('/pages/LPASearch/lpa-details-print.html', '_blank', 'toolbar=no,scrollbars=no,resizable=yes');
+						return false;
+					}
+
+
+					if (clickedObj.data("if-label") === "lineTextA") {
+						return false;
+					}
+
+					$(window).off("resize");
+
+				},
+				afterProcessResponse: function (data, config) {
+					if (referringTarget == null) {
+						referringTarget = data.Info.ReferringTarget;
+					}
+
+					var isError = commonCleanup(-1, data);
+
+					$("#htmlContainer").show();
+					$("#cancelButtonContainer").show();
+
+					setupCollapseListeners("#collapse1", "#collapse1icon");
+					setupCollapseListeners("#collapse2", "#collapse2icon");
+					setupCollapseListeners("#collapse3", "#collapse3icon");
+					setupCollapseListeners("#collapse4", "#collapse4icon");
+
+					var noDataText = "<span style='padding-left:5px'>(N/A)</span>";
+					if (selectorIsEmpty("[data-if-label^='unspscRow']")) {
+						$("#collapse1").collapse();
+						$(".collapse1hd h3").append(noDataText);
+						$('[data-if-label="pagercatPager"]').hide();
+					}
+
+					if (selectorIsEmpty("[data-if-label^='attachRow'] button:not(.if-hide)")) {
+						$("#collapse2").collapse();
+						$(".collapse2hd h3").append(noDataText);
+						$('[data-if-label="pagerattPager"]').hide();
+					}
+
+					if (selectorIsEmpty("[data-if-label='buyerlbl']")) {
+						$("#collapse3").collapse();
+						$(".collapse3hd h3").append(noDataText);
+					}
+
+					if (selectorIsEmpty("[data-if-label^='lineTr']")) {
+						$("#collapse4").collapse();
+						$(".collapse4hd h3").append(noDataText);
+						$('[data-if-label="pagercliPager"]').hide();
+					}
+
+
+					initSharing();
+					watchWindowSize();
+					//handle selecting contract lines as the datatable interferes with ps-clickable setup
+					$('body').off("click", '[data-if-label="lineTextA"]').on("click", '[data-if-label="lineTextA"]', function () {
+						var append = '?';
+						if (config.targetUrl.indexOf('?') >= 0) {
+							append = '&';
+						}
+
+						config.targetUrl = config.targetUrl + append + "ICAction=" + $(this).attr("name");
+						InFlightPSHelper.init(config);
+					});
+				}
+			}
+			var InFlightPSHelper = new InFlightPSHelperType();
+			InFlightPSHelper.init(myPSConfig);
+		});
+
+		function watchWindowSize() {
+			//reposition panels between mobile and desktop views
+			var $window = $(window);
+			$window.off("resize").on("resize", function () {
+				var currentWindowSize = $window.width();
+				if (lastWindowSize >= BootstrapBreakpoint.sm.min && BootstrapBreakpoint.sm.min > currentWindowSize) {
+					$("#categories").appendTo("#thirdGrouping");
+				} else if (lastWindowSize < BootstrapBreakpoint.sm.min && BootstrapBreakpoint.sm.min <= currentWindowSize) {
+					$("#categories").appendTo("#firstGrouping");
+				}
+				lastWindowSize = currentWindowSize;
+			}).resize();
+		}
+
+		function setupCollapseListeners(panel, icon) {
+			$(panel).on('hidden.bs.collapse', function (e) {
+				$(icon).removeClass("fa-chevron-up").addClass("fa-chevron-down");
+			});
+			$(panel).on('shown.bs.collapse', function (e) {
+				$(icon).removeClass("fa-chevron-down").addClass("fa-chevron-up");
+			});
+		}
+
+		function initSharing() {
+			var $shareEvent = $("#shareEventText");
+			var shareEventLink = $shareEvent.val();
+			$shareEvent.attr("originalText", shareEventLink);
+			shareEventLink = getShareEventLink(shareEventLink);
+			$shareEvent.val(shareEventLink).attr("linkPath", shareEventLink);
+
+			var shareEventMailToLink = "mailto:?subject=Sharing Cal eProcure Contract " +
+				encodeURIComponent($("[data-if-label^=contractid]:not(.if-hide)").text()) +
+				"&body=I'm sharing a Cal eProcure Contract with you, you can view it here:  " + encodeURIComponent(shareEventLink);
+			$("#shareEventMailButton").attr("href", shareEventMailToLink);
+
+			try {
+				var currentState = self.window.ifReferenceWindow.History.getState();
+				currentState.page = shareEventLink;
+				self.window.ifReferenceWindow.History.replaceState(currentState, null, currentState.page);
+				// replaceState removes the previously set title, so we must reset it
+				document.title = $.i18n("lpa_details.page_title");
+			} catch (e) { }
+		}
+
+		var getShareEventLink = function (input) {
+			var contractIdMatches = input.match(/CNTRCT_ID=([^&]+)/);
+			if (contractIdMatches) {
+				var currentLocation = self.window.ifReferenceWindow.location;
+
+				var versionNbr = currentLocation.href.match(/VERSION_NBR=([^&]+)/);
+				if (versionNbr) {
+					versionNbr = versionNbr[1];
+				} else {
+					// default version number to 4 just in case
+					versionNbr = '4';
+				}
+
+				var eventPathname = "/PSRelay/ZZ_PO.ZZ_CTR_SUP_CMP.GBL?Page=ZZ_CTR_SUP_PG&Action=U&SETID=STATE&CNTRCT_ID=" + contractIdMatches[1];
+				return currentLocation.protocol + "//" + currentLocation.host + eventPathname;
+			}
+			return input
+		};
+
+		function selectorIsEmpty(sel) {
+			var $sel = $(sel);
+			if ($sel.length > 1) {
+				return false;
+			} else if ($sel.text().trim() === "") {
+				return true;
+			} else {
+				return false;
+			}
+		}
+
+		function getTargetUrl() {
+			var targetUrl = InFlight.User.psBaseUrl() + '/c/ZZ_PO.ZZ_CTR_SUP_CMP.GBL';
+			var defaultRedirect = sessionStorage.getItem('beforeDefaultRedirect');
+
+			if (defaultRedirect && defaultRedirect.indexOf('CNTRCT_ID') !== -1) {
+				targetUrl = targetUrl + '?' + defaultRedirect.split('?')[1];
+			} else {
+				var strCurr = sessionStorage.getItem('eventDetailsUrl');
+				if (strCurr) {
+					targetUrl = strCurr;
+				}
+			}
+			return targetUrl;
+		}
+	</script>
+
+
+
+            <form>
+                <!-- note - we need to implement a replacement in any page that has context wrappers -->
+                <input type="hidden" data-if-label="hiddenInput" data-if-source="input[type=hidden]" data-if-content="id name value" value="" class="if-hide">
+            <input type="hidden" data-if-label="hiddenInput-0" data-if-source="" data-if-content="id name value" value="Panel" data-if-cloned-from="hiddenInput" id="ICType" name="ICType"><input type="hidden" data-if-label="hiddenInput-1" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="ICElementNum" name="ICElementNum"><input type="hidden" data-if-label="hiddenInput-2" data-if-source="" data-if-content="id name value" value="7" data-if-cloned-from="hiddenInput" id="ICStateNum" name="ICStateNum"><input type="hidden" data-if-label="hiddenInput-3" data-if-source="" data-if-content="id name value" value="None" data-if-cloned-from="hiddenInput" id="ICAction" name="ICAction"><input type="hidden" data-if-label="hiddenInput-4" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="ICModelCancel" name="ICModelCancel"><input type="hidden" data-if-label="hiddenInput-5" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="ICXPos" name="ICXPos"><input type="hidden" data-if-label="hiddenInput-6" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="ICYPos" name="ICYPos"><input type="hidden" data-if-label="hiddenInput-7" data-if-source="" data-if-content="id name value" value="-1" data-if-cloned-from="hiddenInput" id="ResponsetoDiffFrame" name="ResponsetoDiffFrame"><input type="hidden" data-if-label="hiddenInput-8" data-if-source="" data-if-content="id name value" value="None" data-if-cloned-from="hiddenInput" id="TargetFrameName" name="TargetFrameName"><input type="hidden" data-if-label="hiddenInput-9" data-if-source="" data-if-content="id name value" value="None" data-if-cloned-from="hiddenInput" id="FacetPath" name="FacetPath"><input type="hidden" data-if-label="hiddenInput-10" data-if-source="" data-if-content="id name value" value="1" data-if-cloned-from="hiddenInput" id="TA_BuildChoices" name="TA_BuildChoices"><input type="hidden" data-if-label="hiddenInput-11" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="SP_FldName" name="SP_FldName"><input type="hidden" data-if-label="hiddenInput-12" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="SP_FldValues" name="SP_FldValues"><input type="hidden" data-if-label="hiddenInput-13" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="PrmtTbl" name="PrmtTbl"><input type="hidden" data-if-label="hiddenInput-14" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="PrmtTbl_fn" name="PrmtTbl_fn"><input type="hidden" data-if-label="hiddenInput-15" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="PrmtTbl_fv" name="PrmtTbl_fv"><input type="hidden" data-if-label="hiddenInput-16" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="TA_SkipFldNms" name="TA_SkipFldNms"><input type="hidden" data-if-label="hiddenInput-17" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="ICFocus" name="ICFocus"><input type="hidden" data-if-label="hiddenInput-18" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="ICSaveWarningFilter" name="ICSaveWarningFilter"><input type="hidden" data-if-label="hiddenInput-19" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="ICChanged" name="ICChanged"><input type="hidden" data-if-label="hiddenInput-20" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="ICSkipPending" name="ICSkipPending"><input type="hidden" data-if-label="hiddenInput-21" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="ICAutoSave" name="ICAutoSave"><input type="hidden" data-if-label="hiddenInput-22" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="ICResubmit" name="ICResubmit"><input type="hidden" data-if-label="hiddenInput-23" data-if-source="" data-if-content="id name value" value="8fBSuqvX6tdZqb6H+6255cFLVY0vzN6nJGaa72DlXSE=" data-if-cloned-from="hiddenInput" id="ICSID" name="ICSID"><input type="hidden" data-if-label="hiddenInput-24" data-if-source="" data-if-content="id name value" value="false" data-if-cloned-from="hiddenInput" id="ICActionPrompt" name="ICActionPrompt"><input type="hidden" data-if-label="hiddenInput-25" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="EnableSmartPrompt" name="EnableSmartPrompt"><input type="hidden" data-if-label="hiddenInput-26" data-if-source="" data-if-content="id name value" value="0" data-if-cloned-from="hiddenInput" id="EnableSmartSelect" name="EnableSmartSelect"><input type="hidden" data-if-label="hiddenInput-27" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="ICBcDomData" name="ICBcDomData"><input type="hidden" data-if-label="hiddenInput-28" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="ICPanelName" name="ICPanelName"><input type="hidden" data-if-label="hiddenInput-29" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="ICFind" name="ICFind"><input type="hidden" data-if-label="hiddenInput-30" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="ICAddCount" name="ICAddCount"><input type="hidden" data-if-label="hiddenInput-31" data-if-source="" data-if-content="id name value" value="" data-if-cloned-from="hiddenInput" id="ICAppClsData" name="ICAppClsData"><input type="hidden" data-if-label="hiddenInput-32" data-if-source="" data-if-content="id name value" value="4|0|0|0|0|437|0#6|0|0|0|0|89|0#" data-if-cloned-from="hiddenInput" id="ZZ_CTR_ATCH_VW$hnewpers$0" name="ZZ_CTR_ATCH_VW$hnewpers$0"></form>
+        </div></div>
+  <div id="global_footer" style="visibility: visible;">
+    <footer>
+  <div class="container">
+    <div class="row">
+      <div class="col-xs-12 text-center logos">
+        <a href="http://www.fiscal.ca.gov/" target="_blank"><img src="/images/logos/fiscal-dark.png" alt="fiscal.ca.gov"></a>
+        <a href="http://www.dgs.ca.gov/" target="_blank"><img src="/images/logos/dgs-dark.png" alt="dgs.ca.gov"></a>
+        <a href="http://www.ca.gov/" target="_blank"><img src="/images/logos/cagov-dark.png" alt="ca.gov"></a>        
+      </div>
+      <div class="col-xs-12 text-center my-20">
+          Copyright 
+          © 2015-<span id="footerYear">2026</span><script>$("#footerYear").html(new Date().getFullYear());</script> 
+          State of California
+      </div>
+      <div class="col-xs-12 text-center">
+        <a href="https://fiscal.ca.gov/privacy-policy">Privacy Policy</a>
+      </div>
+      <div class="col-xs-12">
+        <p class="sr-only" tabindex="0">For further information, help or simply to give feedback on the site reach out to vendors@fiscal.ca.gov</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  </div>
+
+  <!-- Include all compiled plugins (below), or include individual files as needed -->
+  <script src="/assets/js/templates.js?rev=a461821906"></script>
+  <script src="/assets/js/app.min.js?rev=f26d8fff5f"></script>
+  <script src="/assets/js/siteMaintenance.min.js?rev=078bbab472"></script>
+  <script src="/assets/js/sessionExtension.min.js?rev=c4b370a2a8"></script>
+
+
+
+<iframe style="display:none" src="about:blank" id="pastFrame"></iframe><script type="text/javascript" id="" charset="">var pageTimer=function(){var eventName="timerEventVPV";var vTitle=google_tag_manager["rm"]["10906062"](4);var vPath=google_tag_manager["rm"]["10906062"](5);var uId=google_tag_manager["rm"]["10906062"](6);var uLoc=google_tag_manager["rm"]["10906062"](7);var bidderStep=google_tag_manager["rm"]["10906062"](8);var certStep=google_tag_manager["rm"]["10906062"](9);var rVTitle;var rVPath;var rUId;var rULoc;var rBidderStep;var rCertStep;var startTime=0;var endTime=0;var totalTime;var instance;function Singleton(){if(instance)return instance;instance=this;this.elapsedTime=function(){endTime=performance.now();totalTime=
+endTime-startTime;rVTitle=window.google_tag_manager[google_tag_manager["rm"]["10906062"](10)].dataLayer.get("virtualPageTitle");rVPath=window.google_tag_manager[google_tag_manager["rm"]["10906062"](11)].dataLayer.get("virtualPageURL");rBidderStep=window.google_tag_manager[google_tag_manager["rm"]["10906062"](12)].dataLayer.get("bidderRegistrationStep");rCertStep=window.google_tag_manager[google_tag_manager["rm"]["10906062"](13)].dataLayer.get("certificationStep");uLoc=window.google_tag_manager[google_tag_manager["rm"]["10906062"](14)].dataLayer.get("originalLocation");rUId=window.google_tag_manager[google_tag_manager["rm"]["10906062"](15)].dataLayer.get("userId");
+window.dataLayer.push({"event":eventName,"custom.timerElapsedTime":totalTime,"virtualPageURL":vPath,"virtualPageTitle":vTitle,"bidderRegistrationStep":bidderStep,"certificationStep":certStep,"originalLocation":uLoc,"userId":google_tag_manager["rm"]["10906062"](16),"path":vPath,"current path":rVPath});window.dataLayer.push({"event":"resetDataLayer","virtualPageURL":rVPath,"virtualPageTitle":rVTitle,"bidderRegistrationStep":rBidderStep,"certificationStep":rCertStep,"originalLocation":rULoc,"userId":rUId});vTitle=window.google_tag_manager[google_tag_manager["rm"]["10906062"](17)].dataLayer.get("virtualPageTitle");
+vPath=window.google_tag_manager[google_tag_manager["rm"]["10906062"](18)].dataLayer.get("virtualPageURL");rBidderStep=window.google_tag_manager[google_tag_manager["rm"]["10906062"](19)].dataLayer.get("bidderRegistrationStep");rCertStep=window.google_tag_manager[google_tag_manager["rm"]["10906062"](20)].dataLayer.get("certificationStep");uLoc=window.google_tag_manager[google_tag_manager["rm"]["10906062"](21)].dataLayer.get("originalLocation");rUId=window.google_tag_manager[google_tag_manager["rm"]["10906062"](22)].dataLayer.get("userId")};this.clearTime=function(){startTime=endTime;endTime=
+0;totalTime=0}}Singleton.getInstance=function(){return instance||new Singleton};return Singleton}();var t=new pageTimer;</script><script type="text/javascript" id="" charset="">window.dataLayer=window.dataLayer||[];window.dataLayer.push({originalLocation:document.location.protocol+"//"+document.location.hostname+document.location.pathname+document.location.search});</script><div></div><script type="text/javascript" id="" charset="">t.elapsedTime();t.clearTime();</script><script type="text/javascript" id="" charset="">t.elapsedTime();t.clearTime();</script></body></html>

@@ -1,0 +1,241 @@
+---
+url: https://bcp.dof.ca.gov/2627/FY2627_ORG0890_BCP8658.pdf
+fetched: 2026-12-22
+publisher: "California Department of Finance"
+published: 2026-01-09
+original: 2026-12-22 BCP 2026-27 Secretary of State VoteCal.pdf
+rehost: yes
+---
+
+_Markdown copy of 2026-12-22 BCP 2026-27 Secretary of State VoteCal.pdf, made 2026-12-22. The original is the authority._
+STATE OF CALIFORNIA
+Budget Change Proposal - Cover Sheet
+DF-46 (REV 03/25)
+| Fiscal Year  | Business Unit  | Department          |     |     |
+| ------------ | -------------- | ------------------- | --- | --- |
+|              | Number         | Secretary of State  |     |     |
+2026-27
+0890
+Hyperion Budget Request Name  Relevant Program or Subprogram
+| 0890-006-BCP-2026-GB  |     | 0705 - Elections  |     |     |
+| --------------------- | --- | ----------------- | --- | --- |
+Budget Request Title
+Help America Vote Act - VoteCal
+Budget Request Summary
+The Secretary of State requests $10.3 million Federal Trust Fund authority in 2026-27 to cover the
+maintenance and operations vendor, Election Management System Vendor, Election Management
+Systems support contractor, data lines, and off-premises cloud costs for the VoteCal statewide voter
+registration system.
+Requires Legislation (submit required legislation  Code Section(s) to be Added/Amended/Repealed
+with the BCP)
+Click or tap here to enter text.
+☐ Trailer Bill Language
+☐ Budget Bill Language                 ☒ N/A
+Does this BCP contain information technology (IT)  Department CIO  Date
+components?  ☐ Yes  ☒ No  Click or tap here to enter text.  Click or tap to
+enter a date.
+If yes, departmental Chief Information Officer
+must sign.
+For IT requests, specify the project number, the most recent project approval document (FSR, SPR,
+S1BA, S2AA, S3SD, S4PRA), the approval date, and the total project cost.
+Project No.Click or tap here to enter text.   Approval Date: Click or tap to enter a date.
+Project Approval Document: Click or tap here  Total Project Cost: Click or tap here to enter
+| to enter text.  |     |     | text.  |     |
+| --------------- | --- | --- | ------ | --- |
+If proposal affects another department, does other department concur with proposal?  ☐ Yes  ☐ No
+Attach comments of affected department, signed and dated by the department director or
+designee.
+| Prepared By  |     | Date  | Reviewed By  | Date  |
+| ------------ | --- | ----- | ------------ | ----- |
+NaKesha Robinson, HAVA  1/9/2026  Tamara D Johnson, Chief  1/9/2026
+| Coordinator, Deputy SOS  |     |       | Financial Officer  |       |
+| ------------------------ | --- | ----- | ------------------ | ----- |
+| Department Director      |     | Date  | Agency Secretary   | Date  |
+Reginald Fair, Deputy SOS,  1/9/2026  Lisa Martin, Chief Deputy  1/9/2026
+| Operations  |     |     | Secretary of State  |     |
+| ----------- | --- | --- | ------------------- | --- |
+Department of Finance Use Only
+Additional Review: ☐ Capital Outlay  ☐ ITCU  ☐ FSCU  ☐ OSAE  ☐ Dept. of Technology
+Principal Program Budget Analyst  Date submitted to the Legislature
+| Jessie Romine  |     |     | 1/9/2026  |     |
+| -------------- | --- | --- | --------- | --- |
+
+A. Problem Statement
+The Secretary of State (SOS) is responsible for overseeing the administration of California
+elections. The statewide voter registration system, VoteCal, supports the registration of voters in
+California and is administered by the SOS. The SOS ensures that state and federal elections
+laws are fairly and uniformly administered, that every eligible voter can participate in the
+electoral process, and that the process remains open and free from fraud. California’s voter
+registration program is fundamental to that effort. Maintaining accurate records of all legally
+registered voters is critical to ensuring the integrity of all elections conducted in the state. To
+fulfill the purposes of the voter registration program, the state distributes voter registration
+cards through many channels, including local advocacy groups, other state and local
+agencies, and provides online access to registration materials. The SOS also provides online
+voter registration and interfaces with the Department of Motor Vehicles (DMV) to process
+automatic voter registrations through the DMV Motor Voter program. County election officials
+are responsible for:
+• Processing voter registration applications
+• Verifying voter eligibility
+• Notifying voters of their voter registration status
+• Updating voter registration records with data received from multiple sources
+The information collected and maintained through the voter registration process is used by the
+county election officials to conduct a wide range of election management activities,
+including:
+• Determining precinct boundaries
+• Establishing polling places
+• Verifying petition signatures
+• Mailing election information to registered voters
+• Providing voter information to courts for jury pools
+• Qualifying candidates for the ballot
+Section 303 of the Help America Vote Act (HAVA) of 2002 (Public Law 107-22,107th Congress)
+mandates that each state implement, maintain, and administer at the state level, a uniform,
+centralized, interactive, computerized voter registration database.
+VoteCal serves as the single system for storing and managing the official list of registered
+voters in the state. Additionally, HAVA mandates that the voter registration system utilize data
+that is contained in systems at the DMV, the California Department of Public Health (CDPH),
+and the California Department of Corrections and Rehabilitation (CDCR) for voter
+identification or verification and list maintenance purposes. The VoteCal system also interfaces
+with the Employment Development Department (EDD) to validate and correct address
+information against the U.S. Postal Service’s National Change of Address (NCOA) system as
+required by state and federal law.
+To ensure the ongoing success of California’s statewide voter registration database, the SOS
+requests $10.3 million Federal Trust Fund spending authority to support the VoteCal
+maintenance and operations (M&O) vendor; data analysis consultant, security assessment,
+and Election Management Systems (EMS) support and verification contracts to analyze and
+support the VoteCal system for vulnerabilities and performance enhancements. The funding
+also will support increased connectivity costs with counties and the maintenance of the
+VoteCal system on a California Department of Technology off-premise cloud environment. In
+addition to the core technological structure, VoteCal, as a near real-time centralized
+database, requires the SOS to work closely with county election officials and their staff, the
+
+county EMS vendors, and state interface partners (DMV, CDPH, CDCR, and EDD) to maintain
+and administer the VoteCal system.
+B. Justification
+The VoteCal system is the federally mandated, HAVA compliant, single statewide and
+centralized voter registration system.
+The M&O vendor provides critical services for all 58 counties in California for current voter
+registration data when performing any voter or election related activity. These activities
+include holding local and statewide elections, which occur on a regular basis, but most
+importantly on an as needed basis, which require special elections to be held. Registering to
+vote is a constitutional right and having an M&O vendor maintaining accuracy of records
+within VoteCal is an essential public service as inaccurate voter registration records interfere
+with the right to vote.
+The VoteCal system improves the voter registration process by connecting all 58 counties and
+the SOS together. Additionally, it provides a functional interface for counties to access and
+update voter registration data, support candidate filing, and election night reporting.
+C. Departmentwide and Statewide Considerations
+VoteCal was developed in response to a federal mandate and is adequately funded by
+federal funds. VoteCal is the most effective means of meeting the HAVA requirements. The
+M&O program costs ensure that the VoteCal solution is fully supported in production and
+provides the counties and the State of California with a successful, secure, and stable
+database for conducting elections in California.
+D. Outcomes and Accountability
+All employees and contractors working on this program are required to complete HAVA
+timesheets, showing how many hours each day are devoted to program activities. VoteCal,
+as a near real-time centralized database, requires constant interaction between county and
+state officials during M&O. SOS employees are responsible for monitoring progress and
+reporting problems to program personnel, county personnel, and stakeholders. All contracts
+will be tracked and measured consistently with the state’s standard procedures and those
+identified in the individual contracts. Both county and state officials will be closely monitoring
+the M&O.
+E. Implementation Plan
+Throughout the M&O of VoteCal, the SOS will continue to work closely with county election
+officials and their staff, EMS vendors, the M&O contractor, and state interface partners to
+maintain and administer the VoteCal system and the VoteCal related interfaces.
+F. Supplemental Information (If Applicable)
+On October 29, 2002, the President signed into law the Help America Vote Act of 2002 (P.L.
+107-252) (HAVA). To date, California has been allocated $479.6 million in federal funds to
+implement these mandates. Currently, including interest earned, total funds received equal
+$537.6 million. This amount includes the most recent appropriation from the Consolidated
+Appropriations Act of 2025 in the amount of $647,000 for the improvement of election
+administration and election security.
+The HAVA Program currently has a remaining balance of $36.8 million dollars. Without
+additional funds from the federal government, it is estimated that the HAVA funds could be
+fully expended by fiscal year 2027-28.
+
+BCP Fiscal Detail Sheet
+(Dollars in Thousands)
+BCP Title: Help America Vote Act - VoteCal
+BR Name: 0890-006-BCP-2026-GB
+Budget Request Summary
+Personal Services
+| Personal Services   | FY26     |     | FY26    |     | FY26  |     | FY26  |     | FY26  |     | FY26  |     |
+| ------------------- | -------- | --- | ------- | --- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+|                     | Current  |     | Budget  |     | BY+1  |     | BY+2  |     | BY+3  |     | BY+4  |     |
+|                     | Year     |     | Year    |     |       |     |       |     |       |     |       |     |
+|                     |          | 0   | 1,050   |     |       | 0   |       | 0   |       | 0   |       |     |
+| Salaries and Wages  |          |     |         |     |       |     |       |     |       |     |       | 0   |
+Earnings - Permanent
+| Total Salaries and Wages  |     | $0  | $1,050  |      |     | $0  |     | $0  |     | $0  |     | $0  |
+| ------------------------- | --- | --- | ------- | ---- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Total Staff Benefits      |     | 0   |         | 620  |     | 0   |     | 0   |     | 0   |     | 0   |
+| Total Personal Services   |     | $0  | $1,670  |      |     | $0  |     | $0  |     | $0  |     | $0  |
+Operating Expenses and Equipment
+Operating Expenses and Equipment  FY26  FY26  FY26  FY26  FY26  FY26
+|                         | Current  |     | Budget  |      | BY+1  |     | BY+2  |     | BY+3  |     | BY+4  |     |
+| ----------------------- | -------- | --- | ------- | ---- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+|                         | Year     |     | Year    |      |       |     |       |     |       |     |       |     |
+| 5301 - General Expense  |          | 0   |         | 138  |       | 0   |       | 0   |       | 0   |       | 0   |
+| 5302 - Printing         |          | 0   |         | 5    |       | 0   |       | 0   |       | 0   |       | 0   |
+| 5304 - Communications   |          | 0   |         | 3    |       | 0   |       | 0   |       | 0   |       | 0   |
+5340 - Consulting and Professional Services - External  0  6,172  0  0  0  0
+5340 - Consulting and Professional Services -
+|     |     | 0   |     | 347  |     | 0   |     | 0   |     | 0   |     | 0   |
+| --- | --- | --- | --- | ---- | --- | --- | --- | --- | --- | --- | --- | --- |
+Interdepartmental
+| 5346 - Information Technology  |     | 0   | 1,945  |     |     | 0   |     | 0   |     | 0   |     | 0   |
+| ------------------------------ | --- | --- | ------ | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+Total Operating Expenses and Equipment  $0  $8,610  $0  $0  $0  $0
+Total Budget Request
+|     | FY26  |     | FY26  |     | FY26  |     | FY26  |     | FY26  |     | FY26  |     |
+| --- | ----- | --- | ----- | --- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+Total Budget Request
+|                       | Current  |     | Budget   |     | BY+1  |     | BY+2  |     | BY+3  |     | BY+4  |     |
+| --------------------- | -------- | --- | -------- | --- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+|                       | Year     |     | Year     |     |       |     |       |     |       |     |       |     |
+| Total Budget Request  |          | $0  | $10,280  |     |       | $0  |       | $0  |       | $0  |       | $0  |
+
+Fund Summary
+Fund Source
+|     | FY26  |     | FY26  | FY26  |     | FY26  |     | FY26  |     | FY26  |     |
+| --- | ----- | --- | ----- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+Fund Source
+|     | Current  |     | Budget  | BY+1  |     | BY+2  |     | BY+3  |     | BY+4  |     |
+| --- | -------- | --- | ------- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+
+|     | Year  |     | Year  |     |     |     |     |     |     |     |     |
+| --- | ----- | --- | ----- | --- | --- | --- | --- | --- | --- | --- | --- |
+State Operations - 0890 - Federal Trust Fund  0  10,280  0  0  0  0
+Total State Operations Expenditures  $0  $10,280  $0  $0  $0  $0
+| Total All Funds  |     | $0  | $10,280  |     | $0  |     | $0  |     | $0  |     | $0  |
+| ---------------- | --- | --- | -------- | --- | --- | --- | --- | --- | --- | --- | --- |
+Program Summary
+Program Funding
+| Program Funding     | FY26     |     | FY26     | FY26  |     | FY26  |     | FY26  |     | FY26  |     |
+| ------------------- | -------- | --- | -------- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+|                     | Current  |     | Budget   | BY+1  |     | BY+2  |     | BY+3  |     | BY+4  |     |
+|                     | Year     |     | Year     |       |     |       |     |       |     |       |     |
+| 0705 - Elections    |          | 0   | 10,280   |       | 0   |       | 0   |       | 0   |       | 0   |
+| Total All Programs  |          | $0  | $10,280  |       | $0  |       | $0  |       | $0  |       | $0  |
+
+Personal Services Details
+Salaries and Wages
+| Salaries and Wages        | FY26     |     | FY26    | FY26  |     | FY26  |     | FY26  |     | FY26  |     |
+| ------------------------- | -------- | --- | ------- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+|                           | Current  |     | Budget  | BY+1  |     | BY+2  |     | BY+3  |     | BY+4  |     |
+|                           | Year     |     | Year    |       |     |       |     |       |     |       |     |
+| VR00 -  Various           |          | 0   | 1,050   |       | 0   |       | 0   |       | 0   |       | 0   |
+| Total Salaries and Wages  |          | $0  | $1,050  |       | $0  |       | $0  |       | $0  |       | $0  |
+Staff Benefits
+| Staff Benefits                    | FY26     |     | FY26    | FY26  |     | FY26  |     | FY26  |     | FY26  |     |
+| --------------------------------- | -------- | --- | ------- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+|                                   | Current  |     | Budget  | BY+1  |     | BY+2  |     | BY+3  |     | BY+4  |     |
+|                                   | Year     |     | Year    |       |     |       |     |       |     |       |     |
+| 5150900 - Staff Benefits - Other  |          | 0   | 620     |       | 0   |       | 0   |       | 0   |       | 0   |
+| Total Staff Benefits              |          | $0  | $620    |       | $0  |       | $0  |       | $0  |       | $0  |
+Total Personal Services
+| Total Personal Services  | FY26     |     | FY26    | FY26  |     | FY26  |     | FY26  |     | FY26  |     |
+| ------------------------ | -------- | --- | ------- | ----- | --- | ----- | --- | ----- | --- | ----- | --- |
+|                          | Current  |     | Budget  | BY+1  |     | BY+2  |     | BY+3  |     | BY+4  |     |
+|                          | Year     |     | Year    |       |     |       |     |       |     |       |     |
+| Total Personal Services  |          | $0  | $1,670  |       | $0  |       | $0  |       | $0  |       | $0  |

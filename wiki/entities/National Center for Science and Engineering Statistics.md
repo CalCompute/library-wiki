@@ -2,11 +2,11 @@
 title: "National Center for Science and Engineering Statistics"
 type: entity
 created: 2026-12-20
-updated: 2026-12-20
-source_count: 3
-tags: [institution, publisher, A, B, E]
+updated: 2026-12-21
+source_count: 4
+tags: [institution, publisher, A, B, E, G]
 kind: institution
-elements: [A, B, E]
+elements: [A, B, E, G]
 mirror: yes
 ---
 
@@ -23,6 +23,7 @@ The National Center for Science and Engineering Statistics (NCSES) publishes sta
 - Element B: Table 3 gives state governments' own R&D spending. California's state government spent $800,971,651 in FY 2024. All states and the District of Columbia together spent $3,344,696,717 ([NCSES Table 3 state government R&D expenditures FY 2006-24 (web)](../sources/NCSES%20NSF%2026-302%20Table%203%20state%20government%20R%26D%20expenditures%20FY%202006-24%20%28web%29.md)).
 - Table 3 counts all R&D fields. It does not isolate computing ([NCSES Table 3 state government R&D expenditures FY 2006-24 (web)](../sources/NCSES%20NSF%2026-302%20Table%203%20state%20government%20R%26D%20expenditures%20FY%202006-24%20%28web%29.md)).
 - Element A: Table 60 gives federal R&D obligations by state for FY 2024. Federal agencies obligated $24,603,898 thousand for R&D in California. The all-locations total is $193,144,203 thousand ([NCSES Table 60 federal R&D obligations by state FY 2024 (web)](../sources/NCSES%20NSF%2026-316%20Table%2060%20federal%20R%26D%20obligations%20by%20state%20FY%202024%20%28web%29.md)).
+- Elements E and G: the glossary of Science and Engineering Indicators 2026 defines the STEM workforce as “workers in S&E, S&E-related, or STEM middle-skill occupations”. It has no definition of a technology workforce or an AI workforce ([NCSES NSB 2026 glossary (web)](../sources/NCSES%20NSB%202026%20glossary%20%28web%29.md)).
 - Element B: in Table 60, the Department of Defense is the largest California source, at $11.5 billion. The Department of Health and Human Services is next, at $5.4 billion ([NCSES Table 60 federal R&D obligations by state FY 2024 (web)](../sources/NCSES%20NSF%2026-316%20Table%2060%20federal%20R%26D%20obligations%20by%20state%20FY%202024%20%28web%29.md)).
 
 ## Affiliations
@@ -31,8 +32,9 @@ The National Center for Science and Engineering Statistics (NCSES) publishes sta
 
 ## Sources
 
-Publisher of 3 sources in this library.
+Publisher of 4 sources in this library.
 
 - [NCSES HERD Table 5 higher education R&D by state FY 2025 (web)](../sources/NCSES%20NSF%2027-308%20Table%205%20higher%20education%20R%26D%20by%20state%20FY%202025%20%28web%29.md)
 - [NCSES Table 3 state government R&D expenditures FY 2006-24 (web)](../sources/NCSES%20NSF%2026-302%20Table%203%20state%20government%20R%26D%20expenditures%20FY%202006-24%20%28web%29.md)
 - [NCSES Table 60 federal R&D obligations by state FY 2024 (web)](../sources/NCSES%20NSF%2026-316%20Table%2060%20federal%20R%26D%20obligations%20by%20state%20FY%202024%20%28web%29.md)
+- [NCSES NSB 2026 glossary (web)](../sources/NCSES%20NSB%202026%20glossary%20%28web%29.md)

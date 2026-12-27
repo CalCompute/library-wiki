@@ -23,6 +23,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 1 source in this library.
+Publisher of 2 sources in this library.
 
 - [OSPool service page (web)](../sources/OSPool%20service%20page%20%28web%29.md)
+- [OSPool UC Merced institution page (web)](../sources/OSPool%20UC%20Merced%20institution%20page%20%28web%29.md)

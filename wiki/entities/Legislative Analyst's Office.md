@@ -2,8 +2,8 @@
 title: "Legislative Analyst's Office"
 type: entity
 created: 2026-11-11
-updated: 2026-12-20
-source_count: 14
+updated: 2026-12-21
+source_count: 15
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, E, F]
@@ -32,10 +32,11 @@ mirror: yes
 - Elements B, C and E: it estimated that the $5.5 billion bond of Proposition 14 would cost $7.8 billion to repay. It also describes the measure's board, working groups and administrative cap ([LAO Proposition 14 2020 analysis (web)](../sources/LAO%20Proposition%2014%202020%20analysis%20%28web%29.md)).
 - Elements A, B, C and D: it describes the state's middle-mile broadband network, its user fees and its governance ([LAO 2024 middle-mile broadband network (web)](../sources/LAO%202024%20middle-mile%20broadband%20network%20%28web%29.md)).
 - Elements B and F: in 2007 it recorded that the Legislature rejected $5 million for a UC computing project. It also recorded that the Legislature held bond money for a UC and BP project. The Legislature held it until UC and BP signed their agreement ([LAO 2007-08 California Spending Plan (web)](../sources/LAO%202007-08%20California%20Spending%20Plan%20%28web%29.md)).
+- Elements D, E and G: its March 2025 analysis of the child welfare system replacement, CWS-CARES, calls it “the costliest and longest running IT project still in the state’s current IT project portfolio”. The approved baseline cost is $1.7 billion. The total is over $2 billion with costs outside the baseline. The report does not name Salesforce or any vendor platform ([LAO 2025 CWS-CARES analysis (web)](../sources/LAO%202025%20CWS-CARES%20analysis%20%28web%29.md)).
 
 ## Sources
 
-Publisher of 14 sources in this library.
+Publisher of 16 sources in this library.
 
 - [LAO California State Library spending by program 2026-09 (web)](../sources/LAO%20California%20State%20Library%20spending%20by%20program%202026-09%20%28web%29.md)
 - [LAO EdBudget Future of Creative Industries Pilot Project](../sources/LAO%20EdBudget%20Future%20of%20Creative%20Industries%20Pilot%20Program%20%28web%29.md)
@@ -51,3 +52,5 @@ Publisher of 14 sources in this library.
 - [LAO EdBudget UC state earmarks (web)](../sources/LAO%20EdBudget%20UC%20state%20earmarks%20%28web%29.md)
 - [LAO Proposition 14 2020 analysis (web)](../sources/LAO%20Proposition%2014%202020%20analysis%20%28web%29.md)
 - [LAO Supplemental Report of the 1996 Budget Act higher education (web)](../sources/LAO%20Supplemental%20Report%20of%20the%201996%20Budget%20Act%20higher%20education%20%28web%29.md)
+- [LAO 2025 CWS-CARES analysis (web)](../sources/LAO%202025%20CWS-CARES%20analysis%20%28web%29.md)
+- [LAO budget publications index 2026-12 (web)](../sources/LAO%20budget%20publications%20index%202026-12%20%28web%29.md)

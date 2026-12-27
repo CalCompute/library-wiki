@@ -2,8 +2,8 @@
 title: "Office of the Governor of New York"
 type: entity
 created: 2026-11-11
-updated: 2026-12-20
-source_count: 6
+updated: 2026-12-25
+source_count: 7
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, E, F, G]
@@ -28,7 +28,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 6 sources in this library.
+Publisher of 7 sources in this library.
 
 - [Hochul Empire AI SUNY campus partnerships 2026-01-30](../sources/Hochul%20Empire%20AI%20SUNY%20partnerships%20release%20%28web%29.md)
 - [Hochul Empire AI expansion 2025-05-09 (web)](../sources/Hochul%20Empire%20AI%20expansion%202025-05-09%20%28web%29.md)
@@ -36,3 +36,4 @@ Publisher of 6 sources in this library.
 - [Hochul Empire AI Beta fully online (web)](../sources/Hochul%20Empire%20AI%20Beta%20fully%20online%20%28web%29.md)
 - [Hochul NY AI science and safety research launch (web)](../sources/Hochul%20NY%20AI%20science%20and%20safety%20research%20launch%20%28web%29.md)
 - [Hochul signs RAISE Act frontier AI frameworks release 2025-12-19 (web)](../sources/Hochul%20signs%20RAISE%20Act%20frontier%20AI%20frameworks%20release%20%28web%29.md)
+- [NY Governor Empire AI 90 million expansion release (web)](../sources/NY%20Governor%20Empire%20AI%2090%20million%20expansion%20release%20%28web%29.md)

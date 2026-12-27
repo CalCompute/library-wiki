@@ -2,8 +2,8 @@
 title: "Office of the Governor of California"
 type: entity
 created: 2026-11-01
-updated: 2026-12-15
-source_count: 31
+updated: 2026-12-26
+source_count: 34
 tags: [institution, publisher]
 kind: institution
 ---
@@ -16,7 +16,7 @@ _Logo: Office of the Governor, [home page](https://www.gov.ca.gov/). Fetched 202
 
 ## Sources
 
-Publisher of 31 sources in this library.
+Publisher of 33 sources in this library.
 
 - [California Executive Branch org chart 2025-11-04](../sources/California%20Executive%20Branch%20org%20chart%202025-11-04.md)
 - [Executive Order N-10-26 (web)](../sources/Executive%20Order%20N-10-26%20%28web%29.md)
@@ -49,3 +49,6 @@ Publisher of 31 sources in this library.
 - [Newsom GenAI state government deployment release 2025-04-29 (web)](../sources/Newsom%20GenAI%20state%20government%20deployment%20release%202025-04-29%20%28web%29.md)
 - [California efficiency wins August 2026 release (web)](../sources/California%20efficiency%20wins%20August%202026%20release%20%28web%29.md)
 - [Newsom Innovation Council and Poppy release (web)](../sources/Newsom%20Innovation%20Council%20and%20Poppy%20release%20%28web%29.md)
+- [Executive Order N-16-26 AI implementation (web)](../sources/Executive%20Order%20N-16-26%20AI%20implementation%20%28web%29.md)
+- [Governor release Dec 11 2026 EO N-16-26 shutoff RSI encryption (web)](../sources/Governor%20release%20Dec%2011%202026%20EO%20N-16-26%20shutoff%20RSI%20encryption%20%28web%29.md)
+- [Governor release 2022-10-07 inaugural College Corps fellows (web)](../sources/Governor%20release%202022-10-07%20inaugural%20College%20Corps%20fellows%20%28web%29.md)

@@ -2,8 +2,8 @@
 title: "Fully owned and hosted platform"
 type: concept
 created: 2026-10-15
-updated: 2026-12-20
-source_count: 42
+updated: 2026-12-26
+source_count: 43
 tags: [A, B, C, F]
 elements: [A, B, C, F]
 ---
@@ -42,3 +42,4 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **University center runs secure enclaves on commercial clouds (SDSC, no date).** SDSC Secure lists Sherlock Cloud on "AWS" and Sherlock Government Cloud on "Azure Government Cloud, M365 GCCH". Its third platform is its own Triton Shared Compute Cluster with "SDSC On-Premise Storage". It tells partners to "Skip the pain of building your own sensitive-data management services" ([SDSC regulatory compliance Sherlock Cloud (web)](../sources/SDSC%20regulatory%20compliance%20Sherlock%20Cloud%20%28web%29.md)).
 - **The requirement in a 2027 bill (AB 30).** AB 30 keeps the list: "CalCompute shall include, but not be limited to, all of the following: (1) A fully owned and hosted cloud platform." ([AB 30 introduced text 2027](../sources/AB%2030%20introduced%20text%202027.md), § 11546.8(d), as amended).
 - **Dependence on two commercial clouds (European Commission, Dec. 8, 2026).** The Commission designated AWS and Azure as gatekeepers under the Digital Markets Act. It found that their size and breadth "create a strong dependence on the two ecosystems, where proprietary technical features in particular make it difficult for businesses to switch to alternative providers" ([EC designates Amazon and Microsoft cloud services under the DMA 2026-12-08 (web)](../sources/EC%20designates%20Amazon%20and%20Microsoft%20cloud%20services%20under%20the%20DMA%202026-12-08%20%28web%29.md)).
+- American Compute, a GPU appraisal and risk firm, says an AI data center cost about $11 million to $16 million per MW of critical IT to build in 2026, before GPUs, which add $29 million to $54 million per MW ([American Compute AI Data Center Construction Cost per MW (web)](../sources/American%20Compute%20AI%20Data%20Center%20Construction%20Cost%20per%20MW%20%28web%29.md)).

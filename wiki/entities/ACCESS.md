@@ -2,8 +2,8 @@
 title: "ACCESS"
 type: entity
 created: 2026-10-15
-updated: 2026-12-19
-source_count: 4
+updated: 2026-12-26
+source_count: 5
 tags: [institution]
 kind: institution
 elements: [A, B, D]
@@ -33,3 +33,4 @@ _Logo: ACCESS, [home page](https://access-ci.org/). Fetched 2026-10-29._
 - [ACCESS Privacy Policy (web)](../sources/ACCESS%20Privacy%20Policy%20%28web%29.md)
 - [ACCESS allocations prepare requests overview (Wayback 2023-11-11) (web)](../sources/ACCESS%20allocations%20prepare%20requests%20overview%20%28Wayback%202023-11-11%29%20%28web%29.md)
 - [ACCESS announcement CloudBank commercial cloud access (web)](../sources/ACCESS%20announcement%20CloudBank%20commercial%20cloud%20access%20%28web%29.md)
+- [ACCESS Support Campus Champion Example Allocation (web)](../sources/ACCESS%20Support%20Campus%20Champion%20Example%20Allocation%20%28web%29.md)

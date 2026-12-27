@@ -2,8 +2,8 @@
 title: "California State Assembly"
 type: entity
 created: 2026-11-01
-updated: 2026-12-11
-source_count: 8
+updated: 2026-12-26
+source_count: 10
 tags: [institution, publisher]
 kind: institution
 ---
@@ -35,3 +35,5 @@ Publisher of 8 sources in this library.
 - [Assembly Privacy and Consumer Protection Committee home (web)](../sources/Assembly%20Privacy%20and%20Consumer%20Protection%20Committee%20home%20%28web%29.md)
 - [Irwin California State Assembly member page (web)](../sources/Irwin%20California%20State%20Assembly%20member%20page%20%28web%29.md)
 - [Wicks Assembly biography (web)](../sources/Wicks%20Assembly%20biography%20%28web%29.md)
+- [SB 1047 Assembly Floor analysis 2024-08-21 (web)](../sources/SB%201047%20Assembly%20Floor%20analysis%202024-08-21%20%28web%29.md)
+- [Assembly Committee on Budget home 2026-12 (web)](../sources/Assembly%20Committee%20on%20Budget%20home%202026-12%20%28web%29.md)

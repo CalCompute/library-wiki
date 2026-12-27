@@ -2,8 +2,8 @@
 title: "California Department of Technology"
 type: entity
 created: 2026-10-15
-updated: 2026-12-17
-source_count: 44
+updated: 2026-12-25
+source_count: 55
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F, G]
@@ -40,6 +40,11 @@ _Logo: California Department of Technology, [home page](https://cdt.ca.gov/). Fe
 - Business and Professions Code section 22757.14 tells CDT to review three definitions in the Transparency in Frontier Artificial Intelligence Act (TFAIA) each year. Its first review recommends changes to two of them. It also recommends a public registry of large frontier developers ([CDT TFAIA definitions review 2027 (web)](../sources/CDT%20TFAIA%20definitions%20review%202027%20%28web%29.md)).
 - Its TFAIA page repeats section 22757.14 and says CDT reviews only input that arrived before June 1, 2026. It sends reports of critical safety incidents to the California Cybersecurity Integration Center ([CDT Transparency in Frontier AI Act initiative page (web)](../sources/CDT%20Transparency%20in%20Frontier%20AI%20Act%20initiative%20page%20%28web%29.md)).
 - Its form SIMM 5305-F is the risk assessment for each GenAI procurement, renewal or internal system of a state entity. It also covers free GenAI tools that touch state data. The entity sends the form to CDT ([SIMM 5305-F Generative AI Risk Assessment (web)](../sources/SIMM%205305-F%20Generative%20AI%20Risk%20Assessment%20%28web%29.md)).
+- Its Technology Letter 17-06 of Aug. 2017 tells state entities to use Infrastructure as a Service (IaaS) and Platform as a Service (PaaS) for new technology work. "Agencies/state entities must acquire all IaaS and PaaS solutions through CDT." An entity that cannot do so asks CDT for an exemption ([CDT Technology Letter 17-06 cloud computing policy infrastructure and platform (web)](../sources/CDT%20Technology%20Letter%2017-06%20cloud%20computing%20policy%20infrastructure%20and%20platform%20%28web%29.md)).
+- Its Technology Alert 22-04 lists AWS through Rackspace US, Inc., Azure through Dell Marketing LP and Oracle Cloud Infrastructure through Mythics as offerings from July 1, 2022. Google Cloud is "TBD" ([CDT TA 22-04 off-premises cloud service offering changes (web)](../sources/CDT%20TA%2022-04%20off-premises%20cloud%20service%20offering%20changes%20%28web%29.md)).
+- CDT is the only orderer under five 2022 reseller agreements for AWS, Azure and Google Cloud, at FedRAMP High or Moderate. Each ran to May 31, 2024 ([CDT agreement 20-14310 InterVision Google Cloud FedRAMP Moderate (web)](../sources/CDT%20agreement%2020-14310%20InterVision%20Google%20Cloud%20FedRAMP%20Moderate%20%28web%29.md); [CDT agreement 20-14311 Dell Azure FedRAMP High (web)](../sources/CDT%20agreement%2020-14311%20Dell%20Azure%20FedRAMP%20High%20%28web%29.md); [CDT agreement 20-14312 Dell Azure FedRAMP Moderate (web)](../sources/CDT%20agreement%2020-14312%20Dell%20Azure%20FedRAMP%20Moderate%20%28web%29.md); [CDT agreement 20-14327 Rackspace AWS FedRAMP High (web)](../sources/CDT%20agreement%2020-14327%20Rackspace%20AWS%20FedRAMP%20High%20%28web%29.md); [CDT agreement 20-14328 Rackspace AWS FedRAMP Moderate (web)](../sources/CDT%20agreement%2020-14328%20Rackspace%20AWS%20FedRAMP%20Moderate%20%28web%29.md)).
+- Its Technology Alert 26-02 says contract 23-15341 with Insight Public Sector, Inc. for Microsoft implementation services expires on Mar. 31, 2026, and CDT will not renew it. State customers then buy through the seven Microsoft cooperative agreements that the alert lists ([CDT TA 26-02 Microsoft implementation services contract expiring (web)](../sources/CDT%20TA%2026-02%20Microsoft%20implementation%20services%20contract%20expiring%20%28web%29.md)).
+- Its Digital ID Framework has three parts: the California Identity Gateway, Digital Credentials and a Digital Wallet. The Gateway is to give residents "a Single Sign-on (SSO) solution to access all state services", and its first identity provider is Login.gov ([CDT Digital ID Framework strategy (web)](../sources/CDT%20Digital%20ID%20Framework%20strategy%20%28web%29.md)).
 
 ## Affiliations
 
@@ -47,11 +52,14 @@ _Logo: California Department of Technology, [home page](https://cdt.ca.gov/). Fe
 
 ## Sources
 
-Publisher of 44 sources in this library.
+Publisher of 55 sources in this library.
 
 - [Cal-Secure 2.0 (web)](../sources/Cal-Secure%202.0%20%28web%29.md)
 - [CDT About the Department](../sources/CDT%20About%20the%20Department.md)
 - [CDT AI community of practice](../sources/CDT%20AI%20community%20of%20practice.md)
+- [CDT Digital ID Framework strategy (web)](../sources/CDT%20Digital%20ID%20Framework%20strategy%20%28web%29.md)
+- [CDT RFO 75350239 CWS-CARES Salesforce subscriptions (GovTribe) (web)](../sources/CDT%20RFO%2075350239%20CWS-CARES%20Salesforce%20subscriptions%20%28GovTribe%29%20%28web%29.md)
+- [CDT RFO 75350239 CWS-CARES Salesforce subscriptions solicitation (web)](../sources/CDT%20RFO%2075350239%20CWS-CARES%20Salesforce%20subscriptions%20solicitation%20%28web%29.md)
 - [CDT Anthropic partnership expansion 2026-07 (web)](../sources/CDT%20Anthropic%20partnership%20expansion%202026-07%20%28web%29.md)
 - [CDT California Managed Cloud CAMC (web)](../sources/CDT%20California%20Managed%20Cloud%20CAMC%20%28web%29.md)
 - [CDT career opportunities](../sources/CDT%20career%20opportunities.md)
@@ -93,3 +101,11 @@ Publisher of 44 sources in this library.
 - [CDT SDC Rate Reassessment Report 2023 (web)](../sources/CDT%20SDC%20Rate%20Reassessment%20Report%202023%20%28web%29.md)
 - [CDT Unmanaged Cloud Services UCS page (web)](../sources/CDT%20Unmanaged%20Cloud%20Services%20UCS%20page%20%28web%29.md)
 - [CDT contracted cloud page (web)](../sources/CDT%20contracted%20cloud%20page%20%28web%29.md)
+- [CDT TA 22-04 off-premises cloud service offering changes (web)](../sources/CDT%20TA%2022-04%20off-premises%20cloud%20service%20offering%20changes%20%28web%29.md)
+- [CDT TA 26-02 Microsoft implementation services contract expiring (web)](../sources/CDT%20TA%2026-02%20Microsoft%20implementation%20services%20contract%20expiring%20%28web%29.md)
+- [CDT Technology Letter 17-06 cloud computing policy infrastructure and platform (web)](../sources/CDT%20Technology%20Letter%2017-06%20cloud%20computing%20policy%20infrastructure%20and%20platform%20%28web%29.md)
+- [CDT agreement 20-14310 InterVision Google Cloud FedRAMP Moderate (web)](../sources/CDT%20agreement%2020-14310%20InterVision%20Google%20Cloud%20FedRAMP%20Moderate%20%28web%29.md)
+- [CDT agreement 20-14311 Dell Azure FedRAMP High (web)](../sources/CDT%20agreement%2020-14311%20Dell%20Azure%20FedRAMP%20High%20%28web%29.md)
+- [CDT agreement 20-14312 Dell Azure FedRAMP Moderate (web)](../sources/CDT%20agreement%2020-14312%20Dell%20Azure%20FedRAMP%20Moderate%20%28web%29.md)
+- [CDT agreement 20-14327 Rackspace AWS FedRAMP High (web)](../sources/CDT%20agreement%2020-14327%20Rackspace%20AWS%20FedRAMP%20High%20%28web%29.md)
+- [CDT agreement 20-14328 Rackspace AWS FedRAMP Moderate (web)](../sources/CDT%20agreement%2020-14328%20Rackspace%20AWS%20FedRAMP%20Moderate%20%28web%29.md)

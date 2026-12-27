@@ -2,8 +2,8 @@
 title: "Empire AI"
 type: entity
 created: 2026-10-15
-updated: 2026-12-20
-source_count: 14
+updated: 2026-12-26
+source_count: 19
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C]
@@ -38,3 +38,8 @@ Publisher of 9 sources in this library.
 - [Hochul Empire AI SUNY partnerships release (web)](../sources/Hochul%20Empire%20AI%20SUNY%20partnerships%20release%20%28web%29.md)
 - [Mount Sinai Empire AI town hall slides (web)](../sources/Mount%20Sinai%20Empire%20AI%20town%20hall%20slides%20%28web%29.md)
 - [Empire AI consortium proposal 2024 (web)](../sources/Empire%20AI%20consortium%20proposal%202024%20%28web%29.md)
+- [Bloomberg Government NY Governor pitches funds for AI project 2025-01-30 (web)](../sources/Bloomberg%20Government%20NY%20Governor%20pitches%20funds%20for%20AI%20project%202025-01-30%20%28web%29.md)
+- [Empire AI service units and allocations Alpha Beta (web)](../sources/Empire%20AI%20service%20units%20and%20allocations%20Alpha%20Beta%20%28web%29.md)
+- [Hochul Empire AI Gamma groundbreaking 2026-11-19 (web)](../sources/Hochul%20Empire%20AI%20Gamma%20groundbreaking%202026-11-19%20%28web%29.md)
+- [Stony Brook Harrison interim executive director Empire AI (web)](../sources/Stony%20Brook%20Harrison%20interim%20executive%20director%20Empire%20AI%20%28web%29.md)
+- [UB CCR Empire AI cluster information (web)](../sources/UB%20CCR%20Empire%20AI%20cluster%20information%20%28web%29.md)

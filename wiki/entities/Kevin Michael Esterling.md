@@ -2,8 +2,8 @@
 title: "Kevin Michael Esterling"
 type: entity
 created: 2026-11-01
-updated: 2026-11-13
-source_count: 5
+updated: 2026-12-26
+source_count: 6
 tags: [team]
 member: yes
 group: consortium
@@ -60,3 +60,4 @@ photo: "/images/people/kevin-michael-esterling.jpg"
 - [TeCD-Lab](https://tecd-lab.ucr.edu/)
 - [ORCID](https://orcid.org/0000-0002-5529-6422)
 - [LinkedIn](https://www.linkedin.com/in/kevin-esterling-a046a05b/)
+- [Esterling UCR profile (web)](../sources/Esterling%20UCR%20profile%20%28web%29.md)

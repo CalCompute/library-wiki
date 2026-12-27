@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Put the library's rehosted originals in the public "CalCompute Library" folder of the "CalCompute Public" Shared Drive.
 
-    python3 bin/drive_push.py --check    # say what would be uploaded; change nothing
+    python3 bin/drive_push.py --local    # offline word check only, in seconds: what the push would refuse (ingest)
+    python3 bin/drive_push.py --check    # say what would be uploaded; change nothing (before a push)
     python3 bin/drive_push.py            # upload what is missing, then write raw/drive/.listing.json
     python3 bin/drive_push.py --scaffold # before the Drive exists: list the planned folders and files, no Google
 
@@ -10,11 +11,14 @@ Uploads only original documents (PDF, Word, PowerPoint, Excel), never web pages 
   - raw/legislative/*.pdf to Legislative Sources.
 Each upload is tagged with its raw/ path, so it is never uploaded twice. Everything lives in the
 CalCompute Library folder of the CalCompute Public Shared Drive, which anyone with the link can view (a Shared Drive's own
-root cannot be shared by link); the push makes Legislative Sources inside it when missing.
-Then it rewrites two branded Google Docs (bin/gdoc.py), the Drive's navigation:
+root cannot be shared by link); the push makes Legislative Sources and 0 - SOURCES BY ELEMENT inside it when missing.
+Then it rewrites its branded Google Docs (bin/gdoc.py), the Drive's navigation:
   - 0 - LIBRARY GUIDE at the top: where to start and what is here, then the table of contents in tabs: every
     source in the library, rehosted or not, with its web address, publisher and tier, and a link to its copy in
-    this Drive when there is one (all, by element, legislative);
+    this Drive when there is one (all, legislative);
+  - one Doc for each element in the folder 0 - SOURCES BY ELEMENT: the sources that serve it (Dec. 26, 2026:
+    as a tab of the guide, the guide grew too large for Google Docs to read, and as one Doc of 25,000 table
+    cells, Docs answered 503 before it was full);
   - 0 - LEGISLATIVE CONTENTS in Legislative Sources: each legislative record with its CalCompute passages.
 The Docs come from wiki/sources/ and raw/legislative/, so a new source reaches them on the next push.
 The script adds files, updates their descriptions and rewrites its own Docs. It never edits, moves or
@@ -34,6 +38,7 @@ import os
 import re
 import ssl
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -59,13 +64,15 @@ except ImportError:
 KEY = os.path.expanduser(os.environ.get("WIKI_DRIVE_KEY", "~/.config/calcompute-bot/drive-key.json"))
 DRIVE_NAME = "CalCompute Public"      # the Shared Drive; its root cannot be shared by link
 PUBLIC_ROOT = "CalCompute Library"    # the folder in it that anyone with the link can view; everything goes inside
-FOLDERS = ("", "Legislative Sources")   # the only places the script may add files: the top folder ("") and one subfolder
+BY_ELEMENT = "0 - SOURCES BY ELEMENT"  # a folder: one Doc per element; one Doc of 25,000 cells made Docs answer 503 (Dec. 26, 2026)
+FOLDERS = ("", "Legislative Sources", BY_ELEMENT)   # the only places the script may add files: the top folder ("") and two subfolders
 GUIDE = "0 - LIBRARY GUIDE"
 LEGISLATIVE = "0 - LEGISLATIVE CONTENTS"
 GUIDE_NOTES = {
     "Legislative Sources": "The statute and the legislative record of SB 53 and the bills before it, with their CalCompute passages.",
     "0 - LIBRARY GUIDE": "Start here: what this Drive is, and every source in the library with its web address and its copy here when there is one.",
     "0 - LEGISLATIVE CONTENTS": "Each legislative record, with its CalCompute passages word for word.",
+    "0 - SOURCES BY ELEMENT": "One Doc for each element of the Framework Report, with every source in the library that serves it.",
 }
 DOCS = {".pdf": "application/pdf",
         ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
@@ -76,30 +83,48 @@ GDOC = "application/vnd.google-apps.document"
 SITE_URL = "https://research.californiacompute.org"
 REPO = "https://github.com/CalCompute/library-wiki"
 SUGGEST = "https://research.californiacompute.org/#suggest"
-# What a Doc must never name (AGENTS.md, "The Drive stands alone").
-OFF_LIMITS = re.compile(r"\bthe agent\b|zulip", re.I)
+# What a Doc must never name (AGENTS.md, "The Drive stands alone"): only self-references (user, Dec. 20, 2026).
+# Subject matter such as "Shakey the Robot" and "a mobile robot" passes, and so does text in quotation marks.
+OFF_LIMITS = re.compile(r"\bwiki\b|\bthe agent\b|(?-i:\b[Tt]he robot\b)|\brobot account\b|zulip", re.I)
+QUOTED = re.compile(r'"[^"]*"|\u201c[^\u201d]*\u201d')
 MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September",
           "October", "November", "December")
 DOCS_API = "https://docs.googleapis.com/v1/documents/"
 API, UPLOAD = "https://www.googleapis.com/drive/v3", "https://www.googleapis.com/upload/drive/v3"
 
 
+_cred = None  # the service account's credentials: an access token lasts an hour, and a push can take longer
+
+
 def token():
+    global _cred
     if not os.path.exists(KEY):
         sys.exit("No key at %s." % KEY)
     c = service_account.Credentials.from_service_account_file(KEY, scopes=["https://www.googleapis.com/auth/drive"])
     c.refresh(Request())
+    _cred = c
     return c.token
 
 
+def bearer(tok):
+    """The access token, renewed when it is about to run out."""
+    c = _cred or getattr(sys.modules.get("__main__"), "_cred", None)  # gdoc.py imports this file again, apart from the running push
+    if c is not None and not c.valid:
+        c.refresh(Request())
+    return c.token if c is not None else tok
+
+
 def req(tok, method, url, body=None, ctype=None):
-    r = urllib.request.Request(url, data=body, method=method, headers=dict(
-        [("Authorization", "Bearer " + tok)] + ([("Content-Type", ctype)] if ctype else [])))
-    try:
-        with urllib.request.urlopen(r, context=TLS, timeout=300) as resp:
-            return json.loads(resp.read() or b"{}")
-    except urllib.error.HTTPError as e:
-        sys.exit("Drive said %d to %s %s: %s" % (e.code, method, url.split("?")[0], e.read().decode(errors="replace")[:300]))
+    for n in range(6):  # 429: over the per-minute quota; Google applied nothing, so the same request goes again
+        r = urllib.request.Request(url, data=body, method=method, headers=dict(
+            [("Authorization", "Bearer " + bearer(tok))] + ([("Content-Type", ctype)] if ctype else [])))
+        try:
+            with urllib.request.urlopen(r, context=TLS, timeout=300) as resp:
+                return json.loads(resp.read() or b"{}")
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or n == 5:
+                sys.exit("Drive said %d to %s %s: %s" % (e.code, method, url.split("?")[0], e.read().decode(errors="replace")[:300]))
+            time.sleep(20 * (n + 1))
 
 
 def get(tok, path, **p):
@@ -195,7 +220,7 @@ def write_listing(tok, did, root):
         for f in r:
             folder = f["mimeType"] == FOLDER
             # copy: the Markdown copy (or excerpt) of an uploaded original, so the site can link its page to this file.
-            raw = (f.get("appProperties") or {}).get("raw", "")
+            raw = raw_of(f)
             md = os.path.splitext(raw)[0] + ".md" if raw else ""
             items.append(dict(id=f["id"], name=f["name"], path=path, folder=folder, mime=f["mimeType"], modified=f.get("modifiedTime", ""), by="",
                               url=f.get("webViewLink", ""), copy=md if md and os.path.exists(os.path.join(ROOT, md)) else None, bot="writes"))
@@ -236,7 +261,7 @@ def docs_batch(tok, fid, requests):
     return req(tok, "POST", DOCS_API + fid + ":batchUpdate", json.dumps({"requests": requests}).encode(), "application/json")
 
 
-DOCS_DROPS = re.compile("[\x00-\x08\x0c-\x1f-]")  # insertText strips these (form feeds, PDF bullets)
+DOCS_DROPS = re.compile("[\x00-\x08\x0c-\x1f\ue000-\uf8ff]")  # insertText strips these (form feeds, PDF bullets)
 
 
 def u16(t):
@@ -253,12 +278,12 @@ def head(title, lead, contents=True):
 def drive_links(files):
     """raw/ path of an original -> its Drive link; a file with the same bytes as an upload (a legislative
     record that was also shared) links to that upload."""
-    up = [f for fo in FOLDERS for f in files[fo] if (f.get("appProperties") or {}).get("raw") and f.get("webViewLink")]
+    up = [f for fo in FOLDERS for f in files[fo] if raw_of(f) and f.get("webViewLink")]
     by_md5 = {f.get("md5Checksum"): f["webViewLink"] for f in up}
     out = {p: by_md5[md5(os.path.join(ROOT, p))] for p in
            (rel(x) for d in ("shared", "web", "human") for x in glob.glob(os.path.join(ROOT, "raw", d, "*.pdf")))
            if md5(os.path.join(ROOT, p)) in by_md5}
-    out.update({f["appProperties"]["raw"]: f["webViewLink"] for f in up})
+    out.update({raw_of(f): f["webViewLink"] for f in up})
     return out
 
 
@@ -293,14 +318,23 @@ def sources():
     return sorted(out, key=lambda r: r[0].lower())
 
 
+COLS, WIDTHS = ["Source", "Publisher", "Tier", "In this Drive"], [262, 140, 62, 40]
+
+
+def element_titles():
+    return {os.path.basename(f)[0]: os.path.basename(f)[4:-3] for f in glob.glob(os.path.join(ROOT, "wiki", "elements", "? - *.md"))}
+
+
+def table_row(files):
+    drive = drive_links(files)
+    return lambda r: [[(r[0], {"link": r[1]})], r[2], r[3], [("Open", {"link": drive[r[6]]})] if r[6] in drive else ""]
+
+
 def contents_tabs(files):
     """The library's table of contents: every source with its web address, publisher, tier and Drive copy.
-    Tabs: all sources, by element, legislative sources."""
+    Tabs: all sources, legislative sources."""
     import gdoc
-    drive = drive_links(files)
-    titles = {os.path.basename(f)[0]: os.path.basename(f)[4:-3] for f in glob.glob(os.path.join(ROOT, "wiki", "elements", "? - *.md"))}
-    row = lambda r: [[(r[0], {"link": r[1]})], r[2], r[3], [("Open", {"link": drive[r[6]]})] if r[6] in drive else ""]
-    cols, widths = ["Source", "Publisher", "Tier", "In this Drive"], [262, 140, 62, 40]
+    row, cols, widths = table_row(files), COLS, WIDTHS
     rows = sources()
     rest = [r for r in rows if r[5] != "legislative"]
     leg = [r for r in rows if r[5] == "legislative"]
@@ -308,12 +342,6 @@ def contents_tabs(files):
              + [gdoc.p("Copies of government documents and openly licensed files are in this Drive; the last column links to them. "
                        "The library's website has a page for each source with its citation and key claims."),
                 gdoc.table(cols, [row(r) for r in rest], widths)])]
-    by = head("Sources by element", "The same sources, under each element of the Framework Report they serve.")
-    for k in "ABCDEFG":
-        here = [row(r) for r in rest if k in r[4]]
-        if here:
-            by += [gdoc.h1("%s. %s" % (k, titles.get(k, ""))), gdoc.table(cols, here, widths)]
-    tabs.append(("By element", "🔠", by))
     tabs.append(("Legislative sources", "⚖️", head("Legislative sources", "SB 53 and the state documents about CalCompute.", False)
                  + [gdoc.table(cols, [row(r) for r in leg], widths)]))
     return tabs, len(rows)
@@ -417,13 +445,14 @@ def guide_tabs(tok, did, root, files):
                               key=lambda f: (f["mimeType"] != FOLDER, f["mimeType"] != GDOC, f["name"].lower()))
     tag = lambda f: (f.get("appProperties") or {}).get("library")
     link = lambda f, bold=False: [(f["name"], {"link": f["webViewLink"], "bold": bold})]
-    top = [f for f in kids(root) if tag(f) != "guide"]
+    here = kids(root)
+    top = [f for f in here if tag(f) != "guide"]
     folders = [f for f in top if f["mimeType"] == FOLDER]
     inside = {f["name"]: kids(f["id"]) for f in folders}
     start = [[[(t, {"bold": True})], w] for t, w in (
         ("All sources (tab)", "Every source in the library, A to Z. Each title links to the source on the web; the last column links to its copy here."),
-        ("By element (tab)", "The same sources under each element of the Framework Report they serve."),
         ("Legislative sources (tab)", "SB 53 and the state documents about CalCompute."))]
+    start += [[link(c, True), GUIDE_NOTES[BY_ELEMENT]] for c in folders if c["name"] == BY_ELEMENT]
     start += [[link(c, True), GUIDE_NOTES[c["name"]]] for k in inside.values() for c in k if tag(c) == "legislative"]
     start += [[[("The library's website", {"link": SITE_URL, "bold": True})], "A page for each source, with its citation and key claims, reading lists by element, and search."],
               [[("The library's files on GitHub", {"link": REPO, "bold": True})], "Every page of the library as plain text, and how it is kept."],
@@ -440,17 +469,27 @@ def guide_tabs(tok, did, root, files):
     blocks += [gdoc.h1("What this is")] + [gdoc.li(x) for x in (
         "The CalCompute Research Library collects public research sources for the CalCompute Framework Report that California Government Code section 11546.8 (SB 53) asks for. It reports what the sources say. It is not a position of the consortium.",
         "This Drive holds copies of government documents and openly licensed files only. The pages for other sources link to the publisher.",
-        "The library is a tool to navigate and explore the research. The consortium does not use AI to write the CalCompute Framework Report.",
+        "The library is a tool to navigate and explore the research.",
         "The consortium's calls, recordings and communications are not here.")]
     tabs, n = contents_tabs(files)
     return [("Library guide", "🧭", blocks)] + tabs, n
+
+
+def element_tabs(files, k):
+    """The Doc for element k in 0 - SOURCES BY ELEMENT: every source that serves it, one tab."""
+    import gdoc
+    row = table_row(files)
+    here = [row(r) for r in sources() if r[5] != "legislative" and k in r[4]]
+    blocks = head("%s. %s" % (k, element_titles().get(k, "")), "Every source in the library that serves element %s of the Framework Report. "
+                  "Each title links to the source on the web; the last column links to its copy here." % k, False)
+    return [("Sources", "🔠", blocks + [gdoc.table(COLS, here, WIDTHS)])], len(here)
 
 
 def refused(tabs):
     """The first line that names what must not reach the Drive, or None."""
     import gdoc
     for n, line in enumerate("\n".join(gdoc.text_of(b) for _, _, b in tabs).splitlines(), 1):
-        if OFF_LIMITS.search(re.sub(r"https?://\S+", "", line)):
+        if OFF_LIMITS.search(QUOTED.sub("", re.sub(r"https?://\S+", "", line))):
             return "line %d: %s" % (n, line.strip()[:100])
     return None
 
@@ -461,10 +500,13 @@ def tagged(tok, did, tag):
 
 
 def push_docs(tok, did, root, folders, files, check):
-    """Write the two Docs (made once, rewritten on every push), the guide last so it lists the other."""
+    """Write the Docs (made once, rewritten on every push): the legislative contents, one for each element, then
+    the guide, last so it lists the others."""
     import gdoc
-    jobs = [(LEGISLATIVE, "legislative", folders["Legislative Sources"]["id"], lambda: legislative_tabs(files)),
-            (GUIDE, "guide", root, lambda: guide_tabs(tok, did, root, files))]
+    jobs = [(LEGISLATIVE, "legislative", folders["Legislative Sources"]["id"], lambda: legislative_tabs(files))]
+    jobs += [("%s - %s" % (k, t), "element-" + k, folders[BY_ELEMENT]["id"], lambda k=k: element_tabs(files, k))
+             for k, t in sorted(element_titles().items())]
+    jobs += [(GUIDE, "guide", root, lambda: guide_tabs(tok, did, root, files))]
     for name, tag, parent, build in jobs:
         have = tagged(tok, did, tag)
         tabs, n = build()
@@ -486,13 +528,50 @@ def rel(p):
     return os.path.relpath(p, ROOT)
 
 
+def raw_props(path):
+    """The raw/ path of an original as appProperties. Drive allows 124 bytes for each property, key and value
+    together, so the rest of a longer path goes in raw2, raw3 and on (raw_of joins them)."""
+    r, out, part = rel(path), {}, ""
+    for c in r:
+        key = "raw%s" % (len(out) + 1 if out else "")
+        if len((key + part + c).encode("utf-8")) > 124:
+            out[key], part = part, ""
+        part += c
+    out["raw%s" % (len(out) + 1 if out else "")] = part
+    return out
+
+
+def raw_of(f):
+    """The raw/ path a Drive file was uploaded from, joined from raw_props, or ""."""
+    p, out, i = f.get("appProperties") or {}, "", 1
+    while ("raw%s" % (i if i > 1 else "")) in p:
+        out, i = out + p["raw%s" % (i if i > 1 else "")], i + 1
+    return out
+
+
 def md5(p):
     return hashlib.md5(open(p, "rb").read()).hexdigest()
 
 
+def local_check():
+    """The word check alone, offline: the contents tabs and the legislative Doc the push would refuse for
+    naming what must not reach the Drive. No Drive call, so the guide's "In this Drive" lists and the links to
+    copies there are left out: the full --check does those, once, before a push."""
+    files = {name: [] for name in FOLDERS}  # nothing known in the Drive: titles link to the web
+    bad = 0
+    for name, tabs in (("table of contents (" + GUIDE + ")", contents_tabs(files)[0]), (LEGISLATIVE, legislative_tabs(files)[0])):
+        why = refused(tabs)
+        if why:
+            bad += 1
+            print("NOT PUSHED %s. It names what must not reach the Drive, %s" % (name, why))
+    print("local check: %d refused (words only; the full --check before a push covers the Drive)" % bad)
+
+
 def main():
-    if any(a not in ("--check", "--scaffold") for a in sys.argv[1:]):
+    if any(a not in ("--check", "--scaffold", "--local") for a in sys.argv[1:]):
         sys.exit(__doc__)  # an unknown flag (--help) must not fall through to a real push
+    if "--local" in sys.argv:
+        return local_check()
     if "--scaffold" in sys.argv:
         print("scaffold: listed %d planned items in raw/drive/.listing.json" % write_scaffold())
         return
@@ -501,7 +580,7 @@ def main():
     did = drive_id(tok)
     root, folders, files = drive_state(tok, did, check)
     up = [(path, folder, name, desc) for path, folder, name, desc in candidates()
-          if not any(f.get("appProperties", {}).get("raw") == rel(path) or f.get("md5Checksum") == md5(path) for f in files[folder])]
+          if not any(raw_of(f) == rel(path) or f.get("md5Checksum") == md5(path) for f in files[folder])]
     for path, folder, name, desc in up:
         print("%s %-20s %s  <-  %s" % ("would upload" if check else "upload", folder or "top folder", name, rel(path)))
     if not check and up:
@@ -511,14 +590,14 @@ def main():
         for path, folder, name, desc in up:
             f = multipart(tok, "POST", UPLOAD + "/files?uploadType=multipart&supportsAllDrives=true&fields=id,name,webViewLink,md5Checksum,appProperties,description",
                           {"name": name, "parents": [folders[folder]["id"]], "description": desc,
-                           "appProperties": {"library": "pushed", "raw": rel(path)}},
+                           "appProperties": dict(raw_props(path), library="pushed")},
                           open(path, "rb").read(), DOCS[os.path.splitext(path)[1]])
             files[folder].append(f)
             print("   %s" % f["webViewLink"])
     want = {rel(path): desc for path, folder, name, desc in candidates()}
     for folder in FOLDERS:
         for f in files[folder]:
-            raw = f.get("appProperties", {}).get("raw")
+            raw = raw_of(f)
             if raw in want and f.get("description", "") != want[raw]:
                 print("%s description: %s" % ("would update" if check else "update", f["name"][:70]))
                 if not check:

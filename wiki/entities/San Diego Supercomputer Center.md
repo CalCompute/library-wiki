@@ -2,8 +2,8 @@
 title: "San Diego Supercomputer Center"
 type: entity
 created: 2026-10-15
-updated: 2026-12-19
-source_count: 22
+updated: 2026-12-26
+source_count: 24
 tags: [institution, publisher]
 kind: institution
 elements: [A, B, C, D, F]
@@ -23,13 +23,16 @@ elements: [A, B, C, D, F]
 - Its colocation terms bar Personally Identifiable Information (PII) and Protected Health Information (PHI) under the standard agreement ([SDSC colocation terms of service 2025 (web)](../sources/SDSC%20colocation%20terms%20of%20service%202025%20%28web%29.md)).
 - SDSC operates Expanse, an NSF-funded ACCESS cluster "delivering 5.16 peak petaflops". Time on its Expanse AI nodes, with NVIDIA H100 GPUs, "is allocated via the NAIRR Pilot Program" ([SDSC Expanse User Guide (web)](../sources/SDSC%20Expanse%20User%20Guide%20%28web%29.md)).
 
+- SDSC leads the Open Storage Network, a distributed storage cloud for research. In Oct. 2024 it had "17 sites housing more than 35 petabytes of storage". It offers allocations of up to 50 terabytes at no charge through NSF ACCESS ([SDSC Open Storage Network welcomes new campus computing partners (web)](../sources/SDSC%20Open%20Storage%20Network%20welcomes%20new%20campus%20computing%20partners%20%28web%29.md)).
+- SDSC says supercomputers "typically have a useful life of about five years". Its Trestles system entered service in mid-2011 under a $2.8 million NSF grant. It ran at the University of Arkansas more than three years after it left SDSC ([SDSC Trestles retirement 2018 (web)](../sources/SDSC%20Trestles%20retirement%202018%20%28web%29.md)).
+
 ## Affiliations
 
 - UC San Diego: a center of UC San Diego ([SDSC NAIRR Operations Center launch](../sources/SDSC%20NAIRR%20Operations%20Center%20launch.md)).
 
 ## Sources
 
-Publisher of 22 sources in this library.
+Publisher of 23 sources in this library.
 
 - [SDSC colocation services (web)](../sources/SDSC%20colocation%20services%20%28web%29.md)
 - [SDSC colocation terms of service 2022 (web)](../sources/SDSC%20colocation%20terms%20of%20service%202022%20%28web%29.md)
@@ -53,3 +56,5 @@ Publisher of 22 sources in this library.
 - [SDSC high-performance computing services page (web)](../sources/SDSC%20high-performance%20computing%20services%20page%20%28web%29.md)
 - [SDSC Comet atmospheric river ensemble news (web)](../sources/SDSC%20Comet%20atmospheric%20river%20ensemble%20news%20%28web%29.md)
 - [SDSC Wildfire Science and Technology Commons release 2025-07-29 (web)](../sources/SDSC%20Wildfire%20Science%20and%20Technology%20Commons%20release%202025-07-29%20%28web%29.md)
+- [SDSC Open Storage Network welcomes new campus computing partners (web)](../sources/SDSC%20Open%20Storage%20Network%20welcomes%20new%20campus%20computing%20partners%20%28web%29.md)
+- [SDSC Trestles retirement 2018 (web)](../sources/SDSC%20Trestles%20retirement%202018%20%28web%29.md)

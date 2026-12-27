@@ -18,8 +18,9 @@ mirror: yes
 
 ## Sources
 
-Publisher of 6 sources in this library.
+Publisher of 7 sources in this library.
 
+- [AILit Framework OECD and European Commission page (web)](../sources/AILit%20Framework%20OECD%20and%20European%20Commission%20page%20%28web%29.md) (joint with the OECD)
 - [EU GPAI Code of Practice Safety and Security chapter 2025 (web)](../sources/EU%20GPAI%20Code%20of%20Practice%20Safety%20and%20Security%20chapter%20%28web%29.md)
 - [EU AI Act Article 73 serious incident draft guidance (web)](../sources/EU%20AI%20Act%20Article%2073%20serious%20incident%20draft%20guidance%20%28web%29.md)
 - [EU AI Act Article 73 serious incident reporting template (web)](../sources/EU%20AI%20Act%20Article%2073%20serious%20incident%20reporting%20template%20%28web%29.md)

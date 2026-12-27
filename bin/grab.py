@@ -19,7 +19,8 @@ to overwrite.
 consortium's wiki fetched, named in the row's `file:` note. URL is still the row's URL:
 it decides rehost and goes in the frontmatter. The date at the start of the file name is
 the fetched date. A handed file's text is the research wiki's copy beside it ("<name>.md") when there is one, so
-nothing is converted twice. Refuses a handed file whose Markdown copy has fewer than 50 words.
+nothing is converted twice. Refuses a handed file whose Markdown copy has fewer than 50 words (a JSON file: fewer than
+300 characters that are not whitespace, because compact JSON has few spaces).
 
 --original-only saves the original file and no Markdown copy, for a rehosted original
 whose excerpt page already exists; --as names it exactly (no date prefix), so it pairs
@@ -54,6 +55,12 @@ def markdown(path):
     hint += ["-c", "utf-8"] if path.lower().endswith(".csv") else []  # markitdown guesses ascii for a CSV with one curly quote
     return subprocess.run([os.path.join(ROOT, ".venv", "bin", "markitdown"), os.path.basename(path)] + hint,
                           cwd=os.path.dirname(path), capture_output=True, text=True, check=True).stdout  # basename: a zip copy prints the path
+
+
+def thin(md, ext):
+    # Under 50 words is thin. JSON: compact JSON has few spaces, so count non-space characters
+    # instead; 300 is about 50 words of text (6 a word).
+    return len(re.sub(r"\s", "", md)) < 300 if ext == "json" else len(md.split()) < 50
 
 
 def main():
@@ -93,8 +100,8 @@ def main():
     if o.file:  # fetched once, by the consortium's wiki: never download it again
         ext = os.path.splitext(src)[1].lstrip(".").lower()
         handed = open(src + ".md").read() if os.path.isfile(src + ".md") else None  # the research wiki's text copy
-        if not o.original_only and len((handed or markdown(src)).split()) < 50:
-            sys.exit("thin: %s gives fewer than 50 words; do not download it, leave the row approved" % o.file)
+        if not o.original_only and thin(handed or markdown(src), ext):
+            sys.exit("thin: %s gives too little text (under 50 words, or 300 characters for JSON); do not download it, leave the row approved" % o.file)
         with open(src, "rb") as fh:
             body = fh.read()
     else:
@@ -111,7 +118,7 @@ def main():
         return
 
     md = handed if o.file and handed else markdown(stem + "." + ext)
-    if len(md.split()) < 50:
+    if thin(md, ext):
         print("WARNING: Markdown copy has only %d words; check it" % len(md.split()))
     fm = ["---", "url: %s" % o.url, "fetched: %s" % fetched, 'publisher: "%s"' % o.publisher,
           "published: %s" % o.published, "original: %s" % os.path.basename(stem + "." + ext)]

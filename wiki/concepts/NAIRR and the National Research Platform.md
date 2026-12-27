@@ -2,8 +2,8 @@
 title: "NAIRR and the National Research Platform"
 type: concept
 created: 2026-10-15
-updated: 2026-12-20
-source_count: 56
+updated: 2026-12-26
+source_count: 60
 tags: [A, B, C, D, F]
 elements: [A, B, C, D, F]
 ---
@@ -66,3 +66,7 @@ _This page reports what the sources say. It is not a position of the consortium.
 - **CloudBank 2.0 as the private-sector interface (NSF, 2025).** NSF awarded $20 million for CloudBank 2.0 to support about 500 research projects a year for five years. It says the award will serve "as an interface for the contributions provided to the NAIRR Pilot by private sector partners" ([NSF CloudBank 2 expansion announcement (web)](../sources/NSF%20CloudBank%202%20expansion%20announcement%20%28web%29.md)).
 - **Pilot to operations center (NSF, 2026).** NSF says NAIRR began as a pilot in 2024 and supports "more than 600 research projects and 6,000 students". It has released an opportunity to set up a NAIRR Operations Center "to transition NAIRR from a pilot to a sustained national capability" ([NSF NAIRR program page (web)](../sources/NSF%20NAIRR%20program%20page%20%28web%29.md)).
 - **Campus-owned hardware run centrally (NRP, 2026).** A talk by an NRP operator says "Owners get first use of their own nodes. Others use the idle time." It reports that 70 percent of GPU-hours ran on hardware that the NSF grant did not buy, and that a team of about 1.25 full-time staff runs 129 sites as one cluster ([NRP HEPiX 2026 Kubernetes platform talk (web)](../sources/NRP%20HEPiX%202026%20Kubernetes%20platform%20talk%20%28web%29.md)).
+- **Pooled campus hardware (GovTech, 2025).** A trade-press article says NRP federates servers and GPUs that campuses already own, "with NRP providing system management, training and support". It cites a March 2025 slide presentation for "more than 1,400 GPUs". It says NRP's model "expects institutions to own enough resources to cover classroom needs, but anything unused can be pooled nationally" ([GovTech National Research Platform to democratize AI computing for higher ed (web)](../sources/GovTech%20National%20Research%20Platform%20to%20democratize%20AI%20computing%20for%20higher%20ed%20%28web%29.md)).
+- [Campus Champions home page (web)](../sources/Campus%20Champions%20home%20page%20%28web%29.md) says the Campus Champions are "funded in part by the National Science Foundation" as part of the NAIRR Pilot and run an AI mentorship program.
+- The Argonne Leadership Computing Facility reports that all four of its AI Testbed systems were in the NAIRR Pilot allocation program. Ten NAIRR projects received time ([ALCF 2024 Operational Assessment Report (web)](../sources/ALCF%202024%20Operational%20Assessment%20Report%20%28web%29.md), Section 1.3.1.2).
+- The Oak Ridge Leadership Computing Facility reports that it kept Summit running through 2024 in part to provide resources to the NAIRR pilot. It says it is working to deploy a JupyterHub environment for the NAIRR secure pilot ([OLCF 2024 Operational Assessment Report (web)](../sources/OLCF%202024%20Operational%20Assessment%20Report%20%28web%29.md), Executive Summary and Section 8.2.8).

@@ -2,8 +2,8 @@
 title: "Internal Revenue Service"
 type: entity
 created: 2026-11-11
-updated: 2026-12-20
-source_count: 6
+updated: 2026-12-24
+source_count: 8
 tags: [institution, publisher, federal]
 kind: institution
 mirror: yes

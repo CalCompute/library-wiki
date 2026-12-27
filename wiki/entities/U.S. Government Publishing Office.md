@@ -2,8 +2,8 @@
 title: "U.S. Government Publishing Office"
 type: entity
 created: 2026-11-01
-updated: 2026-12-10
-source_count: 17
+updated: 2026-12-25
+source_count: 19
 tags: [institution, publisher]
 kind: institution
 mirror: yes
@@ -13,7 +13,7 @@ mirror: yes
 
 ## Sources
 
-Publisher of 17 sources in this library.
+Publisher of 19 sources in this library.
 
 - [S.2714 CREATE AI Act](../sources/S.2714%20CREATE%20AI%20Act.md)
 - [15 USC 9415 National AI Research Resource Task Force (web)](../sources/15%20USC%209415%20National%20AI%20Research%20Resource%20Task%20Force%20%28web%29.md)
@@ -32,3 +32,5 @@ Publisher of 17 sources in this library.
 - [26 USC 512 unrelated business taxable income (web)](../sources/26%20USC%20512%20unrelated%20business%20taxable%20income%20%28web%29.md)
 - [26 USC 513 unrelated trade or business (web)](../sources/26%20USC%20513%20unrelated%20trade%20or%20business%20%28web%29.md)
 - [26 USC 514 unrelated debt-financed income (web)](../sources/26%20USC%20514%20unrelated%20debt-financed%20income%20%28web%29.md)
+- [12 USC 531 Federal reserve banks tax exemption (web)](../sources/12%20USC%20531%20Federal%20reserve%20banks%20tax%20exemption%20%28web%29.md)
+- [31 USC 5103 Legal tender (web)](../sources/31%20USC%205103%20Legal%20tender%20%28web%29.md)
